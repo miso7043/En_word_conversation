@@ -1,0 +1,46 @@
+import assert from 'node:assert/strict';
+const { chromium } = await import(process.env.PLAYWRIGHT_MODULE ?? 'playwright');
+const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH ?? '/opt/google/chrome/chrome', headless: true, args: ['--no-sandbox'] });
+const base = (process.env.BASE_URL ?? 'http://127.0.0.1:43879').replace(/\/$/, '');
+try {
+  const page = await browser.newPage();
+  const errors = [], imports = [];
+  page.on('pageerror', error => errors.push(error.message));
+  let admin = false;
+  const lessons = [{ id: 'existing.json', title: '기존 자료', description: [], conversations: [], position: 0 }];
+  await page.route('**/api/auth/session', route => route.fulfill({ json: { enabled: true, user: admin ? { sub: 'fixture-admin', admin: true, csrf: 'fixture-csrf' } : null } }));
+  await page.route('**/api/auth/login', route => route.fulfill({ status: 401, json: { message: '로그인 검증 실패' } }));
+  await page.route('**/api/config', route => route.fulfill({ json: { canImport: admin } }));
+  await page.route('**/api/lessons', route => route.fulfill({ json: lessons }));
+  await page.route('**/api/import', route => {
+    const payload = route.request().postDataJSON();
+    assert.equal(route.request().headers()['x-csrf-token'], 'fixture-csrf');
+    imports.push(payload);
+    lessons.push({ ...payload.data, id: payload.name, position: 0 });
+    return route.fulfill({ json: { id: payload.name, status: 'added' } });
+  });
+  await page.goto(`${base}/administration`);
+  await page.getByLabel('아이디', { exact: true }).fill('fixture-admin');
+  await page.getByLabel('비밀번호', { exact: true }).fill('fixture-password');
+  await page.getByRole('button', { name: '로그인', exact: true }).click();
+  await page.getByText('로그인 검증 실패', { exact: true }).waitFor();
+  admin = true;
+  await page.goto(`${base}/administration`);
+  await page.getByText('등록된 리스트 (1)', { exact: true }).waitFor();
+  const data = { title: '새 자료', description: ['검증 설명'], conversations: [] };
+  await page.getByLabel('파일 등록', { exact: true }).setInputFiles({ name: 'new.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(data)) });
+  const report = page.getByRole('dialog', { name: '폴더 가져오기 결과', exact: true });
+  await report.waitFor();
+  await report.getByText('new.json', { exact: true }).waitFor();
+  assert.equal(imports.length, 1);
+  assert.equal(imports[0].policy, 'update');
+  assert.deepEqual(imports[0].data, data);
+  await report.getByRole('button', { name: '확인', exact: true }).click();
+  await page.getByText('등록된 리스트 (2)', { exact: true }).waitFor();
+  await page.getByText('new.json · 새 자료', { exact: true }).waitFor();
+  await page.goto(base);
+  await page.locator('#lesson-title').waitFor();
+  assert.equal(await page.locator('input[type=file]').count(), 0);
+  assert.deepEqual(errors, []);
+  console.log('PASS: 관리자 로그인 실패 표시·CSRF 공유·파일 가져오기·목록 재조회·결과 팝업·공개 화면 가져오기 숨김');
+} finally { await browser.close(); }

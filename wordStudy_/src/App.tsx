@@ -1,0 +1,54 @@
+import { useRef } from 'react';
+import { useStudyApp } from './hooks/useStudyApp';
+import { AdministrationPage } from './components/AdministrationPage';
+import { StudyHeader } from './components/StudyHeader';
+import { LessonSidebar } from './components/LessonSidebar';
+import { LessonPicker } from './components/LessonPicker';
+import { LessonList, type LessonListProps } from './components/LessonList';
+import { LessonView } from './components/LessonView';
+import { SentenceReader } from './components/SentenceReader';
+import { ImportSummary } from './components/ImportSummary';
+
+export function App() {
+  const app = useStudyApp();
+  const picker = useRef<HTMLDialogElement>(null);
+  const { page, selected, settings, changeSettings } = app;
+  const listProps: LessonListProps = {
+    lessons: app.orderedLessons, checkedIds: app.checkedIds, selectedId: selected?.id,
+    selectionCount: app.playlist.length, allChecked: app.allChecked, canManage: !!app.user?.admin,
+    memorizedPending: app.memorizedPending, onCheck: app.checkLesson, onCheckAll: app.checkAll,
+    onSelect: id => { app.selectLesson(id); picker.current?.close(); },
+    onMemorized: app.toggleMemorized, status: app.status, progressError: app.progressError,
+  };
+  if (app.administration) return <AdministrationPage user={app.user} authReady={app.authReady}
+    authEnabled={app.authEnabled} lessons={app.lessons} canImport={app.canImport}
+    busy={app.busy} setBusy={app.setBusy} status={app.status} setStatus={app.setStatus}
+    importResult={app.importResult} onCloseImport={() => app.setImportResult(null)} onImportFiles={app.importFiles} />;
+
+  return (
+    <div className="mx-auto max-w-6xl">
+      <StudyHeader page={page} settings={settings} changeSettings={changeSettings}
+        onOpenPicker={() => picker.current?.showModal()} onChangePage={value => {
+          app.setAutoPlay(false); app.setPage(value); window.scrollTo(0, 0);
+        }} />
+      {page === 'dialogues' && (app.status || app.progressError) && <p role="status" className="mobile-message px-4 text-sm text-slate-300">{app.progressError || app.status}</p>}
+      <div className={`study-layout ${page === 'dialogues' ? `has-lessons ${app.sidebarCollapsed ? 'sidebar-collapsed' : ''}` : 'reader-layout'}`}>
+        {page === 'dialogues' && <LessonSidebar sidebarCollapsed={app.sidebarCollapsed}
+          onToggle={() => app.setSidebarCollapsed(value => !value)}><LessonList {...listProps} /></LessonSidebar>}
+        <LessonPicker dialogRef={picker}>{page === 'dialogues' && <LessonList {...listProps} />}</LessonPicker>
+        <div className="min-w-0">
+          {app.importResult && <ImportSummary result={app.importResult} close={() => app.setImportResult(null)} />}
+          {page === 'sentences' && <SentenceReader settings={settings} changeSettings={changeSettings} />}
+          {page === 'dialogues' && selected && !app.busy && <LessonView key={`${selected.id}-${app.session}`}
+            lesson={{ ...selected, position: app.positions.current.get(selected.id) ?? selected.position }}
+            startSelected={app.startSelected} repeat={app.repeat} changeRepeat={app.setRepeat}
+            selectionCount={app.playlist.length} order={app.order} changeOrder={app.setOrder}
+            settings={settings} changeSettings={changeSettings} autoPlay={app.autoPlay}
+            onComplete={app.playPreviousLesson} showStudyCount={!!app.user?.admin}
+            onStudied={app.user?.admin ? () => app.recordCompletion(selected.id) : undefined}
+            save={position => app.save(selected.id, position)} />}
+        </div>
+      </div>
+    </div>
+  );
+}

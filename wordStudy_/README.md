@@ -48,6 +48,22 @@ Vite 개발 서버는 `/api`를 43871 백엔드로 프록시합니다. 관리자
 
 상태를 변경하는 인증 요청에는 동일한 Origin과 세션에서 받은 `X-CSRF-Token`이 필요합니다. OAuth 토큰·클라이언트 비밀값은 브라우저 저장소에 넣지 않습니다.
 
+## 프런트엔드 파일 구성
+
+| 위치 | 역할 |
+| --- | --- |
+| `src/main.tsx` | 스타일과 ToastProvider를 연결하고 앱을 실행하는 진입점 |
+| `src/App.tsx` | 대화연습·문장읽기·관리자 화면과 목록/선택 팝업을 조립 |
+| `src/components/` | 재생 바, 대화 카드, 자료 목록/항목, 선택 팝업, 상단 메뉴/테마, 문장읽기, 관리자 화면/가져오기 결과 등 작은 화면 컴포넌트 |
+| `src/hooks/useStudyApp.ts` | 로그인 상태, 자료 조회, 선택·연속 재생, 진도·관리자 학습 기록 |
+| `src/hooks/useLessonImport.ts` | JSON 가져오기와 결과·진행 상태 |
+| `src/hooks/useSentenceReader.ts` | 문장읽기 음성·일시정지·반복·원문 저장 |
+| `src/hooks/usePlaybackKeyboard.ts` | 대화 재생의 스페이스바 제어 |
+| `src/api.ts`, `src/types.ts` | 공통 API/CSRF 처리와 화면 사이의 타입 |
+| `src/usePlayback.ts`, `src/study.tsx`, `src/ui.tsx` | 기존 대화 재생, 학습 설정, 아이콘·토스트 공통 기능 |
+
+컴포넌트는 props로 상태와 동작을 전달받습니다. API 경로·로그인 권한·브라우저 저장 키·재생 세션 키는 유지합니다. `htmlVersion/`은 독립된 정적 실행 방식입니다.
+
 ## 코드·데이터 유지보수
 
 ### 단어·숙어 강조 (React 버전)

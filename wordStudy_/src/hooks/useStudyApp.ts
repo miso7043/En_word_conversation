@@ -1,0 +1,163 @@
+import { useEffect, useRef, useState } from 'react';
+import type { Lesson } from '../../shared/lesson';
+import type { User, StudyPage, PlaybackOrder, SelectionModifiers } from '../types';
+import { api, setCsrfToken } from '../api';
+import { useToast } from '../ui';
+import { useSettings } from '../study';
+import { nextPlaylistLesson, selectedPlaylist, updateSelection } from '../playlist';
+import { readStored, writeStored, bookmark, restore, type Bookmark } from '../storage';
+import { useLessonImport } from './useLessonImport';
+
+export function useStudyApp() {
+  const notify = useToast();
+  const administration = location.pathname === `${import.meta.env.BASE_URL}administration`;
+  const [user, setUser] = useState<User | null>(null);
+  const [authReady, setAuthReady] = useState(false);
+  const [authEnabled, setAuthEnabled] = useState(false);
+  const [settings, changeSettings] = useSettings();
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(() => readStored<boolean>('sidebar-collapsed-v1', false) === true);
+  useEffect(() => { writeStored('sidebar-collapsed-v1', sidebarCollapsed); }, [sidebarCollapsed]);
+  const [order, setOrder] = useState<PlaybackOrder>(() => readStored<string>('playlist-order-v1', 'reverse') === 'forward' ? 'forward' : 'reverse');
+  const scope = user?.sub ?? 'anonymous';
+  const [page, setPage] = useState<StudyPage>('dialogues');
+  const [lessons, setLessons] = useState<Lesson[]>([]);
+  const orderedLessons = user?.admin ? [...lessons].sort((a, b) => Number(!!a.memorized) - Number(!!b.memorized)) : lessons;
+  const [memorizedPending, setMemorizedPending] = useState<Set<string>>(new Set());
+  const [selectedId, setSelectedId] = useState('');
+  const [session, setSession] = useState(0);
+  const [autoPlay, setAutoPlay] = useState(false);
+  const [repeat, setRepeat] = useState(false);
+  const [checkedIds, setCheckedIds] = useState<Set<string>>(() => new Set());
+  const selectionAnchor = useRef<string | null>(null);
+  const [status, setStatus] = useState('대화 목록을 불러오는 중입니다.');
+  const [progressError, setProgressError] = useState('');
+  const [canImport, setCanImport] = useState(false);
+  const pending = useRef<Promise<unknown>>(Promise.resolve());
+  const positions = useRef(new Map<string, number>());
+  const currentScope = useRef(scope); currentScope.current = scope;
+  const selected = lessons.find(lesson => lesson.id === selectedId) ?? lessons[0];
+  const playlist = selectedPlaylist(orderedLessons, checkedIds, order);
+  const allChecked = lessons.length > 0 && playlist.length === lessons.length;
+  useEffect(() => { if (authReady) writeStored(`selection-v1:${scope}`, [...checkedIds]); }, [checkedIds]);
+  useEffect(() => { writeStored('playlist-order-v1', order); }, [order]);
+
+  function checkLesson(id: string, event: SelectionModifiers) {
+    const anchor = selectionAnchor.current;
+    const next = updateSelection(orderedLessons.map(lesson => lesson.id), checkedIds,
+      id, anchor, event.shiftKey, event.ctrlKey || event.metaKey);
+    setCheckedIds(next);
+    notify(`재생할 자료 ${next.size}개 선택`);
+    if (!event.shiftKey || anchor === null) selectionAnchor.current = id;
+  }
+
+  function selectLesson(id: string) {
+    setAutoPlay(false);
+    setSelectedId(id); changeSettings({ ...settings, role: '' });
+  }
+
+  function startSelected() {
+    const bottom = playlist[0];
+    if (!bottom) return false;
+    if (bottom.id !== selected?.id) changeSettings({ ...settings, role: '' });
+    setSelectedId(bottom.id);
+    setAutoPlay(true);
+    setSession(value => value + 1);
+    return true;
+  }
+
+  function playPreviousLesson() {
+    if (!selected) return;
+    const previous = nextPlaylistLesson(playlist, selected, repeat);
+    if (!previous) {
+      setAutoPlay(false);
+      return;
+    }
+    if (previous.id !== selected.id) changeSettings({ ...settings, role: '' });
+    setSelectedId(previous.id);
+    setSession(value => value + 1);
+    setAutoPlay(true);
+  }
+
+  function recordCompletion(id: string) {
+    if (!user?.admin) return;
+    const bytes = crypto.getRandomValues(new Uint8Array(16));
+    bytes[6] = (bytes[6] & 15) | 64;
+    bytes[8] = (bytes[8] & 63) | 128;
+    const hex = Array.from(bytes, value => value.toString(16).padStart(2, '0')).join('');
+    const eventId = `${hex.slice(0, 8)}-${hex.slice(8, 12)}-${hex.slice(12, 16)}-${hex.slice(16, 20)}-${hex.slice(20)}`;
+    void api<{ studyCount: number }>('study-completions', 'POST', { id, eventId }).then(result => {
+      setLessons(items => items.map(item => item.id === id ? { ...item, studyCount: Math.max(item.studyCount ?? 0, result.studyCount) } : item));
+    }).catch(() => setProgressError('학습 횟수를 저장하지 못했습니다. 서버 연결을 확인하세요.'));
+  }
+
+  async function toggleMemorized(id: string, memorized: boolean) {
+    if (!user?.admin) return;
+    setMemorizedPending(items => new Set(items).add(id));
+    try {
+      const result = await api<{ memorized: boolean }>('memorized', 'PUT', { id, memorized });
+      setLessons(items => items.map(item => item.id === id ? { ...item, memorized: result.memorized } : item));
+      setProgressError('');
+    } catch {
+      setProgressError('암기 상태를 저장하지 못했습니다. 서버 연결을 확인하세요.');
+    } finally {
+      setMemorizedPending(items => { const next = new Set(items); next.delete(id); return next; });
+    }
+  }
+
+  async function reload() {
+    await pending.current;
+    const data = await api<Lesson[]>('lessons');
+    if (currentScope.current !== scope) return 0;
+    if (!user) {
+      const saved = readStored<Record<string, Bookmark>>(`progress-v1:${scope}`, {});
+      for (const lesson of data) lesson.position = restore(lesson, saved?.[lesson.id]);
+    }
+    positions.current.clear();
+    setLessons(data);
+    const stored = readStored<unknown>(`selection-v1:${scope}`, []);
+    setCheckedIds(new Set(Array.isArray(stored) ? stored.filter((id): id is string => typeof id === 'string' && data.some(item => item.id === id)) : []));
+    setSession(value => value + 1);
+    return data.length;
+  }
+
+  useEffect(() => {
+    void api<{ enabled: boolean; user: User | null }>('auth/session').then(data => {
+      setCsrfToken(data.user?.csrf ?? ''); setUser(data.user); setAuthEnabled(data.enabled); setAuthReady(true);
+    }).catch(() => { setAuthReady(true); setStatus('인증 상태를 확인할 수 없습니다. 서버 연결을 확인하세요.'); });
+  }, []);
+  useEffect(() => {
+    if (!authReady || (administration && !user?.admin)) return;
+    void reload().then(count => setStatus(count ? '' : '등록된 대화가 없습니다.'))
+      .catch(() => setStatus('대화 목록을 불러올 수 없습니다. 서버 상태를 확인하세요.'));
+    void api<{ canImport: boolean }>('config').then(config => setCanImport(config.canImport)).catch(() => { });
+  }, [authReady, scope]);
+
+  function save(id: string, position: number) {
+    positions.current.set(id, position);
+    const lesson = lessons.find(item => item.id === id);
+    const saved = readStored<Record<string, Bookmark>>(`progress-v1:${scope}`, {});
+    if (lesson) writeStored(`progress-v1:${scope}`, { ...saved, [id]: bookmark(lesson, position) });
+    if (!user || !lesson) return;
+    const sub = user.sub;
+    pending.current = pending.current.then(async () => {
+      if (currentScope.current !== sub) return;
+      await api('progress', 'PUT', { id, position });
+      setProgressError('');
+    }).catch(() => setProgressError('학습 위치를 저장하지 못했습니다. 서버 연결을 확인하세요.'));
+  }
+
+  const imports = useLessonImport({ reload, pending, setStatus });
+  function checkAll(checked: boolean) {
+    selectionAnchor.current = null;
+    setCheckedIds(new Set(checked ? lessons.map(lesson => lesson.id) : []));
+    notify(checked ? '전체 자료 선택' : '전체 선택 해제');
+  }
+  return {
+    administration, user, authReady, authEnabled, settings, changeSettings,
+    sidebarCollapsed, setSidebarCollapsed, order, setOrder, page, setPage,
+    lessons, orderedLessons, memorizedPending, selected, session, autoPlay, setAutoPlay,
+    repeat, setRepeat, checkedIds, playlist, allChecked, status, setStatus, progressError, canImport,
+    positions, checkLesson, checkAll, selectLesson, startSelected, playPreviousLesson,
+    recordCompletion, toggleMemorized, save, ...imports,
+  };
+}
