@@ -255,3 +255,29 @@ player.toggle();render();synth.getVoices=()=>[];const beforeResume=spoken.length
 player.toggle();render();flush();assert.equal(player.mode,'paused');assert.equal(spoken.length,beforeResume);
 assert.equal(alerts.at(-1),'재생할 목소리가 없습니다.');
 console.log('PASS: 음성 0개 알림·재생/이어 듣기 차단·늦게 준비된 음성 클릭 재확인');
+
+// 제목은 영어, 상단 설명은 한국어로 읽은 뒤 영어 대화로 이어진다.
+lesson.title='imply';lesson.description=['동사: 암시하다, 은연중에 내비치다.'];
+synth.getVoices=()=>[voice,korean];let introStudied=0;
+descriptionCase({settings:{rate:.8,repeat:1,role:'A'},onStudied:()=>introStudied++});
+player.toggle();render();flush();const titleSpeech=spoken.at(-1);
+assert.equal(titleSpeech.text,'imply');assert.equal(titleSpeech.lang,'en-US');assert.equal(titleSpeech.voice,voice);
+assert.equal(titleSpeech.volume,1);assert.equal(titleSpeech.rate,.8);assert.equal(player.status,'영어 단어를 읽는 중');
+player.toggle();render();titleSpeech.onend();render();flush();assert.equal(spoken.length,1);
+player.toggle();render();flush();assert.equal(spoken.at(-1).text,'imply');
+spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).lang,'ko-KR');assert.equal(spoken.at(-1).text,lesson.description[0]);
+const koreanSpeech=spoken.at(-1);player.toggle();render();player.toggle();render();flush();
+assert.equal(spoken.at(-1).lang,'ko-KR');assert.equal(spoken.at(-1).text,koreanSpeech.text);
+koreanSpeech.onend();render();assert.equal(spoken.length,4);
+spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).text,'First sentence.');assert.equal(spoken.at(-1).volume,0);
+spoken.at(-1).onend({elapsedTime:1});render();advance(3000);flush();spoken.at(-1).onend();render();assert.equal(introStudied,1);
+descriptionCase();player.toggle();render();flush();const stoppedTitle=spoken.at(-1);player.stop();render();
+stoppedTitle.onend();stoppedTitle.onerror({error:'interrupted'});render();flush();assert.equal(spoken.length,1);assert.equal(player.mode,'idle');
+descriptionCase();player.toggle();render();flush();player.nextLine();render();flush();assert.equal(spoken.at(-1).text,'First sentence.');
+descriptionCase();player.toggle();render();flush();spoken.at(-1).onend();render();flush();player.nextLine();render();flush();assert.equal(spoken.at(-1).text,'First sentence.');
+lesson.description=[];descriptionCase();player.toggle();render();flush();assert.equal(spoken[0].text,'imply');spoken[0].onend();render();flush();assert.equal(spoken.at(-1).text,'First sentence.');
+lesson.description=['동사: 암시하다'];descriptionCase({settings:{readDescription:false}});player.toggle();render();flush();assert.equal(spoken[0].text,'First sentence.');
+descriptionCase({autoPlay:true});render();advance(500);assert.equal(spoken[0].text,'imply');assert.equal(spoken[0].lang,'en-US');
+spoken[0].onerror({error:'synthesis-failed'});render();flush();assert.equal(spoken.at(-1).lang,'ko-KR');
+spoken.at(-1).onerror({error:'language-unavailable'});render();flush();assert.equal(spoken.at(-1).text,'First sentence.');
+console.log('PASS: imply 영어 제목→한국어 설명→영어 대화·단계별 일시정지·정지/건너뛰기·빈 설명·설정 해제·자동 재생·완주 집계·음성 오류 연결');

@@ -43,6 +43,7 @@ function assignVoices(lesson: Lesson, voices: SpeechSynthesisVoice[], previous: 
 }
 
 type Mode = 'idle' | 'playing' | 'paused';
+type IntroPhase = 'title' | 'description';
 type TurnProgress = { phase: 'speech' | 'extra'; speechMs: number; remainingMs: number };
 type TurnClock = TurnProgress & { startedAt: number; deadline: number; finish: () => void };
 const extraTime = 3000;
@@ -67,9 +68,10 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   const [message, setMessage] = useState('');
   const [position, setPosition] = useState(lesson.position < flat.length ? lesson.position : 0);
   const [cast, setCast] = useState<ReturnType<typeof assignVoices>>([]);
+  const title = lesson.title?.trim() ?? '';
   const description = lesson.description?.join('\n\n').trim() ?? '';
-  const [readingDescription, setReadingDescription] = useState(false);
-  const descriptionRun = useRef<{ text: string; index: number; assignments: typeof cast } | null>(null);
+  const [introPhase, setIntroPhase] = useState<IntroPhase | null>(null);
+  const introRun = useRef<{ text: string; title: string; phase: IntroPhase; voice: SpeechSynthesisVoice; index: number; assignments: typeof cast } | null>(null);
   const active = useRef<SpeechSynthesisUtterance | null>(null);
   const pending = useRef<ReturnType<typeof setTimeout> | null>(null);
   const current = useRef(position);
@@ -82,7 +84,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   useEffect(() => {
     if (!options.autoPlay || autoStarted.current || !voices.length || !flat.length) return;
     autoStarted.current = true;
-    const line = document.getElementById(settings.current?.readDescription !== false && description ? 'lesson-title' : 'line-0');
+    const line = document.getElementById(settings.current?.readDescription !== false && (title || description) ? 'lesson-title' : 'line-0');
     line?.scrollIntoView({ block: 'center',
       behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     // Wait until the viewport has settled, then leave a quiet gap before speech.
@@ -114,7 +116,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
       }
       setVoices(eligible);
     }
-    function cancel() { clearDescription(); changeMode('idle'); cancelSpeech(); }
+    function cancel() { clearIntroduction(); changeMode('idle'); cancelSpeech(); }
     refresh();
     synth?.addEventListener('voiceschanged', refresh);
     window.addEventListener('pagehide', cancel);
@@ -128,11 +130,11 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
 
   useEffect(() => {
     if (mode !== 'playing') return;
-    document.getElementById(readingDescription ? 'lesson-title' : `line-${position}`)?.scrollIntoView({
+    document.getElementById(introPhase ? 'lesson-title' : `line-${position}`)?.scrollIntoView({
       block: 'center',
       behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
     });
-  }, [mode, position, readingDescription]);
+  }, [mode, position, introPhase]);
 
   function changeMode(next: Mode) {
     state.current = next;
@@ -145,10 +147,10 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     save(next);
   }
 
-  function clearDescription() { descriptionRun.current = null; setReadingDescription(false); }
+  function clearIntroduction() { introRun.current = null; setIntroPhase(null); }
 
   function stop(label = '재생을 정지했습니다.') {
-    clearDescription();
+    clearIntroduction();
     coverage.current = null;
     changeMode('idle');
     cancelSpeech();
@@ -257,27 +259,32 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     }, 120);
   }
 
-  function speakDescription(run: NonNullable<typeof descriptionRun.current>) {
-    const utterance = new SpeechSynthesisUtterance(run.text);
-    const korean = synth.getVoices().find(voice => /^ko(?:[-_]|$)/i.test(voice.lang));
-    if (korean) utterance.voice = korean;
-    utterance.lang = 'ko-KR';
+  function speakIntroduction(run: NonNullable<typeof introRun.current>) {
+    const isTitle = run.phase === 'title';
+    const utterance = new SpeechSynthesisUtterance(isTitle ? run.title : run.text);
+    const voice = isTitle ? run.voice : synth.getVoices().find(voice => /^ko(?:[-_]|$)/i.test(voice.lang));
+    if (voice) utterance.voice = voice;
+    utterance.lang = isTitle ? run.voice.lang : 'ko-KR';
     utterance.rate = settings.current?.rate ?? 0.95;
     utterance.volume = 1;
     active.current = utterance;
-    utterance.onend = () => {
+    function advanceIntro() {
       if (active.current !== utterance) return;
       active.current = null;
-      clearDescription();
-      speak(run.index, run.assignments);
-    };
+      if (isTitle && run.text) {
+        run.phase = 'description';
+        setIntroPhase('description');
+        speakIntroduction(run);
+      } else {
+        clearIntroduction();
+        speak(run.index, run.assignments);
+      }
+    }
+    utterance.onend = advanceIntro;
     utterance.onerror = event => {
       if (active.current !== utterance) return;
-      // 한국어 음성을 제공하지 못하는 기기에서도 영어 학습은 이어간다.
-      active.current = null;
-      clearDescription();
-      console.warn('[영어 대화 연습] 한국어 설명 재생 오류:', event.error);
-      speak(run.index, run.assignments);
+      console.warn('[영어 대화 연습] 제목·설명 재생 오류:', event.error);
+      advanceIntro();
     };
     pending.current = setTimeout(() => {
       pending.current = null;
@@ -298,7 +305,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     const currentVoices = availableVoices(synth);
     setVoices(currentVoices);
     cancelSpeech();
-    clearDescription();
+    clearIntroduction();
     repeats.current = 0;
     coverage.current = index === 0 ? 0 : null;
     const assignments = assignVoices(lesson, currentVoices, previous.current);
@@ -308,11 +315,11 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     });
     setCast(assignments);
     changeMode('playing');
-    if (withDescription && settings.current?.readDescription !== false && description) {
-      const run = { text: description, index, assignments };
-      descriptionRun.current = run;
-      setReadingDescription(true);
-      speakDescription(run);
+    if (withDescription && settings.current?.readDescription !== false && (title || description)) {
+      const run: NonNullable<typeof introRun.current> = { text: description, title, phase: title ? 'title' : 'description', voice: currentVoices[0], index, assignments };
+      introRun.current = run;
+      setIntroPhase(run.phase);
+      speakIntroduction(run);
     } else speak(index, assignments);
   }
 
@@ -329,16 +336,16 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
       changeMode('playing');
       const extra = turn.current?.phase === 'extra' ? turn.current : null;
       if (extra) { extra.deadline = performance.now() + extra.remainingMs; tickExtra(extra); }
-      else if (descriptionRun.current) speakDescription(descriptionRun.current);
+      else if (introRun.current) speakIntroduction(introRun.current);
       else speak(current.current, cast);
     } else start(current.current, true);
   }
 
   function nextLine() {
-    const skippingDescription = !!descriptionRun.current;
+    const skippingDescription = !!introRun.current;
     if (!skippingDescription) coverage.current = null;
-    const next = descriptionRun.current?.index ?? current.current + 1;
-    clearDescription();
+    const next = introRun.current?.index ?? current.current + 1;
+    clearIntroduction();
     cancelSpeech(); repeats.current = 0;
     if (next >= flat.length) { finishLesson(); return; }
     if (!cast.length) { start(next); return; }
@@ -353,10 +360,10 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     cast, mode, position, toggle, stop, nextLine, turnProgress, checkVoices,
     canPlay: !!voices.length && !!flat.length,
     playLine: (index: number) => {
-      if (!descriptionRun.current && state.current !== 'idle' && current.current === index) toggle();
+      if (!introRun.current && state.current !== 'idle' && current.current === index) toggle();
       else start(index);
     },
-    status: mode === 'playing' ? readingDescription ? '한국어 설명을 읽는 중' : turnProgress ? (turnProgress.phase === 'speech' ? '내 차례 · 음소거로 연습 중' : '내 차례 · 추가 3초 연습 중') : `읽는 중 · ${position + 1} / ${flat.length}`
+    status: mode === 'playing' ? introPhase ? introPhase === 'title' ? '영어 단어를 읽는 중' : '한국어 설명을 읽는 중' : turnProgress ? (turnProgress.phase === 'speech' ? '내 차례 · 음소거로 연습 중' : '내 차례 · 추가 3초 연습 중') : `읽는 중 · ${position + 1} / ${flat.length}`
       : mode === 'paused' ? '일시정지됨' : message || voiceStatus,
   };
 }
