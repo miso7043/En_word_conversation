@@ -1,6 +1,8 @@
-import { useState, type RefObject } from 'react';
+import { useEffect, useRef, useState, type RefObject } from 'react';
 import { api } from '../api';
 import type { ImportResult } from '../types';
+import type { ImportResponse } from '../../shared/import';
+import type { ImportUpdatePrompt } from '../components/ImportUpdateDialog';
 
 const emptyImport = (): ImportResult => ({ added: [], updated: [], unchanged: [], skipped: [], failed: [] });
 export function useLessonImport({ reload, pending, setStatus }: {
@@ -8,7 +10,17 @@ export function useLessonImport({ reload, pending, setStatus }: {
 }) {
   const [busy, setBusy] = useState(false);
   const [importResult, setImportResult] = useState<ImportResult | null>(null);
-  const policy = 'update';
+  const [updatePrompt, setUpdatePrompt] = useState<ImportUpdatePrompt | null>(null);
+  const answer = useRef<((update: boolean) => void) | null>(null);
+  useEffect(() => () => { answer.current?.(false); answer.current = null; }, []);
+  function resolveUpdate(update: boolean) {
+    answer.current?.(update);
+    answer.current = null;
+    setUpdatePrompt(null);
+  }
+  function askUpdate(prompt: ImportUpdatePrompt) {
+    return new Promise<boolean>(resolve => { answer.current = resolve; setUpdatePrompt(prompt); });
+  }
   async function importFiles(files: FileList | null, folder = false) {
     const json = Array.from(files ?? []).filter(file => /\.json$/i.test(file.name));
     if (!json.length) {
@@ -28,19 +40,26 @@ export function useLessonImport({ reload, pending, setStatus }: {
       }
       try {
         const data = JSON.parse((await file.text()).replace(/^\uFEFF/, ''));
-        const response = await api<{ status: 'added' | 'updated' | 'unchanged' | 'skipped' }>('import', 'POST', {
-          name: file.name, modified: file.lastModified, data, policy,
-        });
+        const payload = { name: file.name, modified: file.lastModified, data, policy: 'update' };
+        let response = await api<ImportResponse>('import', 'POST', payload);
+        if (response.status === 'confirmation_required') {
+          const update = await askUpdate({ fileName: label, title: response.existing.title, existingId: response.id });
+          if (!update) { result.skipped.push(label); continue; }
+          response = await api<ImportResponse>('import', 'POST', {
+            ...payload, confirmation: { id: response.existing.id, revision: response.existing.revision },
+          });
+          if (response.status === 'confirmation_required') throw new Error('자료가 변경되었습니다. 파일을 다시 등록해 확인하세요.');
+        }
         result[response.status].push(label);
 
-      } catch {
-        result.failed.push(label);
+      } catch (error) {
+        result.failed.push(`${label} · ${error instanceof Error ? error.message : '등록 실패'}`);
       }
     }
     try {
       if (result.added.length || result.updated.length) await reload();
       setStatus(result.failed.length ? `가져오지 못한 파일 · ${result.failed.join(', ')}`
-        : result.added.length ? `${result.added.length}개 자료를 저장했습니다.` : '');
+        : result.added.length || result.updated.length ? `새 등록 ${result.added.length}개 · 업데이트 ${result.updated.length}개` : '');
     } catch {
       setStatus('가져온 뒤 목록을 다시 읽지 못했습니다. 페이지를 새로고침하세요.');
     } finally {
@@ -49,5 +68,5 @@ export function useLessonImport({ reload, pending, setStatus }: {
     }
   }
 
-  return { busy, setBusy, importResult, setImportResult, importFiles };
+  return { busy, setBusy, importResult, setImportResult, importFiles, updatePrompt, resolveUpdate };
 }

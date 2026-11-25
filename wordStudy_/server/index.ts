@@ -1,3 +1,4 @@
+import type { ImportConfirmation } from '../shared/import.ts';
 import { readdir, readFile, stat } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import Fastify from 'fastify';
@@ -6,7 +7,7 @@ import { migrate } from 'drizzle-orm/node-postgres/migrator';
 import { basePath, route } from './paths.ts';
 import { parseLesson } from '../shared/lesson.ts';
 import { identity, registerAuth, requireUser, requireAdmin } from './auth.ts';
-import { db, listLessons, pool, saveProgress, importLesson, recordStudy, saveMemorized } from './store.ts';
+import { db, listLessons, pool, saveProgress, importLesson, ImportConflictError, recordStudy, saveMemorized } from './store.ts';
 
 const app = Fastify({ logger: { redact: ['req.headers.cookie', 'req.headers.authorization', 'req.headers.x-csrf-token'] }, disableRequestLogging: true });
 registerAuth(app);
@@ -62,22 +63,28 @@ app.put<{ Body: { id: string; memorized: boolean } }>(route('/api/memorized'), {
 
 app.get(route('/api/config'), async request => ({ canImport: process.env.ENABLE_IMPORT === '1' && !!(await identity(request))?.admin }));
 if (process.env.ENABLE_IMPORT === '1') {
-  app.post<{ Body: { name: string; modified: number; data: unknown; policy?: 'skip' | 'update' } }>(route('/api/import'), {
+  app.post<{ Body: { name: string; modified: number; data: unknown; policy?: 'skip' | 'update'; confirmation?: ImportConfirmation } }>(route('/api/import'), {
     bodyLimit: 4 * 1024 * 1024,
     schema: { body: {
       type: 'object', required: ['name', 'modified', 'data'], additionalProperties: false,
-      properties: { name: { type: 'string' }, modified: { type: 'number' }, data: {}, policy: { type: 'string', enum: ['skip', 'update'] } },
+      properties: { name: { type: 'string' }, modified: { type: 'number' }, data: {}, policy: { type: 'string', enum: ['skip', 'update'] },
+        confirmation: { type: 'object', required: ['id', 'revision'], additionalProperties: false, properties: { id: { type: 'string', maxLength: 225 }, revision: { type: 'string', pattern: '^(?:[a-f0-9]{64})?$' } } } },
     } },
   }, async (request, reply) => {
     if (!await requireAdmin(request, reply)) return;
-    const { name, modified, data, policy } = request.body;
+    const { name, modified, data, policy, confirmation } = request.body;
     let lesson;
     try {
       lesson = parseLesson(name, data, modified);
     } catch (error) {
       return reply.code(400).send({ message: (error as Error).message });
     }
-    return { id: lesson.id, status: await importLesson(lesson, policy ?? 'update') };
+    try {
+      return await importLesson(lesson, policy ?? 'update', confirmation);
+    } catch (error) {
+      if (error instanceof ImportConflictError) return reply.code(409).send({ message: error.message });
+      throw error;
+    }
   });
 }
 

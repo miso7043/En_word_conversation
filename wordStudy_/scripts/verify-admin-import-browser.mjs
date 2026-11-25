@@ -7,6 +7,8 @@ try {
   const errors = [], imports = [];
   page.on('pageerror', error => errors.push(error.message));
   let admin = false;
+  let updateMode='confirm';
+  let confirmedUpdates=0;
   const lessons = [{ id: 'existing.json', title: '기존 자료', description: [], conversations: [], position: 0 }];
   await page.route('**/api/auth/session', route => route.fulfill({ json: { enabled: true, user: admin ? { sub: 'fixture-admin', admin: true, csrf: 'fixture-csrf' } : null } }));
   await page.route('**/api/auth/login', route => route.fulfill({ status: 401, json: { message: '로그인 검증 실패' } }));
@@ -16,6 +18,15 @@ try {
     const payload = route.request().postDataJSON();
     assert.equal(route.request().headers()['x-csrf-token'], 'fixture-csrf');
     imports.push(payload);
+    if (payload.name === 'existing.json') {
+      if(updateMode==='unchanged') return route.fulfill({json:{id:'existing.json',status:'unchanged'}});
+      if(!payload.confirmation) return route.fulfill({json:{id:'existing.json',status:'confirmation_required',existing:{id:'existing.json',title:'기존 자료',revision:'a'.repeat(64)}}});
+      assert.deepEqual(payload.confirmation,{id:'existing.json',revision:'a'.repeat(64)});
+      if(updateMode==='conflict') return route.fulfill({status:409,json:{message:'확인하는 동안 기존 자료가 변경되었습니다. 다시 등록하세요.'}});
+      confirmedUpdates++;
+      lessons[0]={...payload.data,id:'existing.json',position:0};
+      return route.fulfill({json:{id:'existing.json',status:'updated'}});
+    }
     lessons.push({ ...payload.data, id: payload.name, position: 0 });
     return route.fulfill({ json: { id: payload.name, status: 'added' } });
   });
@@ -38,9 +49,34 @@ try {
   await report.getByRole('button', { name: '확인', exact: true }).click();
   await page.getByText('등록된 리스트 (2)', { exact: true }).waitFor();
   await page.getByText('new.json · 새 자료', { exact: true }).waitFor();
+  const changed={title:'기존 자료',description:['새 설명'],conversations:[]};
+  const upload=()=>page.getByLabel('파일 등록',{exact:true}).setInputFiles({name:'existing.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(changed))});
+  const prompt=page.getByRole('alertdialog',{name:'기존 자료를 업데이트할까요?',exact:true});
+  const closeReport=()=>report.getByRole('button',{name:'확인',exact:true}).click();
+  const beforeSkip=imports.length;
+  await upload();await prompt.waitFor();
+  if(process.env.SCREENSHOT_PATH) await page.screenshot({path:process.env.SCREENSHOT_PATH,fullPage:true});
+  await prompt.getByRole('button',{name:'건너뛰기',exact:true}).click();
+  await report.waitFor();assert.equal(imports.length,beforeSkip+1);assert.equal(confirmedUpdates,0);
+  await closeReport();
+  await upload();await prompt.waitFor();
+  await prompt.getByRole('button',{name:'업데이트',exact:true}).click();
+  await report.getByText('갱신한 파일 (1개)',{exact:true}).waitFor();
+  assert.equal(confirmedUpdates,1);assert.deepEqual(lessons[0].description,['새 설명']);assert.equal(lessons.length,2);
+  await closeReport();
+  updateMode='unchanged';const beforeUnchanged=imports.length;
+  await upload();await report.getByText('변경 없는 파일 (1개)',{exact:true}).waitFor();
+  assert.equal(await prompt.count(),0);assert.equal(imports.length,beforeUnchanged+1);await closeReport();
+  updateMode='confirm';await upload();await prompt.waitFor();await page.keyboard.press('Escape');
+  await report.getByText('기존에 있어 건너뛴 파일 (1개)',{exact:true}).waitFor();assert.equal(confirmedUpdates,1);await closeReport();
+  updateMode='conflict';await upload();await prompt.waitFor();await prompt.getByRole('button',{name:'업데이트',exact:true}).click();
+  await report.getByText('가져오지 못한 파일 (1개)',{exact:true}).waitFor();assert.equal(confirmedUpdates,1);await closeReport();
+  const beforeInvalid=imports.length;
+  await page.getByLabel('파일 등록',{exact:true}).setInputFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from('{"title":"bad",}')});
+  await report.getByText('가져오지 못한 파일 (1개)',{exact:true}).waitFor();assert.equal(imports.length,beforeInvalid);await closeReport();
   await page.goto(base);
   await page.locator('#lesson-title').waitFor();
   assert.equal(await page.locator('input[type=file]').count(), 0);
   assert.deepEqual(errors, []);
-  console.log('PASS: 관리자 로그인 실패 표시·CSRF 공유·파일 가져오기·목록 재조회·결과 팝업·공개 화면 가져오기 숨김');
+  console.log('PASS: 관리자 로그인 실패 표시·CSRF 공유·파일 가져오기·업데이트 확인/건너뛰기/Esc·내용 동일·동시 수정 오류·JSON 오류·목록/결과·공개 화면 숨김');
 } finally { await browser.close(); }

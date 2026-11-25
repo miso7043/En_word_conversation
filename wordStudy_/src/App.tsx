@@ -1,3 +1,4 @@
+import { ImportUpdateDialog } from './components/ImportUpdateDialog';
 import { useRef } from 'react';
 import { useStudyApp } from './hooks/useStudyApp';
 import { AdministrationPage } from './components/AdministrationPage';
@@ -20,10 +21,10 @@ export function App() {
     onSelect: id => { app.selectLesson(id); picker.current?.close(); },
     onMemorized: app.toggleMemorized, status: app.status, progressError: app.progressError,
   };
-  if (app.administration) return <AdministrationPage user={app.user} authReady={app.authReady}
+  if (app.administration) return <><AdministrationPage user={app.user} authReady={app.authReady}
     authEnabled={app.authEnabled} lessons={app.lessons} canImport={app.canImport}
     busy={app.busy} setBusy={app.setBusy} status={app.status} setStatus={app.setStatus}
-    importResult={app.importResult} onCloseImport={() => app.setImportResult(null)} onImportFiles={app.importFiles} />;
+    importResult={app.importResult} onCloseImport={() => app.setImportResult(null)} onImportFiles={app.importFiles} /><ImportUpdateDialog prompt={app.updatePrompt} resolve={app.resolveUpdate} /></>;
 
   return (
     <div className="mx-auto max-w-6xl">

@@ -32,6 +32,11 @@ async function request(path, method='GET', body, expected=200, headers={}) {
   const response=await fetch(`${base}${path}`,{method,headers:{...(body?{'content-type':'application/json','origin':origin,'x-csrf-token':csrf}:{}),...(who?{cookie:`ws_session=${who}`} : {}),...headers},body:body?JSON.stringify(body):undefined});
   const text=await response.text();assert.equal(response.status,expected,`${method} ${path}: ${text}`);return text?JSON.parse(text):null;
 }
+async function confirmedImport(payload) {
+  const response = await request('import','POST',payload);
+  if (response.status !== 'confirmation_required') return response;
+  return request('import','POST',{...payload,confirmation:{id:response.existing.id,revision:response.existing.revision}});
+}
 async function session(token, sub, expired=false) {
   await db.query(`INSERT INTO auth_sessions (id,user_id,csrf,expires_at) VALUES ($1,$2,$3,now()+$4::interval)`,[createHash('sha256').update(secret).update(token).digest('hex'),sub,csrf,expired?'-1 hour':'1 hour']);
 }
@@ -63,7 +68,7 @@ try {
   await request('import','POST',payload(),403,{origin:'https://evil.example'});
   assert.deepEqual(await request('config'),{canImport:true});
   assert.equal((await request('import','POST',payload())).status,'added');
-  assert.equal((await request('import','POST',{...payload(),name:'renamed.json'})).status,'skipped');
+  assert.equal((await request('import','POST',{...payload(),name:'renamed.json'})).status,'unchanged');
   assert.equal((await request('lessons')).some(l=>l.id==='renamed.json'),false);
   const changedTitles={...data,conversations:[{...data.conversations[0],title:'다른 대화'}]};
   assert.equal((await request('import','POST',{...payload(),name:'different-title.json',data:changedTitles})).status,'added');
@@ -103,24 +108,46 @@ try {
   assert.equal((await find()).studyCount,4);
   who='admin-token';
   assert.deepEqual((await find()).conversations[0].lines[0].keyPhrase,['Hello']);
-  assert.equal((await request('import','POST',{...payload(),modified:123456})).status,'skipped');
+  assert.equal((await request('import','POST',{...payload(),modified:123456})).status,'unchanged');
   data.level='retired-field';data.tags=['ignored'];
-  assert.equal((await request('import','POST',payload())).status,'skipped');assert.equal('level' in await find(),false);
+  assert.equal((await request('import','POST',payload())).status,'unchanged');assert.equal('level' in await find(),false);
+  // 제목이 같은 내용 변경은 확인 전에는 쓰지 않고, 승인 후 기존 ID·학습 기록을 보존한다.
+  const original=await find();
+  const changed={...payload(),name:'renamed-update.json',data:{...data,description:['수정한 설명']}};
+  const prompt=await request('import','POST',changed);
+  assert.equal(prompt.status,'confirmation_required');assert.equal(prompt.existing.id,name);
+  assert.deepEqual(await find(),original);
+  const approval={id:prompt.existing.id,revision:prompt.existing.revision};
+  await request('import','POST',{...changed,confirmation:{...approval,revision:'0'.repeat(64)}},409);
+  who='member-token';await request('import','POST',{...changed,confirmation:approval},403);who='admin-token';
+  const approved=await request('import','POST',{...changed,confirmation:approval});
+  assert.equal(approved.status,'updated');assert.equal(approved.id,name);
+  assert.deepEqual((await find()).description,['수정한 설명']);
+  assert.equal((await find()).studyCount,4);assert.equal((await find()).memorized,true);assert.equal((await find()).position,1);
+  assert.equal((await request('lessons')).some(l=>l.id==='renamed-update.json'),false);
+  await request('import','POST',{...changed,data:{...changed.data,description:['뒤늦은 덮어쓰기']},confirmation:approval},409);
+  assert.deepEqual((await find()).description,['수정한 설명']);
+  assert.equal((await request('import','POST',changed)).status,'unchanged');
   data.title='수정 자료';
   assert.equal((await request('import','POST',{...payload(),policy:'skip'})).status,'skipped');assert.equal((await find()).title,'검증 자료');
   data.conversations[0].lines.unshift({speaker:'A',text:'Inserted.'});
-  assert.equal((await request('import','POST',payload())).status,'updated');assert.equal((await find()).position,2);assert.equal((await find()).studyCount,4);
+  assert.equal((await confirmedImport(payload())).status,'updated');assert.equal((await find()).position,2);assert.equal((await find()).studyCount,4);
   who='member-token';assert.equal((await find()).position,0);await request('progress','PUT',{id:name,position:1});
   who='admin-token';assert.equal((await find()).position,2);
   data.conversations[0].title='남은 대화';
-  data.conversations[0].lines=[{speaker:'A',text:'Only remaining.'}];await request('import','POST',payload());assert.equal((await find()).position,0);
+  data.conversations[0].lines=[{speaker:'A',text:'Only remaining.'}];await confirmedImport(payload());assert.equal((await find()).position,0);
   await request('progress','PUT',{id:name,position:1},404);await request('progress','PUT',{id:name,position:-1},400);
   await request('import','POST',{...payload(),data:{title:'invalid'}},400);assert.equal((await find()).title,'수정 자료');
   const concurrent=await Promise.all(Array.from({length:3},()=>request('import','POST',{...payload(),name:`concurrent-${Math.random()}.json`,data:{...data,title:'동시 등록'}})));
-  assert.equal(concurrent.filter(r=>r.status==='added').length,1);assert.equal(concurrent.filter(r=>r.status==='skipped').length,2);
+  assert.equal(concurrent.filter(r=>r.status==='added').length,1);assert.equal(concurrent.filter(r=>r.status==='unchanged').length,2);
   // DB 제약 실패가 자료 교체 전체를 롤백하는지 확인한다.
   await db.query(`ALTER TABLE lines ADD CONSTRAINT verification_text CHECK (text <> 'reject-me')`);
-  const before=await find();await request('import','POST',{...payload(),data:{...data,conversations:[{title:'롤백 검증',lines:[{speaker:'A',text:'reject-me'}]}]}},500);assert.deepEqual(await find(),before);
+  const before=await find();
+  const rejected={...payload(),data:{...data,conversations:[{title:'롤백 검증',lines:[{speaker:'A',text:'reject-me'}]}]}};
+  const rejectionPrompt=await request('import','POST',rejected);
+  assert.equal(rejectionPrompt.status,'confirmation_required');
+  await request('import','POST',{...rejected,confirmation:{id:rejectionPrompt.existing.id,revision:rejectionPrompt.existing.revision}},500);
+  assert.deepEqual(await find(),before);
   await db.query('ALTER TABLE lines DROP CONSTRAINT verification_text');
   await db.query("INSERT INTO progress VALUES ('local',$1,0)",[name]);
   assert.equal((await request('admin/claim-progress','POST',{})).copied,true);assert.equal((await request('admin/claim-progress','POST',{})).copied,false);
@@ -132,5 +159,5 @@ try {
   await request('admin/audio','POST',{},404);
   await request('auth/logout','POST',{});await request('import','POST',payload(),401);
   await stop();await start('0');assert.deepEqual(await request('config'),{canImport:false});await request('import','POST',payload(),404);
-  console.log('PASS: 학습 횟수 기존 1/신규 0·관리자 완주 저장·익명/일반/만료 쓰기 차단·공개 관리 필드 숨김·중복/동시 요청·갱신/재시작 보존, 구형 DB 마이그레이션·기존 seed·진도 보존, 관리자/일반/익명/만료 권한, CSRF, 변경 해시, 갱신·문장 이동·보정, 동시 가져오기, 롤백, 공동 진도 복사, 음성 생성 API 제거, 로그아웃, 가져오기 기본 차단');
+  console.log('PASS: 업데이트 확인 전 무변경·승인 갱신·기존 ID/기록 보존·오래된 확인 거부·학습 횟수 기존 1/신규 0·관리자 완주 저장·익명/일반/만료 쓰기 차단·공개 관리 필드 숨김·중복/동시 요청·갱신/재시작 보존, 구형 DB 마이그레이션·기존 seed·진도 보존, 관리자/일반/익명/만료 권한, CSRF, 변경 해시, 갱신·문장 이동·보정, 동시 가져오기, 롤백, 공동 진도 복사, 음성 생성 API 제거, 로그아웃, 가져오기 기본 차단');
 } finally { await stop();await db.end();await admin.query(`DROP DATABASE ${database} WITH (FORCE)`);await admin.end();await rm(temp,{recursive:true,force:true}); }

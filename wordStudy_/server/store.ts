@@ -1,3 +1,4 @@
+import type { ImportConfirmation, ImportResponse } from '../shared/import.ts';
 import { and, asc, eq, sql } from 'drizzle-orm';
 import { drizzle } from 'drizzle-orm/node-postgres';
 import pg from 'pg';
@@ -12,22 +13,31 @@ function contentHash(lesson: Lesson) {
   const { id, position, revision, date, sourceDate, studyCount, memorized, ...content } = lesson;
   return createHash('sha256').update(JSON.stringify({ ...content, sourceDate: sourceDate ?? null })).digest('hex');
 }
-export async function importLesson(lesson: Lesson, policy: 'skip' | 'update') {
-  const { id, title, description } = lesson;
+export class ImportConflictError extends Error {}
+export async function importLesson(lesson: Lesson, policy: 'skip' | 'update', confirmation?: ImportConfirmation): Promise<ImportResponse> {
+  const { title, description } = lesson;
   const revision = contentHash(lesson);
   return db.transaction(async tx => {
     // 파일명이 다른 동일 자료의 동시 등록도 직렬화한다.
     await tx.execute(sql`SELECT pg_advisory_xact_lock(hashtext('wordstudy-import'))`);
-    const duplicate = await tx.execute(sql`
+    const [sameFile] = await tx.select().from(lessons).where(eq(lessons.id, lesson.id)).for('update');
+    const duplicate = await tx.execute<{ id: string }>(sql`
       SELECT l.id FROM lessons l WHERE l.title = ${title}
       AND COALESCE((SELECT jsonb_agg(c.title ORDER BY c.ordinal)
         FROM conversations c WHERE c.lesson_id = l.id), '[]'::jsonb)
         = ${JSON.stringify(lesson.conversations.map(dialogue => dialogue.title ?? null))}::jsonb
-      LIMIT 1`);
-    if (duplicate.rowCount) return 'skipped' as const;
-    const [existing] = await tx.select().from(lessons).where(eq(lessons.id, id)).for('update');
-    if (existing && policy === 'skip') return 'skipped' as const;
-    if (existing?.revision === revision) return 'unchanged' as const;
+      ORDER BY l.id LIMIT 1`);
+    const targetId = sameFile?.id ?? duplicate.rows[0]?.id;
+    const [existing] = targetId ? await tx.select().from(lessons).where(eq(lessons.id, targetId)).for('update') : [];
+    const id = existing?.id ?? lesson.id;
+    if (existing && policy === 'skip') return { id, status: 'skipped' };
+    if (existing?.revision === revision) return { id, status: 'unchanged' };
+    if (confirmation && (!existing || confirmation.id !== id || confirmation.revision !== existing.revision)) {
+      throw new ImportConflictError('확인하는 동안 기존 자료가 변경되었습니다. 파일을 다시 등록해 최신 내용을 확인하세요.');
+    }
+    if (existing && !confirmation) return {
+      id, status: 'confirmation_required', existing: { id, title: existing.title, revision: existing.revision },
+    };
     const oldLines = existing ? await tx.select().from(lines).where(eq(lines.lessonId, id))
       .orderBy(asc(lines.conversationOrdinal), asc(lines.ordinal)) : [];
     const oldProgress = existing ? await tx.select().from(progress).where(eq(progress.lessonId, id)) : [];
@@ -44,7 +54,7 @@ export async function importLesson(lesson: Lesson, policy: 'skip' | 'update') {
     for (const item of oldProgress) await tx.update(progress).set({
       position: remapPosition(oldLines, newLines, item.position),
     }).where(and(eq(progress.userId, item.userId), eq(progress.lessonId, id)));
-    return existing ? 'updated' as const : 'added' as const;
+    return { id, status: existing ? 'updated' : 'added' };
   });
 }
 
