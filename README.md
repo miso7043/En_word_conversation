@@ -15,6 +15,8 @@
 
 ## 실행
 
+최초 설치, HTTPS 연결, 업데이트와 DB 백업·복원은 [배포 매뉴얼](docs/deployment.md)을 참조하세요.
+
 ### HTML 버전
 
 ```bash
