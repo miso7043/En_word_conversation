@@ -9,3 +9,6 @@ __pycache__/
 *.pem
 htmlVersion/json/
 commitList.md
+
+# 로컬 전용 운영 서버 배포 매뉴얼
+/docs/deployment.md
