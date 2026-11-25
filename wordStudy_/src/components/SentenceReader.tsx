@@ -46,9 +46,9 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
       <h2 id="sentence-reader-title" className="mb-4 text-3xl font-bold">영어 문장 읽기</h2>
       {singleRepeat ? (
         <>
-          <p id="sentence-repeat-help" className="mb-2 text-sm text-slate-300">문장을 누르거나 스페이스바를 누르면 반복할 문장이 바뀝니다. 마지막 문장 다음에는 처음으로 돌아갑니다.</p>
-          <div className="mb-2 flex justify-end">
-            <button type="button" className="control border border-edge" disabled={!playing} onClick={reader.deleteCurrentSentence}>한 문장 삭제</button>
+          <div className="mb-2 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3">
+            <p id="sentence-repeat-help" className="min-w-0 truncate text-sm text-slate-300" title="문장을 누르거나 스페이스바를 누르면 반복할 문장이 바뀝니다. 마지막 문장 다음에는 처음으로 돌아갑니다.">문장을 누르거나 스페이스바를 누르면 반복할 문장이 바뀝니다. 마지막 문장 다음에는 처음으로 돌아갑니다.</p>
+            <button type="button" className="control whitespace-nowrap border border-edge" disabled={!playing} onClick={reader.deleteCurrentSentence}>한 문장 삭제</button>
           </div>
           <div ref={passage} tabIndex={-1} lang="en" className="sentence-passage" role="region" aria-label="문장별 반복 읽기" aria-describedby="sentence-repeat-help">
             {lines}{text.slice(cursor)}
