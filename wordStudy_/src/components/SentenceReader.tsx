@@ -6,11 +6,17 @@ import { useSentenceReader } from '../hooks/useSentenceReader';
 export function SentenceReader({ settings, changeSettings }: { settings: Settings; changeSettings: (settings: Settings) => void }) {
   const notify = useToast();
   const reader = useSentenceReader(settings);
-  const { text, sentences, singleRepeat, sentenceIndex, playing, paused, repeat, wakeStatus, status, stop } = reader;
+  const { text, sentences, singleRepeat, sentenceIndex, playing, paused, repeat, wakeStatus, status } = reader;
   const passage = useRef<HTMLDivElement>(null);
+  const input = useRef<HTMLTextAreaElement>(null);
+  const focusEditor = useRef(false);
   const spaceHandled = useRef(false);
   useEffect(() => {
     if (singleRepeat) passage.current?.focus();
+    else if (focusEditor.current) {
+      focusEditor.current = false;
+      input.current?.focus();
+    }
   }, [singleRepeat]);
   useEffect(() => {
     if (!singleRepeat) return;
@@ -33,6 +39,14 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
   useEffect(() => {
     if (singleRepeat) passage.current?.querySelector('[aria-current="true"]')?.scrollIntoView({ block: 'nearest' });
   }, [singleRepeat, sentenceIndex]);
+  function stopForEditing() {
+    focusEditor.current = true;
+    reader.changeSingleRepeat(false);
+    if (!singleRepeat) {
+      focusEditor.current = false;
+      input.current?.focus();
+    }
+  }
   let cursor = 0;
   const lines = sentences.map((sentence, index) => {
     const start = text.indexOf(sentence, cursor);
@@ -57,7 +71,7 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
       ) : (
         <>
           <label htmlFor="sentence-reader-input" className="mb-2 block text-slate-300">영어 문장</label>
-          <textarea id="sentence-reader-input" lang="en" spellCheck={false} rows={12} value={text}
+          <textarea ref={input} id="sentence-reader-input" lang="en" spellCheck={false} rows={12} value={text}
             onChange={event => reader.changeText(event.target.value)} className="mb-3 w-full rounded-xl border border-edge bg-panel p-3 focus-visible:outline-accent" />
         </>
       )}
@@ -70,7 +84,7 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
           <button className="icon-button bg-accent text-slate-950" aria-label={playing ? paused ? '이어 듣기' : '일시정지' : '재생'} title={playing ? paused ? '이어 듣기' : '일시정지' : '재생'} disabled={!text.trim()} onClick={() => {
             reader.toggle();
           }}><Icon name={playing && !paused ? 'pause' : 'play'} /></button>
-          <button className="icon-button border border-edge" aria-label="정지" title="정지" disabled={!playing} onClick={stop}><Icon name="stop" /></button>
+          <button className="icon-button border border-edge" aria-label="정지" title="정지" disabled={!playing && !singleRepeat} onClick={stopForEditing}><Icon name="stop" /></button>
           <label className="icon-button repeat-toggle" title="전체 문장 반복"><input type="checkbox" aria-label="반복 재생" disabled={singleRepeat} checked={!singleRepeat && repeat} onChange={event => {
             reader.changeRepeat(event.target.checked);
             notify(`반복 재생 ${event.target.checked ? '켬' : '끔'}`);

@@ -70,9 +70,12 @@ try {
   const beforeStop = (await spoken()).length;
   await page.evaluate(() => window.spoken.at(-1).onend());
   assert.equal((await spoken()).length, beforeStop);
+  assert.equal(await option.isChecked(), false);
+  assert.equal(await input.evaluate(el => el === document.activeElement), true, '정지 후 입력창 편집 초점');
   await controls.getByRole('button', { name: '재생', exact: true }).click();
-  assert.equal((await spoken()).at(-1), sample.split('\n')[1]);
-  await option.uncheck();
+  assert.equal((await spoken()).at(-1), sample);
+  await controls.getByRole('button', { name: '정지', exact: true }).click();
+  assert.equal(await input.evaluate(el => el === document.activeElement), true, '전체 재생 정지도 편집 초점');
   assert.equal(await passage.count(), 0);
   assert.equal(await input.inputValue(), sample);
   await input.focus();
@@ -101,6 +104,7 @@ try {
   assert.equal(await sentences.nth(1).textContent(), 'Keep this sentence.');
   assert.equal(await passage.locator('[aria-current="true"]').count(), 0, '정지 후 강조 해제');
   assert.equal(await remove.isDisabled(), true);
+  assert.equal(await controls.getByRole('button', { name: '정지', exact: true }).isEnabled(), true, '삭제 후 정지 상태에서도 편집 전환 가능');
   await page.evaluate(() => window.spoken.at(-1).onend());
   assert.equal((await spoken()).length, beforeRemoval, '삭제된 음성의 종료 이벤트로 재생되지 않음');
   assert.equal(await page.evaluate(() => localStorage.getItem('sentence-reader-text')), 'Same sentence.\n\nKeep this sentence.');
