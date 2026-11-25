@@ -15,7 +15,7 @@ export function LessonView({ lesson, save, startSelected, autoPlay, onComplete, 
   selectionCount: number; order: 'reverse' | 'forward'; changeOrder: (order: 'reverse' | 'forward') => void; settings: Settings; changeSettings: (s: Settings) => void;
 }) {
   const player = usePlayback(lesson, save, { autoPlay, onComplete, settings, onStudied });
-  const wakeStatus = useWakeLock(player.mode === 'playing', settings.wake);
+  const wakeStatus = useWakeLock(settings.wake);
   const flat = lesson.conversations.flatMap(group => group.lines);
   usePlaybackKeyboard(player);
   const playLabel = player.mode === 'playing' ? '일시정지' : player.mode === 'paused' || player.position > 0 ? '이어 듣기' : '재생';

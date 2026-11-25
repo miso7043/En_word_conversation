@@ -98,7 +98,7 @@ export function useSentenceReader(settings: Settings) {
     synth.speak(utterance);
   }
 
-  const wakeStatus = useWakeLock(playing, settings.wake);
+  const wakeStatus = useWakeLock(settings.wake);
   const status = paused ? '일시정지됨' : message || (!synth ? '이 브라우저는 음성 재생을 지원하지 않습니다.'
     : voices.length ? `사용 가능한 영어 목소리 ${voices.length}개 · 재생할 때 무작위로 선택합니다.`
       : '사용 가능한 영어 목소리가 아직 없습니다.');
