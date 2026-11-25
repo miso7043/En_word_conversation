@@ -1,3 +1,4 @@
+import { SentenceSelectionInput } from './SentenceSelectionInput';
 import { Icon, useToast } from '../ui';
 import { StudyControls, type Settings } from '../study';
 import { useSentenceReader } from '../hooks/useSentenceReader';
@@ -10,9 +11,8 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
     <main className="min-w-0 px-4 pt-4 pb-24 sm:px-8 md:px-10 md:py-10" aria-labelledby="sentence-reader-title">
       <h2 id="sentence-reader-title" className="mb-4 text-3xl font-bold">영어 문장 읽기</h2>
       <label htmlFor="sentence-reader-input" className="mb-2 block text-slate-300">영어 문장</label>
-      <textarea id="sentence-reader-input" lang="en" spellCheck={false} rows={12} value={text} onChange={event => {
-        reader.changeText(event.target.value);
-      }} className="mb-3 w-full rounded-xl border border-edge bg-panel p-3 focus-visible:outline-accent" />
+      <SentenceSelectionInput text={text} sentences={sentences} selected={selected}
+        changeText={reader.changeText} changeSelection={reader.changeSelection} />
       <section aria-label="문장 읽기 제어" className="playback-panel">
         <div className="playback-row">
           <button className="icon-button bg-accent text-slate-950" aria-label={playing ? paused ? '이어 듣기' : '일시정지' : '재생'} title={playing ? paused ? '이어 듣기' : '일시정지' : '재생'} disabled={!text.trim()} onClick={() => {
@@ -26,19 +26,6 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
           <StudyControls settings={settings} change={changeSettings} />
         </div>
       </section>
-      {sentences.length > 0 && (
-        <fieldset className="mt-4 rounded-xl border border-edge bg-panel px-3 pb-2">
-          <legend className="px-1 font-semibold">문장 선택</legend>
-          <p className="mb-2 text-sm text-slate-300">체크한 문장만 위에서부터 차례로 읽고, 정지할 때까지 반복합니다.</p>
-          {sentences.map((sentence, index) => (
-            <label key={index} className="flex cursor-pointer items-start gap-3 rounded-lg px-2 py-2 hover:bg-slate-500/10">
-              <input className="mt-1 size-4 shrink-0 accent-accent" type="checkbox" checked={selected.includes(index)}
-                onChange={event => reader.changeSelection(index, event.target.checked)} />
-              <span lang="en" className="min-w-0 wrap-break-word">{sentence}</span>
-            </label>
-          ))}
-        </fieldset>
-      )}
       <p role="status">{wakeStatus}</p>
       <p className="mt-2 text-sm text-slate-300" role="status">{status}</p>
     </main>
