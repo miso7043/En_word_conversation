@@ -117,7 +117,7 @@ export function useSentenceReader(settings: Settings) {
     }
   }
   function changeText(value: string) {
-    if (active.current) stop();
+    stop();
     currentSentence.current = 0;
     setSentenceIndex(0);
     setText(value);

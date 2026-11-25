@@ -89,6 +89,28 @@ try {
   assert.equal(await controls.getByRole('button', { name: '재생', exact: true }).count(), 1);
   await option.uncheck();
   await page.evaluate(() => window.voicePool = [{ name: 'English', lang: 'en-US', voiceURI: 'test' }]);
+  await input.fill('Delete this sentence. Keep this sentence.');
+  await option.check();
+  const beforeEdit = (await spoken()).length;
+  await page.getByRole('button', { name: '편집', exact: true }).click();
+  assert.equal(await input.evaluate(el => el === document.activeElement), true, '편집 입력창으로 초점 이동');
+  assert.equal(await option.isChecked(), false);
+  assert.equal(await controls.getByRole('button', { name: '재생', exact: true }).count(), 1);
+  await input.evaluate(el => el.setSelectionRange(0, 'Delete this sentence. '.length));
+  await page.keyboard.press('Backspace');
+  assert.equal(await input.inputValue(), 'Keep this sentence.');
+  await page.evaluate(() => window.spoken.at(-1).onend());
+  assert.equal((await spoken()).length, beforeEdit, '삭제 후 이전 종료 이벤트로 재시작하지 않음');
+  await controls.getByRole('button', { name: '재생', exact: true }).click();
+  assert.equal((await spoken()).at(-1), 'Keep this sentence.');
+  const beforeDelete = (await spoken()).length;
+  await input.fill('');
+  assert.equal(await controls.getByRole('button', { name: '재생', exact: true }).isDisabled(), true);
+  assert.equal(await option.isDisabled(), true);
+  await page.evaluate(() => window.spoken.at(-1).onend());
+  assert.equal((await spoken()).length, beforeDelete, '일반 재생 중 전체 삭제도 자동 정지');
+  assert.equal(await page.evaluate(() => localStorage.getItem('sentence-reader-text')), '');
+  await input.fill('New first sentence. New second sentence.');
   await controls.getByRole('checkbox', { name: '반복 재생', exact: true }).check();
   await controls.getByRole('button', { name: '재생', exact: true }).click();
   assert.equal((await spoken()).at(-1), 'New first sentence. New second sentence.');
@@ -96,5 +118,5 @@ try {
   await page.evaluate(() => window.spoken.at(-1).onend());
   assert.equal((await spoken()).length, beforeWholeRepeat + 1);
   assert.deepEqual(errors, []);
-  console.log('PASS: 첫 문장 반복·강조·Space/클릭 전환·이전 이벤트 무시·일시정지/정지·편집·음성 없음·전체 반복');
+  console.log('PASS: 첫 문장 반복·강조·Space/클릭 전환·이전 이벤트 무시·일시정지/정지·편집/문장 삭제 자동 정지·음성 없음·전체 반복');
 } finally { await browser.close(); }
