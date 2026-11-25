@@ -87,3 +87,9 @@ html { scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
 .reader-sentence { display:inline; text-align:left; white-space:inherit; border-radius:4px; }
 .reader-sentence:hover { background:color-mix(in srgb,var(--color-accent) 12%,transparent); }
 .reader-sentence[aria-current=true] { color:var(--color-accent); background:color-mix(in srgb,var(--color-accent) 20%,transparent); font-weight:700; }
+
+/* 화자 아래 반복 아이콘으로 선택한 대사만 강조한다. */
+.lesson-content[data-line-repeat] .dialogue-line:not([data-repeating]) { opacity:.35; filter:grayscale(1); }
+.dialogue-line[data-repeating] { border-color:#fbbf24; background:color-mix(in srgb,#fbbf24 12%,var(--color-panel)); }
+.dialogue-line[data-repeating] p, .dialogue-line[data-repeating] mark, .dialogue-line[data-repeating] button { color:#fbbf24; }
+:root[data-theme=light] .dialogue-line[data-repeating] p, :root[data-theme=light] .dialogue-line[data-repeating] mark, :root[data-theme=light] .dialogue-line[data-repeating] button { color:#92400e; }

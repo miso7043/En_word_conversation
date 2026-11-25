@@ -2,6 +2,7 @@ import type { Lesson } from '../../shared/lesson';
 import type { Settings } from '../study';
 import { Concealed } from '../study';
 import type { usePlayback } from '../usePlayback';
+import { Icon } from '../ui';
 import { Paragraphs } from './Paragraphs';
 
 export function ConversationCard({ dialogue, group, start, player, playLabel, settings, lessonTitle }: {
@@ -22,9 +23,16 @@ export function ConversationCard({ dialogue, group, start, player, playLabel, se
           const position = start + index;
           const active = player.mode !== 'idle' && player.position === position;
           return (
-            <div key={index} id={`line-${position}`} className={`flex scroll-mt-28 items-start gap-3 rounded-xl border p-2 sm:p-3 ${active ? 'border-accent bg-sky-950' : 'border-transparent bg-canvas'}`}>
-              <button className="control min-w-11 border border-edge bg-panel px-2 text-accent" disabled={!player.canPlay} onClick={() => player.playLine(position)}
-                aria-label={`${line.speaker} · ${index + 1}번째 대사 · ${active ? playLabel : '여기부터 재생'}`}>{line.speaker}</button>
+            <div key={index} id={`line-${position}`} data-repeating={player.loopLine === position || undefined} className={`dialogue-line flex scroll-mt-28 items-start gap-3 rounded-xl border p-2 sm:p-3 ${active ? 'border-accent bg-sky-950' : 'border-transparent bg-canvas'}`}>
+              <div className="flex shrink-0 flex-col items-center gap-1">
+                <button className="control min-w-11 border border-edge bg-panel px-2 text-accent" disabled={!player.canPlay} onClick={() => player.playLine(position)}
+                  aria-label={`${line.speaker} · ${index + 1}번째 대사 · ${active ? playLabel : '여기부터 재생'}`}>{line.speaker}</button>
+                <button type="button" className="icon-button border border-edge" disabled={!player.canPlay}
+                  aria-label={`${line.speaker} · ${position + 1}번째 대사 한 문장 반복`} aria-pressed={player.loopLine === position}
+                  title={player.loopLine === position ? '한 문장 반복 해제' : '한 문장 반복'} onClick={() => player.toggleLineRepeat(position)}>
+                  <Icon name="repeat" />
+                </button>
+              </div>
               <div className="min-w-0 break-words py-1">
                 <p lang="en" className="leading-relaxed"><Concealed label="영어 보기" text={line.text} hidden={settings.hideEnglish} phrases={line.keyPhrase?.length ? line.keyPhrase : [lessonTitle]} /></p>
                 {line.meaning && <p className="mt-1 text-sm leading-relaxed text-slate-300"><Concealed label="해석 보기" text={line.meaning} hidden={settings.hideMeaning} /></p>}

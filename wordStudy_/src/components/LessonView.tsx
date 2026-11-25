@@ -22,7 +22,7 @@ export function LessonView({ lesson, save, startSelected, autoPlay, onComplete, 
   let offset = 0;
 
   return (
-    <main className="lesson-content min-w-0 px-4 pb-24 pt-1 sm:px-8 md:px-10 md:pt-10">
+    <main data-line-repeat={player.loopLine !== null || undefined} className="lesson-content min-w-0 px-4 pb-24 pt-1 sm:px-8 md:px-10 md:pt-10">
       <div className="mb-6 break-words">
         <div className="mb-4 flex items-start justify-between gap-3">
           <h2 id="lesson-title" className="min-w-0 text-3xl font-bold tracking-tight sm:text-4xl">{lesson.title}</h2>

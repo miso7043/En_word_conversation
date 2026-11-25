@@ -281,3 +281,32 @@ descriptionCase({autoPlay:true});render();advance(500);assert.equal(spoken[0].te
 spoken[0].onerror({error:'synthesis-failed'});render();flush();assert.equal(spoken.at(-1).lang,'ko-KR');
 spoken.at(-1).onerror({error:'language-unavailable'});render();flush();assert.equal(spoken.at(-1).text,'First sentence.');
 console.log('PASS: imply 영어 제목→한국어 설명→영어 대화·단계별 일시정지·정지/건너뛰기·빈 설명·설정 해제·자동 재생·완주 집계·음성 오류 연결');
+
+// 화자 아래 아이콘은 한 대사만 반복하고 해제하면 현재 대사 종료 후 정상 진행한다.
+lesson.title='';lesson.description=[];synth.getVoices=()=>[voice];
+let lineLoopStudied=0,lineLoopCompleted=0;
+descriptionCase({settings:{repeat:1,role:'A'},onStudied:()=>lineLoopStudied++,onComplete:()=>lineLoopCompleted++});
+player.toggleLineRepeat(0);render();flush();
+assert.equal(player.loopLine,0);assert.equal(spoken.at(-1).text,'First sentence.');
+assert.equal(spoken.at(-1).volume,1,'한 문장 반복은 내 역할 설정과 관계없이 들을 수 있다');
+spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).text,'First sentence.');
+assert.equal(lineLoopStudied,0);assert.equal(lineLoopCompleted,0);
+player.toggle();render();assert.equal(player.mode,'paused');assert.equal(player.loopLine,0);
+player.toggle();render();flush();assert.equal(spoken.at(-1).text,'First sentence.');
+player.toggleLineRepeat(0);render();assert.equal(player.loopLine,null);
+spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).text,'Second sentence.');
+spoken.at(-1).onend();render();advance(300);assert.equal(lineLoopStudied,0);assert.equal(lineLoopCompleted,1);
+// 다른 반복 아이콘으로 전환하고 이전 종료 이벤트와 예약 재생은 무시한다.
+descriptionCase();player.toggleLineRepeat(0);render();flush();const oldLoop=spoken.at(-1);
+player.toggleLineRepeat(1);render();oldLoop.onend();render();flush();
+assert.equal(player.loopLine,1);assert.equal(spoken.at(-1).text,'Second sentence.');
+spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).text,'Second sentence.');
+player.stop();render();assert.equal(player.loopLine,null);assert.equal(player.mode,'idle');
+const afterLoopStop=spoken.length;spoken.at(-1).onend();render();flush();assert.equal(spoken.length,afterLoopStop);
+// 일반 화자 버튼·다음 문장은 반복을 해제하고 지정한 정상 위치로 이동한다.
+descriptionCase();player.toggleLineRepeat(0);render();flush();player.playLine(1);render();flush();assert.equal(player.loopLine,null);assert.equal(spoken.at(-1).text,'Second sentence.');
+descriptionCase();player.toggleLineRepeat(0);render();flush();player.nextLine();render();flush();assert.equal(player.loopLine,null);assert.equal(spoken.at(-1).text,'Second sentence.');
+// 음성 없음·음성 오류도 반복 상태를 남기지 않는다.
+synth.getVoices=()=>[];descriptionCase();player.toggleLineRepeat(0);render();flush();assert.equal(player.loopLine,null);assert.equal(player.mode,'idle');
+synth.getVoices=()=>[voice];descriptionCase();player.toggleLineRepeat(1);render();flush();spoken.at(-1).onerror({error:'synthesis-failed'});render();assert.equal(player.loopLine,null);assert.equal(player.mode,'idle');
+console.log('PASS: 대사 한 문장 반복·해제 후 진행·내 역할 음성·일시정지·전환/정지·완주 제외·늦은 이벤트·음성 없음/오류');
