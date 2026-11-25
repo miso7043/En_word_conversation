@@ -1,10 +1,16 @@
 import { useEffect, useRef, useState } from 'react';
 import { useWakeLock, type Settings } from '../study';
 
+const sentenceSegmenter = new Intl.Segmenter('en', { granularity: 'sentence' });
+
 export function useSentenceReader(settings: Settings) {
   const [paused, setPaused] = useState(false);
   const config = useRef(settings); config.current = settings;
   const [text, setText] = useState(() => { try { return localStorage.getItem('sentence-reader-text') ?? ''; } catch { return ''; } });
+  const [selected, setSelected] = useState<number[]>([]);
+  const sentences = text.split(/\r?\n/).flatMap(line =>
+    Array.from(sentenceSegmenter.segment(line), part => part.segment.trim()).filter(Boolean)
+  );
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
   const [playing, setPlaying] = useState(false);
   const [message, setMessage] = useState('');
@@ -47,14 +53,20 @@ export function useSentenceReader(settings: Settings) {
     setMessage('재생을 정지했습니다.');
   }
 
-  function speak(value: string) {
+  function speak(queue: string[], index = 0, loopSelection = false) {
     const available = (synth?.getVoices() ?? []).filter(voice => /^en(?:[-_]|$)/i.test(voice.lang));
     const alternatives = available.filter(voice => voiceKey(voice) !== previousVoice.current);
     const pool = alternatives.length ? alternatives : available;
     const voice = pool[Math.floor(Math.random() * pool.length)];
-    if (!voice) return;
+    if (!voice) {
+      active.current = null;
+      setPlaying(false);
+      setPaused(false);
+      setMessage('재생할 목소리가 없습니다.');
+      return;
+    }
     previousVoice.current = voiceKey(voice);
-    const utterance = new SpeechSynthesisUtterance(value);
+    const utterance = new SpeechSynthesisUtterance(queue[index]);
     utterance.voice = voice;
     utterance.lang = voice.lang.replaceAll('_', '-');
     utterance.rate = config.current.rate;
@@ -65,7 +77,7 @@ export function useSentenceReader(settings: Settings) {
     setMessage(`재생 중 · ${label}`);
     utterance.onend = () => {
       if (active.current !== utterance) return;
-      if (repeating.current) speak(value);
+      if (loopSelection || repeating.current) speak(queue, (index + 1) % queue.length, loopSelection);
       else {
         active.current = null;
         setPlaying(false);
@@ -76,6 +88,7 @@ export function useSentenceReader(settings: Settings) {
       if (active.current !== utterance) return;
       active.current = null;
       setPlaying(false);
+      setPaused(false);
       setMessage('음성 재생 중 오류가 발생했습니다.');
     };
     if (synth.paused) synth.resume();
@@ -95,13 +108,22 @@ export function useSentenceReader(settings: Settings) {
     if (playing) {
       if (paused) synth.resume(); else synth.pause();
       setPaused(!paused);
-    } else { stop(); speak(text.trim()); }
-
+    } else {
+      const queue = sentences.filter((_, index) => selected.includes(index));
+      if (queue.length) speak(queue, 0, true);
+      else if (text.trim()) speak([text.trim()]);
+    }
   }
   function changeText(value: string) {
+    if (active.current) stop();
+    setSelected([]);
     setText(value);
     try { localStorage.setItem('sentence-reader-text', value); } catch { /* 저장 실패 시에도 입력 유지 */ }
   }
   function changeRepeat(value: boolean) { repeating.current = value; setRepeat(value); }
-  return { text, playing, paused, repeat, status, wakeStatus, toggle, stop, changeText, changeRepeat };
+  function changeSelection(index: number, checked: boolean) {
+    if (active.current) stop();
+    setSelected(current => checked ? [...current, index] : current.filter(item => item !== index));
+  }
+  return { text, sentences, selected, changeSelection, playing, paused, repeat, status, wakeStatus, toggle, stop, changeText, changeRepeat };
 }
