@@ -8,15 +8,9 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
   const reader = useSentenceReader(settings);
   const { text, sentences, singleRepeat, sentenceIndex, playing, paused, repeat, wakeStatus, status, stop } = reader;
   const passage = useRef<HTMLDivElement>(null);
-  const input = useRef<HTMLTextAreaElement>(null);
-  const editRequested = useRef(false);
   const spaceHandled = useRef(false);
   useEffect(() => {
     if (singleRepeat) passage.current?.focus();
-    else if (editRequested.current) {
-      editRequested.current = false;
-      input.current?.focus();
-    }
   }, [singleRepeat]);
   useEffect(() => {
     if (!singleRepeat) return;
@@ -44,7 +38,7 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
     const start = text.indexOf(sentence, cursor);
     const prefix = text.slice(cursor, start);
     cursor = start + sentence.length;
-    return <span key={index}>{prefix}<button type="button" className="reader-sentence" aria-current={sentenceIndex === index ? 'true' : undefined}
+    return <span key={index}>{prefix}<button type="button" className="reader-sentence" aria-current={playing && sentenceIndex === index ? 'true' : undefined}
       aria-label={`${index + 1}번 문장 반복: ${sentence}`} onClick={() => reader.playSentence(index)}>{sentence}</button></span>;
   });
   return (
@@ -52,13 +46,10 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
       <h2 id="sentence-reader-title" className="mb-4 text-3xl font-bold">영어 문장 읽기</h2>
       {singleRepeat ? (
         <>
-          <div className="mb-2 flex justify-end">
-            <button type="button" className="control border border-edge" onClick={() => {
-              editRequested.current = true;
-              reader.changeSingleRepeat(false);
-            }}>편집</button>
-          </div>
           <p id="sentence-repeat-help" className="mb-2 text-sm text-slate-300">문장을 누르거나 스페이스바를 누르면 반복할 문장이 바뀝니다. 마지막 문장 다음에는 처음으로 돌아갑니다.</p>
+          <div className="mb-2 flex justify-end">
+            <button type="button" className="control border border-edge" disabled={!playing} onClick={reader.deleteCurrentSentence}>한 문장 삭제</button>
+          </div>
           <div ref={passage} tabIndex={-1} lang="en" className="sentence-passage" role="region" aria-label="문장별 반복 읽기" aria-describedby="sentence-repeat-help">
             {lines}{text.slice(cursor)}
           </div>
@@ -66,7 +57,7 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
       ) : (
         <>
           <label htmlFor="sentence-reader-input" className="mb-2 block text-slate-300">영어 문장</label>
-          <textarea ref={input} id="sentence-reader-input" lang="en" spellCheck={false} rows={12} value={text}
+          <textarea id="sentence-reader-input" lang="en" spellCheck={false} rows={12} value={text}
             onChange={event => reader.changeText(event.target.value)} className="mb-3 w-full rounded-xl border border-edge bg-panel p-3 focus-visible:outline-accent" />
         </>
       )}

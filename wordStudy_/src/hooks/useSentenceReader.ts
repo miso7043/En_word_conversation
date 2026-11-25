@@ -146,9 +146,29 @@ export function useSentenceReader(settings: Settings) {
     if (value) playSentence(0);
     else stop();
   }
+  function deleteCurrentSentence() {
+    if (!singleRepeating.current || !active.current) return;
+    const index = currentSentence.current;
+    let start = 0;
+    for (let i = 0; i <= index; i++) {
+      start = text.indexOf(sentences[i], start);
+      if (start < 0) return;
+      if (i < index) start += sentences[i].length;
+    }
+    const value = (text.slice(0, start) + text.slice(start + sentences[index].length)).trim();
+    changeText(value);
+    const next = Math.max(0, Math.min(index, sentences.length - 2));
+    currentSentence.current = next;
+    setSentenceIndex(next);
+    if (!value) {
+      singleRepeating.current = false;
+      setSingleRepeat(false);
+    }
+    setMessage('현재 문장을 삭제하고 재생을 정지했습니다.');
+  }
   function nextSentence() {
     if (sentences.length) playSentence((currentSentence.current + 1) % sentences.length);
   }
-  return { text, sentences, singleRepeat, sentenceIndex, playSentence, nextSentence, changeSingleRepeat,
+  return { text, sentences, singleRepeat, sentenceIndex, playSentence, nextSentence, changeSingleRepeat, deleteCurrentSentence,
     playing, paused, repeat, status, wakeStatus, toggle, stop, changeText, changeRepeat };
 }
