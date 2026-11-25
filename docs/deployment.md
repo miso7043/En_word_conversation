@@ -1,173 +1,211 @@
-# 배포 매뉴얼
+# 운영 서버 업데이트 배포 매뉴얼
 
-이 문서는 저장소 루트에서 시작합니다. `htmlVersion/`은 정적 파일 배포이고, `wordStudy_/`는 React·Fastify 앱과 PostgreSQL을 함께 운영하는 서버 배포입니다. 두 버전의 자료와 진도는 자동 동기화하지 않습니다.
+이 문서는 **최초 설치와 HTTPS·관리자 설정이 완료된 운영 서버**에 로컬에서 수정한 `wordStudy_/` 소스를 배포하는 절차입니다. 로컬에서 소스를 복사하고, SSH로 서버에 접속한 다음, **서버에서 빌드·실행**합니다. 로컬 PC에서 `sh ./start.sh`를 실행하면 로컬만 갱신됩니다.
 
-## 1. 배포 방식 선택
+운영 학습 주소: <https://rp-yoon.duckdns.org/enWordStudy/>
 
-| 구분 | HTML 버전 | React 서버 버전 |
+## 1. 실행 장소와 준비값
+
+명령 블록 위의 **로컬 PC**, **운영 서버** 표시를 구분하세요. 아래 명령은 Bash 기준이며, 단계별 성공을 확인하고 다음 단계로 진행합니다. 서버 계정·SSH 주소·SSH 포트는 저장소에 확정 정보가 없으므로 실제 사용 중인 값으로 바꿉니다. 웹 도메인과 SSH 접속 주소·포트는 다를 수 있습니다.
+
+| 항목 | 이 문서의 예시 | 확인 방법 |
 | --- | --- | --- |
-| 배포 대상 | `htmlVersion/` 전체 | `wordStudy_/` 소스와 컨테이너 |
-| 서버 | 정적 웹 서버 | Podman + Compose 제공자 + PostgreSQL 17 |
-| 학습 자료 | 내장 자료, JSON 폴더, 정적 목록 | DB, seed, 관리자 JSON 등록 |
-| 진도 | 브라우저 저장소 | 익명은 브라우저, 로그인은 DB |
-| 관리자 | 서버 로그인 없음 | `/administration`에서 로그인 |
+| 로컬 저장소 | `/home/thyoon7043/바탕화면/English/단어 공부` | IDE에서 열어 둔 저장소 |
+| 서버 계정 | `서버계정` | 기존 앱을 실행하던 계정 |
+| SSH 주소 | `서버주소` | 기존 SSH 접속에 쓰는 IP·호스트명 |
+| SSH 포트 | `22` | 별도 포트 사용 시 변경 |
+| 서버 앱 디렉터리 | `~/apps/wordstudy/wordStudy_` | 기존 `start.sh`, `.env`, `compose.yaml`이 있는 위치 |
 
-## 2. HTML 버전 배포
+서버는 **기존 Podman 컨테이너를 실행한 동일 계정**으로 접속합니다. 사용자별 Podman 저장소가 다르므로 임의로 `sudo`를 붙이거나 다른 계정으로 실행하지 않습니다. 로컬과 서버에 `rsync`, SSH가 필요합니다. 서버의 Podman·Compose·OpenSSL, HTTPS 프록시는 기존 설정을 사용합니다.
 
-`conversation.html`, `study.js`, `lessons.json`과 학습 JSON을 경로 구조 그대로 정적 웹 서버에 복사합니다. 로컬에서 확인하려면 다음을 실행합니다.
+**로컬 PC — 터미널에서 아래 값을 한 번 설정합니다.**
 
 ```bash
-cd htmlVersion
-python3 -m http.server 8765 --bind 127.0.0.1
+cd '/home/thyoon7043/바탕화면/English/단어 공부'
+WORDSTUDY_SSH_TARGET='서버계정@서버주소'
+WORDSTUDY_SSH_PORT='22'
+# 홈 디렉터리 기준 상대 경로입니다. 실제 기존 앱 경로에 맞추세요.
+WORDSTUDY_REMOTE_DIR='apps/wordstudy/wordStudy_'
 ```
 
-`http://localhost:8765/conversation.html`에 접속합니다. 운영에서는 정적 호스팅의 HTTPS 주소를 사용합니다. Python 명령은 로컬 확인용입니다.
+이 변수들은 이 로컬 터미널에서 계속 사용합니다. SSH에서 `exit`로 돌아오면 그대로 남아 있지만, 새 로컬 터미널을 열었다면 다시 설정해야 합니다. 서버 예시의 `cd ~/apps/wordstudy/wordStudy_`도 실제 경로에 맞춥니다.
 
-자료를 추가했다면 저장소 루트에서 `python3 scripts/update-html-manifest.py`를 실행한 뒤 갱신된 목록도 배포합니다. 이 스크립트는 Git이 추적하는 JSON만 목록에 포함합니다. 목록이 없으면 앱이 디렉터리 목록을 탐색하지만, 정적 호스팅은 디렉터리 목록을 제공하지 않을 수 있으므로 `lessons.json`을 함께 배포하세요.
+## 2. 로컬 변경과 배포할 소스 확인
 
-파일을 직접 열 수도 있습니다. 이 경우 `study.js`를 같은 폴더에 두고 내장 자료 또는 **JSON 폴더 열기**를 사용합니다. PostgreSQL과 서버 관리자 설정은 필요하지 않습니다.
-
-## 3. React 서버 최초 배포
-
-### 준비
-
-- 서버에 Podman, Compose 제공자(예: `podman-compose`), OpenSSL을 준비합니다.
-- 최초 이미지 다운로드와 npm 패키지 설치에는 인터넷 연결이 필요합니다.
-- 컨테이너는 Node 24와 PostgreSQL 17을 사용합니다. 컨테이너 배포만 한다면 호스트에 Node를 설치할 필요는 없습니다.
-- 소스를 서버에 배치합니다. 아래 예시는 `~/apps/wordstudy/`가 저장소 루트입니다.
-- 기존 서버를 이전한다면 먼저 7절의 백업 절차로 DB와 `.env`를 확보합니다. 소스만 복사하면 DB의 자료·진도는 이전되지 않습니다.
+**로컬 PC**
 
 ```bash
+git status --short
+git log -1 --oneline
+cd wordStudy_
+npm ci
+npm run build
+npm run verify
+cd ..
+```
+
+검증에는 로컬 Node 24 이상이 필요합니다. 실패하면 원인을 해결한 뒤 배포합니다. `npm ci`로 생기는 `node_modules/`와 빌드된 `dist/`는 서버로 보내지 않습니다. 서버의 컨테이너 안에서 다시 설치·빌드합니다.
+
+아래 파일 복사 방식은 **현재 로컬 파일 내용**을 보냅니다. 커밋하지 않은 수정도 포함되므로 `git status`를 보고 배포할 내용인지 확인하세요. 배포할 변경을 커밋해 두면 이후 버전을 추적하기 쉽습니다. 파일 복사 방식에서 서버의 `git log`는 복사된 소스 버전을 증명하지 않습니다.
+
+## 3. SSH 접속과 서버 백업
+
+**로컬 PC — 서버에 접속합니다.**
+
+```bash
+ssh -p "$WORDSTUDY_SSH_PORT" "$WORDSTUDY_SSH_TARGET"
+```
+
+처음 보는 호스트 키 확인이 나오면 서버의 실제 키 지문과 대조합니다. 로그인하면 이후 명령은 서버에서 실행됩니다.
+
+**운영 서버 — 기존 서비스와 경로를 확인합니다.**
+
+```bash
+hostname
+whoami
 cd ~/apps/wordstudy/wordStudy_
-podman --version
-podman compose version
-openssl version
-sh ./start.sh
+pwd
+test -f .env && test -f compose.yaml && test -f start.sh
 podman compose -p wordstudy ps
-curl -fsS http://127.0.0.1:43871/api/health
+podman volume inspect wordstudy-data
 ```
 
-`start.sh`는 `.env`가 없으면 DB 암호와 세션 비밀값을 생성하고 앱을 빌드·재생성합니다. 기존 `.env`는 유지하며 `SESSION_SECRET` 항목이 없을 때만 추가합니다. 빈 값으로 설정한 항목은 자동으로 채우지 않습니다. 앱 시작 시 DB 마이그레이션을 적용하고 seed에서 없는 자료를 추가합니다. 기존 DB 자료를 seed로 자동 덮어쓰지 않습니다.
+파일 확인이 실패하거나 기존 컨테이너·볼륨이 보이지 않으면 경로와 계정부터 확인하세요. 잘못된 디렉터리에서 `start.sh`를 실행하면 새 `.env`를 만들 수 있습니다.
 
-기본 접속 주소는 `http://서버_IP:43871`입니다. DB 포트는 호스트에 공개하지 않으며, 데이터는 `wordstudy-data` 볼륨에 보관합니다. **`podman compose down -v`와 `podman volume rm wordstudy-data`는 실행하지 않습니다.**
-
-### 환경 설정
-
-`wordStudy_/.env`를 편집합니다. 실제 비밀값은 저장소에 커밋하지 않습니다. `.env.example`은 설정 항목 참고용이며 기존 `.env` 위에 복사하지 않습니다.
-
-| 변수 | 설정 방법 |
-| --- | --- |
-| `WORDSTUDY_DB_PASSWORD` | 최초 생성값 유지. 기존 볼륨의 DB 암호와 일치해야 함 |
-| `WORDSTUDY_PORT` | 호스트에서 접속할 포트. 기본 `43871` |
-| `PUBLIC_ORIGIN` | 외부 접속 출처. 예: `https://rp-yoon.duckdns.org` (경로 제외) |
-| `APP_BASE_PATH` | 루트 배포는 빈 값, 하위 경로는 `/enWordStudy` |
-| `SESSION_SECRET` | 32자 이상의 무작위 비밀값. 재배포 시 유지 |
-| `ADMIN_USERNAME` | 관리자 로그인 아이디 |
-| `ADMIN_PASSWORD_HASH` | scrypt `salt:hash` 형식의 비밀번호 해시 |
-| `ENABLE_IMPORT` | 직접 Compose 실행 시 등록 허용은 `1`. `start.sh`는 인증 설정을 확인해 자동 결정 |
-
-`.env` 접근 권한은 `chmod 600 .env`로 제한합니다. DB 암호를 `.env`에서만 바꾸면 기존 DB의 암호는 바뀌지 않아 앱 연결이 실패합니다.
-
-### 관리자 설정
-
-관리자 비밀번호 해시는 Node 24에서 아래 예시로 생성할 수 있습니다. 비밀번호를 명령 인자나 셸 기록에 넣지 않도록 Bash에서 숨김 입력을 받습니다. 로컬 Node가 없다면 Node 24가 있는 별도 관리 환경에서 실행합니다.
+**운영 서버 — 현재 DB와 앱 디렉터리를 백업합니다.**
 
 ```bash
-read -r -s -p '관리자 비밀번호: ' WORDSTUDY_ADMIN_PASSWORD
-printf '\n'
-printf '%s' "$WORDSTUDY_ADMIN_PASSWORD" | node --input-type=module -e '
-import { readFileSync } from "node:fs";
-import { randomBytes, scryptSync } from "node:crypto";
-const password = readFileSync(0, "utf8");
-if (!password) throw new Error("빈 비밀번호는 사용할 수 없습니다.");
-const salt = randomBytes(16).toString("hex");
-console.log(`${salt}:${scryptSync(password, salt, 64).toString("hex")}`);
-'
-unset WORDSTUDY_ADMIN_PASSWORD
+umask 077
+WORDSTUDY_BACKUP_DIR="$HOME/backups/wordstudy/$(date +%Y%m%d-%H%M%S)"
+mkdir -p "$WORDSTUDY_BACKUP_DIR"
+podman exec wordstudy-db pg_dump -U wordstudy -d wordstudy -Fc > "$WORDSTUDY_BACKUP_DIR/wordstudy.dump"
+podman exec -i wordstudy-db pg_restore --list < "$WORDSTUDY_BACKUP_DIR/wordstudy.dump" > /dev/null
+tar --exclude='./node_modules' --exclude='./dist' --exclude='./.git' \
+  -czf "$WORDSTUDY_BACKUP_DIR/app-before.tar.gz" .
+tar -tzf "$WORDSTUDY_BACKUP_DIR/app-before.tar.gz" > /dev/null
+printf '백업 경로: %s\n' "$WORDSTUDY_BACKUP_DIR"
 ```
 
-출력된 해시를 `.env`의 `ADMIN_PASSWORD_HASH`에, 아이디를 `ADMIN_USERNAME`에 설정하고 `sh ./start.sh`를 실행합니다. 관리자 화면에 접속해 로그인하고 JSON 파일·폴더 등록을 확인합니다. 일반 학습 화면에는 관리자 링크가 없으므로 주소를 직접 엽니다. 로컬 관리자 로그인에는 Google OAuth 설정이 필요하지 않습니다.
+각 명령이 성공했는지 확인하고 출력된 백업 경로를 기록합니다. 압축 파일에는 `.env`, 관리자 설정과 seed가 포함되므로 외부에 공개하거나 Git에 넣지 않습니다. DB 덤프 목록 검사는 형식 확인이며 실제 복원 검증을 대신하지 않습니다. 백업은 서버 외부의 안전한 위치에도 보관하세요.
 
-## 4. HTTPS와 하위 경로
+**운영 서버 — 로컬 터미널로 돌아옵니다.**
 
-공개 운영에서는 HTTPS 리버스 프록시를 앞에 두고 앱의 `43871` 포트로 전달합니다. 공유기와 방화벽에서는 HTTPS 프록시의 TCP 443, 인증서 발급·갱신에 필요한 TCP 80을 연결합니다. PostgreSQL은 외부에 공개하지 않습니다. 프록시를 통한 접속만 필요하면 앱 포트의 외부 접근을 방화벽으로 제한합니다.
-
-현재 운영 주소에 맞춘 `.env` 예시는 다음과 같습니다.
-
-```dotenv
-PUBLIC_ORIGIN=https://rp-yoon.duckdns.org
-APP_BASE_PATH=/enWordStudy
+```bash
+exit
 ```
 
-Nginx의 기존 HTTPS `server` 블록에서 앱으로 전달하는 예시입니다. 인증서 설정은 별도로 준비해야 하며 아래 블록만으로 HTTPS가 구성되지는 않습니다.
+## 4. 로컬 소스를 서버로 복사
 
-```nginx
-location / {
-    proxy_pass http://127.0.0.1:43871;
-    proxy_set_header Host $host;
-    proxy_set_header X-Real-IP $remote_addr;
-    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-    proxy_set_header X-Forwarded-Proto $scheme;
-}
+이번 절차는 화면·API 코드 업데이트용입니다. 서버의 `.env`, `config/`, `seed/`, PostgreSQL 볼륨은 유지합니다. seed는 시작 시 DB에 자료를 추가하므로 일반 코드 배포에 로컬 학습 자료를 섞지 않습니다. 현재 로컬 seed에 파일 삭제가 있어도 아래 복사 명령은 서버 seed를 삭제하지 않습니다.
+
+컨테이너 빌드에 필요한 코드와 설정만 명시적으로 복사합니다. `--delete`는 사용하지 않습니다. 따라서 서버에만 있는 파일을 지우지 않지만, 소스 파일 삭제·이름 변경이 포함된 배포라면 서버에 남은 이전 소스가 빌드에 영향을 주는지 따로 검토해야 합니다.
+
+**로컬 PC — 먼저 복사될 파일 목록만 미리 봅니다.**
+
+```bash
+rsync -avnc --itemize-changes \
+  -e "ssh -p $WORDSTUDY_SSH_PORT" \
+  wordStudy_/src wordStudy_/server wordStudy_/shared wordStudy_/drizzle \
+  wordStudy_/package.json wordStudy_/package-lock.json \
+  wordStudy_/tsconfig.json wordStudy_/vite.config.ts wordStudy_/index.html \
+  wordStudy_/Containerfile wordStudy_/compose.yaml wordStudy_/start.sh \
+  wordStudy_/.containerignore wordStudy_/.dockerignore \
+  "$WORDSTUDY_SSH_TARGET:$WORDSTUDY_REMOTE_DIR/"
 ```
 
-`proxy_pass`에 URI를 덧붙이지 않아 `/enWordStudy` 경로가 그대로 앱에 전달되도록 합니다. 도메인 루트도 앱으로 전달하면 앱의 “태환 블로그” 첫 화면을 제공합니다. 기존 사이트가 같은 도메인을 사용한다면 해당 사이트의 라우팅에 맞게 조정하세요.
+`-n`은 실제 복사를 하지 않는 미리 보기입니다. `-c`는 내용을 비교해 수정 시각이 같아도 변경된 파일을 찾습니다. 목적지가 기존 앱 경로인지 확인합니다. `src` 등의 소스 디렉터리 뒤에 `/`를 붙이지 않아 서버의 앱 디렉터리 아래에 `src/`, `server/` 구조로 복사합니다.
 
-`APP_BASE_PATH`는 프런트 빌드에도 반영되므로 설정 후 반드시 `sh ./start.sh`로 다시 빌드합니다. Nginx 설정은 `sudo nginx -t` 성공 후 `sudo systemctl reload nginx`로 적용합니다.
+**로컬 PC — 목록이 맞으면 실제 복사합니다.**
 
-| 용도 | 하위 경로 배포 주소 |
-| --- | --- |
-| 학습 | `https://rp-yoon.duckdns.org/enWordStudy/` |
-| 관리자 | `https://rp-yoon.duckdns.org/enWordStudy/administration` |
-| 상태 확인 | `https://rp-yoon.duckdns.org/enWordStudy/api/health` |
+```bash
+rsync -avc --itemize-changes \
+  -e "ssh -p $WORDSTUDY_SSH_PORT" \
+  wordStudy_/src wordStudy_/server wordStudy_/shared wordStudy_/drizzle \
+  wordStudy_/package.json wordStudy_/package-lock.json \
+  wordStudy_/tsconfig.json wordStudy_/vite.config.ts wordStudy_/index.html \
+  wordStudy_/Containerfile wordStudy_/compose.yaml wordStudy_/start.sh \
+  wordStudy_/.containerignore wordStudy_/.dockerignore \
+  "$WORDSTUDY_SSH_TARGET:$WORDSTUDY_REMOTE_DIR/"
+```
 
-루트 배포라면 `APP_BASE_PATH`를 비우고 `/`, `/administration`, `/api/health`를 사용합니다. 포트를 바꿨다면 프록시의 전달 포트와 `PUBLIC_ORIGIN`도 실제 접속 방식에 맞춥니다. 모바일 로그인과 화면 유지 기능은 HTTPS 주소에서 확인하세요.
+오류가 나면 빌드로 넘어가지 말고 연결·권한·경로를 확인합니다.
 
-라즈베리파이의 부팅 자동 실행과 공인 IP HTTPS 구성은 [기존 라즈베리파이 안내](../wordStudy_/docs/raspberry-pi.md)를 참조합니다.
+파일 복사만으로 실행 중인 앱은 갱신되지 않습니다. 다음 단계의 서버 빌드가 필요합니다.
 
-## 5. 배포 확인
+## 5. 서버에서 빌드·재시작
 
-하위 경로를 사용하는 서버에서는 다음을 확인합니다.
+**로컬 PC — 서버에 다시 접속합니다.**
+
+```bash
+ssh -p "$WORDSTUDY_SSH_PORT" "$WORDSTUDY_SSH_TARGET"
+```
+
+**운영 서버**
 
 ```bash
 cd ~/apps/wordstudy/wordStudy_
+# 복사 대상 경로와 기존 설정·자료 디렉터리를 확인합니다.
+test -f .env && test -d config && test -d seed
+sh ./start.sh
+```
+
+`start.sh`는 서버에서 컨테이너 이미지를 빌드하고 DB·앱 컨테이너를 재생성합니다. 패키지 다운로드에는 인터넷 연결이 필요합니다. 서버 호스트에 Node를 별도로 설치할 필요는 없습니다. DB 볼륨은 유지하고, 앱 시작 시 마이그레이션과 미등록 seed 추가를 실행합니다. 재생성 중 잠시 접속이 끊길 수 있습니다.
+
+정상 종료 시 다음과 같은 출력이 나옵니다.
+
+```text
+wordStudy_
+0.0.0.0:43871
+```
+
+이것은 **명령을 실행한 서버의 컨테이너와 공개 포트** 안내입니다. HTTPS 접속과 새 기능 반영까지 확인한 결과는 아니므로 다음 단계도 수행합니다. `0.0.0.0`은 브라우저에 입력할 접속 주소가 아닙니다.
+
+## 6. 운영 반영 확인
+
+**운영 서버**
+
+```bash
 podman compose -p wordstudy ps
 podman compose -p wordstudy logs --tail=100 app
 curl -fsS http://127.0.0.1:43871/enWordStudy/api/health
 curl -fsS https://rp-yoon.duckdns.org/enWordStudy/api/health
 ```
 
-루트 배포에서는 상태 확인 경로를 `/api/health`로 바꿉니다. 컨테이너 실행 여부와 상태 API 외에도 브라우저에서 다음을 확인합니다.
+두 상태 API에서 `{"ok":true}`가 나오는지 확인합니다. 이 API는 DB 연결도 검사합니다. 루트 배포라면 내부 경로를 `/api/health`로 바꾸고 외부 주소도 실제 구성에 맞춥니다.
 
-- 학습 목록과 JS·CSS가 정상 로드되는지
-- 대화연습·문장읽기에서 음성과 재생 제어가 동작하는지
-- 관리자 로그인, 자료 등록, 로그아웃이 동작하는지
-- 기존 자료·진도·관리자 학습 횟수·암기 상태가 유지되는지
-- 모바일 데이터 등 외부 네트워크에서도 HTTPS로 접속되는지
+**로컬 PC·휴대전화 브라우저**
 
-브라우저 음성은 기기와 OS가 제공하므로 서버 상태 API만으로 재생까지 검증할 수는 없습니다.
+1. <https://rp-yoon.duckdns.org/enWordStudy/>를 엽니다. 로컬의 `localhost:43871`과 다른 주소입니다.
+2. 새로고침하고, 필요하면 PC에서 `Ctrl+Shift+R`로 강력 새로고침합니다.
+3. **문장읽기**를 선택하고 영어를 두 문장 이상 입력합니다. 예: `Hello there. How are you?`
+4. 입력란 아래에 **문장 선택**과 문장별 체크박스가 나타나는지 확인합니다. 입력란이 비어 있으면 선택 목록은 표시되지 않습니다.
+5. 문장을 체크해 재생하고, 선택한 문장 반복과 정지를 확인합니다.
+6. 기존 자료·진도·관리자 로그인도 확인합니다. 음성 제공은 기기에 따라 다르므로 실제 기기에서 재생까지 확인합니다.
 
-## 6. 업데이트와 중지
+확인을 마치면 서버 터미널에서 `exit`를 실행합니다. 컨테이너는 백그라운드에서 실행하므로 SSH 접속을 종료해도 서비스는 유지됩니다.
 
-1. 현재 커밋을 `git rev-parse HEAD`로 기록하고 7절의 백업을 수행합니다.
-2. `git status --short`로 로컬 변경을 확인한 뒤 배포할 소스를 반영합니다. 기존 학습 JSON, `.env`, DB 볼륨은 보존합니다.
-3. `wordStudy_/`에서 `sh ./start.sh`로 다시 빌드합니다. 앱·DB 컨테이너 재생성 중에는 잠시 접속이 중단될 수 있습니다.
-4. 5절의 상태·브라우저 검증을 수행합니다.
+## 7. 반영되지 않을 때
 
-자료 등록은 관리자 화면을 사용합니다. seed는 없는 자료를 추가하는 용도이며, 기존 자료 갱신 수단으로 사용하지 않습니다. 자료 전체 교체는 삭제를 수반하므로 [별도 절차](../wordStudy_/docs/raspberry-pi.md#영어-학습-자료-전체-교체)를 확인합니다.
+| 증상 | 확인·대응 |
+| --- | --- |
+| 로컬에서만 새 기능이 보임 | rsync 대상과 SSH 접속 서버를 확인하고, 운영 서버에서 `start.sh`를 실행했는지 확인 |
+| 문장 선택란이 없음 | 운영 주소인지 확인하고 문장 입력·새로고침. 로컬과 서버의 `src/components/SentenceReader.tsx`에 `문장 선택`이 있는지 확인 |
+| 소스는 최신인데 화면은 이전 버전 | 서버 빌드 오류와 앱 로그 확인. 파일 복사나 `podman restart`만으로 새 이미지가 만들어지지 않음 |
+| 로그인·등록 실패 | 기존 `.env`와 `config/`가 유지되었는지 확인. 일반 코드 업데이트에서는 관리자 설정을 다시 만들 필요 없음 |
+| 502·접속 불가 | `ps`, 앱·DB 로그와 내부 상태 API를 먼저 확인한 뒤 Nginx 확인 |
+| 자료가 사라진 것처럼 보임 | 같은 Podman 계정·서버인지, `wordstudy-data` 볼륨인지 확인. 초기화하지 않음 |
 
-```bash
-# 볼륨을 유지하고 중지
-podman compose -p wordstudy stop
-# 기존 이미지로 다시 시작
-podman compose -p wordstudy up -d
-# 로그 확인
-podman compose -p wordstudy logs --tail=100 app db
-```
+과거 서비스 워커가 남아 있다면 해당 등록만 해제합니다. 진도·입력문이 있는 브라우저 저장소 전체를 삭제하지 않습니다.
 
-직접 Compose로 시작할 때는 `.env`의 `ENABLE_IMPORT=1`이 있어야 관리자 등록이 활성화됩니다. 소스·인증·경로 설정을 바꾼 경우에는 `start.sh`를 사용합니다.
+## 8. 장애 시 되돌리기
 
-## 7. 백업·복원과 이전
+빌드에 실패하면 로그와 현재 컨테이너 상태부터 확인합니다. **`podman compose down -v`, `podman volume rm wordstudy-data`는 실행하지 않습니다.**
+
+소스를 되돌려야 한다면 3절의 `app-before.tar.gz`를 별도 디렉터리에 풀어 비교하고, 변경한 소스만 이전 내용으로 복구한 뒤 다시 빌드합니다. 기존 앱 폴더에 압축을 무조건 덮어 풀면 현재 설정까지 되돌릴 수 있으므로 피합니다.
+
+코드를 되돌려도 적용된 DB 마이그레이션은 취소되지 않습니다. 이전 코드와의 호환성을 확인하고, DB 복원이 필요하면 아래 절차를 사용합니다. 복원 시 백업 이후의 학습 변경을 잃으므로 현재 DB도 먼저 백업합니다.
+
+## 9. DB 백업·복원 참고
 
 아래 명령은 `wordStudy_/`에서 실행합니다. DB 덤프는 자료·진도·인증 세션 등을 포함하므로 접근을 제한하고 서버 외부에도 안전하게 보관합니다. `.env`, 필요한 `config/`, 원본 학습 JSON, 배포 커밋도 별도로 보관합니다. 백업은 Git에 추가하지 않습니다.
 
@@ -197,19 +235,13 @@ podman exec -i wordstudy-db pg_restore -U wordstudy -d wordstudy \
   --clean --if-exists --no-owner --exit-on-error --single-transaction < /안전한/백업/wordstudy.dump
 ```
 
-복원 성공을 확인한 뒤 백업과 호환되는 소스로 `sh ./start.sh`를 실행하고 5절을 검증합니다. 복원 실패 시 앱을 중지한 상태에서 원인을 해결합니다. 새 서버로 이전할 때는 보관한 `.env`와 `config/`를 먼저 배치하고, `podman compose -p wordstudy up -d db`로 DB를 준비한 뒤 정상 상태를 확인하고 복원합니다. 앱 시작 시 seed에만 있는 자료가 다시 추가될 수 있으므로 배포 소스의 seed도 백업 시점과 대조하세요.
+복원 성공을 확인한 뒤 백업과 호환되는 소스로 `sh ./start.sh`를 실행하고 6절을 검증합니다. 복원 실패 시 앱을 중지한 상태에서 원인을 해결합니다. 새 서버로 이전할 때는 보관한 `.env`와 `config/`를 먼저 배치하고, `podman compose -p wordstudy up -d db`로 DB를 준비한 뒤 정상 상태를 확인하고 복원합니다. 앱 시작 시 seed에만 있는 자료가 다시 추가될 수 있으므로 배포 소스의 seed도 백업 시점과 대조하세요.
 
 코드만 이전 버전으로 되돌려도 이미 적용된 DB 마이그레이션은 취소되지 않습니다. 장애 시에는 이전 코드의 DB 호환성을 확인하고, DB까지 되돌려야 한다면 위 복원 절차를 사용합니다. 백업 이후 변경된 자료·진도는 복원 시 사라지므로 현재 백업을 남겨야 합니다.
 
-## 8. 문제 해결
 
-| 증상 | 확인할 내용 |
-| --- | --- |
-| 앱이 시작되지 않음 | `logs --tail=100 app db`, DB 정상 상태, 기존 DB 암호와 `.env` 일치 여부 |
-| 프록시에서 502 | 앱 실행 여부, `WORDSTUDY_PORT`와 Nginx 전달 포트, 로컬 상태 API |
-| JS·CSS 또는 API 404 | `APP_BASE_PATH` 일치 여부, 변경 후 재빌드 여부, 프록시의 경로 보존 |
-| 로그인·등록 실패 | 실제 주소와 `PUBLIC_ORIGIN` 일치, HTTPS, 관리자 해시, `ENABLE_IMPORT` 설정 |
-| 이전 자료가 안 보임 | 같은 Podman 사용자·서버인지, `wordstudy-data` 볼륨을 사용하는지 확인. 볼륨을 삭제하거나 초기화하지 않음 |
-| 브라우저에 이전 화면이 남음 | 새로고침 후 확인. 과거 서비스 워커가 있으면 해당 등록만 해제하고 진도가 있는 저장소 전체 삭제는 피함 |
+## 10. HTML 버전과 최초 설정 참고
 
-추가 설정은 [React 서버 운영 안내](../wordStudy_/README.md), 개발·화면 검증은 [검증 기록](verification.md)을 참조하세요.
+`htmlVersion/`은 독립된 정적 실행 방식입니다. HTML·JS·목록·학습 JSON을 기존 정적 웹 서버에 복사하며, React 서버의 `start.sh`로 배포되지 않습니다. 자료를 추가했다면 저장소 루트에서 `python3 scripts/update-html-manifest.py`로 Git 추적 JSON 목록을 갱신합니다.
+
+최초 설치, HTTPS와 부팅 자동 실행은 [라즈베리파이 안내](../wordStudy_/docs/raspberry-pi.md), 인증 설정은 [서버 운영 안내](../wordStudy_/README.md), 개발 검증은 [검증 기록](verification.md)을 참조하세요.
