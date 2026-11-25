@@ -82,15 +82,8 @@ html { scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
   .playback-panel { position:fixed; inset:auto var(--layout-margin) 0 calc(var(--layout-margin) + var(--sidebar-width)); width:auto; max-width:none; border:1px solid var(--color-edge); border-radius:12px 12px 0 0; padding:8px 16px max(8px,env(safe-area-inset-bottom)); }
 }
 
-/* 문장 선택 위치와 입력창의 줄맞춤·스크롤을 동일하게 유지한다. */
-.sentence-editor { display:flex; margin-bottom:12px; border:1px solid var(--color-edge); border-radius:12px; background:var(--color-panel); overflow:hidden; }
-.sentence-editor:focus-within { outline:2px solid var(--color-accent); outline-offset:2px; }
-.sentence-selection-gutter { position:relative; flex:0 0 64px; overflow:hidden; border-right:1px solid var(--color-edge); }
-.sentence-selection-gutter > div { position:relative; }
-.sentence-selection-row { position:absolute; left:0; right:0; display:flex; justify-content:safe center; overflow-x:auto; scrollbar-width:thin; }
-.sentence-selection-row label { display:flex; flex:0 0 28px; height:24px; align-items:center; justify-content:center; cursor:pointer; }
-.sentence-selection-row input { width:18px; height:18px; accent-color:var(--color-accent); cursor:pointer; }
-.sentence-editor-body { position:relative; flex:1; min-width:0; }
-.sentence-editor textarea, .sentence-editor-mirror { margin:0; border:0; padding:12px; font:inherit; line-height:28px; letter-spacing:inherit; white-space:pre-wrap; overflow-wrap:break-word; word-break:normal; tab-size:8; }
-.sentence-editor textarea { display:block; width:100%; min-height:200px; resize:vertical; background:transparent; outline:none; }
-.sentence-editor-mirror { position:absolute; top:0; left:0; visibility:hidden; pointer-events:none; }
+/* 문장별 반복 읽기 */
+.sentence-passage { margin-bottom:12px; min-height:200px; padding:12px; border:1px solid var(--color-edge); border-radius:12px; background:var(--color-panel); white-space:pre-wrap; overflow-wrap:anywhere; line-height:2; }
+.reader-sentence { display:inline; text-align:left; white-space:inherit; border-radius:4px; }
+.reader-sentence:hover { background:color-mix(in srgb,var(--color-accent) 12%,transparent); }
+.reader-sentence[aria-current=true] { color:var(--color-accent); background:color-mix(in srgb,var(--color-accent) 20%,transparent); font-weight:700; }
