@@ -1,4 +1,4 @@
-type Token = { word: string; start: number; end: number };
+type Token = { word: string; start: number; end: number; passive?: boolean };
 export type HighlightPart = { text: string; highlighted: boolean };
 
 // 외부 사전/API 없이 사용하는 불규칙 변화 목록. 규칙 변화와 분리해 확장한다.
@@ -102,6 +102,15 @@ function patternTargets(phrase: string): Token[][] {
   for (let alternative of phrase.split(/[/／]/)) {
     alternative = alternative.replace(/\bp\s*\.\s*p\s*\.?/gi, 'PP')
       .replace(/[~～〜]+/g, ' slotgap ');
+    // A/B는 문형의 인자 자리다. 문두의 관사 A와 plan B 같은 고정 표기는 보존한다.
+    let hasArgument = false;
+    alternative = alternative.replace(/\bA\b/g, (match, offset: number) => {
+      if (!alternative.slice(0, offset).trim()) return match;
+      hasArgument = true;
+      return 'slotobject';
+    });
+    if (hasArgument) alternative = alternative.replace(/\bB\b/g, 'slotreason');
+    alternative = alternative.replace(/\b(someone|somebody|something)\b/gi, 'slotobject');
     for (const [aliases, marker] of slotAliases) {
       alternative = alternative.replace(new RegExp(`(?<![a-z가-힣])(?:${aliases})(?![a-z가-힣])`, 'gi'), marker);
     }
@@ -120,6 +129,13 @@ function patternTargets(phrase: string): Token[][] {
       }
     }
     patterns.push(target);
+    // dismiss someone from ... → dismissed from ...처럼 수동태의 목적어 생략을 지원한다.
+    for (let i = 1; i + 1 < target.length; i++) {
+      if (target[i].word !== 'slotobject' || fixed.has(target[i - 1].word)
+        || target[i - 1].word.startsWith('slot') || !prepositions.has(target[i + 1].word)) continue;
+      patterns.push(target.filter((_, index) => index !== i).map((token, index) =>
+        index === i - 1 ? { ...token, passive: true } : token));
+    }
     if (target[0]?.word === 'be') {
       patterns.push([target[0], { word: 'slotsubject', start: 0, end: 0 }, ...target.slice(1)]);
     }
@@ -152,6 +168,8 @@ function slotAccepts(slot: string, words: string[]): boolean {
   if (slot === 'slotinfinitive') return words.length >= 2 && word === 'to';
   if (slot === 'slotnoun') return words.some(w => !determiners.has(w)) && !words.some(w => nounStops.has(w));
   if (slot === 'slotsubject') return !words.some(w => nounStops.has(w));
+  if (slot === 'slotreason') return !words.some((w, i) => conjunctions.has(w)
+    && !(w === 'so' && words[i + 1] && !pronouns.has(words[i + 1]) && !determiners.has(words[i + 1]) && !conjunctions.has(words[i + 1])));
   if (slot === 'slotobject' || slot === 'slotcomplement') return !words.some(w => conjunctions.has(w));
   if (slot === 'slotadjective') return words.length === 1 && !fixed.has(word) && !determiners.has(word);
   return slot === 'slotverb' && !conjunctions.has(word) && !determiners.has(word);
@@ -216,7 +234,7 @@ export function highlightParts(text: string, phrases: string[]): HighlightPart[]
           const matches = word === "one's" ? possessives.has(actual) || /'s$/.test(actual)
             : word === 'oneself' ? /^(myself|yourself|yourselves|himself|herself|itself|ourselves|themselves|oneself)$/.test(actual)
             : strictHave && word === 'have' ? word === actual : variants[part].has(actual);
-          if (!matches) return undefined;
+          if (!matches || target[part].passive && !participles.has(actual) && !/^[a-z]{2,}ed$/.test(actual)) return undefined;
           // is still up for처럼 be 바로 뒤의 짧은 부사 삽입을 허용한다.
           if (word === 'be') {
             for (let next = position + 1; next <= Math.min(position + 3, source.length); next++) {

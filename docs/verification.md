@@ -161,3 +161,10 @@ React의 화면 유지 옵션은 학습 화면이 보이는 동안 재생·일�
 관리자 등록에서 내용이 바뀐 기존 자료는 먼저 확인창을 표시하고 **업데이트**를 선택했을 때만 갱신합니다. 건너뛰기·Esc는 기존 자료를 유지하며, 내용이 같으면 확인 없이 변경 없음으로 처리합니다. 기존 ID와 학습 횟수·암기 상태를 보존하고 진도는 새 문장으로 옮깁니다. 확인 시점의 revision이 바뀌면 409로 충돌을 알립니다.
 
 `verify-api.mjs`를 운영 DB와 분리한 임시 PostgreSQL 및 Git 추적 seed fixture에서 실행해 확인 전 무변경, 승인 후 본문 수정, 다른 파일명에서도 기존 ID 유지, 학습 기록·진도 보존, 오래된 확인 거부, 인증·CSRF·동시 등록·트랜잭션 롤백·재시작 보존을 검증했습니다. `verify-admin-import-browser.mjs`는 새 등록·확인 승인/건너뛰기/Esc·동일 내용·충돌 안내·잘못된 JSON을 검사합니다. HTML 정적 파일 열기에는 서버의 업데이트 확인 절차를 적용하지 않습니다.
+
+
+## someone·A/B 숙어와 수동태 강조
+
+`dismiss_post.json`과 `words_for_blame_and_criticism.json`에서 제목의 someone·A/B를 실제 단어처럼 비교해 강조가 누락되는 것을 재현했습니다. 운영 등록 자료의 제목·대사가 로컬과 동일한 것도 확인했습니다. someone·somebody·something 및 문형의 A/B를 자리표시자로 해석하고, 과거분사+전치사 구문에서 목적어가 생략된 수동태를 인식하도록 React 강조 로직을 보완했습니다.
+
+`verify:highlight`에 두 자료의 대상 대사 23개를 로컬 JSON에 의존하지 않는 회귀 fixture로 추가했습니다. 구두점·접속사를 건너뛰는 오탐과 관사 A·고정 표기 B의 회귀도 검사합니다. `verify-highlight-patterns-browser.mjs`는 두 제목의 fallback 강조, 실제 mark 범위, 어두운·밝은 테마와 모바일 표시를 확인합니다. 원본 JSON이나 DB 자료는 수정하지 않으며, HTML 정적 버전의 기존 keyPhrase 처리와 구분합니다.

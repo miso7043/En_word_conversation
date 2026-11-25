@@ -96,6 +96,8 @@ Vite 개발 서버는 `/api`를 43871 백엔드로 프록시합니다. 관리자
 
 이 기능은 문형 표기를 해석하는 오프라인 규칙이며 문장의 품사를 완전히 분석하는 도구는 아닙니다. 명사구·주어·동사 등은 최대 8단어 안에서 고정 표현과 문장부호를 기준으로 추정하므로 복잡한 문장에서는 과소·과다 강조가 생길 수 있습니다. 자리표시자만 있는 제목은 모든 문장을 강조하지 않도록 제외합니다. 예외는 실제 표현을 문장별 `keyPhrase`로 지정해 보완하세요.
 
+`dismiss someone from one's post`, `criticize A for B`처럼 `someone`·`somebody`·`something`과 문형의 대문자 A/B도 자리표시자로 처리합니다. A는 대상, B는 이유·내용의 범위를 찾습니다. `dismissed from her post`, `blamed for the crash`처럼 과거분사 뒤에 목적어가 생략된 수동태도 지원합니다. 문두의 관사 A와 A가 없는 `plan B`의 B는 기존처럼 실제 단어로 비교합니다. 문장부호·절 경계와 기존 길이 제한을 지키는 오프라인 규칙이므로 복잡한 표현은 문장별 `keyPhrase`로 보완할 수 있습니다. 이 자동 문형 강조는 React 버전에 적용되며, HTML 정적 버전은 기존 `keyPhrase` 기반 강조를 사용합니다.
+
 일반 숙어는 핵심 단어의 순서를 유지하면서 내용어 앞에 삽입된 관사·정도 표현·내장 목록의 수식어를 최대 6단어까지 허용합니다. `put pressure on`은 `put a lot of pressure on`, `put so much pressure on`, `put extra pressure on`을, `a punch in the gut`은 `a total/real/huge/tough punch in the gut`을 강조합니다. 삽입된 수식어까지 함께 강조하며 문장부호나 별도 절을 건너뛰지는 않습니다. 모든 임의의 삽입을 허용하는 것은 아니며, 목록에 없는 수식어는 `keyPhrase`로 지정해 보완할 수 있습니다.
 
 `npm run build`는 TypeScript의 미사용 선언·매개변수 검사도 실행합니다. 현재 직접 의존성은 React·Fastify·PostgreSQL 접근과 프런트 빌드에 필요한 패키지로 구성됩니다.

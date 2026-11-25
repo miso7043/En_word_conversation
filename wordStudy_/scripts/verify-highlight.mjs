@@ -109,3 +109,116 @@ for (const [text, phrase, expected] of [
   ['They put a very very very very very very large pressure on us.', 'put pressure on', []],
 ]) assert.deepEqual(highlighted(text, phrase), expected, `${phrase}: ${text}`);
 console.log('PASS: 오프라인 강조 — 규칙·불규칙 변화, 숙어 소유격·재귀대명사, 단어 경계, 원문 보존');
+
+// 실제 자료의 회귀 사례는 독립 fixture로 보관해 로컬 학습 JSON 없이도 검증한다.
+const dismissPattern = "dismiss someone from one's post / dismiss someone from office";
+for (const [text, expected] of [
+  [
+    "The board decided to dismiss him from his post after the audit.",
+    "dismiss him from his post"
+  ],
+  [
+    "Yes, the council voted to dismiss him from office over the bribery scandal.",
+    "dismiss him from office"
+  ],
+  [
+    "She was dismissed from her post for covering up the incident.",
+    "dismissed from her post"
+  ],
+  [
+    "Only if the court agrees to dismiss her from office.",
+    "dismiss her from office"
+  ],
+  [
+    "I doubt it. The club may dismiss him from his post by Friday.",
+    "dismiss him from his post"
+  ],
+  [
+    "Because he refused to dismiss corrupt officials from office.",
+    "dismiss corrupt officials from office"
+  ],
+  [
+    "A little. They could dismiss me from my post without any warning.",
+    "dismiss me from my post"
+  ],
+  [
+    "It asks when a legislature has the right to dismiss a minister from office.",
+    "dismiss a minister from office"
+  ],
+  [
+    "He claims he was unfairly dismissed from his post while he was on leave.",
+    "dismissed from his post"
+  ],
+  [
+    "After being dismissed from office, he disappeared from public life.",
+    "dismissed from office"
+  ]
+]) assert.deepEqual(highlighted(text, dismissPattern), [expected]);
+const criticismPattern = "criticize A for B/blame A for B/accuse A of B/find fault with A/condemn A for B/denounce A as B/decry A/castigate A for B/censure A for B/verbally abuse A/scold A for B/blast A for B/rebuke A for B";
+for (const [text, expected] of [
+  [
+    "People keep criticizing him for changing the schedule without asking.",
+    "criticizing him for changing the schedule without asking"
+  ],
+  [
+    "Don’t blame me for the crash; I wasn’t even on duty.",
+    "blame me for the crash"
+  ],
+  [
+    "Her boss accused her of leaking the report.",
+    "accused her of leaking the report"
+  ],
+  [
+    "My manager finds fault with everything I do.",
+    "finds fault with everything I do"
+  ],
+  [
+    "The UN condemned the government for using violence against protesters.",
+    "condemned the government for using violence against protesters"
+  ],
+  [
+    "She denounced it as a threat to free speech.",
+    "denounced it as a threat to free speech"
+  ],
+  [
+    "They decry the lack of funding for public schools.",
+    "decry the lack of funding for public schools"
+  ],
+  [
+    "They castigated him for ignoring the warnings.",
+    "castigated him for ignoring the warnings"
+  ],
+  [
+    "It voted to censure him for misconduct.",
+    "censure him for misconduct"
+  ],
+  [
+    "He verbally abused the referee after the match.",
+    "verbally abused the referee after the match"
+  ],
+  [
+    "Her mother scolded her for leaving toys all over the floor.",
+    "scolded her for leaving toys all over the floor"
+  ],
+  [
+    "No, they blasted him on social media for benching the star.",
+    "blasted him on social media for benching the star"
+  ],
+  [
+    "She rebuked him sharply for being so disrespectful.",
+    "rebuked him sharply for being so disrespectful"
+  ]
+]) assert.deepEqual(highlighted(text, criticismPattern), [expected]);
+
+for (const [text, phrase, expected] of [
+  ['They dismiss from office.', dismissPattern, []],
+  ['She was dismissed. From her post we heard nothing.', dismissPattern, []],
+  ['They criticized him. For that reason, he left.', 'criticize A for B', []],
+  ['He was blamed for the crash.', 'blame A for B', ['blamed for the crash']],
+  ['They blamed him for the crash, and he apologized.', 'blame A for B', ['blamed him for the crash']],
+  ['They rebuked him for being so rude.', 'rebuke A for B', ['rebuked him for being so rude']],
+  ['They blamed him for the crash so he left.', 'blame A for B', ['blamed him for the crash']],
+  ['It was a punch in the gut.', 'A punch in the gut', ['a punch in the gut']],
+  ['They chose plan B.', 'plan B', ['plan B']],
+]) assert.deepEqual(highlighted(text, phrase), expected, `${phrase}: ${text}`);
+console.log('PASS: someone·A/B 문형·목적어 생략 수동태·두 자료 23개 대사·구두점/접속사 오탐 방지');
