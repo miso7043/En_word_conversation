@@ -57,13 +57,17 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
   });
   return (
     <main className="min-w-0 px-4 pt-4 pb-24 sm:px-8 md:px-10 md:py-10" aria-labelledby="sentence-reader-title">
-      <h2 id="sentence-reader-title" className="mb-4 text-3xl font-bold">영어 문장 읽기</h2>
+      <h2 id="sentence-reader-title" className="mb-3 text-xl font-semibold">영어 문장 읽기</h2>
+      <div className="mb-3 flex flex-nowrap items-center justify-between gap-3">
+        <label className="flex shrink-0 items-center gap-2 whitespace-nowrap">
+          <input type="checkbox" checked={singleRepeat} disabled={!sentences.length} onChange={event => reader.changeSingleRepeat(event.target.checked)} />
+          한 문장씩 반복
+        </label>
+        <button type="button" className="control shrink-0 whitespace-nowrap border border-edge" disabled={!singleRepeat || !playing} onClick={reader.deleteCurrentSentence}>한 문장 삭제</button>
+      </div>
       {singleRepeat ? (
         <>
-          <div className="mb-2 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3">
-            <p id="sentence-repeat-help" className="min-w-0 truncate text-sm text-slate-300" title="문장을 누르거나 스페이스바를 누르면 반복할 문장이 바뀝니다. 마지막 문장 다음에는 처음으로 돌아갑니다.">문장을 누르거나 스페이스바를 누르면 반복할 문장이 바뀝니다. 마지막 문장 다음에는 처음으로 돌아갑니다.</p>
-            <button type="button" className="control whitespace-nowrap border border-edge" disabled={!playing} onClick={reader.deleteCurrentSentence}>한 문장 삭제</button>
-          </div>
+          <p id="sentence-repeat-help" className="mb-2 min-w-0 truncate text-sm text-slate-300" title="문장을 누르거나 스페이스바를 누르면 반복할 문장이 바뀝니다. 마지막 문장 다음에는 처음으로 돌아갑니다.">문장을 누르거나 스페이스바를 누르면 반복할 문장이 바뀝니다. 마지막 문장 다음에는 처음으로 돌아갑니다.</p>
           <div ref={passage} tabIndex={-1} lang="en" className="sentence-passage" role="region" aria-label="문장별 반복 읽기" aria-describedby="sentence-repeat-help">
             {lines}{text.slice(cursor)}
           </div>
@@ -75,10 +79,6 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
             onChange={event => reader.changeText(event.target.value)} className="mb-3 w-full rounded-xl border border-edge bg-panel p-3 focus-visible:outline-accent" />
         </>
       )}
-      <label className="mb-3 flex w-fit items-center gap-2">
-        <input type="checkbox" checked={singleRepeat} disabled={!sentences.length} onChange={event => reader.changeSingleRepeat(event.target.checked)} />
-        한 문장씩 반복
-      </label>
       <section aria-label="문장 읽기 제어" className="playback-panel">
         <div className="playback-row">
           <button className="icon-button bg-accent text-slate-950" aria-label={playing ? paused ? '이어 듣기' : '일시정지' : '재생'} title={playing ? paused ? '이어 듣기' : '일시정지' : '재생'} disabled={!text.trim()} onClick={() => {
