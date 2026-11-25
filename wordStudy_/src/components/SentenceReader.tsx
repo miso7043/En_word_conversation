@@ -56,7 +56,7 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
       aria-label={`${index + 1}번 문장 반복: ${sentence}`} onClick={() => reader.playSentence(index)}>{sentence}</button></span>;
   });
   return (
-    <main className="min-w-0 px-4 pt-4 pb-24 sm:px-8 md:px-10 md:py-10" aria-labelledby="sentence-reader-title">
+    <main className="min-w-0 px-4 pt-1 pb-24 sm:px-8 md:px-10" aria-labelledby="sentence-reader-title">
       <h2 id="sentence-reader-title" className="mb-3 text-xl font-semibold">영어 문장 읽기</h2>
       <div className="mb-3 flex flex-nowrap items-center justify-between gap-3">
         <label className="flex shrink-0 items-center gap-2 whitespace-nowrap">
@@ -74,8 +74,7 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
         </>
       ) : (
         <>
-          <label htmlFor="sentence-reader-input" className="mb-2 block text-slate-300">영어 문장</label>
-          <textarea ref={input} id="sentence-reader-input" lang="en" spellCheck={false} rows={12} value={text}
+          <textarea ref={input} aria-label="영어 문장" id="sentence-reader-input" lang="en" spellCheck={false} rows={12} value={text}
             onChange={event => reader.changeText(event.target.value)} className="mb-3 w-full rounded-xl border border-edge bg-panel p-3 focus-visible:outline-accent" />
         </>
       )}
