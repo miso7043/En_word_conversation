@@ -154,7 +154,7 @@ function connected(text: string, previous: Token, actual: Token): boolean {
     || /^[\s,\-–—]+$/.test(text.slice(previous.end, actual.start));
 }
 
-function slotAccepts(slot: string, words: string[]): boolean {
+function slotAccepts(slot: string, words: string[], allowCoordinatedObject = false): boolean {
   const word = words[0];
   if (slot === 'slotgap') return true;
   if (slot === 'slotpp') return words.length === 1 && (participles.has(word) || /^[a-z]{2,}ed$/.test(word));
@@ -170,6 +170,13 @@ function slotAccepts(slot: string, words: string[]): boolean {
   if (slot === 'slotsubject') return !words.some(w => nounStops.has(w));
   if (slot === 'slotreason') return !words.some((w, i) => conjunctions.has(w)
     && !(w === 'so' && words[i + 1] && !pronouns.has(words[i + 1]) && !determiners.has(words[i + 1]) && !conjunctions.has(words[i + 1])));
+  if (slot === 'slotobject' && allowCoordinatedObject && words.some(w => w === 'and' || w === 'or')) {
+    // 뒤에 고정 전치사가 있는 목적어에서만 명사구 나열을 허용한다.
+    // 접속사 양쪽이 비어 있거나 주어·조동사 등 별도 절의 징후가 있으면 거부한다.
+    const groups = words.join(' ').split(/\b(?:and|or)\b/).map(group => group.trim().split(/\s+/));
+    return groups.every(group => group.some(w => w && !determiners.has(w))
+      && group.every(w => !nounStops.has(w) && (!pronouns.has(w) || determiners.has(w))));
+  }
   if (slot === 'slotobject' || slot === 'slotcomplement') return !words.some(w => conjunctions.has(w));
   if (slot === 'slotadjective') return words.length === 1 && !fixed.has(word) && !determiners.has(word);
   return slot === 'slotverb' && !conjunctions.has(word) && !determiners.has(word);
@@ -224,7 +231,8 @@ export function highlightParts(text: string, phrases: string[]): HighlightPart[]
               const slice = source.slice(position, position + count);
               if (slice.some((token, i) => i > 0 && (!connected(text, slice[i - 1], token)
                 || /[,;:]/.test(text.slice(slice[i - 1].end, token.start))))) continue;
-              if (!slotAccepts(word, slice.map(token => token.word))) continue;
+              const allowCoordinatedObject = prepositions.has(target[part + 1]?.word);
+              if (!slotAccepts(word, slice.map(token => token.word), allowCoordinatedObject)) continue;
               const end = match(part + 1, position + count);
               if (end !== undefined) return end;
             }

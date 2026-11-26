@@ -7,6 +7,16 @@ function highlighted(text, phrase) {
   return parts.filter(part => part.highlighted).map(part => part.text);
 }
 for (const [text, phrase, expected] of [
+  ['Did you take train fares and museum tickets into account?', 'take something into account', ['take train fares and museum tickets into account']],
+  ['We took the fares or the tickets into account.', 'take something into account', ['took the fares or the tickets into account']],
+  ['We take costs into account.', 'take something into account', ['take costs into account']],
+  ['Take fares and into account.', 'take something into account', []],
+  ['Take and tickets into account.', 'take something into account', []],
+  ['Take fares and they went into account.', 'take something into account', []],
+  ['Take fares and will go into account.', 'take something into account', []],
+  ['Take fares. Museum tickets into account.', 'take something into account', []],
+  ['Take fares; museum tickets into account.', 'take something into account', []],
+  ['Take fares, and museum tickets into account.', 'take something into account', []],
   ['She worked and is working.', 'work', ['worked', 'working']],
   ['He studies, studied and is studying.', 'study', ['studies', 'studied', 'studying']],
   ['She is making and has made it.', 'make', ['making', 'made']],
