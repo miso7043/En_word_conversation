@@ -310,3 +310,30 @@ descriptionCase();player.toggleLineRepeat(0);render();flush();player.nextLine();
 synth.getVoices=()=>[];descriptionCase();player.toggleLineRepeat(0);render();flush();assert.equal(player.loopLine,null);assert.equal(player.mode,'idle');
 synth.getVoices=()=>[voice];descriptionCase();player.toggleLineRepeat(1);render();flush();spoken.at(-1).onerror({error:'synthesis-failed'});render();assert.equal(player.loopLine,null);assert.equal(player.mode,'idle');
 console.log('PASS: 대사 한 문장 반복·해제 후 진행·내 역할 음성·일시정지·전환/정지·완주 제외·늦은 이벤트·음성 없음/오류');
+
+// 한 문장 반복의 자연 종료마다 직전 음성과 다른 사용 가능한 성인 영어 음성을 고른다.
+const british = { name:'British adult', lang:'en-GB', voiceURI:'british' };
+const duplicate = { ...voice };
+const child = { name:'Child', lang:'en-US', voiceURI:'child' };
+synth.getVoices=()=>[voice,duplicate,british,korean,child];
+descriptionCase({settings:{rate:.8,repeat:3,role:'A'}});
+player.toggleLineRepeat(0);render();flush();
+for(let i=0;i<8;i++) {
+ const last=spoken.at(-1);
+ last.onend();render();flush();
+ const next=spoken.at(-1);
+ assert.notEqual(next.voice.voiceURI,last.voice.voiceURI);
+ assert.ok([voice,british].includes(next.voice));
+ assert.equal(next.text,'First sentence.');assert.equal(next.rate,.8);assert.equal(next.volume,1);
+ assert.equal(player.cast[0].get('A'),next.voice,'표시되는 화자 음성도 갱신한다');
+}
+player.toggle();render();const pausedVoice=spoken.at(-1).voice;
+player.toggle();render();flush();assert.equal(spoken.at(-1).voice,pausedVoice,'일시정지 재개는 현재 음성을 유지한다');
+synth.getVoices=()=>[voice,duplicate];
+spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).voice,voice);
+spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).voice,voice,'중복 제거 후 음성이 하나여도 계속 재생한다');
+synth.getVoices=()=>[];spoken.at(-1).onend();render();flush();assert.equal(player.mode,'idle');assert.equal(player.loopLine,null);
+synth.getVoices=()=>[voice,british];descriptionCase({settings:{repeat:2}});player.toggle();render();flush();
+const regularVoice=spoken.at(-1).voice;spoken.at(-1).onend();render();flush();
+assert.equal(spoken.at(-1).voice,regularVoice,'일반 문장 반복 설정은 기존 화자 음성을 유지한다');
+console.log('PASS: 한 문장 반복 음성 교체·중복/어린이/한국어 제외·화자 표시·일시정지·단일 음성·음성 소멸·일반 반복 유지');

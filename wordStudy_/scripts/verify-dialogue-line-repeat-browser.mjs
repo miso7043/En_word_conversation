@@ -8,7 +8,7 @@ try {
   await page.addInitScript(()=>{
     window.spoken=[];
     window.SpeechSynthesisUtterance=class{constructor(text){this.text=text;}};
-    Object.defineProperty(window,'speechSynthesis',{value:{paused:false,getVoices:()=>[{name:'English',lang:'en-US',voiceURI:'test'}],addEventListener(){},removeEventListener(){},cancel(){},resume(){},speak(item){window.spoken.push(item);}}});
+    Object.defineProperty(window,'speechSynthesis',{value:{paused:false,getVoices:()=>[{name:'English',lang:'en-US',voiceURI:'test'},{name:'British',lang:'en-GB',voiceURI:'british'}],addEventListener(){},removeEventListener(){},cancel(){},resume(){},speak(item){window.spoken.push(item);}}});
   });
   const lesson={id:'repeat.json',title:'Practice',position:0,date:null,description:[],conversations:[
     {title:'첫 번째 대화',description:[],lines:[{speaker:'A',text:'First sentence.',meaning:'첫 문장'},{speaker:'B',text:'Second sentence.',meaning:'둘째 문장'}]},
@@ -26,10 +26,12 @@ try {
   const repeat=await buttons.first().boundingBox();
   assert(repeat.y>=speaker.y+speaker.height,'반복 아이콘은 화자 아래');
   const texts=()=>page.evaluate(()=>window.spoken.map(item=>item.text));
-  async function end() {
+  async function end(changeVoice=false) {
     const count=(await texts()).length;
+    const previousVoice=await page.evaluate(()=>window.spoken.at(-1).voice.voiceURI);
     await page.evaluate(()=>window.spoken.at(-1).onend());
     await page.waitForFunction(count=>window.spoken.length>count,count);
+    if(changeVoice) assert.notEqual(await page.evaluate(()=>window.spoken.at(-1).voice.voiceURI),previousVoice);
   }
   await buttons.first().click();
   await page.waitForFunction(()=>window.spoken.length===1);
@@ -40,7 +42,7 @@ try {
     assert.equal(await line.evaluate(el=>getComputedStyle(el).opacity),'0.35');
     assert.equal(await line.evaluate(el=>getComputedStyle(el).filter),'grayscale(1)');
   }
-  await end();assert.equal((await texts()).at(-1),'First sentence.');
+  for(let i=0;i<4;i++) {await end(true);assert.equal((await texts()).at(-1),'First sentence.');}
   if(process.env.SCREENSHOT_PATH) await page.screenshot({path:process.env.SCREENSHOT_PATH,fullPage:true});
   await buttons.first().click();
   assert.equal(await buttons.first().getAttribute('aria-pressed'),'false');
@@ -50,7 +52,7 @@ try {
   await buttons.nth(2).click();
   await page.waitForFunction(()=>window.spoken.at(-1).text==='Third sentence.');
   assert.equal(await buttons.nth(2).getAttribute('aria-pressed'),'true');
-  await end();assert.equal((await texts()).at(-1),'Third sentence.');
+  await end(true);assert.equal((await texts()).at(-1),'Third sentence.');
   await page.getByRole('button',{name:'정지',exact:true}).click();
   assert.equal(await buttons.nth(2).getAttribute('aria-pressed'),'false');
   assert.equal(await first.evaluate(el=>getComputedStyle(el).opacity),'1');
@@ -71,5 +73,5 @@ try {
   await page.setViewportSize({width:1440,height:900});
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
   assert.deepEqual(errors,[]);
-  console.log('PASS: 화자 아래 반복 아이콘·노란 강조·다른 대화 회색 처리·반복/해제 후 순차 진행·전환/정지·화면 이동 정리');
+  console.log('PASS: 화자 아래 반복 아이콘·반복마다 음성 교체·노란 강조·다른 대화 회색 처리·반복/해제 후 순차 진행·전환/정지·화면 이동 정리');
 } finally {await browser.close();}

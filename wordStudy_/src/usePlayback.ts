@@ -189,7 +189,19 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
 
   function finishLine(index: number, assignments: typeof cast) {
     if (loopTarget.current === index) {
-      if (state.current === 'playing') speak(index, assignments);
+      if (state.current === 'playing') {
+        const pool = availableVoices(synth);
+        if (!pool.length) { stop('재생할 목소리가 없습니다.'); return; }
+        const line = flat[index];
+        const lastVoice = assignments[line.group].get(line.speaker);
+        const alternatives = pool.filter(voice => !lastVoice || voiceKey(voice) !== voiceKey(lastVoice));
+        const choices = alternatives.length ? alternatives : pool;
+        const nextVoice = choices[Math.floor(Math.random() * choices.length)];
+        const nextAssignments = assignments.map((group, groupIndex) => groupIndex === line.group
+          ? new Map(group).set(line.speaker, nextVoice) : group);
+        setCast(nextAssignments);
+        speak(index, nextAssignments);
+      }
       return;
     }
     repeats.current++;
