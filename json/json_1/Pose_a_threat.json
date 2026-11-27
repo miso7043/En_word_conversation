@@ -1,0 +1,181 @@
+{
+  "title": "pose a threat",
+  "description": [
+    "위협이 되다, 위험을 초래하다 (동사구)",
+    "어떤 현상, 상황, 기술, 행동이나 변화가 안전, 건강, 사업, 생태계, 안보 등에 위험이나 부정적인 영향을 미칠 가능성이 있을 때 사용하는 표현입니다.",
+    "'threaten'과 의미가 통하지만, 'pose a threat (to ~)'는 주로 사물·현상·상황·정책 등이 주어가 되어 '어떤 위험 요소로 작용하다'라는 객관적이고 분석적인 뉘앙스를 줍니다. '~에게 위협이 되다'라고 할 때는 전치사 'to'를 함께 쓰며, 'pose a serious/major/growing threat'처럼 형용사를 넣어 강도를 조절하기 좋습니다.",
+    "Outdated security protocols pose a serious threat to company data. (오래된 보안 프로토콜은 회사 데이터에 심각한 위협이 됩니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "사이버 보안 취약점 논의하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are we still running legacy firmware on those edge devices?",
+          "meaning": "그 엣지 기기들에 아직 구버전 펌웨어를 돌리고 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, and unpatched vulnerabilities could pose a threat to the entire network.",
+          "meaning": "네, 패치되지 않은 취약점들이 전체 네트워크에 위협이 될 수 있습니다."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "기후 변화와 농작물 피해 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Unseasonable frost hit the valley earlier than usual this autumn.",
+          "meaning": "올가을에는 계절에 맞지 않는 서리가 평소보다 일찍 계곡에 내렸어."
+        },
+        {
+          "speaker": "B",
+          "text": "That kind of weather poses a real threat to winter crops.",
+          "meaning": "그런 날씨는 겨울 작물에 실제적인 위협이 되지."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "시장 경쟁 심화 분석하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "A new competitor just launched a similar tool at half the price.",
+          "meaning": "신규 경쟁사가 비슷한 툴을 절반 가격에 출시했네요."
+        },
+        {
+          "speaker": "B",
+          "text": "It could pose a threat to our entry-level plan if we don't highlight our support quality.",
+          "meaning": "지원 품질을 부각하지 않으면 우리 입문형 요금제에 위협이 될 수 있습니다."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "도로 결빙 안전 경고하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Temperatures dropped below freezing right after the rain stopped.",
+          "meaning": "비가 그치자마자 기온이 영하로 떨어졌어."
+        },
+        {
+          "speaker": "B",
+          "text": "Black ice on bridges poses a major threat to morning commuters.",
+          "meaning": "교량 위의 블랙아이스가 아침 출근길 운전자들에게 큰 위협이 돼."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "배터리 과열 위험 점검하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The prototype enclosure has almost no airflow around the battery pack.",
+          "meaning": "시제품 함체 내부 배터리 팩 주변에 공기 흐름이 거의 없어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Poor ventilation can pose a safety threat during continuous operation.",
+          "meaning": "통풍이 부족하면 연속 작동 중에 안전상 위협이 될 수 있습니다."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "노후 배관 문제 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The building's plumbing is over forty years old.",
+          "meaning": "그 건물 배관이 40년이 넘었대."
+        },
+        {
+          "speaker": "B",
+          "text": "Aging pipes pose a constant threat of water leaks and wall damage.",
+          "meaning": "노후 배관은 누수와 벽체 손상의 끊임없는 위협이 되지."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "공급망 병목 현상 우려하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We rely on a single supplier for that custom sensor module.",
+          "meaning": "그 맞춤형 센서 모듈을 단일 공급업체에만 의존하고 있습니다."
+        },
+        {
+          "speaker": "B",
+          "text": "Any delay on their end poses a threat to our production schedule.",
+          "meaning": "그쪽에서 지연이 생기면 우리 생산 일정에 위협이 됩니다."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "산불 위험 경보 확인하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "It hasn't rained in weeks and strong winds are forecast for tonight.",
+          "meaning": "몇 주째 비가 안 왔고 오늘 밤 강풍이 예보돼 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "Dry brush and high winds pose a serious wildfire threat to nearby homes.",
+          "meaning": "마른 덤불과 강풍이 인근 주택가에 심각한 산불 위협이 돼."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "데이터 손실 위험 대비하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "All our local project drafts are stored on a single external drive.",
+          "meaning": "우리 로컬 프로젝트 초안들이 외장 드라이브 한 개에만 저장돼 있어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Hardware failure poses a big threat without an off-site backup.",
+          "meaning": "외부 백업이 없으면 하드웨어 고장이 큰 위협이 됩니다."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "침입종 생태계 영향 논의하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Biologists spotted several non-native beetles in the local park.",
+          "meaning": "생물학자들이 지역 공원에서 외래 딱정벌레 몇 마리를 발견했대."
+        },
+        {
+          "speaker": "B",
+          "text": "Invasive species can pose a long-term threat to native trees.",
+          "meaning": "침입종은 토착 수목에 장기적인 위협이 될 수 있지."
+        }
+      ]
+    }
+  ]
+}

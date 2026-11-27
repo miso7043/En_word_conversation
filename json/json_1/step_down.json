@@ -1,0 +1,181 @@
+{
+  "title": "step down",
+  "description": [
+    "\"자리에서 물러나다\", \"직책을 내려놓다\", \"사임하다\"라는 뜻의 구동사입니다.",
+    "회사, 동아리, 위원회 등에서 맡고 있던 직책이나 책임을 내려놓을 때 씁니다.",
+    "직책을 밝힐 때는 step down as chair처럼 as를 쓰거나 step down from the role처럼 from을 씁니다.",
+    "예: \"She stepped down as club president last month.\" (그녀는 지난달에 동아리 회장직에서 물러났어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "회사 대표의 사임",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you hear the news about our CEO?",
+          "meaning": "우리 회사 대표 소식 들었어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, she’s stepping down at the end of the month.",
+          "meaning": "네, 이번 달 말에 대표직에서 물러난대요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "새 팀장 선임",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are we looking for a new team lead?",
+          "meaning": "왜 새 팀장을 찾고 있어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sam stepped down last week.",
+          "meaning": "샘이 지난주에 팀장 자리에서 물러났어요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "동아리 활동",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you running for club president again?",
+          "meaning": "동아리 회장 선거에 다시 나갈 거예요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I’m going to step down and focus on my classes.",
+          "meaning": "아니요, 회장직에서 물러나고 수업에 집중하려고요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "코치의 결정",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is Maya staying on as coach next season?",
+          "meaning": "마야가 다음 시즌에도 코치를 맡나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "She’s decided to step down after this season.",
+          "meaning": "이번 시즌이 끝나면 코치직에서 물러나기로 했어요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "위원회 회의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who’s chairing tomorrow’s meeting?",
+          "meaning": "내일 회의는 누가 진행해요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I am. Greg has stepped down as chair.",
+          "meaning": "제가 진행해요. 그레그가 위원장직에서 물러났거든요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "가족과 보내는 시간",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is Leo leaving his role as director?",
+          "meaning": "레오는 왜 이사직에서 물러나는 거예요?"
+        },
+        {
+          "speaker": "B",
+          "text": "He wants to step down so he can spend more time with his kids.",
+          "meaning": "아이들과 더 많은 시간을 보내려고 이사직에서 물러나고 싶대요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "선거 이후",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Will the mayor step down before the election?",
+          "meaning": "시장이 선거 전에 물러날까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, she plans to stay until her term ends.",
+          "meaning": "아니요, 임기가 끝날 때까지 자리를 지킬 계획이래요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "자원봉사 역할 변경",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you leaving the volunteer group?",
+          "meaning": "자원봉사 모임을 그만두는 거예요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’m just stepping down as coordinator. I’ll still volunteer on Saturdays.",
+          "meaning": "코디네이터 자리에서만 물러나는 거예요. 토요일 봉사는 계속할 거예요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "회사 내 역할 조정",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is Nina still managing the sales team?",
+          "meaning": "니나가 아직 영업팀을 관리하나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "She stepped down from her management role, but she’s still on the team.",
+          "meaning": "관리직에서는 물러났지만 여전히 팀에서 일하고 있어요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "후임자 인수인계",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When will you step down as treasurer?",
+          "meaning": "언제 회계 담당 자리에서 물러날 거예요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Once I’ve shown my replacement how to handle the monthly reports.",
+          "meaning": "후임자에게 월간 보고서 처리 방법을 알려 준 뒤에요."
+        }
+      ]
+    }
+  ]
+}

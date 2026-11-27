@@ -1,0 +1,181 @@
+{
+  "title": "mandate",
+  "description": [
+    "명사 (Noun) / 동사 (Verb): (명사) 권한, 위임, 명령, 의무 / (동사) ~을 의무화하다, 명령하다, 지시하다",
+    "정부·경영진·법원 등 공식적인 권위를 가진 주체가 특정 조치를 반드시 따르도록 강제하거나, 유권자가 선거를 통해 대표자에게 부여하는 공식적인 권한을 나타낼 때 자주 쓰입니다.",
+    "유사 표현인 'order(명령)'나 'requirement(요구사항)'보다 훨씬 공식적이고 법적·제도적 구속력이 강한 뉘앙스를 가집니다. 동사로 쓸 때는 'mandate + 명사' 또는 'mandate that + 주어 + (should) + 동사원형' 형태로 자주 사용됩니다.",
+    "The new law mandates that all cyclists wear helmets. (새 법률은 모든 자전거 이용자가 헬멧을 착용할 것을 의무화하고 있다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "회사의 주 3일 사무실 출근 의무화",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you read the email from HR about the new work policy?",
+          "meaning": "인사팀에서 보낸 새 근무 정책 관련 이메일 읽어봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, starting next month, they're mandating that everyone come into the office at least three days a week.",
+          "meaning": "응, 다음 달부터 모든 직원이 최소 주 3일은 사무실에 출근하도록 의무화한대."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "선거 압승으로 얻은 강력한 국정 운영 권한",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The president won the election by a huge margin last night.",
+          "meaning": "어젯밤 선거에서 대통령이 엄청난 표 차이로 승리했어."
+        },
+        {
+          "speaker": "B",
+          "text": "That gives him a clear mandate from the voters to push through his economic reforms.",
+          "meaning": "덕분에 유권자들로부터 경제 개혁을 밀어붙일 확실한 권한을 위임받은 셈이지."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "항공사 기내 마스크 착용 의무 규정",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we still need to wear masks on international flights?",
+          "meaning": "국제선 비행기 탈 때 아직도 마스크를 써야 해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not anymore. The government lifted the mask mandate for public transportation last week.",
+          "meaning": "이제 안 써도 돼. 정부가 지난주에 대중교통 마스크 착용 의무화 조치를 해제했거든."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "백신 접종 의무화 정책에 대한 논의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the hospital board holding an emergency meeting today?",
+          "meaning": "오늘 병원 이사회가 왜 긴급 회의를 여는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "They're debating whether to introduce a flu shot mandate for all medical staff.",
+          "meaning": "모든 의료진을 대상으로 독감 예방접종 의무화 제도를 도입할지 논의 중이래."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "유엔 평화유지군의 임무와 권한",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can the peacekeeping troops intervene directly in the local conflict?",
+          "meaning": "평화유지군이 현지 분쟁에 직접 개입할 수 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, their current mandate only allows them to protect civilians and monitor the ceasefire.",
+          "meaning": "아니, 현재 부여받은 임무 권한으로는 민간인 보호와 휴전 감시만 가능해."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "기업의 친환경 에너지 사용 의무 법안",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How is your manufacturing plant adapting to the new environmental regulations?",
+          "meaning": "너희 제조 공장은 새로운 환경 규제에 어떻게 적응하고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's expensive, because the law mandates a 30 percent reduction in carbon emissions by 2030.",
+          "meaning": "비용이 많이 들어. 법으로 2030년까지 탄소 배출량을 30% 감축하도록 의무화했거든."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "부서 권한 밖의 업무 요청 거절하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Could your team handle the customer refund disputes as well?",
+          "meaning": "고객 환불 분쟁 건도 너희 팀에서 처리해 줄 수 있을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, that falls outside our department's mandate. You'll need to contact legal.",
+          "meaning": "미안하지만 그건 우리 부서 권한 밖의 일이야. 법무팀에 연락해 봐야 할 거야."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "공립학교의 필수 안전 교육 지침",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are all the schools in the district running earthquake drills this morning?",
+          "meaning": "오늘 아침에 이 지역 학교들이 왜 전부 지진 대피 훈련을 하는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "State law mandates that every public school conduct emergency drills twice a semester.",
+          "meaning": "주법으로 모든 공립학교가 한 학기에 두 번씩 비상 훈련을 실시하도록 의무화되어 있거든."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "신제품 출시 전 필수 보안 감사",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are we ready to push the app update to the store tonight?",
+          "meaning": "오늘 밤에 앱 업데이트를 스토어에 배포할 준비가 됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet. Company policy mandates a full security audit before any major release.",
+          "meaning": "아직이야. 회사 규정상 주요 업데이트 출시 전에는 전체 보안 감사를 의무적으로 거쳐야 해."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "어린이 카시트 착용 의무화 법규",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can my six-year-old nephew just use a regular seat belt in the back?",
+          "meaning": "여섯 살 된 내 조카가 뒷좌석에서 그냥 일반 안전벨트만 매도 될까?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, the law here mandates a booster seat for children under eight years old.",
+          "meaning": "안 돼, 여기 법으로는 만 8세 미만 어린이의 부스터 시트 사용이 의무화되어 있어."
+        }
+      ]
+    }
+  ]
+}

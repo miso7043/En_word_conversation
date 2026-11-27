@@ -1,0 +1,181 @@
+{
+  "title": "meet expectations",
+  "description": [
+    "기대에 부응하다, 기대치를 충족하다 (동사구)",
+    "직장 업무 성과, 제품 품질, 서비스 수준 등이 사전에 설정된 기준이나 타인의 기대에 맞게 도달했을 때 사용하는 자연스러운 표현입니다.",
+    "기대 이상일 때는 'exceed expectations'(기대를 뛰어넘다), 기대에 못 미칠 때는 'fall short of expectations'(기대에 미치지 못하다)와 짝을 이루어 비즈니스·인사 평가에서 매우 자주 쓰입니다.",
+    "The new software update met all of our expectations in terms of speed and stability. (새 소프트웨어 업데이트는 속도와 안정성 면에서 우리의 모든 기대를 충족했습니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "인사 고과 면담에서 성과 평가 듣기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did your annual performance review go with Sarah?",
+          "meaning": "사라와 진행한 연말 인사 고과 면담은 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Pretty well! She said my work consistently meets expectations across all key metrics.",
+          "meaning": "꽤 좋았어! 모든 핵심 지표에서 내 업무가 꾸준히 기대치를 충족한다고 하더라."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "신제품 출시 후 초기 반응 확인하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are the first-week sales numbers for the new headphones looking good?",
+          "meaning": "새 헤드폰의 첫 주 판매 수치가 괜찮게 나오고 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, they're right on track to meet expectations for the quarter.",
+          "meaning": "네, 이번 분기 기대치를 충족할 수 있는 순조로운 추세입니다."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "호텔 숙박 후기 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the boutique hotel live up to the photos online?",
+          "meaning": "그 부티크 호텔이 온라인 사진만큼 괜찮았어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It definitely met expectations—clean rooms, friendly staff, and a great location.",
+          "meaning": "확실히 기대에 부응했어. 방도 깨끗하고 직원들도 친절하고 위치도 아주 좋았거든."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "신입 사원 수습 기간 평가하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How is the new backend developer settling into the team?",
+          "meaning": "새로 온 백엔드 개발자는 팀에 잘 적응하고 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "He's doing great and has already met expectations on his first two sprints.",
+          "meaning": "아주 잘하고 있고, 첫 두 번의 스프린트에서 이미 기대치를 충족했습니다."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "영화 관람 후 솔직한 감상 나누기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You've been waiting all year for that sequel. Was it worth the hype?",
+          "meaning": "일 년 내내 그 속편을 기다렸잖아. 그만큼 기대할 만했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Honestly, it didn't quite meet expectations. The plot felt a bit rushed.",
+          "meaning": "솔직히 기대에 조금 못 미쳤어. 줄거리가 약간 급하게 전개되는 느낌이었거든."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "클라이언트에게 디자인 시안 피드백 받기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the client approve the revised homepage layout?",
+          "meaning": "클라이언트가 수정된 홈페이지 레이아웃을 승인했나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, they confirmed it meets their expectations and told us to proceed.",
+          "meaning": "네, 자신들의 기대에 부합한다고 확인해 주면서 그대로 진행하라고 했습니다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "맞춤 제작 가구 완성도 확인하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did the custom oak dining table turn out?",
+          "meaning": "맞춤 제작한 참나무 식탁은 어떻게 나왔어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The craftsmanship completely met my expectations—every joint is seamless.",
+          "meaning": "마감 품질이 내 기대를 완전히 충족했어. 모든 이음새가 매끄럽더라고."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "프로젝트 목표 기준 미리 합의하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I want to make sure our final report gives the board what they're looking for.",
+          "meaning": "우리 최종 보고서가 이사회가 원하는 내용을 제대로 담아내도록 하고 싶어."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's clarify the requirements upfront so we're sure to meet expectations.",
+          "meaning": "기대치를 확실히 충족할 수 있도록 요구 사항을 사전에 명확히 하자."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "온라인 강의 수강 후기 공유하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Would you recommend that Python data analysis course you took last month?",
+          "meaning": "지난달에 들었던 파이썬 데이터 분석 강의 추천할 만해?"
+        },
+        {
+          "speaker": "B",
+          "text": "For a beginner course, it met expectations and had plenty of practical exercises.",
+          "meaning": "입문 과정으로서는 기대에 부응했고 실습 예제도 아주 많았어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "배터리 성능 테스트 결과 보고하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the solar panel keep the device running through the cloudy weekend?",
+          "meaning": "흐린 주말 내내 태양광 패널이 기기를 계속 작동시켰나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the power output met expectations even with limited sunlight.",
+          "meaning": "네, 햇빛이 제한적이었는데도 전력 출력이 기대치를 충족했습니다."
+        }
+      ]
+    }
+  ]
+}

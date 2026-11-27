@@ -1,0 +1,186 @@
+{
+  "title": "put something into practice",
+  "description": [
+    "~을 실행에 옮기다, ~을 실제로 적용하다, ~을 실천하다 (동사구)",
+    "아이디어, 계획, 이론, 조언, 배운 지식 등을 머릿속 생각이나 말로만 두지 않고 실제 상황이나 행동으로 옮겨 적용할 때 사용하는 표현입니다.",
+    "'practice'가 '연습'이 아니라 '실행·적용'의 뜻으로 쓰인 관용구입니다. 'something' 자리에는 plans, ideas, theory, advice, knowledge, strategy 등 구체적인 명사가 들어가며, 대명사일 때는 보통 'put it into practice'처럼 동사와 'into practice' 사이에 위치합니다.",
+    "We spent weeks designing the workflow, and now it's time to put it into practice. (우리는 몇 주 동안 워크플로를 설계했고, 이제 그것을 실행에 옮길 때입니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "새 공부법을 일상에 적용하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I read a great article about spaced repetition for memorizing vocabulary.",
+          "meaning": "단어 암기를 위한 간격 반복 학습법에 관한 좋은 글을 읽었어."
+        },
+        {
+          "speaker": "B",
+          "text": "Are you going to put it into practice starting today?",
+          "meaning": "오늘부터 바로 그걸 실천에 옮길 거야?"
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, I already set up review reminders for this evening.",
+          "meaning": "응, 오늘 저녁 복습 알림도 이미 맞춰 뒀어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "회의에서 나온 개선안 실행하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Everyone agreed that shorter daily stand-ups would save time.",
+          "meaning": "매일 하는 스탠드업 미팅을 짧게 하면 시간을 아낄 수 있다는 데 다들 동의했어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's put that idea into practice tomorrow morning and see how it goes.",
+          "meaning": "내일 아침부터 그 아이디어를 실행에 옮겨 보고 어떻게 진행되는지 봅시다."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "이론 지식을 실제 프로젝트에 활용하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You've studied acoustic design principles for months now.",
+          "meaning": "음향 설계 원리를 공부한 지 벌써 몇 달이 됐네요."
+        },
+        {
+          "speaker": "B",
+          "text": "I finally get to put what I learned into practice on this room renovation.",
+          "meaning": "이번 방 리모델링에서 배운 내용을 마침내 실제로 적용해 보게 됐어요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "전문가의 조언을 생활 습관으로 만들기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The physical therapist gave me three stretches for lower back pain.",
+          "meaning": "물리치료사가 허리 통증을 위한 스트레칭 세 가지를 알려 줬어."
+        },
+        {
+          "speaker": "B",
+          "text": "Make sure you put them into practice every morning, not just once in a while.",
+          "meaning": "가끔 한 번씩만 하지 말고 매일 아침 꼭 실천하도록 해."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "안전 수칙을 현장에서 준수하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We finished the safety training session this afternoon.",
+          "meaning": "오늘 오후에 안전 교육 세션을 마쳤습니다."
+        },
+        {
+          "speaker": "B",
+          "text": "Good. Now it's crucial that everyone puts those safety rules into practice on site.",
+          "meaning": "좋아요. 이제 현장에서 모두가 그 안전 수칙을 실제로 지키는 게 중요합니다."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "마케팅 전략 테스트 시작하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the new email campaign ready to launch?",
+          "meaning": "새 이메일 캠페인 시작할 준비가 됐나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we're putting the strategy into practice at nine sharp.",
+          "meaning": "네, 9시 정각에 그 전략을 실행에 옮기고 있습니다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "목공 설계도를 작업대에서 구현하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Your table plans look solid—all the joint dimensions are marked.",
+          "meaning": "테이블 도면이 탄탄해 보이네. 짜맞춤 치수도 다 표시돼 있고."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks. I'm heading to the workshop to put the plans into practice.",
+          "meaning": "고마워. 도면을 실제로 만들어 보려고 작업실로 가는 길이야."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "예산 절약 계획 실천하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We made a grocery list so we don't buy impulse items.",
+          "meaning": "충동구매를 안 하려고 장보기 목록을 만들었어."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's put it into practice at the supermarket right now.",
+          "meaning": "지금 바로 마트에서 그걸 실천해 보자."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "피드백을 다음 발표에 반영하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Speaking slower really helped make your points clearer last time.",
+          "meaning": "지난번에 천천히 말한 게 요점을 더 명확하게 전달하는 데 정말 도움이 됐어요."
+        },
+        {
+          "speaker": "B",
+          "text": "I'll definitely put that feedback into practice for Friday's pitch.",
+          "meaning": "금요일 발표 때 그 피드백을 꼭 반영하겠습니다."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "프로토타입 설계를 실제 제작으로 이어가기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We finally have a clean circuit diagram for the sensor module.",
+          "meaning": "센서 모듈의 깔끔한 회로도가 마침내 나왔어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Awesome—let's put the design into practice and wire up a test unit.",
+          "meaning": "멋지네요. 설계를 실제로 구현해서 테스트용 기기를 배선해 봅시다."
+        }
+      ]
+    }
+  ]
+}

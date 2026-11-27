@@ -1,0 +1,196 @@
+{
+  "title": "imply",
+  "description": [
+    "동사: 암시하다, 은연중에 내비치다, (논리적으로) 함축하다 (직접 말하지 않고 간접적으로 뜻을 전달하거나 어떤 결과를 필연적으로 수반함을 나타냄)",
+    "일상 대화에서 상대방의 말속에 숨은 의도를 짚어낼 때, 비즈니스·협상에서 완곡하게 조건이나 비판을 내비칠 때, 그리고 학술·논리 문맥에서 'A가 B를 수반하다/의미하다'라고 할 때 폭넓게 쓰입니다.",
+    "가장 자주 혼동되는 infer와는 방향이 정반대입니다. imply는 말하는 사람이나 근거가 뜻을 '넌지시 내비치다(암시하다)'이고, infer는 듣는 사람이나 읽는 사람이 단서를 바탕으로 '추론하다'입니다. suggest가 비교적 가볍게 제안·시사하는 느낌이라면, imply는 말이나 상황 속에 그 뜻이 꽤 분명히 깔려 있음을 강조합니다.",
+    "대표 예문: Are you implying that I didn't try hard enough? (내가 노력을 충분히 안 했다는 뜻으로 말하는 거야?)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "상대방의 말속에 담긴 의도 확인하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You didn't really check the final numbers before sending the email, did you?",
+          "meaning": "메일 보내기 전에 최종 수치 제대로 확인 안 했지, 그렇지?"
+        },
+        {
+          "speaker": "B",
+          "text": "Wait, are you implying that the mistake was my fault?",
+          "meaning": "잠깐, 그 실수가 내 탓이라는 식으로 말하는 거야?"
+        },
+        {
+          "speaker": "A",
+          "text": "No, I just meant we both need to double-check next time.",
+          "meaning": "아니, 다음엔 우리 둘 다 한 번 더 확인하자는 뜻이었어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "분기 실적 보고서의 의미 분석하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our customer retention rate dropped by 8 percent this quarter.",
+          "meaning": "이번 분기에 고객 유지율이 8퍼센트나 떨어졌습니다."
+        },
+        {
+          "speaker": "B",
+          "text": "That implies our recent onboarding changes aren't working as expected.",
+          "meaning": "그건 최근에 바꾼 온보딩 방식이 기대만큼 효과를 못 내고 있다는 뜻이네요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "계약서의 암묵적 조건 따져 보기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does the contract guarantee 24/7 support, or is that just implied?",
+          "meaning": "계약서에 24시간 지원이 보장되어 있나요, 아니면 그냥 암묵적으로 전제된 건가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's only implied in the service overview, so let's get it in writing.",
+          "meaning": "서비스 개요에만 은연중에 적혀 있어서, 문서로 명확히 받아 두는 게 좋겠습니다."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "연구 결과가 시사하는 바 논의하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do your findings imply a direct link between sleep loss and memory decline?",
+          "meaning": "이번 연구 결과가 수면 부족과 기억력 감퇴 사이의 직접적인 연관성을 시사하나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not necessarily a direct cause, though the data does imply a strong correlation.",
+          "meaning": "반드시 직접적인 원인이라고 보긴 어렵지만, 데이터가 강한 상관관계를 보여 주는 건 맞습니다."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "뉴스에서 정책 발표의 파장 해석하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The central bank hinted that inflation is still higher than they'd like.",
+          "meaning": "중앙은행이 물가 상승률이 여전히 원하는 수준보다 높다고 시사했어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Which basically implies they won't be cutting interest rates anytime soon.",
+          "meaning": "결국 조만간 금리를 내리지 않을 거라는 암시나 다름없네요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "친구의 거절에 담긴 속뜻 추측하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "She said she's been super busy lately and wants to focus on herself.",
+          "meaning": "요즘 너무 바빠서 자기 자신에게 집중하고 싶다고 하더라."
+        },
+        {
+          "speaker": "B",
+          "text": "Hate to break it to you, but that usually implies she's not interested anymore.",
+          "meaning": "말하기 미안하지만, 보통 그건 더 이상 관심이 없다는 완곡한 표현이야."
+        },
+        {
+          "speaker": "A",
+          "text": "Yeah, I figured as much. Just wanted a second opinion.",
+          "meaning": "응, 나도 대충 눈치는 챘어. 그냥 다른 사람 생각도 들어 보고 싶었어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "약속 시간 지각에 대해 눈치 주기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Wait, I didn't say you're always late! Why are you getting defensive?",
+          "meaning": "잠깐, 네가 항상 늦는다고 말한 적 없어! 왜 그렇게 발끈해?"
+        },
+        {
+          "speaker": "B",
+          "text": "You didn't say it out loud, but your tone definitely implied it.",
+          "meaning": "대놓고 말만 안 했지, 네 말투에 분명히 그런 뜻이 깔려 있었잖아."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "온라인 서비스의 암묵적 동의 설명하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I never clicked an agree button for cookies on this site.",
+          "meaning": "이 사이트에서 쿠키 동의 버튼을 누른 적이 없는데요."
+        },
+        {
+          "speaker": "B",
+          "text": "Check the banner at the bottom. Continuing to browse implies consent to their policy.",
+          "meaning": "아래쪽 배너를 보세요. 계속 탐색하면 정책에 동의한 것으로 간주된다고 되어 있어요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "시스템 오류 로그의 원인 파악하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The server keeps timing out only when we upload large images.",
+          "meaning": "용량이 큰 이미지를 올릴 때만 서버가 계속 타임아웃돼요."
+        },
+        {
+          "speaker": "B",
+          "text": "That implies the bottleneck is in the file-processing pipeline, not the database.",
+          "meaning": "그렇다면 병목 현상이 데이터베이스가 아니라 파일 처리 파이프라인 쪽에 있다는 얘기네요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "매장 직원의 설명에서 추가 비용 확인하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This monthly plan covers basic maintenance, though major repairs are billed separately.",
+          "meaning": "이 월간 요금제는 기본 점검만 포함되고, 큰 수리는 별도로 청구됩니다."
+        },
+        {
+          "speaker": "B",
+          "text": "So you're implying that replacing the battery wouldn't be covered under this plan?",
+          "meaning": "그럼 배터리 교체는 이 요금제로 보장되지 않는다는 말씀이신가요?"
+        },
+        {
+          "speaker": "A",
+          "text": "That's right. Battery replacement falls under major repairs.",
+          "meaning": "맞습니다. 배터리 교체는 주요 수리 항목에 해당합니다."
+        }
+      ]
+    }
+  ]
+}

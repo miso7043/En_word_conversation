@@ -1,0 +1,181 @@
+{
+  "title": "wrap up",
+  "description": [
+    "\"마무리하다\", \"끝나다\", \"포장하다\"라는 뜻의 구동사입니다.",
+    "회의, 수업, 대화, 프로젝트 등을 마칠 때 자주 쓰며, 선물을 포장하거나 추운 날 몸을 따뜻하게 감싸는 상황에도 씁니다.",
+    "마무리할 대상을 대명사로 말할 때는 wrap it up처럼 가운데에 넣으며, 영국 영어에서는 wrap up warm으로 따뜻하게 껴입으라고 말할 수 있습니다.",
+    "예: \"Well, that about wraps up our deep dive into poutine.\" (자, 그럼 푸틴을 깊이 들여다본 이야기는 이쯤에서 마칠게요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "회의를 마칠 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does anyone have anything else to add?",
+          "meaning": "더 하실 말씀 있으세요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No? All right, let’s wrap up the meeting.",
+          "meaning": "없으세요? 좋아요, 그럼 회의를 마칠게요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "푸틴 팟캐스트를 마칠 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I think we’ve covered all the best toppings.",
+          "meaning": "가장 맛있는 토핑은 다 이야기한 것 같아요."
+        },
+        {
+          "speaker": "B",
+          "text": "Well, that about wraps up our deep dive into poutine.",
+          "meaning": "자, 그럼 푸틴을 깊이 들여다본 이야기는 이쯤에서 마칠게요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "수업 종료 시간을 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much longer is your class?",
+          "meaning": "수업 얼마나 더 남았어?"
+        },
+        {
+          "speaker": "B",
+          "text": "We’re wrapping up now. I’ll be out in five minutes.",
+          "meaning": "지금 마무리 중이야. 5분 뒤에 나갈게."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "퇴근 전에 일을 끝낼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you ready to head home?",
+          "meaning": "이제 집에 갈 준비 됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Give me ten minutes to wrap up what I’m working on.",
+          "meaning": "지금 하는 일만 마무리하게 10분만 줘."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "공연이 끝난 시간을 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the concert run late?",
+          "meaning": "공연이 늦게까지 이어졌어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, it didn’t wrap up until almost eleven.",
+          "meaning": "응, 거의 11시가 돼서야 끝났어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "프로젝트 완료 소식을 전할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How’s the website redesign coming along?",
+          "meaning": "웹사이트 개편은 어떻게 돼 가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We’ve already wrapped it up. The new site went live yesterday.",
+          "meaning": "이미 마무리했어요. 새 사이트는 어제 공개됐고요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "출장 일정을 마무리할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What’s on the agenda for our last day in Seoul?",
+          "meaning": "서울에서 보내는 마지막 날엔 무슨 일정이 있어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We’ll wrap up the trip with dinner with the local team.",
+          "meaning": "현지 팀과 저녁을 함께 먹으면서 출장을 마무리할 거예요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "전화 통화를 끝낼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Sorry, I’ve got another call in two minutes.",
+          "meaning": "미안해요, 2분 뒤에 다른 통화가 있어요."
+        },
+        {
+          "speaker": "B",
+          "text": "No problem. We can wrap this up now.",
+          "meaning": "괜찮아요. 지금 이쯤에서 끝내도 돼요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "생일 선물을 포장할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you wrap up this birthday present while I write the card?",
+          "meaning": "내가 카드 쓰는 동안 이 생일 선물 좀 포장해 줄래?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. Where’s the wrapping paper?",
+          "meaning": "그럼. 포장지는 어디 있어?"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "추운 날 외출할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is it really that cold outside?",
+          "meaning": "밖이 그렇게 추워?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, wrap up warm before you go out.",
+          "meaning": "응, 나가기 전에 따뜻하게 껴입어."
+        }
+      ]
+    }
+  ]
+}

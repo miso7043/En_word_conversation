@@ -1,0 +1,101 @@
+{
+  "title": "reinstate",
+  "description": [
+    "\"복직시키다\", \"복원하다\", \"다시 도입하다\"라는 뜻의 동사입니다.",
+    "직위, 권리, 규칙, 서비스, 계정처럼 중단되거나 박탈되었던 것을 원래 상태로 되돌릴 때 사용합니다.",
+    "주로 공식적이고 격식 있는 문맥(직장, 법률, 정책, 온라인 계정 등)에서 쓰이며, 'restore'보다 제도적·공식적인 느낌이 강합니다.",
+    "예: \"The company reinstated him after the investigation cleared his name.\" (회사는 조사에서 그의 혐의가 벗겨진 후 그를 복직시켰다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "해고된 직원이 복직될 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did Mark ever get his job back?", "meaning": "마크는 결국 일자리를 되찾았어?" },
+        { "speaker": "B", "text": "Yes, the company reinstated him last week after the review.", "meaning": "응, 검토 끝에 지난주에 회사가 그를 복직시켰어." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "정지된 SNS 계정을 복구할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is your Instagram account still suspended?", "meaning": "네 인스타그램 계정 아직도 정지 상태야?" },
+        { "speaker": "B", "text": "No, they reinstated it yesterday. I’m so relieved!", "meaning": "아니, 어제 복구해 줬어. 정말 다행이야!" }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "폐지된 규칙을 다시 도입할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is everyone talking about the dress code?", "meaning": "다들 왜 복장 규정 얘기를 하는 거야?" },
+        { "speaker": "B", "text": "The new manager wants to reinstate the old policy.", "meaning": "새 매니저가 예전 규정을 다시 도입하고 싶어 해." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "징계받은 선수가 복귀할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Will the striker play in the final?", "meaning": "그 공격수 결승전에 뛰어?" },
+        { "speaker": "B", "text": "He’s been reinstated to the squad since the ban was lifted.", "meaning": "출전 정지가 풀려서 팀 명단에 복귀했어." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "취소된 항공편을 복원할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I heard your flight got cancelled.", "meaning": "네 비행기 취소됐다고 들었어." },
+        { "speaker": "B", "text": "It was, but the airline reinstated my booking on the next flight.", "meaning": "그랬는데, 항공사가 다음 항공편으로 내 예약을 복원해 줬어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "학교에서 정학이 취소될 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What happened with your son’s suspension?", "meaning": "아드님 정학은 어떻게 됐어요?" },
+        { "speaker": "B", "text": "The principal reinstated him after we explained everything.", "meaning": "저희가 모두 설명하자 교장 선생님이 복학시켜 주셨어요." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "법원이 판결을 되돌릴 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did the appeal change anything?", "meaning": "항소가 뭔가를 바꿨나요?" },
+        { "speaker": "B", "text": "Yes, the court reinstated the original verdict.", "meaning": "네, 법원이 원래 판결을 다시 인정했어요." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "카페 메뉴가 부활할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I miss the pumpkin latte. It’s gone from the menu!", "meaning": "호박 라떼가 그리워. 메뉴에서 없어졌잖아!" },
+        { "speaker": "B", "text": "Don’t worry, they’re reinstating it this fall because of customer demand.", "meaning": "걱정 마, 고객들 요청 때문에 올가을에 다시 판대." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "취소됐던 보험 혜택이 복원될 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is my coverage still active? I missed a payment.", "meaning": "제 보험 아직 유효한가요? 납부를 한 번 놓쳤거든요." },
+        { "speaker": "B", "text": "If you pay the balance today, we can reinstate your policy.", "meaning": "오늘 미납금을 내시면 보험을 다시 살려 드릴 수 있어요." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "사과 후 신뢰와 권한을 되찾을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Can I have my admin access back, please?", "meaning": "관리자 권한 다시 돌려주실 수 있나요?" },
+        { "speaker": "B", "text": "I’ll reinstate it once you finish the security training.", "meaning": "보안 교육을 마치시면 권한을 복원해 드릴게요." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "title": "remark",
+  "description": [
+    "\"말하다\", \"언급하다\", \"주목하다\"라는 뜻의 동사입니다. 명사로는 \"발언\", \"논평\"이라는 뜻으로도 쓰입니다.",
+    "어떤 사실이나 느낌을 짧게 말하거나 눈여겨본 점을 한마디 던질 때 사용합니다.",
+    "보통 remark on/about ~ 형태로 '~에 대해 언급하다'라는 의미로 쓰이며, say보다 약간 격식 있고 관찰한 바를 말하는 뉘앙스가 있습니다. 명사 remark는 make a remark(발언하다)의 형태로 자주 쓰입니다.",
+    "예: \"Everyone remarked on how quiet the house was.\" (모두가 집이 얼마나 조용한지에 대해 한마디씩 했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "새 헤어스타일을 알아챘을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did anyone notice my new haircut?", "meaning": "내 새 헤어스타일 알아본 사람 있어?" },
+        { "speaker": "B", "text": "Yeah, Mom remarked on it at dinner last night.", "meaning": "응, 엄마가 어젯밤 저녁 먹을 때 그 얘기를 하셨어." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "회의에서 의견을 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What did the manager say about the sales report?", "meaning": "매니저님이 영업 보고서에 대해 뭐라고 하셨어?" },
+        { "speaker": "B", "text": "She remarked that the numbers looked better than expected.", "meaning": "예상보다 수치가 좋아 보인다고 말씀하셨어." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "무례한 말에 기분이 상했을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why are you so upset with Tom?", "meaning": "톰한테 왜 그렇게 화가 났어?" },
+        { "speaker": "B", "text": "He made a rude remark about my cooking in front of everyone.", "meaning": "걔가 모두 앞에서 내 요리에 대해 무례한 말을 했거든." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "여행지의 풍경을 감상할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The view from the top was incredible, wasn’t it?", "meaning": "정상에서 본 경치 정말 대단했지?" },
+        { "speaker": "B", "text": "It really was. Even the guide remarked how rare such a clear day is.", "meaning": "정말 그랬어. 가이드도 이렇게 맑은 날은 드물다고 하더라." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "학교 선생님이 학생을 칭찬할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How was your parent-teacher meeting?", "meaning": "학부모 상담은 어땠어?" },
+        { "speaker": "B", "text": "Great! Her teacher remarked on how much she’s improved in math.", "meaning": "좋았어! 선생님이 수학 실력이 정말 많이 늘었다고 말씀하셨어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "인상적인 변화를 언급할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I haven’t seen you in ages! You look different.", "meaning": "정말 오랜만이다! 너 달라 보여." },
+        { "speaker": "B", "text": "Thanks. People have been remarking on my weight loss lately.", "meaning": "고마워. 요즘 사람들이 내가 살 빠졌다는 얘기를 많이 하더라." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "리뷰에서 의견을 남길 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is that restaurant really worth visiting?", "meaning": "그 식당 정말 가볼 만해?" },
+        { "speaker": "B", "text": "Many reviewers remark on the friendly service, so I think so.", "meaning": "많은 리뷰어들이 친절한 서비스를 언급하는 걸 보면 그런 것 같아." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "발표 후 간단한 소감을 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Would you like to say a few words before we finish?", "meaning": "끝나기 전에 몇 마디 해주시겠어요?" },
+        { "speaker": "B", "text": "Just one closing remark: thank you all for your hard work.", "meaning": "마무리로 한마디만 할게요. 모두 수고 많으셨습니다." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "놀라움을 표현할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How did your grandfather react to the new phone?", "meaning": "할아버지께서 새 휴대폰 보시고 어떻게 반응하셨어?" },
+        { "speaker": "B", "text": "He kept remarking how thin it was. He couldn’t stop smiling.", "meaning": "계속 어쩜 이렇게 얇냐고 말씀하셨어. 웃음이 멈추질 않으셨지." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "말실수에 대해 해명할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I can’t believe what you said at the party.", "meaning": "파티에서 네가 한 말 믿을 수가 없어." },
+        { "speaker": "B", "text": "I’m sorry. It was just a thoughtless remark, and I didn’t mean to hurt you.", "meaning": "미안해. 그냥 생각 없이 던진 말이었고, 상처 주려던 건 아니었어." }
+      ]
+    }
+  ]
+}

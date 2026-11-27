@@ -1,0 +1,231 @@
+{
+  "title": "gourmet",
+  "description": [
+    "[형용사] 고급 미식의, 미식가용의 / [명사] 미식가, 식도락가",
+    "단순히 배를 채우는 음식이 아니라, 최고급 식재료와 정교한 조리법을 사용해 만든 고품질의 요리나 그러한 음식을 즐기고 감식할 줄 아는 사람을 가리킬 때 쓰입니다.",
+    "'delicious'(맛있는)가 단순히 맛이 좋다는 주관적 평가를 나타낸다면, 'gourmet'는 전문적이고 수준 높은 요리 예술, 고급 식재료(gourmet coffee, gourmet burger 등), 또는 미식 문화를 강조하는 객관적·분위기적 뉘앙스가 강합니다. 프랑스어에서 유래해 끝의 't'는 묵음으로 [ˈɡʊərmeɪ / 고메]라고 발음합니다.",
+    "They opened a small shop selling gourmet cheeses and imported wines. (그들은 고급 치즈와 수입 와인을 파는 작은 가게를 열었다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "수제 버거 맛집 추천하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm craving a really good burger for lunch today. Any recommendations?",
+          "meaning": "오늘 점심으로 진짜 맛있는 버거가 당기는데, 추천할 만한 곳 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "You should try that new place on Main Street. They make gourmet burgers with truffle aioli and aged cheddar.",
+          "meaning": "메인 스트리트에 새로 생긴 곳에 가봐. 트러플 아이올리랑 숙성 체다 치즈를 넣은 고급 수제 버거를 만들거든."
+        },
+        {
+          "speaker": "A",
+          "text": "Ooh, that sounds way better than regular fast food. Let's go!",
+          "meaning": "오, 일반 패스트푸드보다 훨씬 맛있겠다. 가자!"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "미식가 친구에게 선물 고르기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I have no idea what to get Mark for his birthday. He already has everything.",
+          "meaning": "마크 생일 선물로 뭘 사줘야 할지 전혀 모르겠어. 이미 다 가지고 있거든."
+        },
+        {
+          "speaker": "B",
+          "text": "Since he's such a gourmet, why not get him a basket of artisanal chocolates and olive oil?",
+          "meaning": "그 친구가 엄청난 미식가니까, 수제 초콜릿이랑 고급 올리브 오일이 담긴 선물 바구니는 어때?"
+        },
+        {
+          "speaker": "A",
+          "text": "That's brilliant! He loves cooking and trying high-end ingredients.",
+          "meaning": "기발한 생각이야! 요리하는 거랑 최고급 식재료 맛보는 걸 정말 좋아하잖아."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "고급 원두 커피 즐기기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This coffee smells incredible. Did you buy a new brand?",
+          "meaning": "이 커피 향이 끝내주는데. 새 브랜드로 샀어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I ordered some gourmet single-origin beans roasted locally.",
+          "meaning": "응, 지역에서 직접 로스팅한 고급 싱글 오리진 원두를 좀 주문했어."
+        },
+        {
+          "speaker": "A",
+          "text": "You can really taste the difference compared to instant coffee.",
+          "meaning": "인스턴트 커피랑 비교해 보면 확실히 맛의 차이를 느낄 수 있네."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "여행 중 미식 투어 계획하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are we doing on our second day in Paris?",
+          "meaning": "파리 여행 둘째 날에는 뭐 할 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I signed us up for a gourmet food tour through the historic market district.",
+          "meaning": "유서 깊은 시장 지구를 둘러보는 미식 투어를 신청해 뒀어."
+        },
+        {
+          "speaker": "A",
+          "text": "Awesome! I can't wait to sample authentic French pastries and cheeses.",
+          "meaning": "최고다! 정통 프랑스 페이스트리랑 치즈를 빨리 맛보고 싶어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "반려동물 고급 사료 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is this tiny bag of dog food so expensive?",
+          "meaning": "이 조그만 강아지 사료 한 봉지가 왜 이렇게 비싸?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's gourmet pet food made with organic salmon and sweet potatoes.",
+          "meaning": "유기농 연어랑 고구마로 만든 프리미엄 수제 펫 푸드라서 그래."
+        },
+        {
+          "speaker": "A",
+          "text": "Your dog eats better than I do on weekdays!",
+          "meaning": "네 강아지가 평일에 나보다 더 잘 먹고 사네!"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "요리 프로그램 보며 감탄하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Look how the chef turned basic potatoes and eggs into a five-star dish.",
+          "meaning": "셰프가 평범한 감자랑 달걀로 5성급 요리를 만들어낸 것 좀 봐."
+        },
+        {
+          "speaker": "B",
+          "text": "That's the magic of gourmet cooking—it's all about technique and presentation.",
+          "meaning": "그게 바로 고급 요리의 마법이지—전부 기술과 플레이팅에 달려 있거든."
+        },
+        {
+          "speaker": "A",
+          "text": "Watching this is making me hungry at midnight.",
+          "meaning": "이거 보니까 한밤중에 배고파지네."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "영화관 프리미엄 팝콘 맛보기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you just get regular salted popcorn for the movie?",
+          "meaning": "영화 보면서 먹을 거 그냥 일반 소금맛 팝콘 샀어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I splurged on the gourmet caramel and pecan flavor.",
+          "meaning": "아니, 큰맘 먹고 고급 캐러멜 피칸 맛으로 샀지."
+        },
+        {
+          "speaker": "A",
+          "text": "Ooh, pass the tub over here! That sounds delicious.",
+          "meaning": "오, 통 이쪽으로 좀 넘겨봐! 진짜 맛있겠다."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "집에서 직접 파인 다이닝 요리하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You've been in the kitchen all afternoon. What's the occasion?",
+          "meaning": "오후 내내 부엌에 있네. 무슨 특별한 날이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm trying to cook a gourmet three-course meal from scratch for our parents.",
+          "meaning": "부모님을 위해 처음부터 끝까지 정성 들인 3코스 고급 요리를 만들어보려고."
+        },
+        {
+          "speaker": "A",
+          "text": "Let me help you chop the vegetables so you finish on time.",
+          "meaning": "제시간에 끝낼 수 있게 내가 채소 썰기는 도와줄게."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "백화점 식품관 구경하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where can I find imported truffles and specialty spices in this mall?",
+          "meaning": "이 쇼핑몰에서 수입 트러플이랑 특수 향신료는 어디서 찾을 수 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Head down to the basement level; there's a huge gourmet grocery section there.",
+          "meaning": "지하 층으로 내려가 보세요; 거기에 아주 큰 고급 식료품 코너가 있습니다."
+        },
+        {
+          "speaker": "A",
+          "text": "Thank you so much. I'll check it out right away.",
+          "meaning": "정말 감사합니다. 바로 가봐야겠네요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "미식가 친구와 레스토랑 리뷰 나누기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you been to that new Italian bistro everyone is raving about?",
+          "meaning": "사람들이 다들 극찬하는 그 새로 생긴 이탈리안 비스트로 가봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, and even as a strict gourmet, I have to admit their handmade pasta is perfection.",
+          "meaning": "응, 까다로운 미식가인 내가 봐도 그 집 수제 파스타는 완벽하다고 인정할 수밖에 없더라."
+        },
+        {
+          "speaker": "A",
+          "text": "If it passed your standards, I definitely need to make a reservation.",
+          "meaning": "네 기준을 통과했다면 나도 무조건 예약해야겠네."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "title": "dismiss",
+  "description": [
+    "동사 (Verb): 일축하다, 묵살하다, (생각·감정을) 떨쳐버리다, 해고하다, (수업·모임을) 끝내다/해산시키다",
+    "상대방의 의견이나 우려를 가치가 없다고 여겨 가볍게 넘겨버릴 때 일상과 비즈니스에서 매우 자주 쓰이며, 직원을 해고하거나 법원이 소송을 기각할 때도 핵심적으로 사용되는 다의어입니다.",
+    "유사 표현인 'reject(거절하다)'나 'ignore(무시하다)'와 비교할 때, 'dismiss'는 '고려할 가치조차 없다고 판단해 접어두다'라는 단호하고 즉각적인 뉘앙스가 강합니다. 명사형은 'dismissal(해고, 일축, 기각)'입니다.",
+    "The manager quickly dismissed our concerns about the tight deadline. (매니저는 촉박한 마감 기한에 대한 우리의 우려를 단칼에 일축했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "팀원의 아이디어를 성급하게 일축한 상황",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I felt like Jason dismissed my proposal without even reading the summary.",
+          "meaning": "제이슨이 요약본조차 읽어보지 않고 내 제안서를 일축해 버린 기분이 들었어."
+        },
+        {
+          "speaker": "B",
+          "text": "Don't take it personally—he's been stressed about budget cuts all week, so bring it up again tomorrow.",
+          "meaning": "너무 개인적으로 받아들이지 마. 이번 주 내내 예산 삭감 때문에 스트레스를 받고 있어서 그러니 내일 다시 꺼내 봐."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "불안한 생각을 떨쳐버리려고 노력하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You look distracted today. Are you still worried about the interview results?",
+          "meaning": "오늘 정신이 좀 딴 데 가 있는 것 같네. 아직도 면접 결과 걱정하고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I'm trying to dismiss the thought and focus on my current tasks, but it's tough.",
+          "meaning": "응, 그 생각을 떨쳐버리고 지금 할 일에 집중하려고 애쓰고 있는데 쉽지 않네."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "수업이 일찍 끝난 대학 강의실",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Whoa, why are you back from your afternoon lecture so early?",
+          "meaning": "어, 오후 강의에서 왜 이렇게 일찍 돌아왔어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The professor covered everything ahead of schedule and dismissed the class twenty minutes early.",
+          "meaning": "교수님이 예정보다 진도를 빨리 끝내셔서 수업을 20분 일찍 마쳐주셨어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "법원의 소송 기각 판결 뉴스",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you hear what happened with that lawsuit against the local bakery?",
+          "meaning": "동네 빵집을 상대로 한 그 소송 어떻게 됐는지 들었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, the judge dismissed the case yesterday due to a complete lack of evidence.",
+          "meaning": "응, 어제 판사가 증거가 전혀 없다는 이유로 그 사건을 기각했대."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "초기 증상을 가볍게 넘기지 말라는 조언",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I've been having this dull headache for three days, though it's probably just fatigue.",
+          "meaning": "사흘째 은은하게 두통이 있는데, 아마 그냥 피로 때문일 거야."
+        },
+        {
+          "speaker": "B",
+          "text": "You shouldn't just dismiss persistent symptoms like that—go get checked out by a doctor.",
+          "meaning": "그렇게 계속되는 증상을 그냥 대수롭지 않게 넘기면 안 돼. 병원 가서 진찰받아 봐."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "규정 위반으로 직원을 해고한 회사 조치",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is it true that the logistics coordinator is no longer with the company?",
+          "meaning": "물류 담당자가 이제 회사를 그만뒀다는 게 사실이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, management had to dismiss him after discovering repeated safety violations.",
+          "meaning": "응, 반복적인 안전 규정 위반이 적발된 후 경영진이 그를 해고할 수밖에 없었어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "소문을 단호하게 부인하는 연예인 인터뷰",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are the rumors about the band breaking up actually true?",
+          "meaning": "그 밴드가 해체한다는 소문이 진짜 사실이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not at all. The lead singer completely dismissed the rumors during a radio interview this morning.",
+          "meaning": "전혀 아니야. 오늘 아침 라디오 인터뷰에서 리드 싱어가 그 소문을 완전히 일축했어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "고객의 보안 우려를 가볍게 여긴 실수",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did we lose that enterprise client last month?",
+          "meaning": "지난달에 우리가 왜 그 대기업 고객사를 놓친 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because the account team dismissed their concerns about data encryption instead of addressing them.",
+          "meaning": "담당 팀이 데이터 암호화에 대한 고객사의 우려를 해결해 주는 대신 가볍게 일축해 버렸기 때문이야."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "군대 점호 후 해산 명령",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How long did the morning inspection take today?",
+          "meaning": "오늘 아침 점호는 얼마나 걸렸어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Only about ten minutes—the sergeant checked our gear and quickly dismissed the platoon.",
+          "meaning": "한 10분밖에 안 걸렸어. 중사님이 장비를 점검하시고는 소대를 금방 해산시켜 주셨어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "아이의 상상을 무시하지 않고 들어주기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Leo keeps saying there's a friendly dragon living in our backyard shed.",
+          "meaning": "리오가 자꾸 우리 뒷마당 창고에 착한 용이 살고 있다고 말하네."
+        },
+        {
+          "speaker": "B",
+          "text": "Haha, don't dismiss his imagination right away—ask him to draw a picture of it!",
+          "meaning": "하하, 아이의 상상력을 바로 묵살하지 말고 그림으로 그려보라고 해 봐!"
+        }
+      ]
+    }
+  ]
+}

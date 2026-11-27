@@ -1,0 +1,101 @@
+{
+  "title": "dedicate",
+  "description": [
+    "\"바치다\", \"헌신하다\", \"헌정하다\"라는 뜻의 동사입니다.",
+    "시간, 노력, 삶 등을 어떤 목적이나 사람을 위해 온전히 쏟을 때, 또는 책이나 노래 등을 누군가에게 바친다고 말할 때 씁니다.",
+    "dedicate A to B(A를 B에 바치다) 형태로 쓰며, to 뒤에는 명사나 동명사(-ing)가 옵니다. 또한 be dedicated to(~에 헌신하다)처럼 수동태로도 자주 쓰고, 이때 to는 전치사입니다.",
+    "예: \"She dedicated her life to helping children.\" (그녀는 아이들을 돕는 일에 평생을 바쳤다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "책을 누군가에게 헌정할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Who is your first novel for?", "meaning": "첫 소설은 누구를 위한 거예요?" },
+        { "speaker": "B", "text": "I dedicated it to my grandmother. She always believed in me.", "meaning": "할머니께 헌정했어요. 늘 저를 믿어 주셨거든요." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "직장에서 열정을 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did your boss promote Mina?", "meaning": "사장님이 왜 미나를 승진시켰대?" },
+        { "speaker": "B", "text": "She’s dedicated to her work and never misses a deadline.", "meaning": "일에 헌신적이고 마감도 한 번도 안 놓치거든." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "새해 목표를 세울 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What’s your goal for this year?", "meaning": "올해 목표가 뭐야?" },
+        { "speaker": "B", "text": "I’m going to dedicate more time to learning English.", "meaning": "영어 공부에 더 많은 시간을 쏟을 거야." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "라디오에 노래를 신청할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Welcome to the show! Which song would you like to play?", "meaning": "방송에 오신 걸 환영해요! 어떤 노래를 틀어 드릴까요?" },
+        { "speaker": "B", "text": "This one is for my husband. I’d like to dedicate it to him.", "meaning": "남편을 위한 노래예요. 그에게 바치고 싶어요." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "자원봉사에 대해 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You volunteer every weekend, right?", "meaning": "너 주말마다 봉사활동 하지, 맞지?" },
+        { "speaker": "B", "text": "Yes, I’ve dedicated my weekends to teaching math to kids.", "meaning": "응, 주말은 아이들에게 수학을 가르치는 데 바치고 있어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "운동선수의 노력을 칭찬할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How did he win the gold medal?", "meaning": "그는 어떻게 금메달을 땄을까?" },
+        { "speaker": "B", "text": "He dedicated ten years to training every single day.", "meaning": "10년 동안 매일같이 훈련에 모든 걸 쏟았거든." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "기념비를 세운 이유를 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What is that statue in the park?", "meaning": "공원에 있는 저 동상은 뭐야?" },
+        { "speaker": "B", "text": "It was dedicated to the soldiers who died in the war.", "meaning": "전쟁에서 목숨을 잃은 군인들을 기리기 위해 바쳐진 거야." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "연구에 몰두하는 친구를 걱정할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Jun hasn’t left the lab in days. Is he okay?", "meaning": "준이 며칠째 연구실에서 안 나오던데, 괜찮은 거야?" },
+        { "speaker": "B", "text": "He’s dedicating himself to his thesis, but I told him to get some rest.", "meaning": "논문에 몰두하는 중이야. 그래도 좀 쉬라고 말해 뒀어." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "비영리단체를 소개할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What does your organization do?", "meaning": "그 단체는 무슨 일을 하나요?" },
+        { "speaker": "B", "text": "We’re dedicated to protecting wild animals and their habitats.", "meaning": "저희는 야생동물과 그 서식지를 보호하는 데 힘쓰고 있어요." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "수상 소감을 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Congratulations on winning the award! Any words for the audience?", "meaning": "수상 축하드려요! 관객분들께 한마디 해 주시겠어요?" },
+        { "speaker": "B", "text": "Thank you. I dedicate this award to my team. We did it together.", "meaning": "감사합니다. 이 상을 우리 팀에게 바칩니다. 우리가 함께 해낸 일이에요." }
+      ]
+    }
+  ]
+}

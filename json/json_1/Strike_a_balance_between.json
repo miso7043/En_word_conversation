@@ -1,0 +1,181 @@
+{
+  "title": "strike a balance between",
+  "description": [
+    "~과 ~의 균형을 맞추다, 조화를 이루다 (동사구)",
+    "서로 상충하거나 긴장 관계에 있는 두 가지 요소(예: 속도와 품질, 비용과 성능, 일과 휴식, 자유와 규칙) 사이에서 어느 한쪽으로 치우치지 않고 적절한 조화를 이룰 때 사용하는 표현입니다.",
+    "'find a balance between ~ and ~'와 뜻이 비슷하지만, 'strike a balance between A and B'는 어색하거나 치우친 상태에서 '균형점을 딱 잡아내다'라는 능동적이고 정교한 뉘앙스가 담겨 있습니다. 보통 'strike a balance between A and B' 또는 'strike the right balance between A and B' 형태로 자주 쓰입니다.",
+    "Good product design strikes a balance between simplicity and rich features. (좋은 제품 디자인은 단순함과 풍부한 기능 사이의 균형을 맞춥니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "개발 속도와 코드 품질의 균형 맞추기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we ship the feature fast or refactor the module before release?",
+          "meaning": "기능을 빨리 배포할까요, 아니면 출시 전에 모듈을 리팩토링할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let's strike a balance between speed and code quality by cleaning up the core logic first.",
+          "meaning": "핵심 로직부터 정리해서 속도와 코드 품질 사이의 균형을 맞춥시다."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "일과 휴식의 조화 이루기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You've been at your desk for ten hours straight—aren't you burning out?",
+          "meaning": "열 시간 내내 책상에만 앉아 있었잖아. 번아웃 오지 않겠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm trying to strike a balance between steady progress and proper rest this week.",
+          "meaning": "이번 주에는 꾸준한 진전과 적절한 휴식 사이의 균형을 맞추려고 노력 중이야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "예산 절감과 부품 성능 사이 조율하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Cheap sensors save money, but they drift too much over time.",
+          "meaning": "저가 센서는 돈을 아끼지만 시간이 지나면서 오차가 너무 커져요."
+        },
+        {
+          "speaker": "B",
+          "text": "We need to strike a balance between cost and reliability for the main unit.",
+          "meaning": "메인 기기에는 비용과 신뢰성 사이의 균형을 맞춰야 합니다."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "자세한 설명과 간결함의 균형 잡기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This setup manual feels a bit too dense for first-time users.",
+          "meaning": "이 설정 매뉴얼은 처음 쓰는 사람들에게 좀 너무 빽빽하게 느껴지네."
+        },
+        {
+          "speaker": "B",
+          "text": "Try to strike a balance between clear detail and conciseness so it's easy to scan.",
+          "meaning": "눈에 잘 들어오도록 명확한 세부 사항과 간결함 사이의 균형을 잡아 봐."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "예산과 디자인 완성도 타협점 찾기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Solid walnut looks amazing, though the board costs twice as much as pine.",
+          "meaning": "호두나무 원목이 정말 멋지긴 한데, 판재 가격이 소나무의 두 배야."
+        },
+        {
+          "speaker": "B",
+          "text": "We can strike a balance between budget and look by using walnut for accents.",
+          "meaning": "포인트 부위에 호두나무를 써서 예산과 외관 사이의 균형을 맞출 수 있지."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "규칙 엄격성과 유연성 조율하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Strict deadlines keep everyone aligned, but rigid rules can slow people down.",
+          "meaning": "엄격한 마감 기한은 모두를 맞추게 하지만, 경직된 규칙은 속도를 늦출 수 있어요."
+        },
+        {
+          "speaker": "B",
+          "text": "The best teams strike a balance between structure and flexibility.",
+          "meaning": "최고의 팀들은 체계와 유연성 사이의 균형을 맞춥니다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "새 기능 추가와 단순함 유지하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Users asked for custom filters, export options, and theme presets.",
+          "meaning": "사용자들이 커스텀 필터, 내보내기 옵션, 테마 프리셋을 요청했어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's strike a balance between useful options and a clean interface.",
+          "meaning": "유용한 옵션과 깔끔한 인터페이스 사이의 균형을 맞춰 봅시다."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "보안 강화와 사용자 편의성 조화시키기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Requiring a long code every ten minutes is super secure, yet annoying.",
+          "meaning": "10분마다 긴 코드를 요구하는 건 엄청 안전하긴 한데 귀찮기도 해."
+        },
+        {
+          "speaker": "B",
+          "text": "Good security systems strike a balance between protection and convenience.",
+          "meaning": "좋은 보안 시스템은 보호와 편의성 사이의 균형을 맞춥니다."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "이론 학습과 실전 연습 배분하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I spend most of my study time reading grammar notes instead of speaking.",
+          "meaning": "말하기 연습 대신 문법 노트를 읽는 데 공부 시간 대부분을 쓰고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "Try to strike a balance between studying rules and practicing out loud.",
+          "meaning": "규칙을 공부하는 것과 소리 내어 연습하는 것 사이의 균형을 맞춰 봐."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "냉각 성능과 소음 수준 조절하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Running the fan at full speed keeps the chip cool, but it's noisy on a desk.",
+          "meaning": "팬을 최대 속도로 돌리면 칩이 시원해지지만 책상 위에서는 시끄러워요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's tune the fan curve to strike a balance between cooling and quietness.",
+          "meaning": "냉각과 정숙함 사이의 균형을 맞추도록 팬 곡선을 조절해 봅시다."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "title": "annotate",
+  "description": [
+    "\"주석을 달다\", \"주를 붙이다\", \"메모를 덧붙이다\"라는 뜻의 동사입니다.",
+    "문서, 코드, 데이터, 지도, 도표 등에 설명이나 해설, 표시를 덧붙일 때 씁니다.",
+    "격식 있는 글이나 업무·학술 맥락에서 자주 쓰이며, 'annotate A with B' 형태로 'A에 B를 주석으로 달다'라는 의미를 나타냅니다. 명사형은 annotation(주석)입니다.",
+    "예: \"Please annotate the report with your comments.\" (보고서에 의견을 주석으로 달아 주세요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "리포트 검토를 부탁할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Could you look over my report before Friday?", "meaning": "금요일 전에 제 보고서 좀 봐 주실 수 있어요?" },
+        { "speaker": "B", "text": "Sure. I’ll annotate it with suggestions and send it back.", "meaning": "그럼요. 제안 사항을 주석으로 달아서 돌려드릴게요." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "책을 읽으며 공부할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is your textbook full of sticky notes?", "meaning": "네 교과서는 왜 포스트잇으로 가득해?" },
+        { "speaker": "B", "text": "I annotate every chapter as I read so I can review faster.", "meaning": "읽으면서 챕터마다 메모를 달아 두면 복습이 더 빨라서." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "코드 리뷰를 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I don’t understand this function at all.", "meaning": "이 함수는 도무지 이해가 안 돼요." },
+        { "speaker": "B", "text": "Sorry, I should have annotated it. Let me add some comments.", "meaning": "미안해요, 주석을 달았어야 했는데. 설명을 좀 추가할게요." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "AI 학습 데이터를 만들 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How long will the dataset take to finish?", "meaning": "데이터셋은 완성하는 데 얼마나 걸릴까요?" },
+        { "speaker": "B", "text": "We’ve annotated about half of the images so far.", "meaning": "지금까지 이미지의 절반 정도에 라벨링을 마쳤어요." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "지도를 설명할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "This map is hard to follow.", "meaning": "이 지도는 따라가기 어렵네요." },
+        { "speaker": "B", "text": "That’s why we’re annotating it with landmarks and arrows.", "meaning": "그래서 랜드마크랑 화살표로 표시를 덧붙이는 중이에요." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "논문 작업을 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What are you working on in the library?", "meaning": "도서관에서 뭐 하고 있어?" },
+        { "speaker": "B", "text": "I’m annotating a bunch of journal articles for my thesis.", "meaning": "논문 쓰려고 학술지 글 여러 편에 주석을 달고 있어." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "계약서를 검토할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did the lawyer finish reviewing the contract?", "meaning": "변호사가 계약서 검토를 끝냈나요?" },
+        { "speaker": "B", "text": "Yes, she annotated every clause that needs to be changed.", "meaning": "네, 수정이 필요한 조항마다 주석을 달아 두었어요." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "발표 자료를 준비할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The chart looks confusing to the audience.", "meaning": "그 차트는 청중이 보기엔 헷갈려 보여요." },
+        { "speaker": "B", "text": "Good point. I’ll annotate the key peaks so they’re easy to spot.", "meaning": "좋은 지적이에요. 핵심 정점들을 눈에 띄게 표시해 둘게요." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "PDF를 공유할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Can I write directly on this PDF?", "meaning": "이 PDF에 바로 써도 돼요?" },
+        { "speaker": "B", "text": "Yes, use the pen tool to annotate it, then save a copy.", "meaning": "네, 펜 도구로 주석을 달고 사본으로 저장하세요." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "고전 작품을 가르칠 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "This old poem is really difficult.", "meaning": "이 옛날 시는 정말 어렵네요." },
+        { "speaker": "B", "text": "Get the edition that’s been annotated by scholars. It explains everything.", "meaning": "학자들이 주석을 단 판본을 구하세요. 전부 설명해 주거든요." }
+      ]
+    }
+  ]
+}

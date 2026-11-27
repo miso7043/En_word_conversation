@@ -1,0 +1,281 @@
+{
+  "title": "come under pressure",
+  "description": [
+    "압박을 받다, 압력을 받다, (상황·여건상) 부담이나 압박감에 시달리다 (동사구)",
+    "외부 요인(일정, 기대, 여론, 경쟁, 시장 상황 등)으로 인해 심리적·현실적 부담이나 압박을 받게 되는 상태를 자연스럽게 나타냅니다. 내가 스스로 조급해하기보다는 바깥 상황이나 요구가 밀려오는 뉘앙스가 강합니다.",
+    "'be under pressure'가 이미 압박을 받고 있는 상태 자체를 묘사한다면, 'come under pressure'는 어떤 계기나 변화로 인해 압박을 받게 되는 '진입·변화'의 뉘앙스를 담습니다. 'feel pressured'보다 객관적이고 뉴스·비즈니스·일상 회화 전반에서 두루 쓰입니다.",
+    "The team came under pressure to deliver the prototype before the end of the quarter. (그 팀은 분기 말 전에 시제품을 납품해야 한다는 압박을 받게 되었다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "프로젝트 마감 기한이 다가오며 팀이 압박을 받는 상황",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the client move up the launch date again?",
+          "meaning": "클라이언트가 출시일을 또 앞당겼어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, so our engineering team came under pressure to finish testing early.",
+          "meaning": "응, 그래서 우리 엔지니어링 팀이 테스트를 일찍 끝내야 한다는 압박을 받게 됐어."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds tough with so many edge cases left.",
+          "meaning": "예외 사례가 아직 많이 남았는데 꽤 힘들겠네."
+        },
+        {
+          "speaker": "B",
+          "text": "We had to prioritize critical bugs first just to stay on track.",
+          "meaning": "일정을 맞추려면 치명적인 버그부터 우선 처리해야 했어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "예산 삭감으로 새로운 기획안을 내야 하는 압박감",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you rewriting the whole budget proposal this morning?",
+          "meaning": "오늘 아침에 왜 예산 제안서를 처음부터 다시 쓰고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Finance cut our allowance, so we came under pressure to find cheaper suppliers.",
+          "meaning": "재무팀에서 예산을 줄여서, 우리가 더 저렴한 공급업체를 찾아야 하는 압박을 받게 됐거든."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you already have a few backup vendors in mind?",
+          "meaning": "염두에 둔 대체 거래처 몇 군데는 이미 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "A couple, though I still need to check their delivery lead times.",
+          "meaning": "두어 곳 있긴 한데, 납기 리드타임은 아직 확인해 봐야 해."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "신제품 출시 부진으로 경영진이 압박을 받는 이야기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Sales have been slower than expected since last month.",
+          "meaning": "지난달 이후로 매출이 예상보다 더디네."
+        },
+        {
+          "speaker": "B",
+          "text": "Management came under pressure from investors to explain the slow adoption.",
+          "meaning": "경영진이 투자자들로부터 더딘 도입률에 대해 설명해야 한다는 압박을 받게 됐어."
+        },
+        {
+          "speaker": "A",
+          "text": "Are they planning a promotional campaign next week?",
+          "meaning": "다음 주에 프로모션 캠페인을 계획하고 있대?"
+        },
+        {
+          "speaker": "B",
+          "text": "They're reviewing a bundle discount with marketing right now.",
+          "meaning": "지금 마케팅팀과 묶음 할인 방안을 검토 중이야."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "시험을 앞두고 공부량에 부담을 느끼는 대화",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You've been at the library every night this week.",
+          "meaning": "이번 주 내내 매일 밤 도서관에 있었구나."
+        },
+        {
+          "speaker": "B",
+          "text": "Once the mock test scores came out, I came under pressure to review my weak areas.",
+          "meaning": "모의고사 성적이 나오고 나서 취약한 부분을 복습해야 한다는 압박을 받게 됐어."
+        },
+        {
+          "speaker": "A",
+          "text": "Don't burn yourself out before the actual exam.",
+          "meaning": "본시험 전에 체력이 바닥나지 않게 조심해."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm trying to stick to a strict sleep schedule so I stay sharp.",
+          "meaning": "정신을 맑게 유지하려고 수면 시간도 엄격히 지키려 하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "공공 정책 변경으로 지자체가 압박을 받는 뉴스 토론",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Residents are asking for more frequent bus routes during rush hour.",
+          "meaning": "주민들이 출퇴근 시간대 버스 배차 간격을 더 늘려 달라고 요구하고 있네."
+        },
+        {
+          "speaker": "B",
+          "text": "The city council came under pressure to address overcrowding before winter.",
+          "meaning": "시의회가 겨울이 오기 전에 혼잡 문제를 해결해야 한다는 압박을 받게 됐지."
+        },
+        {
+          "speaker": "A",
+          "text": "Adding buses isn't easy when there's a driver shortage.",
+          "meaning": "운전기사 부족 문제까지 있는데 버스 증차가 쉽지 않겠어."
+        },
+        {
+          "speaker": "B",
+          "text": "That's why they're looking into adjusting dispatch intervals on key lines.",
+          "meaning": "그래서 주요 노선의 배차 간격을 조정하는 방안을 살펴보고 있는 거야."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "경기 후반 수비진이 압박을 받게 된 스포츠 경기 상황",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "They're keeping the ball in our half for almost ten minutes straight.",
+          "meaning": "상대 팀이 거의 10분 연속으로 우리 진영에 볼을 두고 있네."
+        },
+        {
+          "speaker": "B",
+          "text": "Our backline really came under pressure after losing midfield control.",
+          "meaning": "미드필드 주도권을 내준 뒤에 우리 수비진이 정말 압박을 받게 됐어."
+        },
+        {
+          "speaker": "A",
+          "text": "A quick counterattack might relieve some of that heat.",
+          "meaning": "빠른 역습 한 번이면 그 압박을 조금 덜어낼 수 있을 텐데."
+        },
+        {
+          "speaker": "B",
+          "text": "The coach is signaling for fresh legs on the wing.",
+          "meaning": "감독님이 측면 자원 교체를 사인 보내고 있어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "원자재 가격 상승으로 소상공인이 겪는 부담",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you notice the coffee beans went up in price again?",
+          "meaning": "원두 가격이 또 오른 거 눈치챘어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Small cafes came under pressure to either raise menu prices or trim costs.",
+          "meaning": "작은 카페들이 메뉴 가격을 올리거나 비용을 줄여야 하는 압박을 받게 됐지."
+        },
+        {
+          "speaker": "A",
+          "text": "Raising prices too quickly can turn regular customers away.",
+          "meaning": "가격을 너무 빨리 올리면 단골손님이 떠날 수도 있잖아."
+        },
+        {
+          "speaker": "B",
+          "text": "Many of them are renegotiating supply contracts in bulk first.",
+          "meaning": "많은 곳이 우선 대량 구매로 공급 계약을 재협상하고 있더라고."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "고객 문의 폭주로 고객지원팀이 압박을 받는 상황",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the support queue backing up so fast today?",
+          "meaning": "오늘 왜 고객지원 대기열이 이렇게 빨리 밀리고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The new app update had a login glitch, so the team came under pressure.",
+          "meaning": "새 앱 업데이트에 로그인 오류가 생겨서 팀이 압박을 받게 됐어."
+        },
+        {
+          "speaker": "A",
+          "text": "Did you post a status notice on the help center?",
+          "meaning": "헬프 센터에 상태 공지는 올렸어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, and that already cut down repeat tickets a bit.",
+          "meaning": "응, 그랬더니 중복 문의가 조금은 줄어들었어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "발표 순서를 앞두고 긴장하며 압박을 느끼는 대화",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You look a little tense—are you ready for the Q&A part?",
+          "meaning": "약간 긴장한 것 같은데, 질의응답 시간 준비됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I came under pressure once the director asked detailed follow-up questions.",
+          "meaning": "이사님이 세부적인 추가 질문을 하시면서 갑자기 압박을 받게 됐어."
+        },
+        {
+          "speaker": "A",
+          "text": "Just stick to the data you already verified and take your time.",
+          "meaning": "이미 검증한 데이터만 차분히 말씀드리고 시간을 조금 가져."
+        },
+        {
+          "speaker": "B",
+          "text": "Good advice—I'll pull up the backup slide before answering.",
+          "meaning": "좋은 조언이야, 답변하기 전에 예비 슬라이드부터 띄울게."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "환경 규제 강화로 제조 공정이 압박을 받는 상황",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What's changing on the assembly line next quarter?",
+          "meaning": "다음 분기에 조립 라인에서 뭐가 바뀌는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Manufacturers came under pressure to cut packaging waste under new rules.",
+          "meaning": "새 규정에 따라 제조사들이 포장 폐기물을 줄여야 하는 압박을 받게 됐어."
+        },
+        {
+          "speaker": "A",
+          "text": "Will that require retooling the current machines?",
+          "meaning": "그러면 기존 기계를 다시 세팅해야 해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Only minor adjustments for now while we test thinner protective wraps.",
+          "meaning": "더 얇은 보호 포장재를 테스트하는 동안은 당장 큰 조정은 필요 없어."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "title": "reach a compromise / compromise on something",
+  "description": [
+    "reach a compromise는 \"타협에 이르다\", compromise on something은 \"~에 대해 양보하다(타협하다)\"라는 뜻의 collocation입니다.",
+    "서로 의견이 다른 사람들이 각자 조금씩 양보해서 모두가 받아들일 수 있는 합의점을 찾을 때 씁니다. reach a compromise는 협상 끝에 \"타협안에 도달했다\"는 결과에 초점이 있고, compromise on something은 가격, 일정, 조건 등 \"무엇에 대해 양보하는지\"를 말할 때 쓰입니다.",
+    "make a compromise라고도 하지만 reach a compromise가 더 자연스러운 경우가 많습니다. 또 \"I won't compromise on quality.\"처럼 중요한 가치를 양보하지 않겠다는 의미로도 자주 쓰입니다.",
+    "예: \"After hours of talks, they finally reached a compromise.\" (몇 시간의 협상 끝에 마침내 타협에 이르렀어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "휴가 장소를 정할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You want the beach and I want the mountains. What should we do?", "meaning": "넌 바다를 원하고 난 산을 원하는데. 어떻게 하지?" },
+        { "speaker": "B", "text": "Let’s try to reach a compromise. How about a lakeside cabin?", "meaning": "타협점을 찾아보자. 호숫가 오두막은 어때?" }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "연봉 협상에서",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The company can’t meet your salary request.", "meaning": "회사가 요청하신 연봉은 맞춰드릴 수 없어요." },
+        { "speaker": "B", "text": "I’m willing to compromise on the salary if I get more vacation days.", "meaning": "휴가를 더 주신다면 연봉은 양보할 의향이 있어요." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "노사 협상 결과",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is the strike over?", "meaning": "파업은 끝났나요?" },
+        { "speaker": "B", "text": "Yes, the union and management finally reached a compromise last night.", "meaning": "네, 노조와 경영진이 어젯밤 마침내 타협에 이르렀어요." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "품질만은 양보 못 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "We could save money by using cheaper materials.", "meaning": "더 싼 재료를 쓰면 비용을 아낄 수 있어요." },
+        { "speaker": "B", "text": "I’ll compromise on the schedule, but I won’t compromise on quality.", "meaning": "일정은 양보할 수 있지만 품질은 절대 양보 못 해요." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "룸메이트와 청소 분담",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I hate doing the dishes, and you hate cleaning the bathroom.", "meaning": "난 설거지가 싫고, 넌 화장실 청소가 싫잖아." },
+        { "speaker": "B", "text": "Then let’s reach a compromise: I’ll cook, and you’ll clean up.", "meaning": "그럼 타협하자. 내가 요리하고, 네가 정리하는 거야." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "집을 살 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The house is perfect, but it’s over our budget.", "meaning": "집은 완벽한데 예산을 넘어가." },
+        { "speaker": "B", "text": "We may have to compromise on the location to stay within our budget.", "meaning": "예산 안에서 해결하려면 위치는 양보해야 할지도 몰라." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "정치 협상 뉴스",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did the two parties agree on the new bill?", "meaning": "두 정당이 새 법안에 합의했나요?" },
+        { "speaker": "B", "text": "Not yet. They’re still struggling to reach a compromise.", "meaning": "아직요. 여전히 타협에 이르려고 애쓰고 있어요." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "부모와 십대 자녀",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Mom, I want to stay out until midnight.", "meaning": "엄마, 저 자정까지 놀다 오고 싶어요." },
+        { "speaker": "B", "text": "How about 10:30? Let’s compromise on a time we both feel okay with.", "meaning": "10시 30분은 어떠니? 우리 둘 다 괜찮은 시간으로 타협하자." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "팀 프로젝트 회의",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Marketing wants a longer deadline, but sales wants it done this week.", "meaning": "마케팅은 마감을 더 길게 원하고, 영업은 이번 주에 끝내길 원해요." },
+        { "speaker": "B", "text": "If both sides compromise on the timeline, we can reach a compromise by Friday.", "meaning": "양쪽이 일정에 대해 양보하면 금요일까지는 타협점을 찾을 수 있어요." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "중고차 가격 흥정",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I can’t go lower than $8,000 for the car.", "meaning": "이 차는 8,000달러 밑으로는 못 내려요." },
+        { "speaker": "B", "text": "I offered $7,000. Why don’t we compromise on $7,500 and call it a deal?", "meaning": "제가 7,000달러를 불렀죠. 7,500달러로 타협하고 거래를 끝내는 게 어때요?" }
+      ]
+    }
+  ]
+}

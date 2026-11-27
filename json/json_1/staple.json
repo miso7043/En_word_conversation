@@ -1,0 +1,231 @@
+{
+  "title": "staple",
+  "description": [
+    "[명사] 주식(主食), 주요 산물, 기본 품목 / 스테이플러 심 / [형용사] 주된, 기본적인, 주요한 / [동사] 스테이플러로 철하다",
+    "단순히 사무용품인 '스테이플러 심'을 뜻할 뿐만 아니라, 일상생활이나 식단, 패션, 문화 등에서 '빠져서는 안 될 가장 기본적이고 핵심적인 요소'를 가리킬 때 폭넓게 쓰입니다.",
+    "'basic'(기초적인)이 단순함을 강조한다면, 'staple'은 특정 지역·집단·분야에서 오랫동안 꾸준히 소비되고 애용되어 '근간을 이루는 필수 품목'(예: staple food, wardrobe staple)이라는 뉘앙스가 강합니다.",
+    "Rice and beans are dietary staples in many parts of the world. (쌀과 콩은 세계 많은 지역에서 식단의 주식을 이룬다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "각 나라의 주식(主食) 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What is the main staple food in your country?",
+          "meaning": "너희 나라의 주된 주식(主食)은 뭐야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Steamed rice is definitely our staple—we eat it with almost every meal.",
+          "meaning": "흰쌀밥이 확실히 우리 주식이지—거의 매 끼니마다 먹거든."
+        },
+        {
+          "speaker": "A",
+          "text": "Same here! A meal doesn't feel complete without a bowl of rice.",
+          "meaning": "여기도 마찬가지야! 밥 한 공기가 없으면 식사를 다 한 것 같지가 않아."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "옷장 속 기본 패션 아이템 추천하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I want to build a minimalist wardrobe, so where should I start?",
+          "meaning": "미니멀리스트 옷장을 꾸리고 싶은데, 어디서부터 시작해야 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Start with timeless staples like a crisp white shirt, a classic trench coat, and well-fitted jeans.",
+          "meaning": "깔끔한 흰 셔츠, 클래식한 트렌치코트, 핏 좋은 청바지처럼 유행을 타지 않는 기본 아이템부터 시작해 봐."
+        },
+        {
+          "speaker": "A",
+          "text": "That makes sense. Those pieces are easy to mix and match for any occasion.",
+          "meaning": "일리가 있네. 그런 옷들은 어떤 자리에도 코디하기 쉬우니까."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "장보기 목록에서 필수 식료품 확인하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are we running low on any kitchen staples before I head to the grocery store?",
+          "meaning": "내가 식료품점에 가기 전에 주방 필수 식재료 중에 떨어진 거 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Could you grab some olive oil, eggs, and garlic? We're completely out of those.",
+          "meaning": "올리브 오일이랑 달걀, 마늘 좀 사다 줄래? 그 세 가지가 완전히 다 떨어졌어."
+        },
+        {
+          "speaker": "A",
+          "text": "Got it. I'll pick up some bread and milk too while I'm there.",
+          "meaning": "알겠어. 간 김에 빵이랑 우유도 좀 사 올게."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "사무실에서 서류 철하기 (사무용품 뜻)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you print out the contract copies for today's client meeting?",
+          "meaning": "오늘 클라이언트 회의에 쓸 계약서 사본 인쇄했나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I just need to staple the pages together so they don't get mixed up.",
+          "meaning": "네, 페이지가 섞이지 않게 스테이플러로 철하기만 하면 돼요."
+        },
+        {
+          "speaker": "A",
+          "text": "There's a stapler on my desk, though you might need to refill the staples.",
+          "meaning": "제 책상 위에 스테이플러가 있는데, 아마 스테이플러 심을 리필해야 할 거예요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "지역 경제의 주요 수출품 설명하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What drives the economy in this coastal town?",
+          "meaning": "이 해안 마을의 경제를 이끄는 주력 산업이 뭔가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "For centuries, dried fish and sea salt have been the region's staple exports.",
+          "meaning": "수 세기 동안 건어물과 천일염이 이 지역의 주요 수출품이었어요."
+        },
+        {
+          "speaker": "A",
+          "text": "You can still see the traditional salt flats along the shoreline.",
+          "meaning": "해안선을 따라 전통 염전들이 여전히 남아 있는 걸 볼 수 있네요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "명절에 빠지지 않는 전통 음식 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What dishes does your family always make for Thanksgiving?",
+          "meaning": "너희 가족은 추수감사절마다 항상 어떤 요리를 만들어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Roast turkey is the main event, of course, and mashed potatoes with gravy are an absolute staple.",
+          "meaning": "물론 칠면조 구이가 메인이고, 그레이비 소스를 곁들인 으깬 감자는 절대 빠질 수 없는 기본 메뉴지."
+        },
+        {
+          "speaker": "A",
+          "text": "It wouldn't feel like Thanksgiving without pumpkin pie for dessert either!",
+          "meaning": "디저트로 호박파이가 없으면 추수감사절 기분이 안 나기도 하지!"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "유튜브나 코미디의 단골 소재 언급하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do people still love watching slapstick physical humor?",
+          "meaning": "사람들은 왜 여전히 슬랩스틱 몸개그 보는 걸 좋아할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because it's been a staple of comedy since the silent film era—it needs no translation.",
+          "meaning": "무성 영화 시대부터 코미디의 단골 소재였으니까—번역이 전혀 필요 없잖아."
+        },
+        {
+          "speaker": "A",
+          "text": "True, everyone laughs at someone slipping on a banana peel.",
+          "meaning": "맞아, 바나나 껍질 밟고 미끄러지는 장면에는 누구나 웃게 되지."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "카페의 대표 메뉴 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is this bakery only famous for its seasonal fruit tarts?",
+          "meaning": "이 빵집은 계절 과일 타르트로만 유명한 곳이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, their sourdough bread is a year-round staple that sells out every morning.",
+          "meaning": "아니, 사워도우 빵은 매일 아침마다 매진되는 연중 대표 기본 메뉴야."
+        },
+        {
+          "speaker": "A",
+          "text": "Let's grab a loaf before they're all gone!",
+          "meaning": "다 떨어지기 전에 한 덩어리 얼른 사자!"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "운동 루틴의 핵심 동작 설명하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "If I only have thirty minutes at the gym, what exercises should I focus on?",
+          "meaning": "헬스장에서 30분밖에 시간이 없다면 어떤 운동에 집중해야 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Squats and push-ups should be staples in any quick full-body workout routine.",
+          "meaning": "스쿼트랑 팔굽혀펴기는 짧은 전신 운동 루틴에서 반드시 들어가야 할 기본 동작이야."
+        },
+        {
+          "speaker": "A",
+          "text": "Good to know. I'll make sure to include them every session.",
+          "meaning": "좋은 정보네. 운동할 때마다 꼭 포함시켜야겠어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "대학 교양 필수 도서 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you have to read '1984' in high school too?",
+          "meaning": "너도 고등학교 때 '1984' 필독서로 읽어야 했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, it's a staple of high school literature classes across the country.",
+          "meaning": "응, 전국 고등학교 문학 수업에서 빠지지 않는 기본 필독서잖아."
+        },
+        {
+          "speaker": "A",
+          "text": "Honestly, it's one of the few assigned books I actually enjoyed reading.",
+          "meaning": "솔직히 숙제로 내준 책 중에서 내가 실제로 재밌게 읽은 몇 안 되는 책 중 하나야."
+        }
+      ]
+    }
+  ]
+}

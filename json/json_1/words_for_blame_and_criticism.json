@@ -1,0 +1,128 @@
+{
+  "title": "criticize A for B/blame A for B/accuse A of B/find fault with A/condemn A for B/denounce A as B/decry A/castigate A for B/censure A for B/verbally abuse A/scold A for B/blast A for B/rebuke A for B",
+  "description": [
+    "\"비판하다\", \"탓하다\", \"고발하다\", \"규탄하다\"라는 뜻으로 쓰이는 '비난' 계열 동사 10개(criticize, blame, accuse, fault, condemn, denounce, decry, castigate, censure, abuse)입니다.",
+    "누군가의 잘못이나 행동을 지적하고, 책임을 묻고, 공개적으로 규탄하는 상황에서 단어마다 강도와 격식 수준을 달리해 씁니다.",
+    "criticize·blame·accuse는 일상적이고 중립적인 표현이고, condemn·denounce·decry·castigate·censure는 더 강하고 공개적이거나 공식적인 비난이며, abuse는 비난보다 폭언·학대에 가까워 '비난하다'로는 부적절합니다. 전치사 패턴은 accuse A of B, blame A for B, criticize·condemn·castigate·censure A for B, denounce A as B로 구분해 기억하세요.",
+    "예: \"The council censured him for misconduct, and critics condemned the decision.\" (의회는 그의 비위를 이유로 견책했고, 비평가들은 그 결정을 규탄했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "새 매니저에 대한 불만을 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is everyone upset with the new manager?", "meaning": "다들 새 매니저한테 왜 화가 나 있어?" },
+        { "speaker": "B", "text": "People keep criticizing him for changing the schedule without asking.", "meaning": "criticize A for B — 잘못이나 결점을 지적하며 비판. 가장 무난하고 중립적인 표현" }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "서버 장애의 책임을 따질 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The server crashed again. Whose fault is it?", "meaning": "서버가 또 다운됐네. 누구 잘못이야?" },
+        { "speaker": "B", "text": "Don’t blame me for the crash; I wasn’t even on duty.", "meaning": "blame A for B (= blame B on A) — 잘못의 책임을 ~에게 돌림, 탓하다" }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "회의 중 혐의가 제기되었을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did she storm out of the meeting?", "meaning": "그녀는 왜 회의 중에 뛰쳐나갔어?" },
+        { "speaker": "B", "text": "Her boss accused her of leaking the report.", "meaning": "accuse A of B — 잘못이나 혐의를 주장하며 지목. 사실 여부는 따지지 않음" }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "인사 평가에서 트집을 잡힐 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How was your performance review?", "meaning": "인사 평가는 어땠어?" },
+        { "speaker": "B", "text": "My manager finds fault with everything I do.", "meaning": "find fault with A — 사소한 흠까지 잡아 트집을 잡음 (fault는 주로 이 형태로 사용)" }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "정부의 시위 진압을 규탄할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did anyone speak out against the crackdown?", "meaning": "그 강경 진압에 반대 목소리를 낸 사람이 있었어?" },
+        { "speaker": "B", "text": "The UN condemned the government for using violence against protesters.", "meaning": "condemn A for B — 도덕적으로 용납할 수 없다며 강하게 규탄" }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "정치인이 법안을 공개 비난할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What did the senator say about the new law?", "meaning": "상원의원은 새 법에 대해 뭐라고 했어?" },
+        { "speaker": "B", "text": "She denounced it as a threat to free speech.", "meaning": "denounce A as B (= denounce A for B) — 공개적으로 맹렬히 규탄. 정치·사회적 맥락" }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "교사들의 시위 이유를 설명할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why are teachers protesting?", "meaning": "교사들은 왜 시위를 하고 있어?" },
+        { "speaker": "B", "text": "They decry the lack of funding for public schools.", "meaning": "decry A (as B) — 공개적으로 개탄하며 비난. 문제 상황을 한탄하는 느낌의 격식체" }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "언론이 장관을 혹독하게 비판할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How did the press treat the minister?", "meaning": "언론은 그 장관을 어떻게 다뤘어?" },
+        { "speaker": "B", "text": "They castigated him for ignoring the warnings.", "meaning": "castigate A for B — 혹독하게 비판하고 질타. 격식체" }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "위원회가 의원을 공식 견책할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What will the committee do about the senator’s remarks?", "meaning": "위원회는 그 의원의 발언을 어떻게 처리할까?" },
+        { "speaker": "B", "text": "It voted to censure him for misconduct.", "meaning": "censure A for B — 의회·위원회 등 기관이 공식적으로 견책. 격식체" }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "선수가 심판에게 욕설을 해 출입 금지될 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why was the player banned from the stadium?", "meaning": "그 선수는 왜 경기장 출입 금지를 당했어?" },
+        { "speaker": "B", "text": "He verbally abused the referee after the match.", "meaning": "abuse A (verbally) — 비난이 아니라 폭언·학대. '비난하다'로는 부적절하고 욕설을 퍼붓다에 가까움" }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "아이가 방 정리를 안 해 혼났을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is Mia sitting alone in her room?", "meaning": "미아는 왜 방에 혼자 앉아 있어?" },
+        { "speaker": "B", "text": "Her mother scolded her for leaving toys all over the floor.", "meaning": "scold A for B — 잘못한 아이를 야단침. 주로 아이를 대상으로 쓰는 표현" }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "팬들이 감독의 결정을 SNS에서 비난할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did the fans like the coach’s decision?", "meaning": "팬들은 감독의 결정을 좋아했어?" },
+        { "speaker": "B", "text": "No, they blasted him on social media for benching the star.", "meaning": "blast A for B — 구어체·언론체로 쏟아붓는 맹비난" }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "무례한 농담에 따끔하게 맞받을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How did she respond to his rude joke?", "meaning": "그녀는 그의 무례한 농담에 어떻게 반응했어?" },
+        { "speaker": "B", "text": "She rebuked him sharply for being so disrespectful.", "meaning": "rebuke A for B — 짧고 날카롭게 꾸짖음. 격식체" }
+      ]
+    }
+  ]
+}

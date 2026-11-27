@@ -1,0 +1,101 @@
+{
+  "title": "culinary",
+  "description": [
+    "\"요리의\", \"조리의\", \"음식 만들기와 관련된\"이라는 뜻의 형용사입니다.",
+    "요리 실력, 요리 학교, 요리 문화처럼 요리라는 분야 자체를 가리킬 때 씁니다.",
+    "cooking보다 격식 있고 전문적인 느낌이 있어서 요리 학교(culinary school), 요리 기술(culinary skills), 요리 여행(culinary tour)처럼 정해진 조합으로 자주 쓰입니다. 일상 대화에서는 cooking이나 food를 쓰는 경우가 더 많습니다.",
+    "예: \"He studied at a famous culinary school in Paris.\" (그는 파리의 유명한 요리 학교에서 공부했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "요리 학교에 다니고 싶다고 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What are you planning to do after graduation?", "meaning": "졸업하고 뭐 할 계획이야?" },
+        { "speaker": "B", "text": "I want to go to culinary school and become a chef.", "meaning": "요리 학교에 가서 셰프가 되고 싶어." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "여행지에서 음식 체험을 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How was your trip to Italy?", "meaning": "이탈리아 여행은 어땠어?" },
+        { "speaker": "B", "text": "Amazing! It was a real culinary adventure. I tried pasta in every city.", "meaning": "최고였어! 정말 요리 모험이었어. 도시마다 파스타를 먹어 봤거든." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "친구의 요리 실력을 칭찬할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Wow, did you make all of this yourself?", "meaning": "우와, 이거 다 네가 직접 만든 거야?" },
+        { "speaker": "B", "text": "I did! I’ve been working on my culinary skills all year.", "meaning": "응! 올해 내내 요리 실력을 키우고 있거든." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "요리 프로그램을 시청할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why are you watching this show again?", "meaning": "왜 이 프로그램을 또 보고 있어?" },
+        { "speaker": "B", "text": "It’s a culinary competition, and the dishes look incredible.", "meaning": "요리 경연 프로그램인데, 음식들이 정말 대단해 보여서." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "도시의 음식 문화를 소개할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What is Jeonju famous for?", "meaning": "전주는 뭐로 유명해?" },
+        { "speaker": "B", "text": "Its rich culinary tradition, especially bibimbap.", "meaning": "풍부한 음식 전통으로 유명해, 특히 비빔밥이 그래." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "취업 면접에서 경력을 설명할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Tell me about your background.", "meaning": "경력에 대해 말씀해 주세요." },
+        { "speaker": "B", "text": "I have ten years of culinary experience in fine dining restaurants.", "meaning": "고급 레스토랑에서 10년간 요리 경력을 쌓았습니다." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "선물을 고를 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What should I get my dad for his birthday?", "meaning": "아빠 생신 선물로 뭘 사 드리지?" },
+        { "speaker": "B", "text": "He loves cooking. How about a culinary class for two?", "meaning": "요리를 좋아하시잖아. 두 분이 함께 듣는 요리 수업은 어때?" }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "새 식당에 대한 기대를 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is it worth the long wait to eat there?", "meaning": "거기서 먹으려고 오래 기다릴 만한 가치가 있어?" },
+        { "speaker": "B", "text": "Absolutely. The chef is a culinary genius.", "meaning": "물론이지. 그 셰프는 요리의 천재야." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "요리 창의력을 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why do you keep changing the recipe?", "meaning": "왜 자꾸 레시피를 바꾸는 거야?" },
+        { "speaker": "B", "text": "I enjoy culinary experiments. Sometimes the mistakes taste the best!", "meaning": "요리 실험이 즐거워서. 가끔은 실수한 게 제일 맛있어!" }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "나라별 음식 문화를 비교할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Do you think Korean food is popular overseas?", "meaning": "한국 음식이 해외에서 인기 있다고 생각해?" },
+        { "speaker": "B", "text": "Yes, Korean culinary culture has become really popular around the world.", "meaning": "응, 한국의 음식 문화는 전 세계에서 정말 인기를 얻었어." }
+      ]
+    }
+  ]
+}

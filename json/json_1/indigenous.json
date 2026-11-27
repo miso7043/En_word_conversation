@@ -1,0 +1,101 @@
+{
+  "title": "indigenous",
+  "description": [
+    "\"토착의\", \"원주민의\", \"고유의\", \"(특정 지역이) 원산인\"이라는 뜻의 형용사입니다.",
+    "어떤 지역에 원래부터 살아온 사람들, 동식물, 문화를 가리킬 때 쓰며, 다른 곳에서 들어온 것이 아니라 그 땅에서 자연스럽게 생겨난 것임을 나타냅니다.",
+    "indigenous people(s)는 \"원주민, 토착민\"을 뜻하고, be indigenous to ~는 \"~가 원산지다, ~에 고유하다\"라는 표현입니다. ingenious(기발한), ingenuous(순진한)와 철자와 발음이 비슷하지만 뜻이 전혀 다르므로 주의해야 합니다.",
+    "예: \"The kangaroo is indigenous to Australia.\" (캥거루는 호주 고유종이다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "토착민의 문화를 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What did you learn in history class today?", "meaning": "오늘 역사 시간에 뭘 배웠어?" },
+        { "speaker": "B", "text": "Indigenous people maintained and developed their own unique cultures.", "meaning": "토착민들은 자기만의 독창적인 문화를 유지하고 발전시켰다는 걸 배웠어." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "호주 여행을 앞두고 동물 이야기를 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Can we see kangaroos anywhere in the world?", "meaning": "캥거루는 세계 어디서나 볼 수 있어?" },
+        { "speaker": "B", "text": "No, they’re indigenous to Australia.", "meaning": "아니, 캥거루는 호주 고유종이야." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "원주민 언어를 보존하는 활동을 소개할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why are these classes so important?", "meaning": "이 수업들이 왜 그렇게 중요해요?" },
+        { "speaker": "B", "text": "They help preserve indigenous languages before they disappear.", "meaning": "토착 언어가 사라지기 전에 보존하는 데 도움이 되거든요." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "정원에 심을 식물을 고를 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Which plants should we choose for the garden?", "meaning": "정원에는 어떤 식물을 골라야 할까?" },
+        { "speaker": "B", "text": "Let’s pick indigenous plants. They grow well in this climate.", "meaning": "토착 식물로 고르자. 이 기후에서 잘 자라거든." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "박물관 전시를 관람할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What is this exhibit about?", "meaning": "이 전시는 무엇에 관한 거예요?" },
+        { "speaker": "B", "text": "It shows the traditional art of indigenous communities.", "meaning": "토착 공동체의 전통 예술을 보여 줘요." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "외래종과 토착종을 구분할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is this fish a problem for the river?", "meaning": "이 물고기가 강에 문제가 돼?" },
+        { "speaker": "B", "text": "Yes, it isn’t indigenous, and it threatens the native species.", "meaning": "응, 토착종이 아니라서 고유종을 위협하고 있어." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "토착 농법을 소개할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How do they grow crops in such dry land?", "meaning": "이렇게 건조한 땅에서 어떻게 농사를 지어요?" },
+        { "speaker": "B", "text": "They use indigenous farming methods passed down for generations.", "meaning": "대대로 내려온 토착 농법을 쓰고 있어요." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "원주민의 권리에 대한 뉴스를 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What was the news report about?", "meaning": "뉴스는 무슨 내용이었어?" },
+        { "speaker": "B", "text": "It was about protecting the land rights of indigenous peoples.", "meaning": "원주민들의 토지 권리를 보호하는 것에 관한 내용이었어." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "토착 음식을 맛볼 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "This dish tastes different from anything I’ve had.", "meaning": "이 요리는 내가 먹어 본 어떤 것과도 맛이 달라." },
+        { "speaker": "B", "text": "It uses indigenous ingredients that grow only in this region.", "meaning": "이 지역에서만 자라는 토착 재료를 써서 그래." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "indigenous와 ingenious를 헷갈릴 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are ‘indigenous’ and ‘ingenious’ the same?", "meaning": "‘indigenous’와 ‘ingenious’는 같은 뜻이야?" },
+        { "speaker": "B", "text": "No. Indigenous means native to a place, but ingenious means clever.", "meaning": "아니야. indigenous는 어떤 곳 고유의라는 뜻이고, ingenious는 기발하다는 뜻이야." }
+      ]
+    }
+  ]
+}

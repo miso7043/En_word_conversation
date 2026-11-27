@@ -1,0 +1,186 @@
+{
+  "title": "take something into account",
+  "description": [
+    "~을 고려하다, ~을 참작하다, ~을 반영하다 (동사구)",
+    "어떤 결정이나 계획, 판단을 내릴 때 특정 조건, 변수, 상황, 비용이나 시간 등을 빠뜨리지 않고 함께 따져 보거나 반영할 때 사용하는 표현입니다.",
+    "'consider'와 뜻이 비슷하지만, 'take ~ into account'는 여러 요소나 변수를 '장부나 계산에 넣듯' 체계적으로 감안한다는 뉘앙스가 있습니다. 목적어(O)가 짧으면 'take ~ into account'와 'take into account ~' 모두 가능하지만, 목적어가 길면 보통 'take into account + (목적어)' 순서를 더 자연스럽게 씁니다. 'take ~ into consideration'과도 거의 같은 뜻으로 쓰입니다.",
+    "When estimating the delivery date, we need to take bad weather and customs delays into account. (배송 일정을 예상할 때 악천후와 통관 지연을 고려해야 합니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "프로젝트 일정에 변수 반영하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we finish the prototype by next Friday?",
+          "meaning": "다음 주 금요일까지 시제품을 완성할 수 있을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Only if we take the holiday on Wednesday into account.",
+          "meaning": "수요일 공휴일을 고려해야만 가능할 것 같아."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "여행 예산 짜면서 교통비 계산하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Five hundred dollars should be enough for our two-day trip.",
+          "meaning": "이틀 여행에 500달러면 충분할 것 같아."
+        },
+        {
+          "speaker": "B",
+          "text": "Did you take train fares and museum tickets into account?",
+          "meaning": "기차 요금이랑 박물관 입장료도 고려했어?"
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I forgot about those. Let's add another hundred.",
+          "meaning": "아, 그걸 깜빡했네. 100달러 더 추가하자."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "이사 비용 산정 시 부대비용 따지기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The moving truck quote is lower than I expected.",
+          "meaning": "이사 트럭 견적이 예상보다 낮게 나왔네요."
+        },
+        {
+          "speaker": "B",
+          "text": "Make sure you take parking permits and stair fees into account before deciding.",
+          "meaning": "결정하기 전에 주차 허가증이랑 계단 추가 요금도 꼭 고려하세요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "야외 행사 날씨 변수 고려하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we set up the sound equipment on the lawn tomorrow morning?",
+          "meaning": "내일 아침에 잔디밭에 음향 장비를 설치할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let's check the forecast first and take heavy wind into account.",
+          "meaning": "일기예보를 먼저 확인하고 강한 바람도 고려해 봅시다."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "업무 성과 평가 시 상황 참작하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our monthly output was slightly down in August.",
+          "meaning": "8월에 월간 생산량이 약간 줄었습니다."
+        },
+        {
+          "speaker": "B",
+          "text": "That's understandable if we take the summer vacation schedule into account.",
+          "meaning": "여름휴가 일정을 참작하면 이해할 만하죠."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "이사 거리와 출퇴근 시간 따져 보기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The apartment in the suburbs is much cheaper and has a nice yard.",
+          "meaning": "교외에 있는 그 아파트가 훨씬 싸고 마당도 좋네."
+        },
+        {
+          "speaker": "B",
+          "text": "True, but you have to take your daily commute into account.",
+          "meaning": "맞아, 그렇지만 매일 출퇴근하는 시간도 고려해야 해."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "가격 책정 시 원가와 할인율 반영하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you come up with the final retail price for this item?",
+          "meaning": "이 제품의 최종 소매가는 어떻게 산출했나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We took material costs and seasonal discounts into account.",
+          "meaning": "자재비와 시즌별 할인율을 반영했습니다."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "식단 계획에서 알레르기 요소 감안하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm ordering Thai food for everyone at the workshop.",
+          "meaning": "워크숍에 오는 모두를 위해 태국 음식을 주문하려고 해요."
+        },
+        {
+          "speaker": "B",
+          "text": "Please take peanut allergies into account—two people can't eat nuts.",
+          "meaning": "땅콩 알레르기도 고려해 주세요. 두 명이 견과류를 못 먹거든요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "재고 발주량 결정 시 성수기 반영하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we order the same amount of inventory as last month?",
+          "meaning": "지난달과 같은 양의 재고를 발주할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, we should take next month's holiday demand into account.",
+          "meaning": "아니요, 다음 달 연휴 수요를 고려해야 합니다."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "운동 강도 조절 시 컨디션 고려하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are we doing ten kilometers again today?",
+          "meaning": "오늘도 10킬로미터 뛸 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let's take how tired our legs feel into account and go for five instead.",
+          "meaning": "다리 피로도를 고려해서 대신 5킬로미터만 뛰자."
+        }
+      ]
+    }
+  ]
+}

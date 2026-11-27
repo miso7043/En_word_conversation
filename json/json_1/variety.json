@@ -1,0 +1,101 @@
+{
+  "title": "variety",
+  "description": [
+    "\"다양성\", \"여러 가지\", \"종류\"라는 뜻의 명사입니다.",
+    "여러 종류가 있다는 것, 또는 단조롭지 않고 변화가 있다는 것을 말할 때 씁니다.",
+    "a variety of ~(다양한 ~) 형태로 가장 많이 쓰이며, 이때 뒤에는 복수 명사가 오고 'variety of'는 복수처럼 취급합니다. 또한 식물이나 동물의 품종을 가리킬 때도 쓰이고, 'Variety is the spice of life.'라는 속담도 유명합니다.",
+    "예: \"The menu offers a variety of dishes.\" (메뉴에는 다양한 요리가 있다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "식당 메뉴를 고를 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is this restaurant any good?", "meaning": "이 식당 괜찮아?" },
+        { "speaker": "B", "text": "Yeah, they have a wide variety of dishes, so everyone can find something.", "meaning": "응, 요리 종류가 정말 다양해서 누구나 먹을 게 있어." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "직장에서 업무에 대해 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Do you ever get bored at your job?", "meaning": "일하면서 지루할 때 없어?" },
+        { "speaker": "B", "text": "Not really. There’s a lot of variety in what I do every day.", "meaning": "별로. 매일 하는 일이 아주 다양하거든." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "여행 계획을 세울 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why do you want to visit Thailand?", "meaning": "왜 태국에 가고 싶어?" },
+        { "speaker": "B", "text": "I want to enjoy a variety of experiences, from beaches to street food.", "meaning": "해변부터 길거리 음식까지 다양한 경험을 하고 싶어서." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "운동 루틴을 바꾸고 싶을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I’m tired of running every single day.", "meaning": "매일 달리기만 하는 게 지겨워." },
+        { "speaker": "B", "text": "Add some variety. Try swimming or cycling a couple of times a week.", "meaning": "변화를 좀 줘 봐. 일주일에 두어 번은 수영이나 자전거를 타 보든가." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "마트에서 사과를 고를 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Which apples should I buy?", "meaning": "사과는 어떤 걸 사야 해?" },
+        { "speaker": "B", "text": "This variety is sweet and crunchy. It’s my favorite.", "meaning": "이 품종이 달고 아삭해. 내가 제일 좋아하는 거야." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "취미와 관심사를 소개할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What kind of music do you listen to?", "meaning": "어떤 음악을 들어?" },
+        { "speaker": "B", "text": "A variety of genres, really. Jazz, hip-hop, even classical.", "meaning": "정말 다양한 장르를 들어. 재즈, 힙합, 클래식까지도." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "학교 동아리를 소개할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What do you like about the club?", "meaning": "그 동아리의 어떤 점이 좋아?" },
+        { "speaker": "B", "text": "The members come from a variety of backgrounds, so conversations are never boring.", "meaning": "회원들 배경이 다양해서 대화가 전혀 지루하지 않아." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "속담을 인용하며 조언할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Should I try a new hobby again this year?", "meaning": "올해 또 새로운 취미를 시작해 볼까?" },
+        { "speaker": "B", "text": "Why not? Variety is the spice of life.", "meaning": "왜 안 되겠어? 변화가 인생의 양념이잖아." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "온라인 쇼핑 후기를 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did you like that online store?", "meaning": "그 온라인 쇼핑몰 마음에 들었어?" },
+        { "speaker": "B", "text": "Sort of. The prices are good, but there isn’t much variety in sizes.", "meaning": "그럭저럭. 가격은 좋은데 사이즈가 별로 다양하지 않아." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "새 도시의 날씨를 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How’s the weather in Seoul?", "meaning": "서울 날씨는 어때?" },
+        { "speaker": "B", "text": "It’s great for variety. We get four very different seasons.", "meaning": "다채로워서 좋아. 계절이 네 번, 아주 다르게 바뀌거든." }
+      ]
+    }
+  ]
+}

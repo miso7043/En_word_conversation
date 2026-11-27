@@ -1,0 +1,101 @@
+{
+  "title": "commitment",
+  "description": [
+    "\"약속\", \"확약\", \"헌신\"이라는 뜻의 명사입니다.",
+    "어떤 일을 끝까지 해내겠다고 맺은 약속이나, 시간·에너지·감정을 온전히 쏟아부을 대상을 말합니다.",
+    "make a commitment(약속하다), keep/honor a commitment(약속을 지키다), commitment to ~(~에 대한 헌신), commitment issues(약속을 두려워하는 성향) 같은 조합으로 자주 쓰이고, 결혼·직장·계약처럼 오래 유지되는 관계에 특히 잘 어울립니다.",
+    "예: \"Adopting a dog is a huge commitment.\" (개 입양은 엄청난 책임입니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "팀 회식 약속을 지킬 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I heard you’re joining the team dinner tonight?", "meaning": "오늘 팀 회식에 온다며?" },
+        { "speaker": "B", "text": "Yes. A commitment’s a commitment. Besides, things calm down after this presentation is over.", "meaning": "응, 한번 한 약속은 지켜야지. 게다가 이 발표만 끝나면 한가해질 거고." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "부부 사이의 약속을 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You and Eddie seem to argue a lot lately. Married couples fight, sure, but how bad is it?", "meaning": "에디랑 요즘 자주 싸운다며? 부부가 싸우는 건 뭐 당연하지만, 얼마나 심각한데?" },
+        { "speaker": "B", "text": "Honestly, it’s been rough. A few nights I thought we were headed for divorce. We just can’t seem to honor the commitment we made to each other anymore.", "meaning": "솔직히 많이 힘들었어. 몇 번은 우리 헤어지는 건가 싶은 밤도 있었어. 결혼할 때 서로 했던 약속을 더 이상 지키지 못하는 것 같아." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "오랜 친구와의 여행을 떠올릴 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are you really taking that long train ride with Ji-hoon? You two barely spoke for years.", "meaning": "지훈이랑 그 긴 기차 여행 진짜 가는 거야? 두 사람 몇 년씩 연락도 안 하고 지냈잖아." },
+        { "speaker": "B", "text": "We go way back. Once, in the middle of a thunderstorm, he made a commitment to always show up for me. So when he called, I couldn’t say no.", "meaning": "우리 오래된 친구야. 무너지던 날, 필요할 땐 언제든 곁에 있어 주겠다고 약속한 적이 있거든. 그래서 전화가 왔을 때 거절할 수가 없었어." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "자기 자신과 한 약속을 지킬 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "We’re heading out for dinner. You coming, Ji-ah?", "meaning": "저녁 먹으러 나가는데, 지아도 갈래?" },
+        { "speaker": "B", "text": "I made a commitment to myself not to leave this room until the report is finished. If I slip up once, I lose the whole week.", "meaning": "보고서 다 쓰기 전엔 나가지 않기로 나 자신과 약속했었어. 한 번 흐트러지면 일주일 통째로 날아가." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "훈련에 시간을 바쳤을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did your runner hurt his ankle? Is he okay?", "meaning": "너희 팀 주자 발목 다쳤다며? 괜찮아?" },
+        { "speaker": "B", "text": "He’s fine now, thankfully. But he had committed a full month to training for this league, so missing even one practice still bothers him.", "meaning": "다행히 지금은 괜찮아. 근데 한 달 내내 이 리그를 위해 훈련했거든. 그래서 하루 빠진 것도 아직 마음에 걸리나 봐." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "계약을 되돌릴 수 없을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did the logistics team finally sign?", "meaning": "물류팀은 드디어 계약서에 서명했어?" },
+        { "speaker": "B", "text": "Yes, and there’s no backing out now. Both companies made a financial commitment, so it’s binding.", "meaning": "그래, 이제 되돌릴 수 없어. 두 회사 다 이미 돈을 걸었으니 계약이 확정된 거야." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "동아리 회비 인상에 반박할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are the club members okay with the new dues?", "meaning": "동아리 회원들은 새 회비에 동의했어?" },
+        { "speaker": "B", "text": "Half of them threatened to quit. They argue that nodding along last month was never a formal commitment, so nothing binds them now.", "meaning": "절반은 탈퇴하겠다고 했어. 지난달에 대충 고개 끄덕인 건 공식 약속이 아니었다는 주장이거든." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "밴드 공연 약속을 지킬 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Your band plays every single week of the festival. Doesn’t that wear you out?", "meaning": "너희 밴드는 축제 기간 내내 매주 공연을 하는데, 힘들지 않아?" },
+        { "speaker": "B", "text": "We can’t back down. We made a commitment to the venue, and they’ve already printed our posters.", "meaning": "그럴 수 없어. 공연장이랑 약속을 맺었고, 포스터도 벌써 뽑았거든." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "연애를 장기 약속으로 이어가기 전에",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "So are you and Ha-eun official yet, or still ‘just seeing each other’?", "meaning": "그래서 하은이랑은 공식 연애까지 갔어? 아니면 아직 그냥 만나는 사이?" },
+        { "speaker": "B", "text": "She’s great, but she’s made it clear she wants something long-term. Honestly, I’ve always had commitment issues.", "meaning": "사람은 진짜 좋은데, 장기적인 약속을 원한다고 분명히 말했어. 솔직히 나는 원래 관계에 묶이는 게 무서워." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "월세 계약을 두고 고민할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Seul, why don’t you give up the apartment and find somewhere cheaper?", "meaning": "이슬아, 월세를 그만두고 더 싼 집을 찾으면 안 될까?" },
+        { "speaker": "B", "text": "My lease locks me into a twelve-month commitment, and breaking it early would cost me around two million won.", "meaning": "지금 계약이 12개월 약정이라, 중간에 나가려면 위약금 200만 원쯤 내야 해." }
+      ]
+    }
+  ]
+}

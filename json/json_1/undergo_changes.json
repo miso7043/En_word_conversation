@@ -1,0 +1,101 @@
+{
+  "title": "undergo changes",
+  "description": [
+    "\"변화를 겪다\", \"변화를 거치다\"라는 뜻의 collocation입니다.",
+    "도시, 회사, 제도, 사람, 제품 등이 시간이 지나면서 어떤 변화의 과정을 거칠 때 씁니다. undergo는 \"겪다, 거치다\"라는 뜻의 격식 있는 동사로, 주어가 스스로 하는 것이 아니라 변화를 \"경험하는\" 입장이라는 점이 특징입니다. 변화 외에도 undergo surgery(수술을 받다), undergo training(훈련을 받다)처럼 쓰입니다.",
+    "changes 앞에 형용사를 붙여 변화의 크기와 성격을 표현합니다. major(큰), considerable(상당한), substantial(상당한), dramatic(극적인), profound(깊은), fundamental(근본적인), remarkable(놀라운), extensive(광범위한), sweeping(전면적인) 등이 자주 쓰이며, 뉴스나 보고서에서 특히 많이 볼 수 있습니다.",
+    "예: \"The city has undergone major changes over the past decade.\" (그 도시는 지난 10년 동안 큰 변화를 겪었어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "오랜만에 방문한 고향",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How was your hometown after ten years?", "meaning": "10년 만에 가 본 고향은 어땠어?" },
+        { "speaker": "B", "text": "It’s hard to recognize. The whole area has undergone changes.", "meaning": "알아보기 힘들 정도야. 지역 전체가 변화를 겪었어." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "도시 개발 뉴스",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is the old downtown still the same?", "meaning": "예전 시내는 아직 그대로야?" },
+        { "speaker": "B", "text": "Not at all. It has undergone major changes since the new subway line opened.", "meaning": "전혀. 새 지하철 노선이 개통된 뒤로 큰 변화를 겪었어." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "회사 조직 개편",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is everyone so busy at the office?", "meaning": "사무실 사람들이 왜 이렇게 바빠요?" },
+        { "speaker": "B", "text": "Our department is undergoing considerable changes this quarter.", "meaning": "우리 부서가 이번 분기에 상당한 변화를 겪고 있어요." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "교육 제도 변화",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is the college entrance system the same as when we were students?", "meaning": "대입 제도가 우리 학생 때와 같아요?" },
+        { "speaker": "B", "text": "No, it has undergone substantial changes in the last twenty years.", "meaning": "아니요, 지난 20년 동안 상당한 변화를 겪었어요." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "성형이나 다이어트 후 모습",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You look so different since the last time we met!", "meaning": "지난번에 만난 뒤로 너 정말 달라 보인다!" },
+        { "speaker": "B", "text": "I’ve undergone dramatic changes. I lost thirty pounds and changed my hairstyle.", "meaning": "극적인 변화를 겪었지. 14kg을 빼고 머리 스타일도 바꿨어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "유학 경험",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How did studying abroad affect you?", "meaning": "유학이 너한테 어떤 영향을 줬어?" },
+        { "speaker": "B", "text": "I underwent profound changes in the way I see the world.", "meaning": "세상을 보는 방식에 깊은 변화를 겪었어." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "산업 구조의 변화",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why are so many car companies investing in batteries?", "meaning": "왜 그렇게 많은 자동차 회사들이 배터리에 투자하죠?" },
+        { "speaker": "B", "text": "The auto industry is undergoing fundamental changes because of electric vehicles.", "meaning": "전기차 때문에 자동차 산업이 근본적인 변화를 겪고 있어요." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "아이의 성장",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Your son seems so much more mature now.", "meaning": "아드님이 훨씬 더 성숙해 보여요." },
+        { "speaker": "B", "text": "He’s undergone remarkable changes this year. I’m really proud of him.", "meaning": "올해 놀라운 변화를 겪었어요. 정말 자랑스러워요." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "집 리모델링",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did you only repaint the house?", "meaning": "집은 페인트만 새로 칠한 거예요?" },
+        { "speaker": "B", "text": "No, it underwent extensive changes, including a new kitchen and a bigger living room.", "meaning": "아니요, 새 주방과 더 큰 거실까지 광범위한 변화를 거쳤어요." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "정부 정책 개편",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What’s happening with the tax system?", "meaning": "세금 제도는 어떻게 되고 있나요?" },
+        { "speaker": "B", "text": "It’s about to undergo sweeping changes that will affect almost every taxpayer.", "meaning": "거의 모든 납세자에게 영향을 줄 전면적인 변화를 겪을 예정이에요." }
+      ]
+    }
+  ]
+}

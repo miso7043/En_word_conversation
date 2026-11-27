@@ -1,0 +1,181 @@
+{
+  "title": "address a concern",
+  "description": [
+    "우려를 해소하다, 걱정거리를 다루다, 문제 제기에 대응하다 (동사구)",
+    "상대방이나 고객, 팀원, 이해관계자가 품고 있는 걱정, 의문, 불만, 우려 사항을 진지하게 받아들이고 설명·조치·개선 등으로 해결하거나 대응할 때 사용하는 표현입니다.",
+    "'address'가 '연설하다'가 아니라 '문제를 다루다·대응하다'라는 뜻으로 쓰인 숙어입니다. 'raise an issue/concern'(우려·문제를 제기하다)과 짝을 이루는 표현으로, 'address a concern/concerns' 또는 'address someone's concern' 형태로 비즈니스, 고객 응대, 발표, 일상 대화에서 널리 쓰입니다.",
+    "The team updated the privacy policy to address user concerns about data storage. (팀은 데이터 저장에 대한 사용자 우려를 해소하기 위해 개인정보 처리방침을 업데이트했습니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "회의 중 나온 우려 사항에 답변하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Some team members are worried that the new workflow will slow down reviews.",
+          "meaning": "새 워크플로가 리뷰 속도를 늦출까 봐 걱정하는 팀원들이 좀 있어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's address that concern in the kickoff note by showing how templates speed things up.",
+          "meaning": "템플릿이 작업을 어떻게 앞당기는지 보여 줌으로써 킥오프 공지에서 그 우려를 다룹시다."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "고객의 가격 인상 걱정 달래기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "A few long-time subscribers asked if their plan rate will jump right away.",
+          "meaning": "오래된 구독자 몇 분이 요금제 가격이 당장 확 오르는지 물어보셨어요."
+        },
+        {
+          "speaker": "B",
+          "text": "We can address their concern by locking in their current rate for another year.",
+          "meaning": "기존 요금을 1년 더 유지해 주면 그분들의 걱정을 덜어드릴 수 있죠."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "발표 질의응답에서 의문 해소하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you answer the question from the audience about offline mode?",
+          "meaning": "오프라인 모드에 대한 청중의 질문에 답변하셨나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I walked through the local caching steps to address that concern directly.",
+          "meaning": "네, 그 우려를 직접 해소하려고 로컬 캐싱 단계를 짚어 드렸습니다."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "소음 민원에 대해 이웃과 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our neighbor mentioned that power tools early in the morning wake up her baby.",
+          "meaning": "이웃분이 이른 아침 전동 공구 소리 때문에 아기가 깬다고 말씀하셨어."
+        },
+        {
+          "speaker": "B",
+          "text": "Fair enough—we can address her concern by scheduling cutting after ten.",
+          "meaning": "일리가 있네. 절단 작업은 10시 이후로 잡아서 그분 걱정을 덜어드리자."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "안전 위험 요소에 선제적으로 대응하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "People might worry about the exposed wires near the test bench.",
+          "meaning": "테스트 벤치 근처의 노출된 전선 때문에 사람들이 걱정할 수도 있겠어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Good point. Let's add a protective cover to address that concern before anyone visits.",
+          "meaning": "좋은 지적이에요. 누가 오기 전에 그 우려를 없앨 수 있도록 보호 덮개를 씌웁시다."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "일정 지연에 대한 클라이언트 안심시키기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The client sounded concerned that a two-day delay might push back the launch.",
+          "meaning": "클라이언트가 이틀 지연되면 출시가 밀릴까 봐 걱정하는 투였어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's address their concern with a revised milestone schedule showing we're still on target.",
+          "meaning": "목표 일정을 여전히 지킬 수 있다는 걸 보여 주는 수정된 마일스톤 일정표로 우려를 해소합시다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "데이터 보안 질문에 명확히 설명하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Some users aren't sure where their uploaded files are stored.",
+          "meaning": "일부 사용자는 업로드한 파일이 어디에 저장되는지 확신하지 못합니다."
+        },
+        {
+          "speaker": "B",
+          "text": "We should add an FAQ section to address common concerns clearly.",
+          "meaning": "흔한 우려 사항을 명확히 다룰 수 있도록 FAQ 섹션을 추가해야 합니다."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "배터리 수명 우려에 대안 제시하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "A reviewer pointed out that continuous LED use might drain the battery fast.",
+          "meaning": "한 리뷰어가 LED를 계속 켜 두면 배터리가 빨리 닳을 수 있다고 지적했어."
+        },
+        {
+          "speaker": "B",
+          "text": "We can address that concern by adding a power-saving pulse mode in the firmware.",
+          "meaning": "펌웨어에 절전 펄스 모드를 추가하면 그 우려를 해결할 수 있지."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "초보자 난이도 걱정 완화하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Beginners often feel intimidated by raw configuration files.",
+          "meaning": "초보자들은 날것의 설정 파일을 보면 흔히 주눅 들곤 해요."
+        },
+        {
+          "speaker": "B",
+          "text": "Providing a simple web form will help address that concern right away.",
+          "meaning": "간단한 웹 폼을 제공하면 그 걱정을 바로 덜어 주는 데 도움이 될 거예요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "제안서 초안에서 우려 사항 미리 다루기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think the committee will question the maintenance cost after year one?",
+          "meaning": "위원회가 1년 차 이후의 유지보수 비용에 대해 의문을 제기할 것 같나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Probably, so let's include a dedicated section to address that concern proactively.",
+          "meaning": "그럴 가능성이 높으니, 그 우려를 선제적으로 다룰 전용 섹션을 넣어 둡시다."
+        }
+      ]
+    }
+  ]
+}

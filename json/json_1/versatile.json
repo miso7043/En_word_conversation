@@ -1,0 +1,280 @@
+{
+  "title": "versatile",
+  "description": [
+    "[형용사] 다재다능한 / 다용도의, 활용도가 높은",
+    "사람에게는 여러 분야에 능통하고 적응력이 뛰어난 능력을 뜻하며, 물건·도구·식재료·소프트웨어 등에는 한 가지 목적에 국한되지 않고 다양한 용도로 폭넓게 쓸 수 있는 실용성을 칭찬할 때 핵심적으로 쓰입니다.",
+    "'talented'(재능 있는)가 특정 분야의 뛰어난 예술적·신체적 재능에 초점을 맞춘다면, 'versatile'은 여러 역할을 유연하게 소화하는 '다방면의 역량과 범용성'을 강조합니다. 또한 사람과 사물 모두에 자연스럽게 쓸 수 있다는 점이 큰 특징입니다.",
+    "Eggs are one of the most versatile ingredients in the kitchen. (달걀은 주방에서 가장 활용도가 높은 식재료 중 하나이다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "다재다능한 팀 동료 칭찬하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who do you think should lead the upcoming cross-functional project?",
+          "meaning": "다가오는 부서 간 협업 프로젝트를 누가 이끄는 게 좋을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Definitely Rachel. She's so versatile—she understands design, marketing, and backend development.",
+          "meaning": "단연 레이첼이죠. 정말 다재다능하잖아요—디자인, 마케팅, 백엔드 개발까지 다 이해하고 있으니까요."
+        },
+        {
+          "speaker": "A",
+          "text": "True, having someone who can bridge all those teams will make things run smoothly.",
+          "meaning": "맞아요, 그 모든 팀을 연결해 줄 수 있는 사람이 있으면 일이 훨씬 순조롭게 진행될 거예요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "직장에서 동료를 칭찬할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why do you always ask Jisu for help?", "meaning": "왜 항상 지수한테 도움을 청해?" },
+        { "speaker": "B", "text": "She’s so versatile. She can handle design, writing, and even coding.", "meaning": "지수는 정말 다재다능해. 디자인도, 글쓰기도, 코딩까지도 해내거든." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "활용도 높은 주방 식재료 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I bought a big bag of zucchini at the farmers' market, and now I need recipe ideas.",
+          "meaning": "농산물 직거래 장터에서 애호박을 한 봉지 가득 샀는데, 이제 레시피 아이디어가 필요해."
+        },
+        {
+          "speaker": "B",
+          "text": "Don't worry, zucchini is super versatile. You can grill it, spiralize it into noodles, or even bake it into bread.",
+          "meaning": "걱정 마, 애호박은 활용도가 엄청 높잖아. 구워 먹어도 되고, 면처럼 뽑아도 되고, 심지어 빵으로 구워도 돼."
+        },
+        {
+          "speaker": "A",
+          "text": "Ooh, zucchini bread sounds amazing! I'll look up a recipe tonight.",
+          "meaning": "오, 애호박 빵 진짜 맛있겠다! 오늘 밤에 레시피 찾아봐야겠어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "요리 재료를 추천할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What should I stock up on for the week?", "meaning": "이번 주에 뭘 쟁여 두면 좋을까?" },
+        { "speaker": "B", "text": "Get some potatoes. They’re incredibly versatile.", "meaning": "감자 좀 사 둬. 활용도가 엄청 높아." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "어디에나 잘 어울리는 옷 고르기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm trying to pack light for my week-long business trip to London.",
+          "meaning": "일주일짜리 런던 출장 짐을 가볍게 싸려고 노력 중이야."
+        },
+        {
+          "speaker": "B",
+          "text": "Bring a versatile navy blazer—you can dress it up for meetings or wear it casually with jeans.",
+          "meaning": "활용도 높은 네이비 블레이저 하나 챙겨가—회의할 땐 격식 있게 입고, 청바지랑 캐주얼하게 매치할 수도 있거든."
+        },
+        {
+          "speaker": "A",
+          "text": "Great tip! That easily saves me from packing two extra jackets.",
+          "meaning": "좋은 팁이네! 덕분에 재킷 두 벌을 더 챙기는 수고를 덜었어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "옷을 고를 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is this jacket worth the price?", "meaning": "이 재킷 가격만큼 값어치가 있을까?" },
+        { "speaker": "B", "text": "Definitely. It’s versatile enough to wear to work or on weekends.", "meaning": "당연하지. 출근할 때나 주말에나 입을 수 있을 만큼 활용도가 높아." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "폭넓은 연기 스펙트럼을 가진 배우 칭찬하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I couldn't even recognize him in that new thriller movie after seeing his comedy show.",
+          "meaning": "그 사람 코미디 쇼를 보고 나서 그 새 스릴러 영화에서 봤더니 못 알아볼 뻔했어."
+        },
+        {
+          "speaker": "B",
+          "text": "I know right? He's one of the most versatile actors working today.",
+          "meaning": "내 말이! 요즘 활동하는 배우 중에서 가장 연기 폭이 넓고 다재다능한 배우 중 한 명이야."
+        },
+        {
+          "speaker": "A",
+          "text": "He effortlessly switches between intense drama and lighthearted humor.",
+          "meaning": "강렬한 정극이랑 가벼운 유머 사이를 아주 자연스럽게 오가더라고."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "다용도 개발 보드·하드웨어 추천하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What microcontroller should I use for my home automation prototype?",
+          "meaning": "홈 오토메이션 시제품을 만들 때 어떤 마이크로컨트롤러를 쓰는 게 좋을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The ESP32 is remarkably versatile—it has built-in Wi-Fi, Bluetooth, and plenty of GPIO pins for sensors.",
+          "meaning": "ESP32가 놀라울 정도로 다용도예요—와이파이랑 블루투스가 내장되어 있고 센서 연결용 GPIO 핀도 넉넉하거든요."
+        },
+        {
+          "speaker": "A",
+          "text": "Perfect, that means I won't need to buy separate wireless modules.",
+          "meaning": "완벽하네요, 그러면 별도의 무선 모듈을 살 필요가 없겠군요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "주방 도구를 살 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do I really need a cast-iron pan?",
+          "meaning": "주물 팬이 정말 필요할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "If you want one versatile pan, yes. It works on the stove and in the oven.",
+          "meaning": "쓰임새 많은 팬 하나를 원한다면 필요해. 가스레인지에도 오븐에도 쓸 수 있어."
+        },
+        {
+          "speaker": "A",
+          "text": "Alright, you convinced me. I'll put it on my holiday wishlist.",
+          "meaning": "알았어, 네 말에 설득됐어. 연말 위시리스트에 올려놔야겠다."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "다재다능한 운동선수의 활약 평가하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why does the coach keep moving Liam to different positions during the match?",
+          "meaning": "감독님은 왜 경기 중에 리암을 계속 다른 포지션으로 옮기시는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because he's a versatile player who can defend solidly and still score goals when needed.",
+          "meaning": "탄탄하게 수비도 하면서 필요할 땐 골까지 넣을 수 있는 다재다능한 선수니까."
+        },
+        {
+          "speaker": "A",
+          "text": "Having an all-rounder like him on the roster is a huge advantage.",
+          "meaning": "명단에 그런 만능 선수가 있다는 건 엄청난 강점이지."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "다목적 거실 공간 활용 아이디어",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our apartment is pretty small, so we don't have a separate guest room or home office.",
+          "meaning": "우리 아파트가 꽤 작아서 별도의 손님방이나 서재가 없어."
+        },
+        {
+          "speaker": "B",
+          "text": "You should get a versatile sleeper sofa and a foldable desk to make the living room multi-functional.",
+          "meaning": "거실을 다목적으로 쓸 수 있게 활용도 높은 소파 베드랑 접이식 책상을 들여놔 봐."
+        },
+        {
+          "speaker": "A",
+          "text": "That's a smart way to maximize every square foot of the space.",
+          "meaning": "공간을 한 평도 낭비하지 않고 최대한 활용하는 똑똑한 방법이네."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "이력서에서 강점을 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What makes you a good fit for this role?", "meaning": "이 직무에 잘 맞는 이유가 뭐라고 생각하세요?" },
+        { "speaker": "B", "text": "I’m a versatile team member who can adapt quickly to new tasks.", "meaning": "저는 새로운 업무에 빠르게 적응하는 다재다능한 팀원입니다." }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "악기의 폭넓은 장르 소화력 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I always thought the chromatic harmonica was only used for jazz or blues.",
+          "meaning": "난 크로매틱 하모니카가 재즈나 블루스에만 쓰이는 줄 알았어."
+        },
+        {
+          "speaker": "B",
+          "text": "Actually, it's surprisingly versatile—musicians play classical concertos, pop ballads, and Latin bossa nova on it.",
+          "meaning": "사실 놀라울 정도로 다재다능한 악기야—연주자들이 클래식 협주곡, 팝 발라드, 라틴 보사노바까지 다 연주하거든."
+        },
+        {
+          "speaker": "A",
+          "text": "Wow, I had no idea such a compact instrument had that kind of range.",
+          "meaning": "와, 그렇게 작은 악기가 그 정도 영역까지 소화하는 줄은 전혀 몰랐네."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "프로그래밍 언어의 범용성 논의하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "If I'm learning to code for the first time, which language should I pick?",
+          "meaning": "코딩을 처음 배우는 거라면 어떤 언어를 선택하는 게 좋을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Python is a great choice because it's beginner-friendly and incredibly versatile.",
+          "meaning": "파이썬이 초보자가 배우기 쉽고 믿을 수 없을 만큼 범용성이 높아서 아주 좋은 선택이에요."
+        },
+        {
+          "speaker": "A",
+          "text": "Right, I heard you can use it for web apps, data analysis, and AI.",
+          "meaning": "맞아요, 웹 앱이나 데이터 분석, AI까지 다 쓸 수 있다고 들었어요."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "새 가전제품을 사용해 본 후기를 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", 
+          "text": "How do you like your new air fryer?", 
+          "meaning": "새로 산 에어프라이어 어때?" },
+        { "speaker": "B", 
+          "text": "I love it! It’s more versatile than I expected. I even baked a cake in it.", 
+          "meaning": "너무 좋아! 생각보다 훨씬 활용도가 높아. 케이크도 구웠다니까." }
+      ]
+    }
+  ]
+}

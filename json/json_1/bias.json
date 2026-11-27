@@ -1,0 +1,181 @@
+{
+  "title": "bias",
+  "description": [
+    "명사 (Noun) / 동사 (Verb): (명사) 편견, 편향, 선입견, (데이터·통계상의) 편향성 / (동사) 편견을 갖게 하다, 한쪽으로 치우치게 만들다",
+    "특정 대상이나 의견에 대해 공정하지 않고 한쪽으로 치우친 태도나 판단을 의미하며, 일상 대화뿐 아니라 언론 보도, 인공지능 알고리즘, 통계 분석 등 전문 분야에서도 핵심적으로 쓰입니다.",
+    "유사 표현인 'prejudice(편견)'가 주로 인종·성별 등에 대한 근거 없는 적대감이나 차별적 감정에 초점을 맞춘다면, 'bias'는 무의식적인 성향이나 판단·데이터가 한쪽으로 기울어져 있는 객관적 현상까지 폭넓게 아우릅니다. 형용사형은 'biased(편향된)'와 'unbiased(공정한, 편견 없는)'입니다.",
+    "We need to make sure our hiring process is free from unconscious bias. (우리는 채용 과정에 무의식적 편견이 개입되지 않도록 해야 한다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "언론 보도의 정치적 편향성에 대한 대화",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I try to read news from multiple sources so I don't get stuck in one viewpoint.",
+          "meaning": "한 가지 관점에만 갇히지 않으려고 여러 매체의 뉴스를 읽으려고 노력해."
+        },
+        {
+          "speaker": "B",
+          "text": "That's smart, because almost every media outlet has some degree of political bias.",
+          "meaning": "현명하네, 거의 모든 언론사가 어느 정도는 정치적 편향성을 가지고 있으니까."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "블라인드 채용으로 무의식적 편견 줄이기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did HR decide to remove applicants' names and universities from resumes this year?",
+          "meaning": "인사팀에서 올해 이력서에 지원자 이름이랑 출신 대학을 지우기로 한 이유가 뭐야?"
+        },
+        {
+          "speaker": "B",
+          "text": "They want to minimize unconscious bias during the initial screening process.",
+          "meaning": "초기 서류 심사 과정에서 무의식적인 편견을 최소화하려는 거야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "AI 모델 학습 데이터의 편향성 문제",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the recommendation algorithm favoring older listings over newer ones?",
+          "meaning": "추천 알고리즘이 왜 최신 게시물보다 오래된 게시물을 더 우대하는 거지?"
+        },
+        {
+          "speaker": "B",
+          "text": "There's likely a sampling bias in the training dataset that we need to fix.",
+          "meaning": "우리가 수정해야 할 표본 편향이 학습 데이터셋에 들어 있을 가능성이 커."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "확증 편향(Confirmation Bias) 경계하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Whenever Jake researches an investment, he only reads articles that praise the company.",
+          "meaning": "제이크는 투자를 조사할 때마다 그 회사를 칭찬하는 기사만 읽더라고."
+        },
+        {
+          "speaker": "B",
+          "text": "That's a textbook case of confirmation bias—he's only looking for info that supports what he already believes.",
+          "meaning": "그게 바로 전형적인 확증 편향이지. 자기가 이미 믿고 있는 걸 뒷받침하는 정보만 찾는 거잖아."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "친한 친구의 작품에 대한 솔직한 피드백 요청",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Be completely honest with me—do you think my short story is good enough to submit?",
+          "meaning": "나한테 완전히 솔직하게 말해줘. 내 단편 소설이 출품할 만큼 괜찮다고 생각해?"
+        },
+        {
+          "speaker": "B",
+          "text": "I mean, I might be a little biased since we're best friends, but I genuinely loved the ending!",
+          "meaning": "우리가 절친이라 내가 좀 팔이 안으로 굽을 순 있겠지만, 난 결말이 진짜 마음에 들었어!"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "심판 판정의 공정성에 대한 스포츠 팬들의 불만",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you see how many fouls were called against the visiting team in the fourth quarter?",
+          "meaning": "4쿼터에 원정팀한테 파울이 얼마나 많이 불렸는지 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, fans online are accusing the officials of home-team bias.",
+          "meaning": "응, 온라인에서 팬들이 심판진이 홈팀에 편파 판정을 했다고 비난하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "설문조사 질문 문항의 유도성 수정",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Could you review our customer feedback survey before we send it out?",
+          "meaning": "고객 피드백 설문조사 발송하기 전에 검토 좀 해줄 수 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, let's rephrase question four so it doesn't bias respondents toward a positive answer.",
+          "meaning": "물론이지, 응답자들이 긍정적인 답변 쪽으로 치우치지 않도록 4번 질문 문구를 다듬자."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "객관적인 조언을 위해 제3자 의견 구하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should I ask my manager whether I should accept the job offer from another department?",
+          "meaning": "다른 부서에서 온 이직 제안을 수락할지 내 매니저한테 물어보는 게 좋을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Probably not—they have an obvious bias toward keeping you on their own team.",
+          "meaning": "아마 안 물어보는 게 나을걸. 널 자기 팀에 계속 붙잡아 두고 싶은 뻔한 이해관계가 있잖아."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "의료 진단 시 고정관념 경계하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What was the main topic of the medical seminar you attended this weekend?",
+          "meaning": "이번 주말에 참석한 의학 세미나의 주요 주제가 뭐였어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It focused on how age and gender bias can delay accurate diagnoses in emergency rooms.",
+          "meaning": "응급실에서 나이와 성별에 대한 편견이 어떻게 정확한 진단을 지연시킬 수 있는지에 초점을 맞췄어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "공정한 심사위원단 구성하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How are we selecting the judges for next month's startup pitch competition?",
+          "meaning": "다음 달 스타트업 피칭 대회 심사위원들은 어떻게 선정하고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "We're inviting external investors with no financial ties to the finalists to prevent any bias.",
+          "meaning": "어떠한 편향도 막기 위해 결선 진출팀과 금전적 이해관계가 없는 외부 투자자들을 초빙하고 있어."
+        }
+      ]
+    }
+  ]
+}

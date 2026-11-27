@@ -1,0 +1,101 @@
+{
+  "title": "put pressure on ~",
+  "description": [
+    "\"~에게 압력을 가하다\", \"~를 압박하다\", \"~에게 부담을 주다\"라는 뜻의 관용 표현입니다.",
+    "누군가에게 어떤 행동이나 결정을 하도록 강하게 밀어붙이거나, 심리적 부담을 줄 때 씁니다.",
+    "on 뒤에는 사람, 조직, 정부처럼 압박을 받는 대상이 오며, 신체의 일부나 사물에 물리적인 압력을 가한다는 뜻으로도 쓰입니다. 부담의 정도를 말할 때는 pressure 앞에 much, more, extra, too much를 붙입니다.",
+    "예: \"Please don't put pressure on her to decide right now.\" (지금 당장 결정하라고 그녀를 압박하지 마세요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "시험을 앞둔 아이에 대해 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why are you so quiet about Jina’s exam results?", "meaning": "지나 시험 결과에 대해서는 왜 그렇게 말을 아끼는 거야?" },
+        { "speaker": "B", "text": "I don’t want to put pressure on her. She’s already stressed enough.", "meaning": "그 애를 압박하고 싶지 않아서. 이미 스트레스를 충분히 받고 있거든." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "회의에서 마감 일정을 두고 논의할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Can we finish the report by tomorrow morning?", "meaning": "보고서를 내일 아침까지 끝낼 수 있을까요?" },
+        { "speaker": "B", "text": "That would put a lot of pressure on the whole team.", "meaning": "그러면 팀 전체에 부담이 너무 커져요." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "협상에서 상대를 압박할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How can we get them to lower their price?", "meaning": "어떻게 하면 저쪽이 가격을 낮추게 할 수 있을까요?" },
+        { "speaker": "B", "text": "Let’s put pressure on them by talking to other suppliers.", "meaning": "다른 공급업체들과도 얘기해서 저쪽을 압박해 보죠." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "결혼 압박에 지친 친구를 위로할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "My parents keep asking when I’m getting married.", "meaning": "부모님이 계속 언제 결혼하냐고 물으셔." },
+        { "speaker": "B", "text": "They shouldn’t put so much pressure on you. It’s your life.", "meaning": "너한테 그렇게까지 부담을 주시면 안 되지. 네 인생인데." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "운동 중 무릎 통증을 설명할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Does your knee still hurt when you run?", "meaning": "달릴 때 아직도 무릎이 아파?" },
+        { "speaker": "B", "text": "Yes, so the doctor told me not to put pressure on it for a few weeks.", "meaning": "응, 그래서 의사가 몇 주 동안은 무릎에 무리를 주지 말라고 했어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "정부가 기업을 압박한다는 뉴스를 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did the company suddenly change its policy?", "meaning": "그 회사는 왜 갑자기 정책을 바꾼 거야?" },
+        { "speaker": "B", "text": "The government has been putting pressure on them for months.", "meaning": "정부가 몇 달째 그 회사를 압박해 왔거든." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "응원하는 팀이 주눅 들었을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Our striker missed another penalty!", "meaning": "우리 공격수가 또 페널티킥을 놓쳤어!" },
+        { "speaker": "B", "text": "The fans put too much pressure on him. He looked really nervous.", "meaning": "팬들이 그에게 너무 큰 부담을 줬어. 정말 긴장해 보였잖아." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "여행 계획을 정하는 걸 서두르지 않을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Have you decided where we’re going for vacation?", "meaning": "휴가 어디로 갈지 정했어?" },
+        { "speaker": "B", "text": "Not yet. Please don’t put pressure on me. I’m still comparing options.", "meaning": "아직. 재촉하지 말아줘. 아직 이것저것 비교하는 중이야." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "상사가 신입 직원에게 기대를 걸 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is Minho okay? He looks exhausted.", "meaning": "민호 괜찮아? 많이 지쳐 보이던데." },
+        { "speaker": "B", "text": "Our manager put extra pressure on him after he joined the project.", "meaning": "팀장님이 그가 프로젝트에 합류한 뒤로 유독 더 부담을 주셨거든." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "물가 상승으로 생활이 빠듯해졌을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why are you cutting back on eating out?", "meaning": "왜 외식을 줄이는 거야?" },
+        { "speaker": "B", "text": "Rising prices are putting pressure on our family budget.", "meaning": "물가 상승이 우리 집 가계에 부담을 주고 있어서." }
+      ]
+    }
+  ]
+}

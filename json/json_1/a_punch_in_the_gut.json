@@ -1,0 +1,181 @@
+{
+  "title": "a punch in the gut",
+  "description": [
+    "관용구(명사구): 명치를 세게 맞은 듯한 충격, 큰 정신적·감정적 타격",
+    "예상치 못한 나쁜 소식이나 배신, 실패 등을 겪었을 때 숨이 턱 막히고 속이 쓰릴 정도로 큰 충격과 실망감을 느낄 때 사용하는 생생한 구어체 표현입니다.",
+    "비슷한 표현으로 'a blow(큰 타격)', 'a kick in the teeth(배신감이나 모욕감을 동반한 큰 좌절)', 'devastating news(청천벽력 같은 소식)'가 있으며, 주로 'feel like a punch in the gut' 또는 'be a punch in the gut' 형태로 자주 쓰입니다.",
+    "Losing the championship in the final seconds felt like a real punch in the gut. (경기 종료 직전에 우승을 놓친 것은 정말 명치를 맞은 듯한 큰 충격이었다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "갑작스러운 해고 통보",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did Mark take the news about the company layoffs?",
+          "meaning": "마크는 회사 정리해고 소식을 어떻게 받아들였어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It was a total punch in the gut for him—he'd been with the firm for ten years.",
+          "meaning": "그에게는 완전히 명치를 맞은 듯한 충격이었지. 그 회사에 10년이나 다녔거든."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "최종 면접 탈락 소식",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you hear back from the design agency you interviewed with?",
+          "meaning": "면접 봤던 디자인 에이전시에서 연락 왔어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, they went with another candidate. Getting that rejection email was a real punch in the gut.",
+          "meaning": "응, 다른 지원자를 뽑았대. 그 불합격 이메일을 받는데 정말 속이 쓰릴 정도로 충격이었어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "믿었던 친구의 배신",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You look really upset. Did something happen with Jake?",
+          "meaning": "너 정말 속상해 보인다. 제이크랑 무슨 일 있었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I just found out he took credit for my project idea. It felt like a punch in the gut.",
+          "meaning": "그가 내 프로젝트 아이디어를 자기 공으로 돌렸다는 걸 방금 알았어. 뒤통수를 세게 맞은 기분이야."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "스포츠 경기 역전패",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I can't believe we gave up a goal in stoppage time.",
+          "meaning": "추가 시간에 골을 내줬다는 게 믿기지가 않아."
+        },
+        {
+          "speaker": "B",
+          "text": "That last-minute loss was such a punch in the gut for the whole stadium.",
+          "meaning": "그 막판 패배는 경기장 전체에 정말 숨이 턱 막히는 충격이었어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "예상치 못한 임대료 인상 통보",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you planning to renew your apartment lease next month?",
+          "meaning": "다음 달에 아파트 임대 계약 연장할 계획이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I wanted to, until the landlord raised the rent by 30%. That notice was a punch in the gut.",
+          "meaning": "그러고 싶었는데, 집주인이 월세를 30%나 올렸어. 그 통지서를 받는데 정말 암담하더라."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "오랫동안 준비한 프로젝트 무산",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The board decided to cancel the new product launch due to budget cuts.",
+          "meaning": "이사회에서 예산 삭감 때문에 신제품 출시를 취소하기로 결정했대."
+        },
+        {
+          "speaker": "B",
+          "text": "What a punch in the gut. Everyone worked overtime for six months to get it ready.",
+          "meaning": "정말 청천벽력 같은 소리네. 다들 그거 준비하려고 6개월 동안 야근까지 했는데."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "단골 가게의 폐업 소식",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you see the sign on the bakery door down the street?",
+          "meaning": "길 아래쪽에 있는 빵집 문에 붙은 안내문 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, finding out they're closing after thirty years was a real punch in the gut.",
+          "meaning": "응, 30년 만에 문을 닫는다는 걸 알고 나서 정말 가슴이 철렁했어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "갑작스러운 이별 통보",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I thought you and Sarah were doing great. What happened?",
+          "meaning": "난 너랑 사라가 잘 지내는 줄 알았는데, 어떻게 된 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "So did I, so when she said she needed space, it hit me like a punch in the gut.",
+          "meaning": "나도 그런 줄 알았지. 그래서 그녀가 시간을 갖자고 했을 때 정말 큰 충격을 받았어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "시험 결과 확인 후 좌절",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you do on the bar exam?",
+          "meaning": "변호사 시험 결과 어떻게 나왔어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I missed the passing score by just two points. Seeing that result was a huge punch in the gut.",
+          "meaning": "합격 점수에서 딱 2점 모자랐어. 그 결과를 보는데 정말 눈앞이 캄캄하더라."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "악화된 건강 검진 결과",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What did the doctor say about your knee injury?",
+          "meaning": "의사 선생님이 네 무릎 부상에 대해 뭐라고 하셨어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Hearing that I won't be able to run a marathon again was a tough punch in the gut.",
+          "meaning": "다시는 마라톤을 뛸 수 없을 거라는 말을 듣는데 정말 큰 충격이었어."
+        }
+      ]
+    }
+  ]
+}

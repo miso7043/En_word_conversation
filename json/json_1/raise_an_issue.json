@@ -1,0 +1,191 @@
+{
+  "title": "raise an issue",
+  "description": [
+    "문제를 제기하다, 의문을 제기하다, 안건을 꺼내다 (동사구)",
+    "회의나 대화 등에서 논의하거나 해결해야 할 문제점, 우려 사항, 주제를 공식적 또는 진지하게 꺼낼 때 사용하는 표현입니다.",
+    "유사 표현인 'bring up an issue'는 일상적이고 가벼운 맥락에서도 두루 쓰이는 반면, 'raise an issue'는 비즈니스·회의·공식적인 자리에서 조금 더 격식 있고 진지하게 문제를 제기하는 뉘앙스가 강합니다. 전치사와 함께 'raise an issue with someone'(누구에게 문제를 제기하다) 또는 'raise an issue about/over something'(~에 대해 문제를 제기하다) 형태로 자주 쓰입니다.",
+    "Several employees raised an issue about the new overtime policy during the town hall meeting. (전체 회의 중에 여러 직원이 새로운 초과 근무 정책에 대해 문제를 제기했습니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "팀 회의에서 일정 지연 문제 제기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Before we wrap up, does anyone have anything else to add?",
+          "meaning": "마무리하기 전에 더 덧붙일 말씀 있으신 분 계신가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'd like to raise an issue regarding the timeline for the Q4 launch.",
+          "meaning": "4분기 출시 일정과 관련해서 문제를 하나 제기하고 싶습니다."
+        },
+        {
+          "speaker": "A",
+          "text": "Sure, go ahead. What's the bottleneck?",
+          "meaning": "네, 말씀하세요. 어떤 부분이 병목인가요?"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "상사에게 업무 분배 불균형 건의하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You've been staying late every night this week. Is everything okay?",
+          "meaning": "이번 주 내내 매일 밤늦게까지 남아서 일하던데, 별일 없어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Actually, I wanted to raise an issue with how tasks are being assigned on our team.",
+          "meaning": "사실 우리 팀에서 업무가 배분되는 방식에 대해 문제를 좀 제기하고 싶었습니다."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "고객 서비스에 결제 오류 문의하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I noticed I was charged twice for my monthly subscription.",
+          "meaning": "월간 구독료가 두 번 청구된 걸 확인했습니다."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm sorry about that. Let me raise an issue with our billing department right away.",
+          "meaning": "죄송합니다. 저희 결제 부서에 즉시 해당 문제를 제기해 드리겠습니다."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "아파트 관리사무소에 소음 문제 알리기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The construction noise next door starts at six in the morning.",
+          "meaning": "옆 건물 공사 소음이 아침 6시부터 시작해요."
+        },
+        {
+          "speaker": "B",
+          "text": "Have you raised an issue with the building manager yet?",
+          "meaning": "건물 관리소장님께 아직 문제 제기를 안 하셨나요?"
+        },
+        {
+          "speaker": "A",
+          "text": "Not yet, I'm going down to the office now.",
+          "meaning": "아직요, 지금 관리사무소로 내려가는 길이에요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "개인정보 보호 우려 표명하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The new app asks for access to all of my contacts and location history.",
+          "meaning": "새 앱이 제 모든 연락처와 위치 기록에 접근 권한을 요구하네요."
+        },
+        {
+          "speaker": "B",
+          "text": "Many users have already raised an issue over data privacy on their forum.",
+          "meaning": "이미 많은 사용자가 그 회사 포럼에서 데이터 개인정보 보호 문제를 제기했어요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "프로젝트 예산 초과 우려 다루기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why didn't you mention the vendor's price hike last week?",
+          "meaning": "지난주에 공급업체의 가격 인상 건을 왜 말씀하지 않으셨어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I didn't want to raise an issue until I had the official quote in writing.",
+          "meaning": "서면으로 된 공식 견적서를 받기 전까지는 문제를 제기하고 싶지 않았습니다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "학교 운영위원회에서 급식 질 논의하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Several parents are unhappy with the lack of fresh vegetables in the cafeteria.",
+          "meaning": "여러 학부모님들이 급식실에 신선한 채소가 부족한 점에 불만을 갖고 계세요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's raise the issue at Friday's PTA meeting so the principal can address it.",
+          "meaning": "교장 선생님께서 직접 다루실 수 있도록 금요일 학부모회 회의에서 그 문제를 제기합시다."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "소프트웨어 보안 취약점 보고하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "During QA testing, I found a bug that exposes user session tokens.",
+          "meaning": "품질 보증 테스트 중에 사용자 세션 토큰이 노출되는 버그를 발견했습니다."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you for raising this issue promptly. We'll patch it before the release.",
+          "meaning": "이 문제를 신속하게 제기해 주셔서 감사합니다. 출시 전에 패치하겠습니다."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "친구에게 서운한 점 조심스럽게 꺼내기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I hate to raise an issue, but you've canceled our plans three times in a row.",
+          "meaning": "이런 얘기 꺼내기 싫지만, 네가 우리 약속을 세 번 연속으로 취소했잖아."
+        },
+        {
+          "speaker": "B",
+          "text": "You're completely right, and I'm really sorry. Let me make it up to you this weekend.",
+          "meaning": "네 말이 전적으로 맞고 정말 미안해. 이번 주말에 꼭 만회할게."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "계약서 조항 검토 중 이의 제기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our legal team reviewed the draft and raised an issue with the liability clause.",
+          "meaning": "저희 법무팀이 초안을 검토한 후 책임 조항에 대해 문제를 제기했습니다."
+        },
+        {
+          "speaker": "B",
+          "text": "Understood. Send over their comments and we'll revise the wording.",
+          "meaning": "알겠습니다. 법무팀 의견을 보내주시면 문구를 수정하겠습니다."
+        }
+      ]
+    }
+  ]
+}

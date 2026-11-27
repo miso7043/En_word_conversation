@@ -1,0 +1,181 @@
+{
+  "title": "bother",
+  "description": [
+    "동사: 귀찮게 하다, 성가시게 하다, 신경 쓰이게 하다, 굳이 ~하다",
+    "핵심 이미지는 '누군가를 번거롭게 하다' 또는 '수고를 들이다'입니다.",
+    "특히 회화에서 don't bother, didn't bother는 '굳이 하지 마', '귀찮아서 안 했다', '수고를 들이지 않았다'라는 의미로 매우 자주 사용됩니다.",
+    "I could have brought an umbrella, but I didn't bother checking the forecast. (우산을 챙길 수도 있었지만 일기예보를 확인하기 귀찮았다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "일기예보 확인하기 귀찮았던 날",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you soaking wet?",
+          "meaning": "왜 그렇게 흠뻑 젖었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I could have brought an umbrella, but I didn't bother checking the forecast.",
+          "meaning": "우산을 챙길 수도 있었는데 일기예보 확인하기 귀찮았어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "설명서를 읽지 않음",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you assemble the desk without instructions?",
+          "meaning": "설명서도 없이 책상을 어떻게 조립했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Honestly, I didn't bother reading the manual.",
+          "meaning": "솔직히 설명서를 읽기 귀찮았어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "답장을 하지 않은 이유",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did Mark ever respond to your email?",
+          "meaning": "마크가 네 이메일에 답장했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, he didn't even bother replying.",
+          "meaning": "아니, 답장할 생각조차 안 하더라."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "전화할 필요 없음",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should I call a taxi for you?",
+          "meaning": "택시 불러줄까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Don't bother. I can walk home.",
+          "meaning": "굳이 그럴 필요 없어. 걸어갈 수 있어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "왜 굳이 신경 써?",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm thinking about arguing with him again.",
+          "meaning": "그 사람이랑 또 논쟁할까 생각 중이야."
+        },
+        {
+          "speaker": "B",
+          "text": "Why bother? He never listens anyway.",
+          "meaning": "굳이 왜 그래? 어차피 듣지도 않잖아."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "손님을 귀찮게 하고 싶지 않음",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why didn't you ask Sarah for help?",
+          "meaning": "왜 사라에게 도움을 요청하지 않았어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I didn't want to bother her during her vacation.",
+          "meaning": "휴가 중인 사람을 귀찮게 하고 싶지 않았어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "방해해서 미안",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Sorry to bother you, but could you check this report?",
+          "meaning": "귀찮게 해서 미안한데 이 보고서 좀 확인해줄 수 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, no problem.",
+          "meaning": "물론이지, 문제없어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "반복 확인을 생략함",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you double-check the calculations?",
+          "meaning": "계산을 다시 확인했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I didn't bother checking them again.",
+          "meaning": "아니, 다시 확인하기 귀찮았어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "후회가 담긴 could have",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did you miss the train?",
+          "meaning": "왜 기차를 놓쳤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I could have caught it, but I didn't bother leaving early.",
+          "meaning": "잡을 수 있었는데 일찍 나가기 귀찮았어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "공부하기 귀찮았던 결과",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You seem disappointed about your exam result.",
+          "meaning": "시험 결과 때문에 실망한 것 같네."
+        },
+        {
+          "speaker": "B",
+          "text": "I could have done much better, but I didn't bother studying consistently.",
+          "meaning": "훨씬 잘할 수 있었는데 꾸준히 공부하기 귀찮았어."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "title": "make a contribution to",
+  "description": [
+    "\"~에 기여하다\", \"~에 공헌하다\"라는 뜻의 collocation입니다.",
+    "어떤 일, 프로젝트, 단체, 사회 등에 시간, 노력, 돈, 아이디어를 보태서 도움이 되는 역할을 했을 때 씁니다. 전치사 to 뒤에 기여한 대상이 오고, 동사 뒤에는 명사나 동명사(-ing)가 올 수 있습니다.",
+    "기여의 크기를 강조할 때는 substantial, significant, major, valuable, positive 같은 형용사를 contribution 앞에 붙입니다. 비슷한 표현으로 contribute to ~가 있는데, make a contribution to ~는 \"기여\"라는 행위를 명사로 강조하는 느낌이 있습니다.",
+    "예: \"She made a substantial contribution to the research project.\" (그녀는 그 연구 프로젝트에 상당한 기여를 했어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "연구 프로젝트 성과",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Who helped the most with the research paper?", "meaning": "연구 논문에 누가 가장 많이 도움을 줬어요?" },
+        { "speaker": "B", "text": "Dr. Lee made a substantial contribution to the data analysis.", "meaning": "이 박사님이 데이터 분석에 상당한 기여를 하셨어요." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "팀 회의에서 칭찬할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Our new teammate has only been here a month.", "meaning": "새 팀원이 온 지 한 달밖에 안 됐어요." },
+        { "speaker": "B", "text": "True, but she’s already made a valuable contribution to the team.", "meaning": "맞아요, 그래도 벌써 팀에 귀중한 기여를 했어요." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "자선 모금 행사",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Thank you all for coming to the charity dinner.", "meaning": "자선 만찬에 와주신 모든 분께 감사드립니다." },
+        { "speaker": "B", "text": "It’s our pleasure. We’re glad to make a contribution to such a good cause.", "meaning": "저희야말로 기쁩니다. 이렇게 좋은 일에 기여할 수 있어서 기뻐요." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "지역 사회 봉사",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why do you volunteer at the community center every weekend?", "meaning": "왜 매주 주말마다 주민센터에서 봉사해요?" },
+        { "speaker": "B", "text": "I want to make a contribution to my neighborhood in some way.", "meaning": "어떤 식으로든 우리 동네에 기여하고 싶어서요." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "스포츠 경기 후",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Who was the MVP of the match?", "meaning": "그 경기 MVP는 누구였어요?" },
+        { "speaker": "B", "text": "The goalkeeper. He made a huge contribution to our victory.", "meaning": "골키퍼요. 우리 승리에 엄청난 기여를 했어요." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "환경 보호 토론",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Can one person really help the environment?", "meaning": "한 사람이 정말 환경에 도움이 될 수 있을까요?" },
+        { "speaker": "B", "text": "Yes, even small actions can make a positive contribution to a cleaner planet.", "meaning": "네, 작은 행동도 더 깨끗한 지구에 긍정적인 기여를 할 수 있어요." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "수상 소감",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did the professor receive the award?", "meaning": "그 교수님이 왜 상을 받으셨어요?" },
+        { "speaker": "B", "text": "He made a major contribution to the field of medicine over thirty years.", "meaning": "30년 동안 의학 분야에 큰 공헌을 하셨거든요." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "가족 행사 준비",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I’m so tired from cooking all day for the party.", "meaning": "파티 때문에 하루 종일 요리해서 너무 피곤해." },
+        { "speaker": "B", "text": "Everyone wants to make a contribution, so let us bring the desserts.", "meaning": "다들 보탬이 되고 싶어 하니까 디저트는 우리가 가져올게." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "회사 연말 평가",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How was your performance review?", "meaning": "성과 평가는 어땠어요?" },
+        { "speaker": "B", "text": "My manager said I made a substantial contribution to this year’s sales growth.", "meaning": "팀장님이 올해 매출 성장에 제가 상당한 기여를 했다고 하셨어요." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "오픈소스 프로젝트 참여",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How can I get involved in an open-source project?", "meaning": "오픈소스 프로젝트에 어떻게 참여할 수 있을까요?" },
+        { "speaker": "B", "text": "Start small. Even fixing a typo is a way to make a contribution to the project.", "meaning": "작게 시작하세요. 오타 하나만 고쳐도 프로젝트에 기여하는 방법이에요." }
+      ]
+    }
+  ]
+}

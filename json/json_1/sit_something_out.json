@@ -1,0 +1,101 @@
+{
+  "title": "sit something out",
+  "description": [
+    "\"~에 참여하지 않고 쉬다\", \"~을 건너뛰다\", \"~이 끝날 때까지 기다리다\"라는 뜻의 구동사입니다.",
+    "춤, 게임, 경기, 토론처럼 다른 사람들이 하는 활동에 끼지 않고 옆에서 쉬거나 빠질 때 씁니다.",
+    "자발적으로 빠지는 경우도 있고 부상이나 징계 때문에 어쩔 수 없이 빠지는 경우도 있습니다. 또 힘든 시기나 논쟁이 지나갈 때까지 아무것도 하지 않고 버틴다는 의미로도 쓰이며, 목적어 자리에 the dance, this round, the game 같은 말이 자주 옵니다.",
+    "예: \"I'm tired, so I'll sit this dance out.\" (피곤해서 이번 춤은 쉴게요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "파티에서 춤을 청받았을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Come on, dance with us!", "meaning": "어서, 우리랑 같이 춤추자!" },
+        { "speaker": "B", "text": "My feet are killing me. I’ll sit this one out.", "meaning": "발이 너무 아파. 이번 곡은 쉴게." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "보드게임 중에",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are you going to play the next round?", "meaning": "다음 판도 할 거야?" },
+        { "speaker": "B", "text": "No, I’m going to sit it out and get some snacks.", "meaning": "아니, 이번엔 빠지고 간식 좀 가져올래." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "부상으로 경기에 못 나갈 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is Jake playing in Saturday’s match?", "meaning": "제이크가 토요일 경기에 뛰어?" },
+        { "speaker": "B", "text": "No, his ankle is still sore, so he’ll have to sit this game out.", "meaning": "아니, 발목이 아직 아파서 이번 경기는 쉬어야 해." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "회사 정치 싸움을 피할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Which side are you on in the budget fight?", "meaning": "예산 문제 갈등에서 넌 어느 편이야?" },
+        { "speaker": "B", "text": "Neither. I’m just going to sit this one out.", "meaning": "어느 쪽도 아니야. 이번엔 그냥 빠져 있을 거야." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "무리한 운동 모임에서",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "We’re doing a ten-mile hike this weekend. You in?", "meaning": "이번 주말에 16km 하이킹 가는데. 같이 갈래?" },
+        { "speaker": "B", "text": "I think I’ll sit that one out. My knees can’t take it.", "meaning": "나는 이번엔 빠질래. 무릎이 못 버틸 것 같아." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "학교 연극 오디션",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Aren’t you trying out for the school play?", "meaning": "너 학교 연극 오디션 안 봐?" },
+        { "speaker": "B", "text": "Not this year. I decided to sit it out and focus on my grades.", "meaning": "올해는 아니야. 쉬면서 성적에 집중하기로 했어." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "정치 이야기를 피할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why aren’t you joining the debate about the election?", "meaning": "선거 토론에는 왜 안 끼어들어?" },
+        { "speaker": "B", "text": "I’ve learned to sit these arguments out. They never end well.", "meaning": "이런 논쟁은 빠지는 법을 배웠어. 좋게 끝난 적이 없거든." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "경제 위기를 버틸 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Should we sell all our stocks now?", "meaning": "지금 주식을 전부 팔아야 할까?" },
+        { "speaker": "B", "text": "I’d rather sit the downturn out and wait for the market to recover.", "meaning": "난 오히려 하락장을 버티면서 시장이 회복되기를 기다릴래." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "놀이공원 놀이기구 앞에서",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Mom, do you want to ride the roller coaster with us?", "meaning": "엄마, 우리랑 롤러코스터 탈래요?" },
+        { "speaker": "B", "text": "No way! I’ll sit this one out and watch your bags.", "meaning": "절대 안 돼! 난 이건 빠지고 가방 지키고 있을게." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "달리기 대회 참가 여부",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are you running the marathon this year?", "meaning": "올해 마라톤 뛰어?" },
+        { "speaker": "B", "text": "No, my doctor told me to sit it out until I’m fully healed.", "meaning": "아니, 의사가 완전히 낫기 전까지는 쉬라고 했어." }
+      ]
+    }
+  ]
+}

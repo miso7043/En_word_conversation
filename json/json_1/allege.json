@@ -1,0 +1,181 @@
+{
+  "title": "allege",
+  "description": [
+    "동사 (Verb): (증거 없이·확정되기 전에) 주장하다, 혐의를 제기하다, 진술하다",
+    "법률·언론·수사 맥락에서 아직 사실로 입증되지 않았거나 재판·조사 중인 주장을 언급할 때 주로 쓰이며, 말하는 사람이 그 내용을 단정 짓지 않고 한 걸음 물러서서 전달하는 객관적·조심스러운 뉘앙스를 가집니다.",
+    "유사 표현인 'claim(주장하다)'이나 'assert(단언하다)'보다 법률·보도 문맥에 특화되어 있고, 아직 증명되지 않은 혐의나 의혹을 다룰 때 훨씬 자주 쓰입니다. 주로 'allege that + 주어 + 동사' 또는 수동태 'be alleged to + 동사원형' 형태로 활용됩니다.",
+    "The prosecution alleged that the defendant had concealed key financial records. (검찰은 피고인이 핵심 재무 기록을 은닉했다고 주장했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "뉴스 보도에서 아직 확정되지 않은 혐의 전달",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the news report say the former manager stole the company funds?",
+          "meaning": "뉴스 보도에서 전임 매니저가 회사 자금을 횡령했다고 했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not quite—it said prosecutors allege that he transferred money to an offshore account, though nothing has been proven in court yet.",
+          "meaning": "정확히는 검찰이 그가 해외 계좌로 돈을 이체했다고 주장한다고 보도했어. 아직 법원에서 입증된 건 아무것도 없어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "계약 위반 소송에서 원고 측 주장 확인",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the supplier suing us over the last shipment?",
+          "meaning": "공급업체가 왜 지난번 선적 건으로 우리를 고소한 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "They allege that we failed to pay the invoice within the agreed thirty-day window.",
+          "meaning": "우리가 합의된 30일 기한 내에 송장 대금을 지급하지 않았다고 주장하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "온라인 루머와 실제 사실 구분하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I saw a post online claiming that the restaurant uses frozen ingredients instead of fresh ones.",
+          "meaning": "온라인에서 그 식당이 신선한 재료 대신 냉동 재료를 쓴다고 주장하는 글을 봤어."
+        },
+        {
+          "speaker": "B",
+          "text": "Be careful with that—it's just an anonymous user alleging things without providing any evidence.",
+          "meaning": "조심해야 해. 익명의 사용자가 아무런 증거도 제시하지 않은 채 주장만 늘어놓는 거거든."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "내부 고발자의 불공정 관행 주장",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the ethics committee launching an investigation this week?",
+          "meaning": "윤리위원회가 왜 이번 주에 조사에 착수하는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "A whistleblower alleged that bidding scores were manipulated during the vendor selection process.",
+          "meaning": "한 내부 고발자가 업체 선정 과정에서 입찰 점수가 조작되었다고 주장했거든."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "사이버 공격 배후에 대한 보안 업체 분석",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who was behind yesterday's outage on the payment gateway?",
+          "meaning": "어제 결제 게이트웨이 장애의 배후가 누구였대?"
+        },
+        {
+          "speaker": "B",
+          "text": "Security researchers allege that a coordinated botnet targeted the servers right before peak hours.",
+          "meaning": "보안 연구원들은 조직적인 봇넷이 피크 시간 직전에 서버를 공격했다고 주장하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "고객 불만 접수의 핵심 내용 요약",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What did the customer say in that support ticket you escalated?",
+          "meaning": "네가 상위 부서로 이관한 그 고객 지원 티켓에 고객이 뭐라고 썼어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The customer alleges that the device overheated after just ten minutes of normal use.",
+          "meaning": "고객은 기기를 평소처럼 단 10분 사용했을 뿐인데 과열되었다고 주장하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "특허 침해 분쟁에서의 입장 차이",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How serious is that patent dispute with the rival hardware maker?",
+          "meaning": "경쟁 하드웨어 제조사와의 그 특허 분쟁이 얼마나 심각해?"
+        },
+        {
+          "speaker": "B",
+          "text": "They allege that our new controller circuit infringes on two of their core patents.",
+          "meaning": "상대 측은 우리 새 컨트롤러 회로가 자사의 핵심 특허 두 건을 침해했다고 주장해."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "임대차 분쟁에서 세입자의 주장 설명",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why hasn't the security deposit been settled yet?",
+          "meaning": "왜 보증금 정산이 아직 안 된 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "The tenant alleges that the plumbing leak was already there before they moved in.",
+          "meaning": "세입자는 배관 누수가 입주하기 전부터 이미 존재했다고 주장하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "직장 내 부당 대우 신고 내용 확인",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did HR share any details about the complaint filed last month?",
+          "meaning": "인사팀에서 지난달에 접수된 민원에 대해 세부 내용을 공유했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Only that an employee alleged unfair scheduling practices, and it's currently under review.",
+          "meaning": "한 직원이 불공정한 근무 일정 운영을 주장했고 현재 검토 중이라는 정도만 알려줬어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "스포츠 도핑 의혹 보도 해석하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the runner officially banned from the championship next month?",
+          "meaning": "그 육상 선수가 다음 달 선수권 대회 출전이 공식적으로 금지된 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, an anonymous source alleged a rules violation, so the anti-doping panel is still reviewing the case.",
+          "meaning": "아니, 익명의 소식통이 규정 위반을 주장한 단계라 도핑방지위원회에서 여전히 사안을 검토 중이야."
+        }
+      ]
+    }
+  ]
+}

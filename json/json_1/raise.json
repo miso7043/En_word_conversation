@@ -1,0 +1,181 @@
+{
+  "title": "raise",
+  "description": [
+    "\"올리다\", \"들어 올리다\", \"(자금을) 모으다\"라는 뜻의 동사입니다.",
+    "물건을 위로 들거나, 가격·수준·목소리 등을 높이거나, 돈이나 사람을 모을 때 폭넓게 쓰는 타동사입니다.",
+    "반드시 목적어가 필요한 타동사이며, 스스로 오르는 자동사 rise와 구분해야 합니다. 또한 raise money(자금 조달), raise a child(아이를 키우다), raise a question(질문을 제기하다)처럼 다양한 명사와 어울립니다.",
+    "예: \"The company raised its prices by 10 percent.\" (그 회사는 가격을 10퍼센트 인상했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "수업 시간에 질문할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does anyone have a question?",
+          "meaning": "질문 있는 사람 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I’d like to raise my hand.",
+          "meaning": "네, 저 손 들고 싶어요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "월세가 올랐을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you moving out?",
+          "meaning": "왜 이사 나가는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "My landlord raised the rent again.",
+          "meaning": "집주인이 월세를 또 올렸어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "역대 최대 규모 IPO 소식을 전할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you hear the news about Anthropic’s IPO?",
+          "meaning": "Anthropic 상장 소식 들었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes! Anthropic has raised more than 80 billion dollars in its initial public offering, breaking a record set in June by SpaceX.",
+          "meaning": "응! Anthropic이 기업공개(IPO)로 800억 달러 넘게 조달해서, 6월에 스페이스X가 세운 기록을 깼대."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "아이를 키우는 이야기를 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where did you grow up?",
+          "meaning": "어디서 자랐어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I was raised in a small town by my grandparents.",
+          "meaning": "작은 마을에서 조부모님 손에 자랐어요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "회의에서 문제를 제기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is there anything else we should discuss?",
+          "meaning": "더 논의할 게 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I want to raise a concern about the deadline.",
+          "meaning": "네, 마감일에 대해 우려되는 점을 말씀드리고 싶어요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "연봉 인상을 요청할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You look nervous. What’s going on?",
+          "meaning": "너 긴장돼 보이는데, 무슨 일이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’m going to ask my boss to raise my salary today.",
+          "meaning": "오늘 상사한테 연봉 올려달라고 말할 거야."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "소음 때문에 목소리를 높일 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Sorry, I can’t hear you over the music!",
+          "meaning": "미안, 음악 소리 때문에 안 들려!"
+        },
+        {
+          "speaker": "B",
+          "text": "That’s why I had to raise my voice.",
+          "meaning": "그래서 내가 목소리를 높여야 했던 거야."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "기부금 모금 행사를 소개할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What’s the bake sale for?",
+          "meaning": "베이크 세일은 뭘 위한 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "We’re raising money for the children’s hospital.",
+          "meaning": "어린이 병원을 위해 모금하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "건배를 제안할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Congratulations on your wedding, you two!",
+          "meaning": "두 사람, 결혼 축하해요!"
+        },
+        {
+          "speaker": "B",
+          "text": "Everyone, please raise your glasses to the happy couple!",
+          "meaning": "여러분, 행복한 신랑 신부를 위해 잔을 들어주세요!"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "의식을 일깨우는 캠페인을 설명할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What’s the goal of this campaign?",
+          "meaning": "이 캠페인의 목표가 뭐예요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We hope to raise awareness about plastic pollution.",
+          "meaning": "플라스틱 오염에 대한 인식을 높이는 게 목표예요."
+        }
+      ]
+    }
+  ]
+}

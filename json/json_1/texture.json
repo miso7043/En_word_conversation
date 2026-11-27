@@ -1,0 +1,231 @@
+{
+  "title": "texture",
+  "description": [
+    "[명사] (직물·표면 등의) 질감, 감촉 / (음식의) 식감 / (예술·음악·글 등의) 특유의 느낌, 구성",
+    "단순히 눈으로 보이는 모양(pattern)이나 색깔(color)을 넘어, 손으로 만졌을 때 느껴지는 물리적 감촉이나 입안에서 씹히는 식감, 더 나아가 작품이나 일상의 깊이 있는 분위기를 묘사할 때 핵심적으로 쓰입니다.",
+    "'feel'(일반적인 느낌·감촉)이나 'consistency'(액체·반죽 등의 농도·점도)와 비교할 때, 'texture'는 표면의 거칠기·부드러움이나 음식의 씹는 맛처럼 구체적이고 입체적인 감각을 강조합니다. 셀 수 있는 명사(a rough texture)와 셀 수 없는 명사(full of texture)로 모두 쓰입니다.",
+    "The bread has a crispy crust on the outside and a soft, chewy texture on the inside. (그 빵은 겉은 바삭한 껍질이 있고 속은 부드럽고 쫄깃한 식감을 가지고 있다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "카페에서 디저트 식감 칭찬하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How's the Basque cheesecake you ordered?",
+          "meaning": "네가 시킨 바스크 치즈케이크 어때?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's amazing. The texture is so creamy and smooth, almost like custard.",
+          "meaning": "진짜 맛있어. 식감이 정말 크리미하고 부드러워서 거의 커스터드 같아."
+        },
+        {
+          "speaker": "A",
+          "text": "Ooh, let me try a bite! I love desserts that melt in your mouth.",
+          "meaning": "오, 한 입만 먹어보자! 난 입에서 살살 녹는 디저트가 좋더라."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "옷 가게에서 원단 감촉 확인하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What do you think of this linen shirt for summer?",
+          "meaning": "여름용으로 이 린넨 셔츠 어때 보여?"
+        },
+        {
+          "speaker": "B",
+          "text": "I like the color, though the texture feels a bit rough against the skin.",
+          "meaning": "색깔은 마음에 드는데, 피부에 닿는 질감이 좀 거칠게 느껴지네."
+        },
+        {
+          "speaker": "A",
+          "text": "True, maybe a cotton blend would be softer and more comfortable.",
+          "meaning": "맞아, 아마 면 혼방 소재가 더 부드럽고 편할 것 같아."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "스킨케어 제품 사용감 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is that new moisturizer too heavy for oily skin?",
+          "meaning": "그 새로 산 보습 크림 지성 피부에 너무 무겁지 않아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not at all. It has a lightweight gel texture that absorbs right away.",
+          "meaning": "전혀. 가벼운 젤 제형이라 바르자마자 바로 흡수돼."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds perfect for humid weather.",
+          "meaning": "습한 날씨에 쓰기 딱 좋겠다."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "요리할 때 반죽 상태 점검하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should I keep whisking the batter, or is this good enough?",
+          "meaning": "반죽을 계속 휘저어야 할까, 아니면 이 정도면 충분할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Keep going until it reaches a thick, velvety texture without any lumps.",
+          "meaning": "덩어리 없이 되직하고 벨벳처럼 매끄러운 질감이 될 때까지 계속 저어줘."
+        },
+        {
+          "speaker": "A",
+          "text": "Got it. Just a couple more minutes should do the trick.",
+          "meaning": "알겠어. 한 2분 정도만 더 하면 될 것 같아."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "인테리어 소품 고르기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The living room feels a little too plain with just white walls.",
+          "meaning": "거실이 하얀 벽만 있으니까 좀 너무 밋밋한 느낌이 들어."
+        },
+        {
+          "speaker": "B",
+          "text": "Adding a woven rug and some knit throw pillows will bring in more texture.",
+          "meaning": "직조 러그랑 니트 쿠션을 좀 놓으면 공간에 입체감과 질감이 훨씬 살아날 거야."
+        },
+        {
+          "speaker": "A",
+          "text": "Great idea. That will make the space look much cozier.",
+          "meaning": "좋은 생각이야. 그러면 공간이 훨씬 아늑해 보이겠다."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "유화 작품 감상하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Look closely at the brushstrokes on this painting.",
+          "meaning": "이 그림의 붓 터치를 가까이서 봐봐."
+        },
+        {
+          "speaker": "B",
+          "text": "Wow, the thick layers of paint give it such a rich, three-dimensional texture.",
+          "meaning": "와, 물감을 두껍게 쌓아 올려서 아주 풍부하고 입체적인 질감이 느껴지네."
+        },
+        {
+          "speaker": "A",
+          "text": "It makes you want to reach out and touch it, even though you can't.",
+          "meaning": "만지면 안 되는 걸 알면서도 손을 뻗어 만져보고 싶게 만드네."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "미용실에서 머릿결 상담하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My hair has been feeling really dry and frizzy lately.",
+          "meaning": "요즘 머리카락이 너무 건조하고 부스스하게 느껴져요."
+        },
+        {
+          "speaker": "B",
+          "text": "A deep conditioning treatment will help restore its smooth texture.",
+          "meaning": "집중 영양 케어를 받으시면 매끄러운 머릿결을 되찾는 데 도움이 될 거예요."
+        },
+        {
+          "speaker": "A",
+          "text": "Please go ahead and add that to my haircut today.",
+          "meaning": "오늘 커트할 때 그 케어도 같이 추가해 주세요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "스테이크 굽기와 식감 평가하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the steak turn out tender enough?",
+          "meaning": "스테이크가 충분히 부드럽게 잘 구워졌어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's cooked medium-rare, so the texture is super juicy and tender.",
+          "meaning": "미디엄 레어로 구워져서 육즙이 가득하고 식감이 엄청 부드러워."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm glad the resting time made a difference.",
+          "meaning": "레스팅 시간을 둔 게 효과가 있어서 다행이다."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "음악 사운드의 깊이 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do you prefer listening to vinyl records over streaming?",
+          "meaning": "왜 스트리밍보다 바이닐(LP) 음반으로 듣는 걸 더 선호해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Analog sound has a warm texture that digital tracks just can't replicate.",
+          "meaning": "아날로그 사운드에는 디지털 음원으로는 도저히 흉내 낼 수 없는 따뜻한 질감이 있거든."
+        },
+        {
+          "speaker": "A",
+          "text": "I get what you mean—the subtle crackle adds a lot of character.",
+          "meaning": "무슨 말인지 알겠어—그 미세한 지지직거리는 소리가 매력을 더해 주지."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "3D 그래픽 디자인 피드백 주기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The 3D stone wall in this scene still looks a bit too artificial.",
+          "meaning": "이 장면에 나오는 3D 돌벽이 아직 좀 너무 인위적으로 보여요."
+        },
+        {
+          "speaker": "B",
+          "text": "I'll apply a higher-resolution surface texture so the cracks and grain look realistic.",
+          "meaning": "균열과 결이 사실적으로 보이도록 더 고해상도의 표면 텍스처를 입혀볼게요."
+        },
+        {
+          "speaker": "A",
+          "text": "That should make the lighting bounce off it much more naturally.",
+          "meaning": "그러면 조명이 반사되는 것도 훨씬 자연스러워질 거예요."
+        }
+      ]
+    }
+  ]
+}

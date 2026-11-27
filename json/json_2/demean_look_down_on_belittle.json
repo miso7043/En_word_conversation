@@ -1,0 +1,181 @@
+{
+  "title": "demean / look down on / belittle",
+  "description": [
+    "demean은 \"품위를 떨어뜨리다, 비하하다\", look down on은 \"얕보다, 깔보다\", belittle은 \"깎아내리다, 하찮게 만들다\"라는 뜻의 표현입니다. 셋 다 한국어로는 \"무시하다, 비하하다\"로 번역되기 쉽지만 초점이 서로 다릅니다.",
+    "demean은 사람이나 행동이 가진 존엄과 체면을 떨어뜨릴 때 쓰고, 사람을 직접 깎아내릴 수도 있고 demeaning job처럼 일이나 말이 품위를 해친다고 표현할 수도 있습니다. demean oneself(스스로 품위를 떨어뜨리다)도 자주 쓰입니다. look down on은 마음속 태도에 초점이 있는 구동사로, 자기가 더 우월하다고 여기며 상대를 낮게 보는 것입니다. belittle은 말이나 행동으로 상대나 상대의 성과, 노력, 꿈을 별것 아닌 것처럼 만드는 행위입니다.",
+    "구분 요령: look down on은 \"생각과 태도\"(얕보다), belittle은 \"말로 하찮게 만들기\"(깎아내리다), demean은 \"품위를 떨어뜨리기\"(비하하다)입니다. look down on은 상대에게 아무 말도 하지 않고 속으로만 그럴 수 있지만 belittle과 demean은 눈에 보이는 말이나 행동이 따릅니다. 세 표현 모두 부정적인 의미이며, look down on은 구어에서도 자연스럽고 demean과 belittle은 조금 더 격식 있는 글에서도 쓰입니다.",
+    "예: \"He belittled my project, looked down on my team, and said the work was demeaning.\" (그는 내 프로젝트를 깎아내렸고, 우리 팀을 얕보았고, 그 일이 품위를 떨어뜨린다고 말했어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "[demean] 회의에서 인턴을 비하하는 농담",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did the interns look so uncomfortable in the meeting?",
+          "meaning": "회의에서 인턴들은 왜 그렇게 불편해 보였어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The director kept making jokes that demeaned them in front of everyone.",
+          "meaning": "부장님이 모두 앞에서 계속 그들을 비하하는 농담을 했거든요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "[demean] 스스로 품위를 지키고 싶을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why don’t you just beg him for another chance?",
+          "meaning": "그냥 그 사람한테 한 번만 더 기회 달라고 빌지 그래?"
+        },
+        {
+          "speaker": "B",
+          "text": "I refuse to demean myself like that, no matter how badly I need the job.",
+          "meaning": "아무리 그 일이 절실해도 그렇게까지 내 품위를 깎고 싶지는 않아."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "[demean] 모욕적으로 느껴지는 업무 지시",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you wash your boss’s car like he asked?",
+          "meaning": "사장님이 시킨 대로 차 세차했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No. Asking an employee to do that is demeaning, and it’s not part of my job.",
+          "meaning": "아니. 직원한테 그런 걸 시키는 건 모욕적이고, 내 업무도 아니야."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "[look down on] 학벌에 대한 편견",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Some of my relatives always ask which university I went to.",
+          "meaning": "친척들 중에 몇 분은 늘 내가 어느 대학을 나왔는지 물어봐."
+        },
+        {
+          "speaker": "B",
+          "text": "That’s because they look down on people who didn’t go to a top school.",
+          "meaning": "명문대를 안 나온 사람들을 얕보기 때문이야."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "[look down on] 이웃이 나를 대하는 태도",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why don’t you talk to the woman next door anymore?",
+          "meaning": "옆집 여자분이랑은 왜 더 이상 이야기 안 해?"
+        },
+        {
+          "speaker": "B",
+          "text": "She looks down on us just because we rent and she owns her house.",
+          "meaning": "우리는 월세고 자기는 자가라는 이유만으로 우리를 깔봐."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "[look down on] 직업에 대한 존중",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My dad drives a taxi, and some of my friends laugh about it.",
+          "meaning": "우리 아빠가 택시 기사님인데, 친구 몇 명은 그걸 두고 웃더라."
+        },
+        {
+          "speaker": "B",
+          "text": "Don’t let them get to you. Nobody should look down on honest work.",
+          "meaning": "신경 쓰지 마. 정직하게 일하는 걸 얕봐서는 안 돼."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "[belittle] 상사가 성과를 깎아내릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did the presentation go with your manager?",
+          "meaning": "팀장님과의 발표는 어떻게 됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Terrible. He belittled my project in front of the whole team.",
+          "meaning": "최악이었어. 팀 전체 앞에서 내 프로젝트를 깎아내렸어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "[belittle] 친구의 꿈을 응원할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Everyone says becoming a chef is unrealistic.",
+          "meaning": "다들 요리사가 되는 건 비현실적이라고 해."
+        },
+        {
+          "speaker": "B",
+          "text": "Please don’t belittle her dream. She has worked so hard for it.",
+          "meaning": "그 애 꿈을 하찮게 만들지는 말아줘. 정말 열심히 노력해 왔잖아."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "[belittle] 부부 사이의 말투",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did they have such a big fight at dinner?",
+          "meaning": "저녁 식사에서 왜 그렇게 크게 싸운 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "She always belittles his achievements, so he finally snapped.",
+          "meaning": "그녀가 늘 그의 성과를 깎아내려서 그가 결국 폭발했어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "[비교] look down on vs belittle",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What’s the difference between looking down on someone and belittling them?",
+          "meaning": "누군가를 얕보는 것과 깎아내리는 것은 뭐가 달라?"
+        },
+        {
+          "speaker": "B",
+          "text": "Looking down on someone is an attitude in your mind, but belittling them means making them feel small with your words.",
+          "meaning": "얕보는 건 마음속 태도이고, 깎아내리는 건 말로 상대를 초라하게 만드는 거야."
+        }
+      ]
+    }
+  ]
+}

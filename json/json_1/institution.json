@@ -1,0 +1,101 @@
+{
+  "title": "institution",
+  "description": [
+    "\"기관\", \"제도\", \"시설\"이라는 뜻의 명사입니다.",
+    "대학, 은행, 정부 기관처럼 사회에서 중요한 역할을 하는 조직이나, 결혼·교육처럼 오래 이어져 온 사회 제도를 말할 때 씁니다.",
+    "financial institution(금융기관), educational institution(교육기관)처럼 앞에 수식어를 붙여 자주 쓰며, 어떤 장소나 사람이 오랫동안 그 자리를 지켜 온 명물이라는 비유로도 쓰입니다.",
+    "예: \"She works at a research institution.\" (그녀는 연구 기관에서 일한다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "출신 학교를 물어볼 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Which institution did you graduate from?", "meaning": "어느 학교를 졸업하셨어요?" },
+        { "speaker": "B", "text": "I studied at a small institution in Busan.", "meaning": "부산에 있는 작은 학교에서 공부했어요." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "은행을 고를 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Should I put my savings in this bank?", "meaning": "저축한 돈을 이 은행에 넣어도 될까?" },
+        { "speaker": "B", "text": "It’s a safe financial institution, but compare the interest rates first.", "meaning": "안전한 금융기관이긴 한데, 먼저 이자율부터 비교해 봐." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "결혼에 대해 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Do you think people still believe in marriage?", "meaning": "요즘 사람들이 아직도 결혼을 믿을까?" },
+        { "speaker": "B", "text": "Marriage is an old institution, but it keeps changing with the times.", "meaning": "결혼은 오래된 제도지만, 시대에 따라 계속 변하고 있어." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "회사의 터줏대감을 소개할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Who’s that man everyone says hello to?", "meaning": "다들 인사하는 저 분은 누구세요?" },
+        { "speaker": "B", "text": "That’s Mr. Kim. He’s been here for thirty years. He’s an institution in this company.", "meaning": "김 선생님이세요. 여기 30년째 계세요. 이 회사의 터줏대감이시죠." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "맛집 이야기를 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is that noodle shop really worth the wait?", "meaning": "저 국숫집, 기다릴 만한 가치가 정말 있어?" },
+        { "speaker": "B", "text": "Totally. It’s a local institution. People have been coming for fifty years.", "meaning": "당연하지. 동네의 명물이야. 50년째 사람들이 찾아오고 있어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "뉴스를 보며 신뢰에 대해 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why are so many people angry at the government?", "meaning": "왜 이렇게 많은 사람들이 정부에 화가 나 있는 거야?" },
+        { "speaker": "B", "text": "They’re losing trust in public institutions after the scandal.", "meaning": "그 스캔들 이후로 공공기관에 대한 신뢰를 잃어 가고 있어서야." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "연구원 일을 소개할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Where do you work these days?", "meaning": "요즘 어디서 일하세요?" },
+        { "speaker": "B", "text": "I joined a research institution that studies climate change.", "meaning": "기후 변화를 연구하는 연구 기관에 들어갔어요." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "기부처를 정할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I want to donate, but I don’t know where.", "meaning": "기부하고 싶은데 어디에 해야 할지 모르겠어." },
+        { "speaker": "B", "text": "Choose a charitable institution that publishes how it spends the money.", "meaning": "돈을 어떻게 쓰는지 공개하는 자선 단체를 골라 봐." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "가족의 돌봄 시설을 알아볼 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How is your grandmother doing?", "meaning": "할머니는 어떻게 지내셔?" },
+        { "speaker": "B", "text": "She moved into a care institution near our house, so we can visit her every day.", "meaning": "우리 집 근처 돌봄 시설로 옮기셔서 매일 찾아뵐 수 있어." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "국제 정세를 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Can one country solve this problem alone?", "meaning": "한 나라가 이 문제를 혼자 해결할 수 있을까?" },
+        { "speaker": "B", "text": "Not really. We need strong international institutions to work together.", "meaning": "그렇지 않아. 서로 협력하려면 강력한 국제기구가 필요해." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "title": "significance",
+  "description": [
+    "[명사] 중요성, 의의 / 의미, 뜻",
+    "단순히 '중요하다'는 사실을 넘어, 어떤 사건·발견·결정 등이 역사적, 사회적, 혹은 개인적으로 가지는 깊은 가치와 파급력(중대한 의미)을 강조할 때 쓰입니다.",
+    "'importance'(중요성)와 자주 바꿔 쓸 수 있지만, 'importance'가 일상적이고 실용적인 중요도를 폭넓게 가리킨다면, 'significance'는 조금 더 격식 있고 '숨겨진 의미나 장기적인 의의·가치'를 부각하는 뉘앙스가 강합니다. 통계학에서는 '유의성(statistical significance)'이라는 전문 용어로도 쓰입니다.",
+    "Few people realized the historical significance of the discovery at the time. (당시에는 그 발견이 지닌 역사적 의의를 깨달은 사람이 거의 없었다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "역사적 발견의 가치 설명하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is everyone making such a big deal about those ancient pottery fragments?",
+          "meaning": "사람들이 왜 그 고대 도자기 파편들을 두고 그렇게 야단법석인 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because their historical significance is huge—they prove trade existed here 3,000 years ago.",
+          "meaning": "역사적 의의가 엄청나기 때문이야—3,000년 전에도 이곳에 무역이 존재했다는 걸 증명하거든."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, wow. I didn't realize those tiny pieces could rewrite local history.",
+          "meaning": "오, 와. 그 작은 조각들이 지역 역사를 다시 쓸 수 있을 줄은 몰랐네."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "가족 유품에 담긴 의미 나누기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You always wear that old silver pocket watch on special occasions.",
+          "meaning": "넌 특별한 날마다 항상 그 낡은 은색 회중시계를 차고 나오더라."
+        },
+        {
+          "speaker": "B",
+          "text": "It belonged to my grandfather, so it holds deep personal significance for me.",
+          "meaning": "할아버지 유품이라 나한테는 개인적으로 아주 깊은 의미가 담겨 있거든."
+        },
+        {
+          "speaker": "A",
+          "text": "That's really sweet. It's wonderful to keep his memory alive like that.",
+          "meaning": "정말 따뜻하다. 그렇게 할아버지와의 추억을 간직하는 건 참 멋진 일이야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "연구 데이터의 통계적 유의성 논의하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the clinical trial results show a clear improvement with the new drug?",
+          "meaning": "임상시험 결과에서 신약의 뚜렷한 개선 효과가 나타났나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The numbers look promising, though we still need to verify their statistical significance.",
+          "meaning": "수치는 긍정적으로 보이지만, 통계적 유의성을 여전히 검증해야 합니다."
+        },
+        {
+          "speaker": "A",
+          "text": "Right, we can't draw any conclusions until the sample size is large enough.",
+          "meaning": "맞아요, 표본 크기가 충분히 커질 때까지는 어떤 결론도 내릴 수 없죠."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "신규 파트너십의 전략적 중요성 강조하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How will this merger impact our company's position in the Asian market?",
+          "meaning": "이번 합병이 아시아 시장에서 우리 회사의 입지에 어떤 영향을 미칠까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We shouldn't underestimate the strategic significance of gaining their distribution network.",
+          "meaning": "그들의 유통망을 확보하는 것이 지닌 전략적 중요성을 과소평가해서는 안 됩니다."
+        },
+        {
+          "speaker": "A",
+          "text": "True, it will cut our shipping times in half across the entire region.",
+          "meaning": "맞아요, 그 지역 전역의 배송 시간을 절반으로 줄여줄 테니까요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "명절 풍습의 유래와 뜻 물어보기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What is the cultural significance of lighting lanterns during this festival?",
+          "meaning": "이 축제 기간에 등불을 밝히는 건 어떤 문화적 의미가 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "It symbolizes letting go of past misfortunes and welcoming good luck for the new year.",
+          "meaning": "과거의 불운을 떠나보내고 새해의 행운을 맞이한다는 상징적인 뜻이 있어요."
+        },
+        {
+          "speaker": "A",
+          "text": "Seeing thousands of glowing lights floating in the sky makes it even more moving.",
+          "meaning": "수천 개의 빛나는 등불이 하늘에 떠 있는 걸 보니 훨씬 더 감동적이네요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "환경 보호 정책의 중요성 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think banning single-use plastics in one city really makes a difference?",
+          "meaning": "한 도시에서 일회용 플라스틱을 금지한다고 해서 정말 차이가 생길까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Beyond cutting waste, its symbolic significance inspires neighboring cities to follow suit.",
+          "meaning": "쓰레기를 줄이는 걸 넘어서, 그 상징적 의의가 인근 도시들도 뒤따르도록 영감을 주잖아."
+        },
+        {
+          "speaker": "A",
+          "text": "Good point. Big environmental movements always start with local action.",
+          "meaning": "좋은 지적이야. 큰 환경 운동은 언제나 지역사회의 행동에서 시작되니까."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "예술 작품 속 상징물 해석하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you noticed how the artist painted an hourglass in the corner of every portrait?",
+          "meaning": "화가가 모든 초상화 구석에 모래시계를 그려 넣은 거 눈치챘어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, art historians have debated the exact significance of that motif for centuries.",
+          "meaning": "응, 미술사학자들이 수 세기 동안 그 모티프의 정확한 의미를 두고 논쟁해 왔대."
+        },
+        {
+          "speaker": "A",
+          "text": "To me, it feels like a quiet reminder of how fleeting youth and beauty are.",
+          "meaning": "내 생각엔 젊음과 아름다움이 얼마나 덧없는지를 조용히 일깨워 주는 장치 같아."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "작은 친절의 의미 되새기기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I feel like I barely did anything to help, just listened to him vent for an hour.",
+          "meaning": "그냥 한 시간 동안 하소연 들어준 것밖에 없어서 별로 도움이 못 된 것 같아."
+        },
+        {
+          "speaker": "B",
+          "text": "Don't sell yourself short—you don't know the significance of simply being there for someone.",
+          "meaning": "자신을 너무 낮추지 마—누군가의 곁에 그저 있어 주는 게 얼마나 큰 의미인지 넌 잘 몰라서 그래."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks for saying that. He did seem much calmer before he left.",
+          "meaning": "그렇게 말해줘서 고마워. 가기 전에 훨씬 차분해 보이긴 했어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "우연한 사건에 과도한 의미 부여 말리기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The CEO didn't say hello to me in the elevator this morning. Do you think I'm getting fired?",
+          "meaning": "오늘 아침 엘리베이터에서 대표님이 나한테 인사를 안 하셨어. 나 해고되는 걸까?"
+        },
+        {
+          "speaker": "B",
+          "text": "You're reading way too much significance into it. He probably just had a lot on his mind.",
+          "meaning": "거기에 너무 과도한 의미를 부여하고 있어. 그냥 머릿속에 생각할 게 많으셨던 거겠지."
+        },
+        {
+          "speaker": "A",
+          "text": "Haha, you're right. I need to stop overthinking every little interaction.",
+          "meaning": "하하, 네 말이 맞아. 사소한 행동 하나하나에 지나치게 의미를 두는 걸 그만둬야겠어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "새로운 기술 특허의 가치 평가하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our R&D team finally received approval for the solid-state battery patent.",
+          "meaning": "우리 연구개발팀이 마침내 전고체 배터리 특허 승인을 받았어요."
+        },
+        {
+          "speaker": "B",
+          "text": "That's huge! Investors will immediately recognize the commercial significance of this breakthrough.",
+          "meaning": "엄청난 소식이네요! 투자자들도 이 돌파구가 지닌 상업적 가치를 즉시 알아볼 겁니다."
+        },
+        {
+          "speaker": "A",
+          "text": "Let's prepare a press release to highlight how it doubles battery lifespan.",
+          "meaning": "배터리 수명을 두 배로 늘려준다는 점을 강조하는 보도자료를 준비합시다."
+        }
+      ]
+    }
+  ]
+}

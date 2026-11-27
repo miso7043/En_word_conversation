@@ -1,0 +1,101 @@
+{
+  "title": "spark",
+  "description": [
+    "\"불꽃\", \"불똥\", \"계기\"라는 뜻의 명사이면서, \"촉발하다\", \"불러일으키다\"라는 뜻의 동사입니다.",
+    "무언가가 갑자기 시작되거나 어떤 감정, 논쟁, 관심 등을 불러일으킬 때 사용합니다.",
+    "동사로 쓰일 때는 cause나 trigger와 비슷하지만 '작은 계기가 큰 반응으로 번지는' 뉘앙스가 있고, spark a debate, spark interest, spark joy처럼 자주 쓰입니다. 명사로는 a spark of hope(희망의 불씨)처럼 비유적으로도 많이 씁니다.",
+    "예: \"Her speech sparked a heated debate.\" (그녀의 연설은 뜨거운 논쟁을 불러일으켰다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "캠핑에서 불을 피울 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why won’t the fire start?", "meaning": "불이 왜 안 붙지?" },
+        { "speaker": "B", "text": "The wood is damp. I can’t even get a spark.", "meaning": "나무가 축축해. 불똥조차 안 튀네." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "회의에서 논쟁이 벌어졌을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What started the argument in the meeting?", "meaning": "회의에서 무슨 일로 말다툼이 시작됐어?" },
+        { "speaker": "B", "text": "His comment about the budget sparked the whole thing.", "meaning": "예산에 대한 그 사람의 발언이 발단이 됐어." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "새로운 취미에 관심이 생겼을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How did you get into photography?", "meaning": "사진은 어떻게 시작하게 됐어?" },
+        { "speaker": "B", "text": "A documentary I watched sparked my interest.", "meaning": "봤던 다큐멘터리가 관심을 불러일으켰어." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "연인 사이에 설렘이 사라졌을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Do you still love him?", "meaning": "아직 그 사람 사랑해?" },
+        { "speaker": "B", "text": "I care about him, but the spark is gone.", "meaning": "아끼긴 하는데 설렘은 사라졌어." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "집 정리로 기쁨을 느낄 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why are you getting rid of so many clothes?", "meaning": "옷을 왜 그렇게 많이 버려?" },
+        { "speaker": "B", "text": "If something doesn’t spark joy, I let it go.", "meaning": "설렘을 주지 않는 건 보내주기로 했어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "뉴스에서 사고 원인을 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Do they know what caused the fire at the factory?", "meaning": "공장 화재 원인이 뭔지 알아냈대?" },
+        { "speaker": "B", "text": "A faulty wire sparked it, according to the report.", "meaning": "보고서에 따르면 불량 전선에서 불꽃이 튀어 시작됐대." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "힘든 상황에서 희망을 찾을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are you still feeling hopeless about the job search?", "meaning": "구직 때문에 아직도 막막해?" },
+        { "speaker": "B", "text": "Not anymore. That interview gave me a spark of hope.", "meaning": "이제 아니야. 그 면접이 희망의 불씨를 줬어." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "SNS 게시물이 화제가 됐을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is everyone talking about that post?", "meaning": "다들 왜 그 게시물 얘기를 해?" },
+        { "speaker": "B", "text": "It sparked outrage online because people thought it was unfair.", "meaning": "불공평하다고 생각한 사람들이 많아서 온라인에서 분노를 불러일으켰어." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "학생에게 호기심을 불러일으킬 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How do you keep your students so engaged?", "meaning": "학생들이 어떻게 그렇게 수업에 집중하게 해요?" },
+        { "speaker": "B", "text": "I try to spark their curiosity with a surprising question.", "meaning": "깜짝 놀랄 질문으로 호기심을 자극하려고 해요." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "아이디어가 갑자기 떠올랐을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What made you come up with this idea?", "meaning": "이 아이디어는 어떻게 떠올렸어?" },
+        { "speaker": "B", "text": "A chat with an old friend sparked it. It just came to me.", "meaning": "옛 친구와 나눈 대화가 계기가 됐어. 불현듯 떠올랐지." }
+      ]
+    }
+  ]
+}

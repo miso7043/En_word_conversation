@@ -1,0 +1,181 @@
+{
+  "title": "preclude",
+  "description": [
+    "동사 (타동사): ~을 불가능하게 하다, 배제하다, 미리 막다",
+    "어떤 조건, 상황, 규칙 또는 선행 사건으로 인해 특정 결과나 가능성이 원천적으로 차단되거나 성립할 수 없게 만들 때 주로 격식 있는 맥락에서 사용됩니다.",
+    "prevent가 물리적·직접적 방해나 예방에 폭넓게 쓰이는 반면, preclude는 논리적·제도적·상황적 양립 불가능성 때문에 애초에 선택지나 가능성에서 배제됨을 강조합니다. (명사형: preclusion)",
+    "His busy schedule precludes him from taking on any additional projects. (그의 바쁜 일정 때문에 그는 추가 프로젝트를 맡는 것이 불가능하다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "계약 조항과 겸업 금지",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I do some freelance consulting on the side after joining the firm?",
+          "meaning": "회사에 입사한 후에 부업으로 프리랜서 컨설팅을 좀 해도 될까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Actually, our employment contract strictly precludes working for any outside clients.",
+          "meaning": "사실 우리 고용 계약서에는 외부 고객을 위해 일하는 것이 엄격히 금지되어 있습니다."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "지원 자격 요건 미달",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does lacking a master's degree preclude me from applying for the research position?",
+          "meaning": "석사 학위가 없으면 그 연구직에 지원하는 것 자체가 불가능한가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not necessarily, provided you have at least five years of relevant industry experience.",
+          "meaning": "꼭 그렇지는 않습니다. 관련 업계 경력이 최소 5년 이상 있다면 지원할 수 있습니다."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "예산 제약으로 인한 기능 축소",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are we still planning to include custom animations in the mobile app launch?",
+          "meaning": "모바일 앱 출시 버전에 맞춤형 애니메이션을 포함할 계획이 여전히 유효한가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Unfortunately, the recent budget cuts preclude us from hiring an external motion designer.",
+          "meaning": "안타깝게도 최근 예산 삭감으로 인해 외부 모션 디자이너를 고용하는 것이 불가능해졌습니다."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "악천후와 야외 행사 취소 가능성",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think the heavy rain will preclude an outdoor ceremony tomorrow?",
+          "meaning": "내일 폭우 때문에 야외 시상식을 여는 게 불가능할 것 같나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we should move everything into the main auditorium just to be safe.",
+          "meaning": "네, 안전을 위해서라도 모든 행사를 대강당 안으로 옮겨야 할 것 같습니다."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "법적 합의와 추가 소송 배제",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "If we sign this settlement agreement, can we still seek damages later?",
+          "meaning": "이 합의서에 서명하면 나중에라도 손해배상을 청구할 수 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, signing it precludes any future legal action regarding this dispute.",
+          "meaning": "아니요, 서명하는 순간 이 분쟁과 관련된 향후 모든 법적 조치가 원천 배제됩니다."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "건강 상태와 격렬한 운동 제한",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The doctor said my knee injury precludes high-impact running for six months.",
+          "meaning": "의사 선생님이 내 무릎 부상 때문에 6개월 동안은 충격이 큰 달리기를 할 수 없다고 하셨어."
+        },
+        {
+          "speaker": "B",
+          "text": "That's tough, but swimming or cycling could be great low-impact alternatives.",
+          "meaning": "힘들겠지만 수영이나 자전거 타기가 충격이 적은 훌륭한 대안이 될 수 있을 거야."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "일정 충돌로 인한 참석 불가",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Will you be able to make it to the regional conference in Chicago next week?",
+          "meaning": "다음 주 시카고에서 열리는 지역 컨퍼런스에 참석하실 수 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "My prior commitment to speak in Berlin precludes my attendance this year.",
+          "meaning": "베를린에서 강연하기로 한 선약 때문에 올해는 참석이 불가능합니다."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "작은 오류와 전체 가설 폐기 여부",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "There's a slight discrepancy in the initial dataset. Should we scrap the whole theory?",
+          "meaning": "초기 데이터셋에 약간의 불일치가 있습니다. 이론 전체를 폐기해야 할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "A minor anomaly doesn't preclude the possibility that our core hypothesis is still valid.",
+          "meaning": "사소한 변칙 하나가 우리의 핵심 가설이 여전히 유효할 가능성까지 배제하지는 않습니다."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "보안 규정과 개인 기기 반입 금지",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I bring my personal laptop into the data center to run diagnostics?",
+          "meaning": "진단 프로그램을 돌리려고 제 개인 노트북을 데이터 센터 안으로 가져가도 될까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, company security protocols strictly preclude unauthorized devices in that zone.",
+          "meaning": "죄송하지만 회사 보안 규정상 해당 구역에는 인가되지 않은 기기 반입이 엄격히 금지되어 있습니다."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "연령과 새로운 도전의 관계",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Sometimes I feel like starting a new career at my age is too risky.",
+          "meaning": "가끔 내 나이에 새로운 커리어를 시작하는 건 너무 위험한 일처럼 느껴져."
+        },
+        {
+          "speaker": "B",
+          "text": "Age shouldn't preclude anyone from pursuing something they are genuinely passionate about.",
+          "meaning": "나이가 누군가 진정으로 열정을 가진 일을 추구하는 걸 가로막아서는 안 되지."
+        }
+      ]
+    }
+  ]
+}

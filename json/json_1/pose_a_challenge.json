@@ -1,0 +1,101 @@
+{
+  "title": "pose a challenge",
+  "description": [
+    "\"도전 과제를 안겨주다\", \"어려움을 초래하다\", \"난제로 작용하다\"라는 뜻의 관용 표현입니다.",
+    "어떤 사람, 상황, 변화가 누군가에게 해결하거나 극복해야 할 어려움을 만들어 낼 때 씁니다.",
+    "주어는 사람보다 상황이나 사물인 경우가 많고, 'pose a serious challenge', 'pose a new challenge'처럼 형용사를 붙여 어려움의 정도를 나타내기도 합니다. 뉴스, 업무 보고, 발표처럼 약간 격식 있는 자리에서 자주 쓰이며, 뒤에 'to + 대상'을 붙여 누구에게 어려움이 되는지 말합니다.",
+    "예: \"The new regulations pose a challenge to small businesses.\" (새 규정은 소규모 사업체들에게 어려움을 안겨줍니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "신입 직원 교육에 대해 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How’s the training for the new hires going?", "meaning": "신입 직원 교육은 어떻게 되어 가고 있어요?" },
+        { "speaker": "B", "text": "Pretty well, but the language barrier does pose a challenge.", "meaning": "꽤 잘 되고 있는데, 언어 장벽이 확실히 어려움이 되고 있어요." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "등산 계획을 세울 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Should we hike Hallasan in January?", "meaning": "1월에 한라산 등반 갈까?" },
+        { "speaker": "B", "text": "The snow and ice could pose a serious challenge, so we need proper gear.", "meaning": "눈과 얼음이 큰 난관이 될 수 있으니까 제대로 된 장비가 필요해." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "기후 변화 문제를 토론할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why are scientists so worried about rising sea levels?", "meaning": "과학자들은 왜 해수면 상승을 그렇게 걱정하는 거죠?" },
+        { "speaker": "B", "text": "Because they pose a major challenge to coastal cities around the world.", "meaning": "전 세계 해안 도시들에 큰 난제를 안겨주니까요." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "까다로운 고객을 상대할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did the client reject our proposal again?", "meaning": "그 고객은 왜 우리 제안을 또 거절했대요?" },
+        { "speaker": "B", "text": "Their strict budget poses a challenge for everything we suggest.", "meaning": "그쪽의 빠듯한 예산이 우리가 제안하는 모든 것에 걸림돌이 되고 있어요." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "육아의 어려움을 털어놓을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You look exhausted. Is the baby sleeping okay?", "meaning": "너 너무 피곤해 보여. 아기는 잘 자?" },
+        { "speaker": "B", "text": "Honestly, nights are posing a real challenge for us right now.", "meaning": "솔직히 요즘은 밤이 우리한테 정말 힘든 시간이야." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "새로운 기술 도입을 논의할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is AI going to replace our design team?", "meaning": "AI가 우리 디자인 팀을 대체하게 될까요?" },
+        { "speaker": "B", "text": "It won’t replace us, but it has posed new challenges for how we work.", "meaning": "우리를 대체하지는 않겠지만, 우리의 일하는 방식에는 새로운 도전 과제를 던져 왔어요." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "스포츠 경기를 앞두고 상대 팀을 평가할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are you nervous about Saturday’s match?", "meaning": "토요일 경기 앞두고 긴장돼?" },
+        { "speaker": "B", "text": "A little. Their new striker poses a challenge for our defense.", "meaning": "조금. 그쪽 새 공격수가 우리 수비에 부담스러운 상대거든." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "이사한 도시에 적응할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How are you finding life in Seoul so far?", "meaning": "지금까지 서울 생활은 어때요?" },
+        { "speaker": "B", "text": "I love it, though the cost of housing poses quite a challenge.", "meaning": "정말 좋아요. 다만 집값이 꽤 큰 부담이긴 해요." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "학업 중 과제의 난이도를 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did you finish the physics assignment?", "meaning": "물리 과제 다 끝냈어?" },
+        { "speaker": "B", "text": "Not yet. The last problem posed a challenge I wasn’t ready for.", "meaning": "아직. 마지막 문제가 내가 준비 안 된 난관이었어." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "농장 운영의 변수를 설명할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did your strawberry harvest drop this year?", "meaning": "올해 딸기 수확량은 왜 줄었어요?" },
+        { "speaker": "B", "text": "The unusually hot summer posed a challenge we couldn’t fully control.", "meaning": "유난히 더웠던 여름이 우리가 완전히 통제할 수 없는 어려움으로 작용했어요." }
+      ]
+    }
+  ]
+}

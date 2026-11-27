@@ -1,0 +1,101 @@
+{
+  "title": "take credit for",
+  "description": [
+    "\"~의 공을 차지하다\", \"~을 자기 공으로 돌리다\", \"~의 공로를 인정받다\"라는 뜻의 관용 표현입니다.",
+    "어떤 일의 성과나 결과를 자신이 해낸 것처럼 내세우거나, 실제로 한 일에 대해 공을 인정받을 때 사용합니다.",
+    "남이 한 일을 가로채는 부정적 뉘앙스로 자주 쓰이지만, 'deserve to take credit for'처럼 정당하게 공을 인정받는 긍정적 의미로도 쓰입니다. 보통 'take credit for + 일/성과', 'take credit for -ing' 형태로 씁니다.",
+    "예: \"He always takes credit for other people's work.\" (그는 항상 다른 사람이 한 일을 자기 공으로 가로챈다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "동료가 내 아이디어를 가로챘을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why do you look so upset after the meeting?", "meaning": "회의 끝나고 왜 그렇게 기분이 안 좋아 보여?" },
+        { "speaker": "B", "text": "Mark took credit for my idea in front of the whole team.", "meaning": "마크가 팀 전체 앞에서 내 아이디어를 자기 공으로 가로챘어." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "팀 프로젝트가 성공했을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Congratulations! The launch was a huge success.", "meaning": "축하해요! 출시가 대성공이었어요." },
+        { "speaker": "B", "text": "Thanks, but I can’t take credit for it. The whole team worked really hard.", "meaning": "고마워요, 하지만 제 공이라고 할 수는 없어요. 팀 전체가 정말 열심히 했거든요." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "상사의 태도에 불만을 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is your manager still being difficult?", "meaning": "네 매니저는 아직도 까다롭게 굴어?" },
+        { "speaker": "B", "text": "Yes. She never gives us feedback, but she takes credit for everything we do.", "meaning": "응. 피드백은 하나도 안 주면서 우리가 한 건 전부 자기 공으로 삼아." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "아이들이 만든 요리를 칭찬할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Wow, this cake is amazing! Did you bake it?", "meaning": "와, 이 케이크 정말 맛있다! 네가 구웠어?" },
+        { "speaker": "B", "text": "My daughter did most of it. I only helped, so I won’t take credit for it.", "meaning": "딸이 대부분 했어. 난 도왔을 뿐이라 내 공이라고 하진 않을래." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "학교 과제에서 공정하게 평가받고 싶을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why are you so angry at your group members?", "meaning": "조원들한테 왜 그렇게 화가 났어?" },
+        { "speaker": "B", "text": "They did nothing, but they’re taking credit for the final report.", "meaning": "걔네는 아무것도 안 했으면서 최종 보고서의 공은 자기들이 가져가고 있어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "정당하게 공을 인정받아야 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You should tell the boss what you did. You deserve to take credit for it.", "meaning": "상사한테 네가 한 일을 말해야 해. 네 공을 인정받을 자격이 있어." },
+        { "speaker": "B", "text": "I know, but I don’t like bragging about myself.", "meaning": "알아, 근데 나는 자랑하는 거 별로 안 좋아해." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "정치인의 성과 주장에 대해 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The mayor says the new park was his idea.", "meaning": "시장이 새 공원이 자기 아이디어였다고 하더라." },
+        { "speaker": "B", "text": "Typical. Politicians love to take credit for things they didn’t even start.", "meaning": "뻔하지. 정치인들은 시작하지도 않은 일의 공을 가로채는 걸 좋아하잖아." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "친구의 성공을 대신 자랑하는 친구에게",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I told Jenny to apply for that job, so I basically got her the position.", "meaning": "내가 제니한테 그 일자리에 지원하라고 했으니까, 사실상 내가 취직시켜 준 거나 마찬가지야." },
+        { "speaker": "B", "text": "Come on, you can’t take credit for her success. She earned it herself.", "meaning": "에이, 제니의 성공을 네 공으로 돌릴 순 없지. 걔가 스스로 이뤄낸 거야." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "여행 계획이 잘 풀렸을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "This hotel is perfect, and the weather is great!", "meaning": "이 호텔 완벽하고 날씨도 너무 좋아!" },
+        { "speaker": "B", "text": "I’ll gladly take credit for the hotel, but not for the weather!", "meaning": "호텔은 기꺼이 내 공이라고 할게, 근데 날씨는 아니야!" }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "과거에 공을 빼앗긴 경험을 털어놓을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did you leave your last company?", "meaning": "전 직장은 왜 그만뒀어요?" },
+        { "speaker": "B", "text": "My boss kept taking credit for my work, so I finally decided to quit.", "meaning": "상사가 계속 제 일의 공을 가로채서 결국 그만두기로 했어요." }
+      ]
+    }
+  ]
+}

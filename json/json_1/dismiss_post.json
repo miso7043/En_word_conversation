@@ -1,0 +1,101 @@
+{
+  "title": "dismiss someone from one's post / dismiss someone from office",
+  "description": [
+    "\"~를 직위에서 해임하다\", \"~를 자리에서 물러나게 하다\", \"~를 공직에서 파면하다\"라는 뜻의 관용 표현입니다.",
+    "조직이나 공공기관에서 누군가를 맡고 있던 직책이나 공직에서 공식적으로 내보내는 상황에서 씁니다.",
+    "dismiss someone from one's post는 회사, 학교, 팀 등 일반적인 직책이나 자리에서 해임할 때, dismiss someone from office는 시장, 장관, 대통령 같은 공직이나 선출직에서 파면할 때 주로 쓰며, 둘 다 격식 있는 표현이라 뉴스나 공식 문서에 자주 나오고 수동태(be dismissed from ...)로도 흔히 쓰입니다.",
+    "예: \"The board voted to dismiss the director from his post, while parliament moved to dismiss the minister from office.\" (이사회는 그 이사를 직위에서 해임하기로 표결했고, 의회는 장관을 파면하려고 움직였다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "감사 후 팀장이 해임될 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is Mr. Han packing up his desk?", "meaning": "한 부장님은 왜 책상을 정리하고 계세요?" },
+        { "speaker": "B", "text": "The board decided to dismiss him from his post after the audit.", "meaning": "감사 이후에 이사회가 그분을 직위에서 해임하기로 했대요." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "시장이 뇌물 스캔들로 파면될 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did the mayor really lose his job?", "meaning": "시장이 정말 자리를 잃었어요?" },
+        { "speaker": "B", "text": "Yes, the council voted to dismiss him from office over the bribery scandal.", "meaning": "네, 시의회가 뇌물 스캔들 때문에 그를 파면하기로 표결했어요." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "은폐 사건으로 교장이 해임될 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What happened to the school principal?", "meaning": "그 학교 교장 선생님은 어떻게 된 거예요?" },
+        { "speaker": "B", "text": "She was dismissed from her post for covering up the incident.", "meaning": "그 사건을 은폐해서 직위에서 해임됐어요." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "대통령 파면 절차를 물을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Can the president be removed before her term ends?", "meaning": "대통령이 임기가 끝나기 전에 물러나게 할 수 있나요?" },
+        { "speaker": "B", "text": "Only if the court agrees to dismiss her from office.", "meaning": "법원이 파면에 동의할 때만 가능해요." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "연패에 빠진 감독의 거취를 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is the coach safe after this losing streak?", "meaning": "이 연패 이후에도 감독님은 괜찮을까요?" },
+        { "speaker": "B", "text": "I doubt it. The club may dismiss him from his post by Friday.", "meaning": "글쎄요. 구단이 금요일까지 그를 해임할지도 몰라요." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "인기 없던 주지사를 평가할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why was the governor so unpopular?", "meaning": "그 주지사는 왜 그렇게 인기가 없었어요?" },
+        { "speaker": "B", "text": "Because he refused to dismiss corrupt officials from office.", "meaning": "부패한 관리들을 공직에서 내보내길 거부했거든요." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "구조조정이 걱정될 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are you worried about the restructuring?", "meaning": "구조조정 때문에 걱정돼요?" },
+        { "speaker": "B", "text": "A little. They could dismiss me from my post without any warning.", "meaning": "조금요. 아무 예고 없이 저를 해임할 수도 있잖아요." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "정치학 시험 문제를 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What’s the essay question on the politics exam?", "meaning": "정치학 시험 논술 문제가 뭐였어?" },
+        { "speaker": "B", "text": "It asks when a legislature has the right to dismiss a minister from office.", "meaning": "입법부가 언제 장관을 파면할 권리가 있는지를 묻는 문제야." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "부당 해임 소송을 설명할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did he sue the company?", "meaning": "그는 왜 회사를 고소했어요?" },
+        { "speaker": "B", "text": "He claims he was unfairly dismissed from his post while he was on leave.", "meaning": "휴직 중에 부당하게 직위에서 해임됐다고 주장해요." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "파면된 장관의 근황을 물을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Whatever happened to that minister?", "meaning": "그 장관은 그 뒤로 어떻게 됐어요?" },
+        { "speaker": "B", "text": "After being dismissed from office, he disappeared from public life.", "meaning": "파면된 뒤로는 공적인 활동에서 자취를 감췄어요." }
+      ]
+    }
+  ]
+}

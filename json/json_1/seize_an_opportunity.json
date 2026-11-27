@@ -1,0 +1,181 @@
+{
+  "title": "seize an opportunity / seize the opportunity",
+  "description": [
+    "\"기회를 붙잡다\", \"기회를 놓치지 않고 활용하다\", \"기회를 포착하다\"라는 뜻의 관용 표현입니다.",
+    "좋은 기회가 왔을 때 망설이지 않고 재빨리 행동으로 옮겨 그 기회를 내 것으로 만든다는 의미로 씁니다.",
+    "'seize an opportunity'는 일반적인 기회를, 'seize the opportunity'는 말하는 사람과 듣는 사람이 모두 아는 특정한 기회를 가리킵니다. 'seize'는 꽉 움켜쥔다는 느낌의 동사라서 기회가 곧 사라질 수 있다는 뉘앙스가 있고, 면접, 연설, 비즈니스 상황에서 자주 쓰이는 약간 격식 있는 표현입니다.",
+    "예: \"She seized the opportunity to work abroad.\" (그녀는 해외에서 일할 기회를 놓치지 않고 붙잡았습니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "해외 근무 제안을 받았을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My boss offered me a spot in the Singapore office.",
+          "meaning": "상사가 싱가포르 지사 자리를 제안했어."
+        },
+        {
+          "speaker": "B",
+          "text": "Wow, you should seize an opportunity like that right away!",
+          "meaning": "와, 그런 기회는 바로 붙잡아야지!"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "승진 제안을 받았을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "They offered me the team lead position, but I’m not sure I’m ready.",
+          "meaning": "팀장 자리를 제안받았는데, 내가 준비가 됐는지 모르겠어."
+        },
+        {
+          "speaker": "B",
+          "text": "Seize the opportunity! You’ll learn more than you think.",
+          "meaning": "그 기회를 잡아! 생각보다 훨씬 많이 배우게 될 거야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "창업 아이디어를 고민할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think now is a good time to start my own business?",
+          "meaning": "지금이 내 사업을 시작하기 좋은 때일까?"
+        },
+        {
+          "speaker": "B",
+          "text": "The market is wide open. Smart founders seize an opportunity like this.",
+          "meaning": "시장이 활짝 열려 있어. 똑똑한 창업가는 이런 기회를 놓치지 않아."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "유학을 결심한 이유를 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What made you decide to study in Canada?",
+          "meaning": "캐나다에서 공부하기로 결심한 이유가 뭐예요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I got a full scholarship, so I seized the opportunity.",
+          "meaning": "전액 장학금을 받아서 그 기회를 붙잡았어요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "면접에서 지원 동기를 설명할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did you leave your previous job?",
+          "meaning": "이전 직장은 왜 그만두셨나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I wanted to seize an opportunity to lead a bigger team.",
+          "meaning": "더 큰 팀을 이끌 기회를 잡고 싶었습니다."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "유명 인사를 만났을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you actually get to talk to the director at the festival?",
+          "meaning": "영화제에서 감독님과 실제로 얘기해 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I seized the opportunity to ask him about his next film.",
+          "meaning": "응, 그 기회를 놓치지 않고 다음 작품에 대해 물어봤어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "여행 중 즉흥 일정을 제안할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "A local just invited us to a traditional wedding tonight.",
+          "meaning": "현지인이 오늘 밤 전통 결혼식에 우리를 초대했어."
+        },
+        {
+          "speaker": "B",
+          "text": "Let’s go! We may never seize an opportunity like this again.",
+          "meaning": "가자! 이런 기회는 다시 못 잡을지도 몰라."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "팀이 신제품 출시 타이밍을 논의할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The market is empty right now. Are we ready to launch?",
+          "meaning": "지금 시장이 비어 있어요. 우리 출시할 준비 됐나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We have to seize the opportunity before someone else does.",
+          "meaning": "다른 누가 선수 치기 전에 이 기회를 잡아야 해요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "후회되는 선택을 돌아볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you ever regret turning down that scholarship?",
+          "meaning": "그 장학금을 거절한 거 후회한 적 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Every day. I wish I had seized an opportunity that rare.",
+          "meaning": "매일. 그렇게 드문 기회를 잡았더라면 좋았을 텐데."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "농장 일을 배울 기회가 생겼을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "A veteran farmer says he’ll teach me about smart greenhouses.",
+          "meaning": "베테랑 농부 한 분이 스마트 온실에 대해 가르쳐 주신대."
+        },
+        {
+          "speaker": "B",
+          "text": "That’s great. If I were you, I’d seize the opportunity right away.",
+          "meaning": "잘됐다. 내가 너라면 그 기회를 바로 잡겠어."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "title": "evasion",
+  "description": [
+    "\"회피\", \"모면\", \"얼버무림\"이라는 뜻의 명사입니다.",
+    "세금, 책임, 질문, 법적 의무처럼 마주해야 할 것을 교묘하게 피하거나 빠져나갈 때 사용합니다.",
+    "주로 tax evasion(탈세), draft evasion(병역 기피)처럼 불법적이거나 비난받을 만한 회피를 가리키며, 'avoidance'보다 부정적이고 의도적인 느낌이 강합니다.",
+    "예: \"He was charged with tax evasion after the audit.\" (그는 세무 조사 후 탈세 혐의로 기소되었다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "탈세 혐의로 기소되었을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is the businessman on the news again?", "meaning": "그 사업가는 왜 또 뉴스에 나와?" },
+        { "speaker": "B", "text": "He’s been charged with tax evasion for hiding millions in offshore accounts.", "meaning": "해외 계좌에 수백만 달러를 숨겨서 탈세 혐의로 기소됐대." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "정치인이 질문을 피할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did the senator actually answer the question?", "meaning": "그 상원의원이 질문에 제대로 답했어?" },
+        { "speaker": "B", "text": "No, it was just a classic evasion. He talked about the weather instead.", "meaning": "아니, 전형적인 얼버무리기였어. 대신 날씨 얘기를 하더라." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "병역 기피 사건을 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is it true the singer left the country before his enlistment?", "meaning": "그 가수가 입대 전에 출국했다는 게 사실이야?" },
+        { "speaker": "B", "text": "Yes, and now he’s facing charges for draft evasion.", "meaning": "응, 그래서 지금 병역 기피 혐의로 조사받고 있어." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "친구가 책임을 회피할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Jake keeps changing the subject when we ask about the rent.", "meaning": "제이크는 월세 얘기만 나오면 계속 화제를 돌려." },
+        { "speaker": "B", "text": "That kind of evasion isn’t going to solve anything. We need to talk to him.", "meaning": "그렇게 피한다고 해결되는 건 없어. 그와 얘기해 봐야 해." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "경찰 추격전 뉴스를 볼 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What happened to the guy who ran from the police?", "meaning": "경찰한테서 도망쳤던 그 남자는 어떻게 됐어?" },
+        { "speaker": "B", "text": "He was arrested for evasion of arrest after a three-hour chase.", "meaning": "세 시간 추격전 끝에 체포 회피 혐의로 체포됐어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "회계사가 합법적 절세를 설명할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Can’t I just leave some income off my tax return?", "meaning": "일부 소득은 그냥 신고서에서 빼면 안 되나요?" },
+        { "speaker": "B", "text": "That would be evasion, not planning. Let’s find legal deductions instead.", "meaning": "그건 절세가 아니라 탈세예요. 대신 합법적인 공제를 찾아봅시다." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "회의에서 모호한 답변을 들었을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did the CEO explain why the layoffs happened?", "meaning": "CEO가 왜 구조조정이 일어났는지 설명했어요?" },
+        { "speaker": "B", "text": "Not really. His answers were full of evasion and vague promises.", "meaning": "별로요. 대답이 온통 얼버무림과 막연한 약속뿐이었어요." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "아이가 거짓말로 모면하려 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Tommy says the dog ate his homework again.", "meaning": "토미가 또 개가 숙제를 먹었다고 하네." },
+        { "speaker": "B", "text": "That’s just evasion. Ask him to show you his backpack.", "meaning": "그건 그냥 둘러대는 거야. 가방을 보여 달라고 해 봐." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "여행 중 입국 심사 이야기를 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did customs search that man’s luggage so carefully?", "meaning": "세관은 왜 그 남자 짐을 그렇게 꼼꼼히 뒤졌어?" },
+        { "speaker": "B", "text": "They suspected duty evasion because he didn’t declare the watches.", "meaning": "시계를 신고하지 않아서 관세 포탈을 의심했대." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "감정을 직시하지 못하는 사람에 대해 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Sarah says she’s totally fine, but she’s been working nonstop.", "meaning": "사라는 완전 괜찮다고 하는데 쉬지 않고 일만 하고 있어." },
+        { "speaker": "B", "text": "Honestly, her workaholism is just emotional evasion. She doesn’t want to deal with the breakup.", "meaning": "솔직히 일중독은 감정 회피일 뿐이야. 이별을 마주하고 싶지 않은 거지." }
+      ]
+    }
+  ]
+}

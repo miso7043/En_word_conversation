@@ -1,0 +1,181 @@
+{
+  "title": "offensive",
+  "description": [
+    "형용사 (Adjective) / 명사 (Noun): (형용사) 모욕적인, 불쾌감을 주는, 무례한, 공격적인 / (명사) 공세, 공격 (주로 군사·스포츠·정치 캠페인에서 사용)",
+    "언행이나 태도가 상대방의 기분을 상하게 하거나 존엄성을 해칠 때 가장 흔히 쓰이며, 스포츠나 군사 맥락에서는 수비가 아닌 '공격적인'이라는 뜻으로도 자주 사용됩니다.",
+    "유사 표현인 'rude(무례한)'나 'insulting(모욕적인)'과 비슷하지만, 'offensive'는 사회적 금기나 감수성을 건드려 불쾌감과 반감을 일으키는 뉘앙스가 강합니다. 반대말은 'defensive(방어적인)' 또는 'inoffensive(무해한, 불쾌하지 않은)'입니다.",
+    "I apologize if my earlier comment sounded offensive. (제 아까 발언이 불쾌하게 들렸다면 사과드립니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "무심코 던진 농담에 대해 사과하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hey, I didn't mean to upset you with that joke earlier. I hope it wasn't offensive.",
+          "meaning": "있잖아, 아까 그 농담으로 널 기분 상하게 하려던 건 아니었어. 불쾌하지 않았으면 좋겠어."
+        },
+        {
+          "speaker": "B",
+          "text": "It's okay, I know you didn't mean any harm, just be careful saying that around others.",
+          "meaning": "괜찮아, 악의가 없었다는 건 알아. 다만 다른 사람들 앞에서는 그런 말 조심해."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "소셜 미디어의 부적절한 댓글 신고",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you see the comments under her latest video? Some of them are really offensive.",
+          "meaning": "그녀의 최신 영상 밑에 달린 댓글들 봤어? 몇몇 댓글은 정말 모욕적이더라."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I already reported the worst ones for hate speech.",
+          "meaning": "응, 가장 심한 것들은 이미 혐오 발언으로 신고했어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "불쾌한 냄새가 나는 냉장고 정리",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Ugh, what is that awful smell coming from the breakroom fridge?",
+          "meaning": "으악, 휴게실 냉장고에서 나는 이 지독한 냄새는 뭐야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Someone left seafood in there over the weekend, and the odor is pretty offensive.",
+          "meaning": "누가 주말 내내 거기 해산물을 넣어둬서 냄새가 꽤 역겨워졌어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "농구 경기의 공격 전술 평가",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our team's defense was solid tonight, but we struggled to score in the second half.",
+          "meaning": "오늘 밤 우리 팀 수비는 탄탄했는데, 후반전에 득점하는 데 애를 먹었어."
+        },
+        {
+          "speaker": "B",
+          "text": "True. We definitely need a stronger offensive strategy before the playoffs start.",
+          "meaning": "맞아. 플레이오프가 시작되기 전에 확실히 더 강력한 공격 전술이 필요해."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "직장 내 괴롭힘 및 모욕적 언행 방지 교육",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What was the main takeaway from today's HR compliance workshop?",
+          "meaning": "오늘 인사팀 규정 준수 워크숍의 핵심 내용이 뭐였어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The company has a zero-tolerance policy toward any offensive language or behavior in the workplace.",
+          "meaning": "회사는 직장 내 그 어떤 모욕적인 언행에 대해서도 무관용 원칙을 적용한다는 거였어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "문화적 차이로 인한 오해 피하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is it okay to tip the waiter at a restaurant in Japan?",
+          "meaning": "일본 식당에서는 웨이터에게 팁을 줘도 괜찮아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Actually, leaving a tip can sometimes be seen as offensive there, as good service is already expected.",
+          "meaning": "사실 그곳에서는 훌륭한 서비스가 당연시되기 때문에 팁을 남기는 게 때때로 무례하게 비칠 수 있어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "새로운 광고 시안의 표현 수위 점검",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think this slogan is too edgy for our target audience?",
+          "meaning": "이 슬로건이 우리 타겟 고객층에게 너무 과하다고 생각해?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'd tone it down a bit. Some customers might find it culturally offensive.",
+          "meaning": "수위를 조금 낮추는 게 좋겠어. 일부 고객들은 문화적으로 불쾌하게 받아들일 수도 있거든."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "외교적 발언에 대한 반발",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did the ambassador get summoned to the foreign ministry this morning?",
+          "meaning": "오늘 아침에 대사가 왜 외무부로 초치된 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because the minister made some deeply offensive remarks during yesterday's press conference.",
+          "meaning": "어제 기자회견에서 장관이 매우 모욕적인 발언을 몇 마디 했기 때문이야."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "신제품 출시를 위한 대대적인 마케팅 공세",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our main competitor just slashed their subscription prices by forty percent.",
+          "meaning": "우리 주요 경쟁사가 방금 구독료를 40%나 인하했어."
+        },
+        {
+          "speaker": "B",
+          "text": "They're launching a major marketing offensive to steal our market share before the holidays.",
+          "meaning": "연휴 전에 우리 시장 점유율을 빼앗으려고 대대적인 마케팅 공세를 펼치는 중이네."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "코미디 쇼의 풍자 개그에 대한 대화",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you enjoy the stand-up comedy show last night?",
+          "meaning": "어젯밤 스탠드업 코미디 쇼 재미있었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Parts of it were hilarious, though a few jokes crossed the line and felt offensive.",
+          "meaning": "일부는 엄청 웃겼는데, 몇몇 농담은 선을 넘어서 불쾌하게 느껴졌어."
+        }
+      ]
+    }
+  ]
+}

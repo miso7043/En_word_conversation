@@ -1,0 +1,181 @@
+{
+  "title": "hike/rate hike/price hike/tax hike",
+  "description": [
+    "명사 (Noun) / 동사 (Verb): (명사) (가격·금리·세금의) 급격한 인상, 도보 여행/하이킹, 장거리 도보 이동 / (동사) (요금·가격·세금 등을) 올리다/인상하다, 오래 걷다/하이킹하다, 자전거 투어·하이킹을 가다",
+    "기본 어감은 '힘을 주어 끌어올리거나 긴 거리를 걸어 올라가는 것'에서 출발하여, rate hike·price hike·tax hike 같은 체감 큰 인상은 물론, 산길·교외를 오래 걷는 트레킹/하이킹과 자전거 하이킹(bike hike)까지 폭넓게 아우르는 단어입니다.",
+    "인상 뜻의 'increase/raise'보다 체감 폭이 크거나 뉴스·구어에서 간결하게 쓰이며, 이동/야외 활동에서는 'walk'보다 거리가 길고 운동·탐험 목적이 뚜렷할 때 'hike'를 쓰면 자연스럽습니다. 명사와 동사 모두 'hike / hikes / hiked / hiking' 형태로 활용합니다.",
+    "We hiked ten miles along the ridge and later took a bike hike by the river. (우리는 능선을 따라 10마일을 걸어 오른 뒤 나중에 강가를 따라 자전거 하이킹을 했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "중앙은행 금리 인상에 따른 대출 이자 부담",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you see the news about the central bank announcing another rate hike today?",
+          "meaning": "오늘 중앙은행이 추가 금리 인상을 발표했다던 뉴스 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, my variable mortgage payment is going up again next month because of it.",
+          "meaning": "응, 그 여파로 다음 달에 내 변동금리 주택담보대출 상환액이 또 오르게 생겼어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "식료품 가격 인상으로 체감하는 장바구니 물가",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did my usual grocery bill jump by almost fifteen percent this week?",
+          "meaning": "이번 주에 평소 보던 장바구니 비용이 왜 15% 가까이 훌쩍 뛴 거지?"
+        },
+        {
+          "speaker": "B",
+          "text": "Dairy and coffee suppliers just pushed through another price hike.",
+          "meaning": "유제품과 커피 공급업체들이 또 한 번 가격 인상을 단행했거든."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "지방세 인상에 대한 주민들의 반응",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Everyone at the town hall meeting was upset about the proposed property tax hike.",
+          "meaning": "주민 공청회에 참석한 사람들이 제안된 재산세 인상 때문에 다들 화가 나 있더라."
+        },
+        {
+          "speaker": "B",
+          "text": "I get why—living costs are already high enough without higher taxes.",
+          "meaning": "이해가 돼. 세금까지 오르면 안 그래도 생활비가 충분히 높은데 더 부담되잖아."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "스트리밍 요금 인상과 공공요금·세금 부담",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Between the streaming price hike, utility rate hikes, and the fuel tax hike, everything costs more.",
+          "meaning": "스트리밍 가격 인상, 공공요금 인상, 유류세 인상까지 겹쳐서 모든 게 다 비싸졌어."
+        },
+        {
+          "speaker": "B",
+          "text": "Agreed—it's a steep price hike across the board, so cutting discretionary spending is a must.",
+          "meaning": "맞아. 전반적으로 가파른 가격 인상이 이어지고 있어서 선택적 지출을 줄이는 게 필수야."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "주말에 산길을 오래 걸으며 하이킹하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How was your weekend trip up to the mountain trail?",
+          "meaning": "주말에 산길 트레일 다녀온 건 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "We hiked for almost four hours in the crisp air and still felt energized at the end.",
+          "meaning": "선선한 공기 속에서 거의 네 시간 가까이 오래 걸으며 하이킹했는데 끝날 때도 기운이 나더라."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "장거리 도보 이동을 위한 신발과 물 준비",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are we walking to the overlook or taking the shuttle bus today?",
+          "meaning": "오늘 전망대까지 걸어갈 거야, 아니면 셔틀버스를 탈 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's a long hike uphill, so pack extra water and wear broken-in shoes.",
+          "meaning": "오르막을 꽤 오래 걷는 하이킹이니까 물을 더 챙기고 길들여진 신발을 신어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "도심 외곽 숲길을 오래 걸은 후기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are your legs so sore this morning?",
+          "meaning": "오늘 아침에 왜 다리가 이렇게 뻐근해?"
+        },
+        {
+          "speaker": "B",
+          "text": "I hiked eight miles through the woods yesterday afternoon without taking a long break.",
+          "meaning": "어제 오후에 긴 휴식 없이 숲길을 따라 8마일을 오래 걸었거든."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "강변 자전거 길을 따라 자전거 하이킹 떠나기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The weather is clear and mild—want to head out for a bike hike along the river?",
+          "meaning": "날씨가 맑고 온화하네. 강변을 따라 자전거 하이킹 다녀올래?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sounds great! Let's check the tire pressure and chain before we start.",
+          "meaning": "좋지! 출발하기 전에 타이어 공기압이랑 체인 상태부터 점검하자."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "자전거 하이킹 코스 완주와 체력 관리",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you make it all the way to the lakeside park on your bike hike?",
+          "meaning": "자전거 하이킹으로 호숫가 공원까지 끝까지 갔어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, it was a steady twenty-mile bike hike, and pacing myself made all the difference.",
+          "meaning": "응, 20마일짜리 꾸준한 자전거 하이킹이었는데 페이스 조절을 한 게 큰 차이를 만들었어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "도보 하이킹과 자전거 하이킹 조합 계획",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How should we spend Saturday since both of us want to be outdoors?",
+          "meaning": "둘 다 야외에 나가고 싶은데 토요일을 어떻게 보낼까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let's do a morning hike on the ridge, then go for an easy bike hike in the afternoon.",
+          "meaning": "오전에는 능선에서 오래 걷는 하이킹을 하고, 오후에는 가볍게 자전거 하이킹을 하자."
+        }
+      ]
+    }
+  ]
+}

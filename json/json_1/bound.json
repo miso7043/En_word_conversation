@@ -1,0 +1,281 @@
+{
+  "title": "bound",
+  "description": [
+    "한국어 뜻: ~로 향하는, ~행의 (형용사, 보통 전치사와 함께) / 묶인, 얽매인, ~할 수밖에 없는·틀림없이 ~할 (형용사) / 경계, 한계 (명사) / 묶다, 뛰어오르다 (동사 'bind'의 과거·과거분사 또는 별도 동사)",
+    "핵심 뉘앙스 및 사용 맥락: 'homebound(귀가하는)', 'Seoul-bound(서울행의)'처럼 이동 방향이나 목적지를 나타내거나, 'bound to ~(~할 수밖에 없는, 틀림없이 ~할)'처럼 높은 개연성·필연성을 나타낼 때 매우 자주 쓰입니다. 복수형 'bounds'로 '한계·경계'를 뜻하기도 합니다.",
+    "유사 표현 비교 및 문법적 특징: 'likely to ~'보다 'bound to ~'가 결과나 발생에 대한 확신·필연성이 더 강하며, 'headed for/to ~'는 이동 방향을 나타내는 점에서 'bound for/to ~'와 비슷하지만 'bound'는 교통편·노선·운명적 흐름과도 자연스럽게 결합합니다. 'be bound to + 동사원형'과 'be bound for/to + 장소' 구문이 핵심입니다.",
+    "대표 예문과 해석: Traffic is bound to get heavier during rush hour. (출퇴근 시간에는 교통 체증이 심해질 수밖에 없다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "출퇴근 시간 교통 체증 예상하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we leave the office at five or wait until six?",
+          "meaning": "다섯 시에 사무실에서 출발할까요, 아니면 여섯 시까지 기다릴까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Traffic is bound to get heavier during rush hour, so leaving a bit earlier might help.",
+          "meaning": "출퇴근 시간에는 교통 체증이 심해질 수밖에 없으니 조금 일찍 출발하는 게 도움이 될 거예요."
+        },
+        {
+          "speaker": "A",
+          "text": "Let's wrap up this checklist in ten minutes and head out.",
+          "meaning": "10분 안에 이 체크리스트를 마무리하고 출발합시다."
+        },
+        {
+          "speaker": "B",
+          "text": "Sounds good—I'll save the final notes before we go.",
+          "meaning": "좋아요. 가기 전에 최종 메모를 저장해 둘게요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "공항행 버스 탑승 확인하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, is this bus bound for the airport terminal?",
+          "meaning": "실례지만 이 버스가 공항 터미널로 가는 버스인가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it goes straight there after two city stops.",
+          "meaning": "네, 시내 정류장 두 곳을 지난 뒤 바로 그곳으로 갑니다."
+        },
+        {
+          "speaker": "A",
+          "text": "Great, I have plenty of time before my flight boards.",
+          "meaning": "다행이네요. 비행기 탑승 시간까지 여유가 충분해요."
+        },
+        {
+          "speaker": "B",
+          "text": "Just watch your step as you get on, and enjoy your trip.",
+          "meaning": "타실 때 발밑 조심하시고 즐거운 여행 되세요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "새 기능 도입 후 초기 시행착오",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "A few users reported minor glitches with the new scheduling tool today.",
+          "meaning": "오늘 새 일정 관리 도구에서 사소한 오류가 있다는 사용자 제보가 몇 건 있었어요."
+        },
+        {
+          "speaker": "B",
+          "text": "There are bound to be a few kinks right after a big update.",
+          "meaning": "대규모 업데이트 직후에는 약간의 시행착오가 생기기 마련이죠."
+        },
+        {
+          "speaker": "A",
+          "text": "I've already logged the top two issues for the afternoon patch.",
+          "meaning": "오후 패치에 반영할 주요 이슈 두 가지는 이미 기록해 뒀어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Awesome—fast fixes keep user trust strong.",
+          "meaning": "멋져요. 빠른 수정이 사용자 신뢰를 굳건히 지켜 주죠."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "주말 귀가길과 여정 마무리",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you staying another night at the cabin or heading back today?",
+          "meaning": "산장에서 하룻밤 더 묵을 건가요, 아니면 오늘 돌아갈 건가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm homebound this afternoon so I can unpack and rest before Monday.",
+          "meaning": "월요일 전에 짐을 풀고 쉴 수 있게 오늘 오후에 집으로 돌아가요."
+        },
+        {
+          "speaker": "A",
+          "text": "Safe drive back—text me when you make it home.",
+          "meaning": "조심히 운전해서 돌아가고, 집에 도착하면 문자 주세요."
+        },
+        {
+          "speaker": "B",
+          "text": "Will do. Thanks for planning such a relaxing weekend!",
+          "meaning": "그럴게요. 이렇게 여유로운 주말을 계획해 줘서 고마워요!"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "꾸준한 연습의 긍정적 결과",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I still stumble over long sentences when speaking English fast.",
+          "meaning": "영어를 빨리 말할 때 긴 문장에서 여전히 말이 꼬여요."
+        },
+        {
+          "speaker": "B",
+          "text": "With daily practice, your fluency is bound to improve noticeably.",
+          "meaning": "매일 연습하면 유창성이 눈에 띄게 좋아질 수밖에 없어요."
+        },
+        {
+          "speaker": "A",
+          "text": "I'll read two short dialogues out loud every evening this month.",
+          "meaning": "이번 달에는 매일 저녁 짧은 대화 두 개씩 소리 내어 읽어 볼게요."
+        },
+        {
+          "speaker": "B",
+          "text": "Consistency beats cramming every single time.",
+          "meaning": "벼락치기보다는 꾸준함이 언제나 이기죠."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "창의성의 한계 넘어서기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our poster design feels a little too safe compared to the campaign theme.",
+          "meaning": "우리 포스터 디자인이 캠페인 주제에 비해 조금 너무 무난한 것 같아요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's push past the usual bounds and try a bolder layout.",
+          "meaning": "평소의 한계를 넘어서서 더 과감한 레이아웃을 시도해 봅시다."
+        },
+        {
+          "speaker": "A",
+          "text": "What if we pair high-contrast typography with a clean grid?",
+          "meaning": "대비가 뚜렷한 타이포그래피와 깔끔한 그리드를 조합해 보면 어떨까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "That could stand out immediately—let's mock it up.",
+          "meaning": "단번에 눈에 띌 수 있겠네요. 시안을 만들어 봅시다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "기차 시간표와 목적지 확인",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does the express train on platform four go all the way to Busan?",
+          "meaning": "4번 승강장의 급행열차가 부산까지 쭉 가나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Check the display board—this one is bound for Daejeon, so you'll transfer there.",
+          "meaning": "전광판을 확인해 보세요. 이건 대전행이라 거기서 환승해야 해요."
+        },
+        {
+          "speaker": "A",
+          "text": "Good catch! I almost got on the wrong train.",
+          "meaning": "잘 짚어 주셨네요! 잘못된 열차를 탈 뻔했어요."
+        },
+        {
+          "speaker": "B",
+          "text": "The Busan express arrives in about eight minutes.",
+          "meaning": "부산행 급행열차는 약 8분 뒤에 도착합니다."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "바쁜 일정 속 휴식의 필요성",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You've been skipping lunch to answer messages all week.",
+          "meaning": "이번 주 내내 메시지에 답장하느라 점심을 계속 거르고 있네요."
+        },
+        {
+          "speaker": "B",
+          "text": "If I keep running on empty, I'm bound to burn out by Friday.",
+          "meaning": "이대로 무리하다가는 금요일쯤 번아웃이 올 게 뻔해요."
+        },
+        {
+          "speaker": "A",
+          "text": "Close the laptop for forty minutes and let's grab a real meal.",
+          "meaning": "40분 동안 노트북을 덮고 제대로 된 식사하러 갑시다."
+        },
+        {
+          "speaker": "B",
+          "text": "Deal—my brain definitely needs a break.",
+          "meaning": "좋아요. 제 뇌도 확실히 휴식이 필요해요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "계약 조항에 얽매이지 않는 선택",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we have to renew the software plan for a full year right away?",
+          "meaning": "소프트웨어 플랜을 당장 1년 치로 갱신해야 하나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, the monthly option keeps us from being bound to a long contract.",
+          "meaning": "아니요, 월간 옵션을 쓰면 장기 계약에 묶이지 않을 수 있어요."
+        },
+        {
+          "speaker": "A",
+          "text": "That gives us flexibility while we test the team's workflow.",
+          "meaning": "팀의 업무 흐름을 테스트하는 동안 유연성을 확보할 수 있겠네요."
+        },
+        {
+          "speaker": "B",
+          "text": "Right—we can switch to annual later if it fits well.",
+          "meaning": "맞아요. 잘 맞으면 나중에 연간 플랜으로 바꿀 수 있죠."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "성수기 숙소 예약 서두르기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We haven't booked a place for the holiday weekend yet.",
+          "meaning": "연휴 주말 숙소를 아직 예약하지 못했어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Prices are bound to rise as rooms fill up closer to the date.",
+          "meaning": "날짜가 가까워져 객실이 차면 가격이 오를 수밖에 없어요."
+        },
+        {
+          "speaker": "A",
+          "text": "Let's compare three nearby options tonight and lock one in.",
+          "meaning": "오늘 밤 근처 세 곳을 비교해 보고 한 곳으로 확정합시다."
+        },
+        {
+          "speaker": "B",
+          "text": "Smart move—having a reservation settled is a big relief.",
+          "meaning": "현명한 판단이에요. 예약이 확정되면 마음이 한결 놓이죠."
+        }
+      ]
+    }
+  ]
+}

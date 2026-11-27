@@ -1,0 +1,181 @@
+{
+  "title": "keep track of",
+  "description": [
+    "~을 추적하다, ~을 놓치지 않고 기록·파악하다, ~의 현황을 관리하다 (숙어/동사구)",
+    "진행 상황, 일정, 수치, 비용, 변경 이력, 출석이나 재고 등 계속 변하거나 늘어나는 정보를 잊거나 놓치지 않고 지속적으로 파악·관리할 때 사용하는 표현입니다.",
+    "'track' 동사 단독으로도 쓰이지만, 'keep track of ~'는 시간의 흐름 속에서 계속 상태를 살피며 기록·관리한다는 뉘앙스가 살아 있습니다. 반대로 정보를 놓치거나 파악이 안 될 때는 'lose track of ~'(~을 놓치다, 감을 잃다)라고 합니다.",
+    "We use a shared spreadsheet to keep track of all expenses and receipts. (우리는 모든 지출과 영수증을 관리하기 위해 공유 스프레드시트를 사용합니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "프로젝트 진행 상황과 할 일 관리하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How do you keep track of all the tasks once the sprint gets busy?",
+          "meaning": "스프린트가 바빠지면 그 많은 업무를 어떻게 관리해?"
+        },
+        {
+          "speaker": "B",
+          "text": "I update a simple checklist every morning so nothing slips through the cracks.",
+          "meaning": "누락되는 게 없도록 매일 아침 간단한 체크리스트를 업데이트해."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "출석 현황과 참여 기록 파악하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we have an easy way to keep track of attendance at each session?",
+          "meaning": "각 세션의 출석 현황을 쉽게 파악할 수 있는 방법이 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we can log check-ins automatically and export a weekly summary.",
+          "meaning": "네, 체크인을 자동으로 기록하고 주간 요약본을 내보낼 수 있습니다."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "월간 지출과 예산 잔액 점검하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I feel like small recurring charges are adding up faster than I thought.",
+          "meaning": "소액 정기 결제들이 생각보다 빨리 쌓이는 것 같아."
+        },
+        {
+          "speaker": "B",
+          "text": "It helps to keep track of every subscription in one place at the start of the month.",
+          "meaning": "월초에 모든 구독 내역을 한곳에 정리해 두면 도움이 돼."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "버전 변경 이력과 수정 사항 추적하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Which draft of the specification document are we looking at right now?",
+          "meaning": "지금 사양서 초안 중 어떤 버전을 보고 있는 건가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let's use clear version tags so it's easy to keep track of edits.",
+          "meaning": "수정 사항을 쉽게 추적할 수 있도록 명확한 버전 태그를 씁시다."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "시간 감각을 잃지 않고 작업 시간 조절하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I started tuning the audio at two and suddenly it's dark outside.",
+          "meaning": "오후 2시에 오디오 튜닝을 시작했는데 갑자기 밖이 어두워졌네."
+        },
+        {
+          "speaker": "B",
+          "text": "It's easy to lose track of time when you're focused—set a timer to keep track of it.",
+          "meaning": "집중하다 보면 시간 가는 줄 모르기 쉽지. 파악할 수 있게 타이머를 맞춰 둬."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "부품 재고와 주문 상태 확인하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we have enough sensors left for two more test enclosures?",
+          "meaning": "테스트용 함체 두 개를 더 만들 만큼 센서가 남아 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let me check the inventory sheet—I've been keeping track of stock after each build.",
+          "meaning": "재고 시트를 확인해 볼게요. 제작할 때마다 재고를 계속 기록해 뒀거든요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "학습 단어와 복습 주기 관리하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I learn new expressions from short clips, but I sometimes forget them a week later.",
+          "meaning": "짧은 영상 클립으로 새 표현을 배우는데 일주일 뒤면 가끔 잊어버려."
+        },
+        {
+          "speaker": "B",
+          "text": "Try keeping track of tricky phrases in a small list and reviewing them on weekends.",
+          "meaning": "까다로운 표현들을 작은 목록에 기록해 두고 주말마다 복습해 봐."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "피드백 의견 정리해 반영하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Three reviewers gave slightly different notes on the layout.",
+          "meaning": "리뷰어 세 명이 레이아웃에 대해 조금씩 다른 의견을 줬어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's list each comment in a table to keep track of what we accept or defer.",
+          "meaning": "수용할 것과 미룰 것을 관리할 수 있도록 각 의견을 표로 정리해 봅시다."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "일일 운동과 휴식 루틴 기록하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How many days did you get out for a walk this week?",
+          "meaning": "이번 주에 산책 나간 날이 며칠이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Four days so far—I keep track of it on my wall calendar.",
+          "meaning": "지금까지 나흘. 벽걸이 달력에 기록해 두고 있어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "센서 로그와 이벤트 발생 추이 살피기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The motion trigger fired twice when nobody was in the room.",
+          "meaning": "방에 아무도 없었는데 모션 센서가 두 번 작동했어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Good catch—let's keep track of timestamps and false triggers to spot the pattern.",
+          "meaning": "잘 잡았어요. 패턴을 파악할 수 있도록 타임스탬프와 오작동 횟수를 기록해 봅시다."
+        }
+      ]
+    }
+  ]
+}

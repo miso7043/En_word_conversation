@@ -1,0 +1,231 @@
+{
+  "title": "unpretentious",
+  "description": [
+    "[형용사] 가식 없는, 소박한, 젠체하지 않는",
+    "사람, 장소, 물건 등이 겉치레를 하거나 잘난 체하지 않고 수수하며 편안한 매력을 지니고 있을 때 쓰입니다.",
+    "'pretentious'(허세 부리는, 잘난 체하는)에 반대되는 부정 접두사 'un-'이 붙은 형태로, 'simple'(단순한)이나 'humble'(겸손한)보다 '꾸밈이 없고 자연스러워 부담스럽지 않다'는 긍정적인 뉘앙스가 강합니다.",
+    "They love visiting unpretentious local diners rather than expensive gourmet restaurants. (그들은 비싼 미식 레스토랑보다 가식 없고 소박한 동네 식당들을 찾는 것을 좋아한다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "소박한 동네 맛집 방문하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you sure you want to eat at this tiny, old-fashioned diner instead of the trendy place?",
+          "meaning": "요즘 유행하는 곳 대신에 이 작고 허름한 옛날 분식집에서 먹을 거 정말 확실해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Absolutely. I prefer unpretentious eateries where the food speaks for itself.",
+          "meaning": "당연하지. 난 음식 맛 자체로 승부하는 가식 없고 소박한 식당이 더 좋더라."
+        },
+        {
+          "speaker": "A",
+          "text": "Fair enough. Let's grab a table and check out the menu.",
+          "meaning": "좋아. 자리에 앉아서 메뉴나 보자."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "유명인의 소탈한 모습 칭찬하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you see the interview with that famous actor wearing a plain t-shirt and jeans?",
+          "meaning": "그 유명한 배우가 평범한 티셔츠랑 청바지를 입고 나온 인터뷰 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I really admire how unpretentious he is despite his massive global success.",
+          "meaning": "응, 엄청난 세계적 성공에도 불구하고 그 사람이 얼마나 소탈한지 정말 감탄스러워."
+        },
+        {
+          "speaker": "A",
+          "text": "It's refreshing to see someone so grounded in Hollywood.",
+          "meaning": "할리우드에서 그렇게 중심이 잡힌 사람을 보는 건 참 신선하네."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "인테리어 스타일 고르기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How should we decorate the guest bedroom for our parents' visit?",
+          "meaning": "부모님 오실 때 게스트룸 인테리어를 어떻게 꾸미면 좋을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let's keep it cozy and unpretentious with warm wood tones and clean linens.",
+          "meaning": "따뜻한 원목 톤과 깔끔한 침구로 아늑하고 소박하게 꾸며드리자."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds lovely. They'll appreciate a comfortable, relaxing space.",
+          "meaning": "정말 좋겠다. 편안하고 안락한 공간을 훨씬 좋아하실 거야."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "와인 취향 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you want me to pick up an expensive vintage bottle for tonight's dinner?",
+          "meaning": "오늘 저녁 식사 때 마시게 비싼 빈티지 와인 한 병 사 올까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not necessary at all. I prefer something unpretentious and easy to enjoy with pizza.",
+          "meaning": "전혀 그럴 필요 없어. 피자랑 가볍게 즐기기 좋은 소박하고 편안한 와인이 좋아."
+        },
+        {
+          "speaker": "A",
+          "text": "Got it. I'll grab a nice table red from the local shop.",
+          "meaning": "알겠어. 동네 가게에서 마시기 좋은 레드와인으로 골라올게."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "작가 인터뷰 읽으며 소감 나누기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you read the latest essay collection by that bestselling author?",
+          "meaning": "그 베스트셀러 작가가 쓴 최신 에세이집 읽어봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, her writing style is so unpretentious and honest that it instantly touches your heart.",
+          "meaning": "응, 글 쓰는 스타일이 너무 가식 없고 솔직해서 읽는 순간 마음을 울리더라고."
+        },
+        {
+          "speaker": "A",
+          "text": "That's why her books resonate with so many ordinary readers.",
+          "meaning": "그래서 그의 책들이 평범한 독자들한테 그렇게 깊은 공감을 사는가 보네."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "주말 휴가지 계획 세우기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we stay at a fancy luxury resort or a quiet countryside cabin this weekend?",
+          "meaning": "이번 주말에는 화려한 럭셔리 리조트에 머물까, 아니면 조용한 시골 오두막에 갈까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let's go for the unpretentious cabin. I really need a break from the busy city life.",
+          "meaning": "소박하고 꾸밈없는 오두막으로 가자. 복잡한 도시 생활에서 벗어나서 정말 휴식이 필요하거든."
+        },
+        {
+          "speaker": "A",
+          "text": "Agreed. Sitting by the fireplace with a good book sounds perfect.",
+          "meaning": "동감이야. 벽난로 옆에 앉아서 좋은 책 읽는 게 딱 완벽하겠다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "새로 만난 동료 소개하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What do you think of the new project manager who joined our team yesterday?",
+          "meaning": "어제 우리 팀에 합류한 새 프로젝트 매니저 어때 보여?"
+        },
+        {
+          "speaker": "B",
+          "text": "I like him. He's very approachable and has an unpretentious way of communicating.",
+          "meaning": "마음에 들어. 다가가기도 편하고 소통하는 방식에 젠체하는 거 없이 소탈하더라고."
+        },
+        {
+          "speaker": "A",
+          "text": "That makes collaboration so much smoother for everyone.",
+          "meaning": "그러면 모두가 협업하기 훨씬 더 수월해지지."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "패션 스타일 취향 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you going to wear a tuxedo to the gallery opening?",
+          "meaning": "갤러리 오프닝 행사에 턱시도 입고 갈 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not really, I prefer an unpretentious casual blazer and comfortable shoes.",
+          "meaning": "아니, 난 가식 없는 캐주얼 블레이저랑 편한 신발이 더 좋더라."
+        },
+        {
+          "speaker": "A",
+          "text": "As long as you look neat, wear whatever makes you feel confident.",
+          "meaning": "단정해 보이기만 한다면 네가 자신감 느낄 수 있는 걸로 입어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "카페 분위기 평가하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This café doesn't have any flashy neon signs or trendy decorations.",
+          "meaning": "이 카페는 화려한 네온사인이나 트렌디한 장식 같은 게 전혀 없네."
+        },
+        {
+          "speaker": "B",
+          "text": "True, but I love its unpretentious charm and quiet atmosphere for reading.",
+          "meaning": "맞아, 하지만 책 읽기 좋은 소박한 매력과 조용한 분위기가 난 참 마음에 들어."
+        },
+        {
+          "speaker": "A",
+          "text": "And their drip coffee is better than anywhere else in town.",
+          "meaning": "게다가 드립 커피는 이 동네 어디보다 맛있잖아."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "생일 선물 고르기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think Chloe would like a branded luxury wallet for her birthday?",
+          "meaning": "클로이가 생일 선물로 명품 브랜드 지갑을 좋아할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Probably not. She's quite unpretentious and prefers handmade crafts or books.",
+          "meaning": "아마 아닐 걸. 워낙 소탈해서 핸드메이드 공예품이나 책을 더 선호해."
+        },
+        {
+          "speaker": "A",
+          "text": "Good point. I'll get her that pottery mug she was eyeing last week.",
+          "meaning": "좋은 지적이야. 지난주에 눈여겨보던 그 도자기 머그잔을 사줘야겠다."
+        }
+      ]
+    }
+  ]
+}

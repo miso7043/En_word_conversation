@@ -1,0 +1,101 @@
+{
+  "title": "reach a turning point",
+  "description": [
+    "\"전환점에 이르다\", \"분기점에 도달하다\"라는 뜻의 collocation입니다.",
+    "어떤 과정, 관계, 상황이 계속 이어지다가 방향이 크게 바뀌는 중요한 시점에 도달했을 때 씁니다. 개인의 삶, 회사의 성장, 전쟁이나 경기의 흐름, 협상, 연구 등 여러 맥락에서 쓰입니다. 전환점이 \"이미 지나갔다\"는 뜻으로는 reach 대신 pass a turning point를 쓰기도 합니다.",
+    "turning point 앞에 형용사를 붙이면 전환점의 성격을 더 구체적으로 표현할 수 있습니다. critical(중대한), crucial(결정적인), major(큰), decisive(결정적인), historic(역사적인) 등이 자주 쓰입니다. 비슷한 표현으로 mark a turning point(전환점이 되다), be at a turning point(전환점에 서 있다)가 있습니다.",
+    "예: \"The company reached a turning point when it launched its first app.\" (그 회사는 첫 앱을 출시하면서 전환점에 이르렀어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "회사의 성장 과정",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "When did your startup finally start making a profit?", "meaning": "스타트업이 언제부터 드디어 수익을 내기 시작했어요?" },
+        { "speaker": "B", "text": "We reached a turning point when our first big client signed with us.", "meaning": "첫 대형 고객이 계약하면서 전환점에 이르렀어요." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "인생의 큰 결정",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You seem more relaxed lately. What happened?", "meaning": "요즘 훨씬 여유로워 보이네. 무슨 일 있었어?" },
+        { "speaker": "B", "text": "I reached a turning point last year and finally quit a job I hated.", "meaning": "작년에 전환점에 이르러서 싫어하던 직장을 드디어 그만뒀어." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "축구 경기 후반전",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "We were losing 2–0 at halftime. How did we win?", "meaning": "전반에 2대 0으로 지고 있었는데 어떻게 이겼지?" },
+        { "speaker": "B", "text": "The match reached a turning point when our goalkeeper saved that penalty.", "meaning": "골키퍼가 페널티킥을 막아냈을 때 경기가 전환점에 이르렀지." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "연인 관계의 갈등",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are you and Mina still arguing all the time?", "meaning": "너랑 미나는 아직도 늘 싸워?" },
+        { "speaker": "B", "text": "We’ve reached a critical turning point. We either talk honestly or break up.", "meaning": "중대한 전환점에 이르렀어. 솔직하게 대화하든지 헤어지든지 해야 해." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "연구 프로젝트",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is your research finally going somewhere?", "meaning": "연구가 이제 드디어 진전이 있어요?" },
+        { "speaker": "B", "text": "Yes, we reached a crucial turning point after the third experiment worked.", "meaning": "네, 세 번째 실험이 성공한 뒤에 결정적인 전환점에 이르렀어요." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "건강 관리 습관",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How did you start exercising regularly?", "meaning": "규칙적으로 운동하기 시작한 계기가 뭐예요?" },
+        { "speaker": "B", "text": "After my checkup, I reached a turning point and decided to change my lifestyle.", "meaning": "건강검진 후에 전환점에 이르러서 생활 방식을 바꾸기로 했어요." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "역사 수업",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is this battle so important in history class?", "meaning": "역사 수업에서 이 전투가 왜 그렇게 중요해요?" },
+        { "speaker": "B", "text": "The war reached a decisive turning point here, and the tide turned.", "meaning": "여기서 전쟁이 결정적인 전환점에 이르렀고 흐름이 바뀌었거든요." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "협상이 풀릴 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The talks have been stuck for weeks.", "meaning": "협상이 몇 주째 막혀 있어요." },
+        { "speaker": "B", "text": "I think we’ve finally reached a turning point. Both sides are ready to compromise.", "meaning": "드디어 전환점에 이른 것 같아요. 양쪽 모두 타협할 준비가 됐어요." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "학교 성적 향상",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Your grades have gone up a lot this semester.", "meaning": "이번 학기에 성적이 많이 올랐네요." },
+        { "speaker": "B", "text": "I reached a major turning point when I found a study method that works for me.", "meaning": "나한테 맞는 공부법을 찾았을 때 큰 전환점에 이르렀어요." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "도시 개발의 역사",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "When did this city become a global tech hub?", "meaning": "이 도시가 언제 글로벌 기술 허브가 됐어요?" },
+        { "speaker": "B", "text": "It reached a historic turning point in the 1990s, when major companies opened offices here.", "meaning": "1990년대에 대기업들이 여기에 사무실을 열면서 역사적인 전환점에 이르렀어요." }
+      ]
+    }
+  ]
+}

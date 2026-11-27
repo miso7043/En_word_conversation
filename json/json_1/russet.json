@@ -1,0 +1,101 @@
+{
+  "title": "russet",
+  "description": [
+    "\"적갈색\", \"황갈색\", \"러셋 감자\"라는 뜻의 명사 또는 형용사입니다.",
+    "가을 단풍, 낙엽, 가죽, 털 색깔처럼 붉은 기가 도는 갈색을 묘사할 때 씁니다.",
+    "색 이름 외에도 껍질이 거칠고 갈색인 감자(russet potato)나 사과(russet apple)를 가리키는 말로 자주 쓰이며, 문학적이거나 묘사적인 글에서 많이 보입니다.",
+    "예: \"The hills were covered in russet leaves.\" (언덕은 적갈색 낙엽으로 뒤덮여 있었다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "가을 산책 풍경을 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why do you love autumn so much?", "meaning": "넌 왜 가을을 그렇게 좋아해?" },
+        { "speaker": "B", "text": "I love how the trees turn gold and russet.", "meaning": "나무들이 금빛과 적갈색으로 물드는 게 너무 좋아." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "마트에서 감자를 고를 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Which potatoes are best for baking?", "meaning": "구워 먹기엔 어떤 감자가 제일 좋아?" },
+        { "speaker": "B", "text": "Get the russet ones. They get nice and fluffy inside.", "meaning": "러셋 감자로 사. 속이 포슬포슬하게 잘 익어." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "인테리어 색상을 고를 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What color should we paint the living room?", "meaning": "거실은 무슨 색으로 칠할까?" },
+        { "speaker": "B", "text": "How about a warm russet? It’ll feel really cozy.", "meaning": "따뜻한 적갈색은 어때? 아주 아늑한 느낌일 거야." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "새 가죽 가방을 자랑할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is that a new bag? It looks great!", "meaning": "그거 새 가방이야? 멋있다!" },
+        { "speaker": "B", "text": "Thanks! I’ve always wanted a russet leather one.", "meaning": "고마워! 적갈색 가죽 가방을 항상 갖고 싶었거든." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "여행 중 사막 풍경을 설명할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What was the desert like at sunset?", "meaning": "일몰 때 사막은 어땠어?" },
+        { "speaker": "B", "text": "The whole valley glowed russet. I couldn’t stop taking photos.", "meaning": "골짜기 전체가 적갈색으로 빛났어. 사진을 멈출 수가 없었어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "머리 염색을 상담할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What color would you like for your hair today?", "meaning": "오늘 머리는 무슨 색으로 하시겠어요?" },
+        { "speaker": "B", "text": "Something with a russet tint, but not too bright.", "meaning": "적갈색 기가 도는 색이요, 너무 밝지는 않게요." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "동물 사진을 보며 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Look at this photo of a fox in the forest!", "meaning": "숲에 있는 여우 사진 좀 봐!" },
+        { "speaker": "B", "text": "Wow, its russet fur really stands out against the snow.", "meaning": "와, 눈 위에서 적갈색 털이 정말 눈에 띄네." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "국어 시간에 시를 분석할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What does the poet mean by “russet skies”?", "meaning": "시인이 말한 “적갈색 하늘”은 무슨 뜻이야?" },
+        { "speaker": "B", "text": "I think she’s describing a dusky evening, with the sky turning russet.", "meaning": "해 질 녘, 하늘이 적갈색으로 물드는 저녁을 묘사한 것 같아." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "사과를 먹어 본 소감을 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "This apple looks strange. The skin is so rough.", "meaning": "이 사과 좀 이상하게 생겼어. 껍질이 너무 거칠어." },
+        { "speaker": "B", "text": "It’s a russet apple. Try it, it’s sweet and nutty.", "meaning": "러셋 사과야. 먹어 봐, 달고 고소해." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "옷 색깔을 추천할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I need a sweater that goes with my navy jacket.", "meaning": "내 네이비 재킷에 어울리는 스웨터가 필요해." },
+        { "speaker": "B", "text": "A russet sweater would look amazing with navy.", "meaning": "적갈색 스웨터가 네이비랑 정말 잘 어울릴 거야." }
+      ]
+    }
+  ]
+}

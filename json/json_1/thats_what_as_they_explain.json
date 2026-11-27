@@ -1,0 +1,101 @@
+{
+  "title": "That's what + 주어 + 동사 ~ as they explain ~",
+  "description": [
+    "\"그게 바로 ~가 ...라고 설명하면서 나에게 하는 말이에요\", \"~가 ...라고 설명하며 말하는 게 바로 그거예요\"라는 뜻의 문장 패턴입니다.",
+    "앞에서 나온 변화나 현상의 이유를 다른 사람들이 직접 한 말로 전달할 때 쓰며, 뉴스나 인터뷰, 업무 보고에서 자주 볼 수 있습니다.",
+    "That's what 뒤에는 tell me, say, ask for처럼 말이나 요청을 나타내는 「주어 + 동사」가 오고, 그 뒤에 as they explain ~이 붙어 구체적인 이유나 배경을 덧붙입니다. what절 안의 동사는 상황에 따라 tell, say, ask, hear 등으로 바꾸고, as 뒤의 주어는 앞의 주어에 맞춰 they, he, she로 바꿉니다.",
+    "예: \"That's what customers at R's Food Market tell me as they explain they're changing the way they shop.\" (R's Food Market 고객들은 장 보는 방식을 바꾸고 있다고 설명하면서 나에게 바로 그렇게 말합니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "온라인 주문이 늘어난 이유를 설명할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why are so many people ordering groceries online these days?", "meaning": "요즘 왜 이렇게 많은 사람들이 식료품을 온라인으로 주문해?" },
+        { "speaker": "B", "text": "That’s what customers tell me as they explain they’re too busy to shop in person.", "meaning": "고객들이 바빠서 직접 장 보러 갈 시간이 없다고 설명하면서 그렇게 말해." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "카페에 비건 메뉴가 늘어난 이유를 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did the café add so many vegan options?", "meaning": "카페에서 왜 비건 메뉴를 그렇게 많이 추가했어?" },
+        { "speaker": "B", "text": "That’s what my regulars ask for as they explain they’re cutting back on meat.", "meaning": "단골손님들이 고기를 줄이고 있다고 설명하면서 그걸 요청하거든." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "학부모의 의견을 전할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What do parents think about less homework?", "meaning": "숙제가 줄어드는 것에 대해 학부모들은 어떻게 생각해요?" },
+        { "speaker": "B", "text": "That’s what they tell me as they explain their kids need more free time.", "meaning": "아이들에게 자유 시간이 더 필요하다고 설명하면서 그렇게 말씀하세요." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "헬스장 회원이 줄어든 이유를 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why are so many members canceling their gym memberships?", "meaning": "왜 이렇게 많은 회원들이 헬스장 등록을 취소해요?" },
+        { "speaker": "B", "text": "That’s what they say as they explain they’d rather work out at home.", "meaning": "집에서 운동하는 쪽이 낫다고 설명하면서 그렇게들 말해요." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "환자들의 생활 습관 변화를 전할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Have you noticed any changes in your patients lately?", "meaning": "최근에 환자분들한테서 달라진 점 느끼셨어요?" },
+        { "speaker": "B", "text": "That’s what they tell me as they explain they’re trying to sleep earlier.", "meaning": "더 일찍 자려고 노력 중이라고 설명하면서 그런 얘기를 하세요." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "모바일 뱅킹이 인기를 얻는 이유를 설명할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is our branch getting fewer visitors?", "meaning": "우리 지점은 왜 방문객이 줄고 있죠?" },
+        { "speaker": "B", "text": "That’s what clients tell us as they explain they prefer mobile banking.", "meaning": "고객분들이 모바일 뱅킹이 더 편하다고 설명하면서 그렇게 말씀하세요." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "독서 방식이 바뀌고 있다는 얘기를 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are paper books still selling well?", "meaning": "종이책은 여전히 잘 팔리나요?" },
+        { "speaker": "B", "text": "That’s what I ask readers as they explain they’re switching to audiobooks.", "meaning": "독자들이 오디오북으로 바꾸고 있다고 설명할 때 내가 묻는 게 바로 그거예요." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "여행 트렌드의 변화를 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why are short trips more popular than long vacations now?", "meaning": "요즘은 왜 긴 휴가보다 짧은 여행이 더 인기야?" },
+        { "speaker": "B", "text": "That’s what travelers tell me as they explain they want cheaper, flexible plans.", "meaning": "여행객들이 더 저렴하고 유연한 일정을 원한다고 설명하면서 그렇게 말해." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "직원의 근무 방식 요청을 전할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What does your team want from the new work policy?", "meaning": "새로운 근무 정책에서 팀원들이 원하는 게 뭐예요?" },
+        { "speaker": "B", "text": "That’s what they ask for as they explain they work better from home.", "meaning": "집에서 더 일이 잘된다고 설명하면서 그걸 요청해요." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "한 손님이 국산 과일을 사는 이유를 전할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did Mr. Kim stop buying imported fruit?", "meaning": "김 선생님은 왜 수입 과일을 안 사세요?" },
+        { "speaker": "B", "text": "That’s what he tells me as he explains he wants to support local farmers.", "meaning": "지역 농가를 돕고 싶다고 설명하면서 나한테 그렇게 말씀하세요." }
+      ]
+    }
+  ]
+}

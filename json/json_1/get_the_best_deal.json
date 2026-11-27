@@ -1,0 +1,181 @@
+{
+  "title": "get the best deal",
+  "description": [
+    "관용구(동사구): 가장 좋은 조건(가격/혜택)으로 거래하다, 최저가(최적의 조건)를 끌어내다",
+    "쇼핑에서 단순히 물건을 싸게 사는 것뿐만 아니라, 항공권·보험·계약 협상 등에서 가격, 서비스, 혜택을 종합해 가장 유리한 조건을 얻어낼 때 폭넓게 쓰이는 실용적인 표현입니다.",
+    "'get a good deal(좋은 조건으로 사다)'의 최상급 표현이며, 'bargain(흥정하다)'이나 'score a deal(좋은 거래를 따내다)'과 함께 자주 쓰입니다. 반대 느낌으로는 'get ripped off(바가지를 쓰다)'가 있습니다.",
+    "I always compare prices across several websites to make sure I get the best deal. (나는 항상 여러 웹사이트에서 가격을 비교해서 가장 좋은 조건으로 구매하려고 한다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "온라인 쇼핑 가격 비교하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you going to buy that laptop right now?",
+          "meaning": "그 노트북 지금 바로 살 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet. I want to check a few more stores first to make sure I get the best deal.",
+          "meaning": "아직. 가장 좋은 조건으로 사려고 먼저 몇 군데 매장을 더 확인해 보려고."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "항공권 예매 타이밍 노리기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you manage to find such cheap flights to Vancouver?",
+          "meaning": "어떻게 밴쿠버행 항공권을 그렇게 싸게 구했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I booked three months in advance and flew mid-week to get the best deal.",
+          "meaning": "가장 좋은 가격에 구하려고 석 달 전에 미리 예약하고 주중에 출발하는 편을 탔지."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "자동차 보험 갱신 상담",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My car insurance renewal notice just arrived, and the rate went up.",
+          "meaning": "내 자동차 보험 갱신 안내서가 방금 왔는데, 보험료가 올랐네."
+        },
+        {
+          "speaker": "B",
+          "text": "You should shop around and get quotes from different providers so you get the best deal.",
+          "meaning": "가장 유리한 조건을 받으려면 여기저기 알아보면서 다른 보험사들 견적도 받아 봐."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "블랙프라이데이 세일 기다리기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think we should buy a new TV this weekend?",
+          "meaning": "이번 주말에 새 TV를 사는 게 좋을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "If we wait until Black Friday, we'll probably get the best deal of the year.",
+          "meaning": "블랙프라이데이까지 기다리면 아마 일 년 중 가장 좋은 조건으로 살 수 있을 거야."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "중고차 가격 흥정하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm nervous about negotiating with the car dealer tomorrow.",
+          "meaning": "내일 자동차 딜러랑 가격 협상하는 게 좀 긴장되네."
+        },
+        {
+          "speaker": "B",
+          "text": "Just stay patient and don't be afraid to walk away—that's how you get the best deal.",
+          "meaning": "그냥 인내심을 갖고 마음에 안 들면 자리를 뜰 수 있다는 태도를 보여줘. 그래야 최선의 조건을 끌어낼 수 있어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "인터넷 요금제 재약정 협상",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I called my internet provider yesterday to ask about lowering my monthly bill.",
+          "meaning": "어제 인터넷 통신사에 전화해서 월 요금을 낮출 수 있는지 물어봤어."
+        },
+        {
+          "speaker": "B",
+          "text": "Nice! Did you end up getting the best deal with their retention department?",
+          "meaning": "잘했네! 결국 해지 방어팀이랑 얘기해서 제일 좋은 조건으로 받았어?"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "비즈니스 공급업체 계약",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We've received proposals from three different packaging suppliers.",
+          "meaning": "세 군데 다른 포장재 공급업체로부터 제안서를 받았어."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's review the bulk discounts carefully so our company gets the best deal possible.",
+          "meaning": "우리 회사가 가능한 한 가장 좋은 조건으로 계약할 수 있도록 대량 구매 할인을 꼼꼼히 검토하자."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "숙박 예약 앱과 공식 홈페이지 비교",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should I book the hotel through a travel app or directly on their website?",
+          "meaning": "호텔을 여행 앱으로 예약할까, 아니면 호텔 공식 웹사이트에서 직접 예약할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Compare both! Sometimes calling the front desk directly helps you get the best deal with free breakfast.",
+          "meaning": "둘 다 비교해 봐! 가끔은 프런트 데스크에 직접 전화하면 무료 조식까지 포함해서 가장 좋은 조건을 얻을 수 있거든."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "쿠폰과 카드 할인 중복 적용",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Wow, you got 40% off those running shoes?",
+          "meaning": "와, 그 러닝화를 40%나 할인받아서 샀어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I stacked a promo code with my credit card cashback to get the best deal.",
+          "meaning": "응, 가장 좋은 조건으로 사려고 프로모션 코드에 신용카드 캐시백까지 중복으로 적용했지."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "가구 매장 전시 상품 구매",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This solid wood dining table is gorgeous, though a bit pricey.",
+          "meaning": "이 원목 식탁 정말 멋진데, 가격이 좀 비싸네."
+        },
+        {
+          "speaker": "B",
+          "text": "Ask if they sell floor models—that's usually the easiest way to get the best deal on quality furniture.",
+          "meaning": "전시 상품을 파는지 물어봐. 그게 보통 좋은 가구를 가장 저렴한 조건에 구하는 제일 쉬운 방법이거든."
+        }
+      ]
+    }
+  ]
+}

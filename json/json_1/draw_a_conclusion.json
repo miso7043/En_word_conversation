@@ -1,0 +1,201 @@
+{
+  "title": "draw a conclusion",
+  "description": [
+    "결론을 내리다, 판단을 내리다 (동사구)",
+    "사실, 증거, 데이터, 관찰 결과 등을 바탕으로 논리적으로 판단하거나 어떤 의견·결론에 도달할 때 사용하는 자연스러운 표현입니다.",
+    "유사 표현인 'come to a conclusion'이나 'reach a conclusion'과 뜻이 거의 같지만, 'draw a conclusion'은 자료나 단서로부터 '이끌어 내어 도출한다'는 뉘앙스가 조금 더 살아 있습니다. 주로 'draw a conclusion from ~'(~로부터 결론을 도출하다) 형태로 자주 쓰입니다.",
+    "Based on the survey results, we can draw a conclusion that remote work boosts productivity. (설문 결과를 바탕으로 원격 근무가 생산성을 높인다는 결론을 내릴 수 있습니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "데이터 분석 후 결론 도출하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you looked through all the sales figures from the third quarter?",
+          "meaning": "3분기 매출 수치를 전부 살펴봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, and I think it's too early to draw a conclusion until we check regional trends.",
+          "meaning": "응, 그런데 지역별 추세까지 확인하기 전에는 결론을 내리기에 너무 일러."
+        },
+        {
+          "speaker": "A",
+          "text": "Fair point. Let's pull the regional data before the meeting.",
+          "meaning": "일리가 있네. 회의 전에 지역별 데이터도 뽑아 보자."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "성급한 일반화 경계하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Two customers complained about the new packaging today.",
+          "meaning": "오늘 두 명의 고객이 새 포장에 대해 불만을 제기했어."
+        },
+        {
+          "speaker": "B",
+          "text": "Don't draw a conclusion from just two complaints out of hundreds of orders.",
+          "meaning": "수백 건의 주문 중 단 두 건의 불만만으로 결론을 내리지 마."
+        },
+        {
+          "speaker": "A",
+          "text": "You're right. Let's track feedback over the next two weeks.",
+          "meaning": "네 말이 맞아. 앞으로 2주 동안 피드백을 추적해 보자."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "과학 실험 결과 해석하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The samples exposed to higher temperatures degraded much faster.",
+          "meaning": "더 높은 온도에 노출된 샘플들이 훨씬 더 빨리 분해됐어요."
+        },
+        {
+          "speaker": "B",
+          "text": "From these results, we can draw a conclusion that heat accelerates the reaction.",
+          "meaning": "이 결과로부터 열이 반응을 가속한다는 결론을 내릴 수 있습니다."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "상대방의 행동 의도 추측하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Minji hasn't replied to the group chat all afternoon.",
+          "meaning": "민지가 오늘 오후 내내 단톡방에 답장이 없네."
+        },
+        {
+          "speaker": "B",
+          "text": "She might just be in back-to-back classes. Try not to draw a conclusion yet.",
+          "meaning": "연강 중이라 그럴 수도 있어. 아직 단정 짓지 마."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "에세이나 발표 마무리하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My essay has plenty of examples, but the ending feels a bit abrupt.",
+          "meaning": "내 에세이에 예시는 많은데 마무리가 좀 갑작스러운 느낌이야."
+        },
+        {
+          "speaker": "B",
+          "text": "Make sure you clearly draw a conclusion that ties your main arguments together.",
+          "meaning": "주요 논거들을 하나로 묶어 주는 결론을 명확히 도출하도록 해."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "면접 후 지원자 평가 논의하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you feel about the second candidate's coding test?",
+          "meaning": "두 번째 지원자의 코딩 테스트는 어떻게 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "She solved it quickly, though I'd like to draw a conclusion after the technical interview.",
+          "meaning": "빠르게 풀긴 했지만, 기술 면접까지 보고 나서 결론을 내리고 싶어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "뉴스 보도와 여론 살펴보기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The headlines make it sound like the policy failed completely.",
+          "meaning": "헤드라인만 보면 그 정책이 완전히 실패한 것처럼 들리네."
+        },
+        {
+          "speaker": "B",
+          "text": "It's better to read the full report before drawing a conclusion.",
+          "meaning": "결론을 내리기 전에 전체 보고서를 읽어 보는 게 나아."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "건강 검진 결과 상담하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My blood pressure was slightly elevated this morning.",
+          "meaning": "오늘 아침에 혈압이 약간 높게 나왔어요."
+        },
+        {
+          "speaker": "B",
+          "text": "One high reading doesn't mean you have hypertension; we shouldn't draw a conclusion today.",
+          "meaning": "한 번 높게 나왔다고 고혈압인 건 아니니 오늘 바로 결론 내리지는 맙시다."
+        },
+        {
+          "speaker": "A",
+          "text": "So I should check it at home for a week first?",
+          "meaning": "그럼 일주일 동안 집에서 먼저 재 볼까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, keep a log and bring it to your next visit.",
+          "meaning": "네, 기록을 남겼다가 다음 진료 때 가져오세요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "팀 프로젝트 방향 결정하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We've tested both prototypes with ten users each.",
+          "meaning": "두 시제품을 각각 10명의 사용자로 테스트해 봤어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Great, let's review the usability scores and draw a conclusion on which one to build.",
+          "meaning": "좋아요, 사용성 점수를 검토하고 어떤 걸 만들지 결론을 내려 봅시다."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "일상 대화에서 상황 파악하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Look, all the lights in the cafe are off and the door is locked.",
+          "meaning": "봐, 카페 불이 다 꺼져 있고 문도 잠겼어."
+        },
+        {
+          "speaker": "B",
+          "text": "It's easy to draw a conclusion—they closed early today.",
+          "meaning": "결론 내리기 쉽네—오늘 일찍 문을 닫았나 봐."
+        }
+      ]
+    }
+  ]
+}

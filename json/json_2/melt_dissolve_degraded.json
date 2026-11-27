@@ -1,0 +1,101 @@
+{
+  "title": "melt / dissolve / degraded",
+  "description": [
+    "melt는 \"(열로) 녹다, 녹이다\", dissolve는 \"(액체에) 녹다, 용해되다\", degrade(d)는 \"분해되다, 열화되다, 품질이 떨어지다\"라는 뜻의 동사입니다. 한국어로는 모두 \"녹다\"처럼 들릴 수 있지만 영어에서는 서로 다른 현상을 가리킵니다.",
+    "melt는 얼음, 버터, 초콜릿, 눈, 금속처럼 고체가 열을 받아 액체로 변할 때 씁니다. dissolve는 설탕, 소금, 알약, 세제처럼 고체가 물이나 용액 속에서 섞여 보이지 않게 될 때 씁니다. degrade는 플라스틱, 토양, 사진, 신호, 재료 등이 시간이나 환경, 반복 사용 때문에 구조나 품질이 나빠지고 분해될 때 씁니다.",
+    "핵심 차이는 이렇습니다. melt는 \"열\"이 원인이고 상태 변화(고체→액체)가 핵심이며, dissolve는 \"액체(용매)\"가 필요하고 물질이 액체 속에 섞여 사라지는 것이 핵심입니다. degrade는 \"녹는다\"기보다 \"질이 떨어지거나 분해된다\"는 의미라서 한국어의 \"녹다\"로 번역하면 어색한 경우가 많습니다. dissolve는 비유적으로 회사나 의회, 관계를 \"해산하다, 해소하다\"라는 뜻으로도 쓰입니다.",
+    "예: \"Ice melts in the sun, sugar dissolves in tea, and plastic degrades slowly over hundreds of years.\" (얼음은 햇빛에 녹고, 설탕은 차에 녹고, 플라스틱은 수백 년에 걸쳐 서서히 분해돼요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "[melt] 아이스크림이 녹을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Hurry up and eat your ice cream!", "meaning": "얼른 아이스크림 먹어!" },
+        { "speaker": "B", "text": "I know, it’s melting all over my hand in this heat.", "meaning": "알아, 이 더위에 손 전체에 녹아내리고 있어." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "[melt] 요리하면서 버터를 녹일 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What should I do with the butter first?", "meaning": "버터부터 어떻게 할까요?" },
+        { "speaker": "B", "text": "Melt it in a pan over low heat, then add the chopped onions.", "meaning": "약불에서 팬에 녹인 다음 다진 양파를 넣으세요." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "[melt] 입에서 살살 녹는 케이크",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How’s the cheesecake?", "meaning": "치즈케이크 어때?" },
+        { "speaker": "B", "text": "It’s amazing. It just melts in your mouth.", "meaning": "끝내줘. 입에서 그냥 살살 녹아." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "[dissolve] 커피에 설탕을 넣을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is there sugar at the bottom of my cup?", "meaning": "왜 내 컵 바닥에 설탕이 남아 있지?" },
+        { "speaker": "B", "text": "You didn’t stir enough. Sugar won’t dissolve unless you mix it well.", "meaning": "충분히 안 저어서 그래. 설탕은 잘 섞어야 녹아." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "[dissolve] 발포 비타민을 먹을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How do I take this vitamin tablet?", "meaning": "이 비타민 정제는 어떻게 먹어요?" },
+        { "speaker": "B", "text": "Just drop it in a glass of water and wait until it dissolves completely.", "meaning": "물 한 잔에 넣고 완전히 녹을 때까지 기다리면 돼요." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "[dissolve] 동업 관계를 정리할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What happened to your business with Daniel?", "meaning": "다니엘과 하던 사업은 어떻게 됐어요?" },
+        { "speaker": "B", "text": "We disagreed on everything, so we dissolved the partnership last month.", "meaning": "모든 게 의견이 달라서 지난달에 동업 관계를 해소했어요." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "[degraded] 플라스틱 쓰레기 문제",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why are people so worried about plastic bags?", "meaning": "사람들은 왜 비닐봉지를 그렇게 걱정해요?" },
+        { "speaker": "B", "text": "They take hundreds of years to degrade, and they pollute the ocean in the meantime.", "meaning": "분해되는 데 수백 년이 걸리고, 그동안 바다를 오염시키니까요." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "[degraded] 복사를 거듭한 사진 화질",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why does this photo look so blurry?", "meaning": "이 사진은 왜 이렇게 흐릿해 보여?" },
+        { "speaker": "B", "text": "It’s been copied and resent so many times that the quality has degraded.", "meaning": "너무 여러 번 복사하고 다시 보내서 화질이 떨어졌어." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "[degraded] 과도한 농사로 나빠진 토양",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why can’t the farmers grow crops here anymore?", "meaning": "농부들이 왜 여기서 더는 작물을 못 키우나요?" },
+        { "speaker": "B", "text": "The soil has become degraded after decades of overfarming.", "meaning": "수십 년간 과도하게 경작한 탓에 토양이 황폐해졌거든요." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "[melt vs dissolve] 얼음과 설탕의 차이",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "In my iced tea, the sugar disappeared, but the ice just got smaller. Why?", "meaning": "내 아이스티에서 설탕은 사라졌는데 얼음은 그냥 작아지기만 했어. 왜 그래?" },
+        { "speaker": "B", "text": "Sugar dissolves in the liquid, but ice melts because of the heat.", "meaning": "설탕은 액체 속에 녹아 섞이는 거고, 얼음은 열 때문에 녹는 거야." }
+      ]
+    }
+  ]
+}

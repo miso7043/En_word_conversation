@@ -1,0 +1,181 @@
+{
+  "title": "have an impact on / have an effect on",
+  "description": [
+    "have an impact on은 \"~에 영향을 미치다\", have an effect on도 \"~에 영향을 주다\"라는 뜻의 collocation입니다.",
+    "어떤 사건, 결정, 습관, 환경 등이 사람이나 사물의 상태, 결과에 변화를 일으킬 때 씁니다. 두 표현 모두 전치사 on과 함께 쓰이며 \"영향을 받는 대상\"이 on 뒤에 옵니다.",
+    "영향의 크기를 강조할 때는 significant, major, profound, considerable 같은 형용사를 impact나 effect 앞에 붙입니다. crucial은 \"결정적으로 중요한\"이라는 뜻이 강해서 crucial impact 형태로는 쓰이지만 crucial effect는 거의 쓰지 않습니다. 이 경우에는 play a crucial role in ~이 더 자연스럽습니다. 방향이나 지속성은 positive, negative, lasting, immediate 등으로 표현하고, 영향이 없을 때는 no impact, little effect처럼 말합니다.",
+    "예: \"The new law had a significant impact on small businesses.\" (새 법은 소규모 사업체에 상당한 영향을 미쳤어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "수면과 컨디션",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why am I so cranky today?",
+          "meaning": "나 오늘 왜 이렇게 짜증이 나지?"
+        },
+        {
+          "speaker": "B",
+          "text": "Lack of sleep can have a significant impact on your mood.",
+          "meaning": "수면 부족은 기분에 상당한 영향을 줄 수 있어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "커피가 몸에 미치는 영향",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I can’t fall asleep after my evening coffee.",
+          "meaning": "저녁에 커피를 마시면 잠을 못 자겠어."
+        },
+        {
+          "speaker": "B",
+          "text": "Caffeine has a considerable effect on some people’s sleep.",
+          "meaning": "카페인은 어떤 사람들의 수면에 상당한 영향을 줘."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "환율 변동 뉴스",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Will the exchange rate change affect our company?",
+          "meaning": "환율 변동이 우리 회사에 영향을 줄까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it will have a major impact on our import costs.",
+          "meaning": "네, 수입 비용에 큰 영향을 미칠 거예요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "약의 효과",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the new medicine help your headaches?",
+          "meaning": "새 약이 두통에 도움이 됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not really. It didn’t have a significant effect on me.",
+          "meaning": "별로. 나한테는 눈에 띄는 효과가 없었어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "중요한 결정 앞에서",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are we spending so much time on this one choice?",
+          "meaning": "왜 이 선택 하나에 이렇게 시간을 쓰는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because it will have a crucial impact on our future.",
+          "meaning": "이게 우리의 미래에 결정적인 영향을 미칠 거니까."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "학생에게 미치는 부모의 영향",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do you think she’s doing so well in school?",
+          "meaning": "그 애가 왜 학교에서 그렇게 잘한다고 생각해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Her parents’ support has had a profound impact on her confidence.",
+          "meaning": "부모님의 응원이 그 애의 자신감에 깊은 영향을 미쳤어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "SNS 사용에 대한 걱정",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My daughter is on her phone all day.",
+          "meaning": "우리 딸이 하루 종일 폰만 봐요."
+        },
+        {
+          "speaker": "B",
+          "text": "Too much screen time can have a negative effect on teenagers.",
+          "meaning": "스크린 타임이 너무 길면 십대에게 부정적인 영향을 줄 수 있어요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "회사의 새 정책",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What do you think of the new remote work policy?",
+          "meaning": "새 재택근무 정책 어떻게 생각해요?"
+        },
+        {
+          "speaker": "B",
+          "text": "It’s had a positive and significant impact on team productivity so far.",
+          "meaning": "지금까지는 팀 생산성에 긍정적이고 상당한 영향을 줬어요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "환경 문제 토론",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does recycling really make a difference?",
+          "meaning": "재활용이 정말 변화를 만들어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Absolutely. Small habits can have a lasting effect on the environment.",
+          "meaning": "물론이죠. 작은 습관도 환경에 지속적인 영향을 줄 수 있어요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "별 영향이 없는 변화",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did changing the website colors boost sales?",
+          "meaning": "웹사이트 색상을 바꾸니까 매출이 늘었어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it had no impact on our sales at all.",
+          "meaning": "아니요, 매출에는 전혀 영향이 없었어요."
+        }
+      ]
+    }
+  ]
+}

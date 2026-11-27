@@ -1,0 +1,101 @@
+{
+  "title": "set a precedent for",
+  "description": [
+    "\"~의 선례를 만들다\", \"~에 대한 전례가 되다\"라는 뜻의 collocation입니다.",
+    "어떤 결정이나 행동이 앞으로 비슷한 상황에서 기준이나 본보기로 사용될 수 있을 때 씁니다. 법원 판결, 회사 정책, 정부 결정, 개인의 선택 등에 두루 쓰이며, for 뒤에는 \"앞으로 영향을 받을 일\"이 오고 명사나 동명사(-ing)가 올 수 있습니다.",
+    "precedent 앞에 형용사를 붙여 선례의 성격을 표현합니다. dangerous(위험한), important(중요한), legal(법적인), new(새로운), worrying(우려스러운), bad(나쁜), strong(강력한) 등이 자주 쓰이고, 특히 set a dangerous precedent(위험한 선례를 남기다)는 부정적인 맥락에서 매우 흔합니다. 같은 뜻으로 create a precedent나 establish a precedent도 쓸 수 있습니다.",
+    "예: \"The court’s decision set a precedent for similar cases.\" (법원의 결정은 비슷한 사건들의 선례가 되었어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "법원 판결",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is this court case getting so much attention?", "meaning": "이 재판이 왜 이렇게 주목을 받고 있어요?" },
+        { "speaker": "B", "text": "Because the ruling could set a precedent for thousands of similar cases.", "meaning": "그 판결이 수천 건의 비슷한 사건들의 선례가 될 수 있거든요." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "직원에게 예외를 허용할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Can we let him work from home just this once?", "meaning": "이번 한 번만 재택근무를 허락해 줄 수 있을까요?" },
+        { "speaker": "B", "text": "I’m afraid it would set a dangerous precedent for the rest of the team.", "meaning": "그러면 나머지 팀원들에게 위험한 선례가 될까 봐 걱정이에요." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "환불 요청 처리",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The customer wants a refund even though the warranty expired.", "meaning": "고객이 보증 기간이 끝났는데도 환불을 원해요." },
+        { "speaker": "B", "text": "If we say yes, we’ll set a precedent for every future complaint.", "meaning": "승낙하면 앞으로 모든 불만 사항의 선례를 만들게 되는 거예요." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "기업의 친환경 정책",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is everyone talking about that company’s green plan?", "meaning": "왜 다들 그 회사의 친환경 계획 이야기를 하나요?" },
+        { "speaker": "B", "text": "It set an important precedent for how big corporations can cut emissions.", "meaning": "대기업이 배출량을 줄이는 방법에 대해 중요한 선례를 남겼거든요." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "스포츠 규정 변경",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did the league really allow video reviews for every call?", "meaning": "리그가 정말 모든 판정에 비디오 판독을 허용했어?" },
+        { "speaker": "B", "text": "Yes, and it set a new precedent for how referees make decisions.", "meaning": "응, 그리고 심판이 판정하는 방식에 새로운 선례를 만들었어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "정부의 비상 조치",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The government used emergency powers for the first time in years.", "meaning": "정부가 몇 년 만에 처음으로 비상 권한을 사용했어요." },
+        { "speaker": "B", "text": "That’s worrying. It could set a precedent for future leaders to abuse them.", "meaning": "걱정스럽네요. 앞으로 지도자들이 그걸 남용하는 선례가 될 수 있어요." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "부모의 양육 방식",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "My son asked for a bigger allowance after I bought him a game.", "meaning": "게임을 사줬더니 아들이 더 많은 용돈을 달래요." },
+        { "speaker": "B", "text": "Be careful. Giving in now will set a precedent for later demands.", "meaning": "조심하세요. 지금 들어주면 나중 요구에도 선례가 돼요." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "대학의 새 입학 제도",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The university accepted students without test scores this year.", "meaning": "올해 대학이 시험 점수 없이 학생들을 받았어요." },
+        { "speaker": "B", "text": "I hope other schools follow. It may set a strong precedent for fairer admissions.", "meaning": "다른 학교들도 따라 하면 좋겠어요. 더 공정한 입시를 위한 강력한 선례가 될 수 있어요." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "이웃 분쟁 합의",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Should I pay for my neighbor’s broken fence?", "meaning": "이웃집 부서진 울타리를 내가 물어줘야 할까?" },
+        { "speaker": "B", "text": "I wouldn’t. That would set a bad precedent for any future problems between you two.", "meaning": "난 안 그럴 거야. 앞으로 둘 사이에 생길 문제들에 나쁜 선례가 될 거야." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "첫 여성 CEO 임명",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "She’s the first woman to lead this company in its hundred-year history.", "meaning": "그분은 이 회사의 100년 역사에서 처음으로 회사를 이끄는 여성이에요." },
+        { "speaker": "B", "text": "Her appointment sets a precedent for women in leadership across the industry.", "meaning": "그분의 임명은 업계 전반의 여성 리더십에 선례가 돼요." }
+      ]
+    }
+  ]
+}

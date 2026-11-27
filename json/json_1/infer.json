@@ -1,0 +1,181 @@
+{
+  "title": "infer",
+  "description": [
+    "동사: 추론하다, 추측하다 (주어진 단서나 증거를 바탕으로 논리적인 결론을 이끌어내다)",
+    "명시적으로 말하거나 드러난 사실(state/explicitly say)이 아니라, 간접적인 단서·데이터·맥락을 통해 합리적으로 유추할 때 쓰이는 학술·비즈니스·일상 문맥의 핵심 동사입니다.",
+    "유사 표현인 'deduce'는 일반 원리나 증거로부터 필연적·논리적 결론을 도출하는 뉘앙스가 강하고, 'imply'는 화자나 글쓴이가 어떤 뜻을 '암시하다·내포하다'라는 반대 방향의 행위를 나타냅니다(화자가 imply하면 청자·독자가 infer합니다).",
+    "대표 예문: From the sudden drop in server traffic, we can infer that the maintenance script failed. (서버 트래픽이 갑자기 떨어진 것으로 보아, 유지보수 스크립트가 실패했음을 추론할 수 있습니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "데이터 분석 결과로 고객 행동 추론하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do you think users are dropping off on the checkout page?",
+          "meaning": "결제 페이지에서 사용자들이 이탈하는 이유가 뭐라고 생각해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Looking at the session logs, we can infer that unexpected shipping fees are turning them away.",
+          "meaning": "세션 로그를 보면, 예상치 못한 배송비가 그들을 돌려세우고 있다고 추론할 수 있어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "말투와 표정으로 상대의 기분 유추하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did David say he was upset about the schedule change?",
+          "meaning": "데이비드가 일정 변경 때문에 속상하다고 말했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not directly, but I inferred it from his silence and short replies.",
+          "meaning": "직접 말하진 않았지만, 그의 침묵과 짧은 대답에서 그렇게 추론했어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "과학 실험 관찰에서 가설 검증하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The paper doesn't state the exact mechanism, right?",
+          "meaning": "그 논문에는 정확한 메커니즘이 명시되어 있지 않지?"
+        },
+        {
+          "speaker": "B",
+          "text": "Right, the authors infer the mechanism from the reaction rates observed at different temperatures.",
+          "meaning": "맞아, 저자들은 다양한 온도에서 관찰된 반응 속도로부터 그 메커니즘을 추론해."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "독해 문제에서 숨은 의미 파악하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This reading question asks what can be inferred from the second paragraph.",
+          "meaning": "이 독해 문제는 두 번째 단락에서 무엇을 추론할 수 있는지 묻고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "Careful—don't pick an answer that is merely repeated; look for a logical conclusion supported by the text.",
+          "meaning": "조심해—단순히 반복된 내용을 고르지 말고, 본문에 근거한 논리적 결론을 찾아야 해."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "imply와 infer의 차이 짚어주기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should I write that the report infers a slowdown in hiring?",
+          "meaning": "보고서가 채용 둔화를 추론한다고 써야 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "A report usually implies something, while the reader infers it from the data.",
+          "meaning": "보고서는 보통 무언가를 암시하는 것이고, 독자가 데이터로부터 추론하는 거지."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "재무제표로 사업 현황 짐작하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you know their inventory is piling up?",
+          "meaning": "그 회사 재고가 쌓이고 있다는 걸 어떻게 알았어?"
+        },
+        {
+          "speaker": "B",
+          "text": "We can infer it from the rising inventory days and slower cash collection.",
+          "meaning": "재고 회전일수가 늘어나고 현금 회수가 느려지는 것으로 보아 추론할 수 있어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "현장 단서로 상황 판단하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The streets are completely wet even though the sky is clearing up.",
+          "meaning": "하늘이 개고 있는데도 거리가 완전히 젖어 있네."
+        },
+        {
+          "speaker": "B",
+          "text": "We can infer that it rained heavily just an hour ago.",
+          "meaning": "한 시간 전쯤에 비가 꽤 많이 내렸다고 추론할 수 있지."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "머신러닝 모델의 추론 단계 설명하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the model training right now or making predictions?",
+          "meaning": "지금 모델이 학습 중이야, 아니면 예측을 하고 있는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Training is done; it's running inference on new incoming photos.",
+          "meaning": "학습은 끝났고, 새로 들어오는 사진들에 대해 추론을 수행 중이야."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "과도한 추론 경계하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Two survey responses isn't enough to infer a nationwide trend.",
+          "meaning": "설문 응답 두 개로는 전국적인 추세를 추론하기에 충분하지 않아."
+        },
+        {
+          "speaker": "B",
+          "text": "Agreed—we need a much larger sample before drawing any broad conclusions.",
+          "meaning": "동의해—광범위한 결론을 내리기 전에 훨씬 더 큰 표본이 필요해."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "역사적 유물로 생활상 추론하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Archaeologists found trade beads from faraway regions at the site.",
+          "meaning": "고고학자들이 그 유적지에서 먼 지역의 교역용 구슬들을 발견했대."
+        },
+        {
+          "speaker": "B",
+          "text": "From that, historians can infer that the community had long-distance trade networks.",
+          "meaning": "그것으로부터 역사가들은 그 공동체가 장거리 교역망을 가지고 있었음을 추론할 수 있어."
+        }
+      ]
+    }
+  ]
+}

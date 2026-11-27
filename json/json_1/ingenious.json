@@ -1,0 +1,181 @@
+{
+  "title": "ingenious",
+  "description": [
+    "\"기발한\", \"독창적인\", \"재치 있는\"이라는 뜻의 형용사입니다.",
+    "문제를 해결하는 방법, 도구, 아이디어, 설계가 영리하고 창의적일 때 칭찬하는 말로 쓰며, 그런 발상을 하는 사람에게도 쓸 수 있습니다. unique와의 차이: unique는 \"유일한, 고유한\"이라는 뜻으로 다른 것과 구별되는 특징을 말하고, ingenious는 \"영리하고 기발한\"이라는 뜻으로 아이디어나 방법의 재치를 칭찬합니다. 예를 들어 a unique design은 다른 것과 다른 디자인이고, an ingenious design은 영리하게 고안된 디자인입니다.",
+    "명사형은 ingenuity(독창성, 창의력)이고, 부사형은 ingeniously(기발하게)입니다. 철자가 비슷한 ingenuous(순진한, 꾸밈없는)와는 뜻이 전혀 다르므로 구분해야 하며, 천재라는 뜻의 명사 genius와도 다릅니다. 또한 문화 전체를 꾸밀 때는 ingenious보다 다음 표현이 자연스럽습니다. unique culture: 독창적인 문화 / distinctive culture: 뚜렷한 특색이 있는 문화 / original culture: 다른 데서 빌려 오지 않은 문화 / rich and unique culture: 풍부하고 고유한 문화",
+    "예: \"She came up with an ingenious solution to the problem.\" (그녀는 그 문제에 대한 기발한 해결책을 떠올렸다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "동료의 해결책을 칭찬할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I fixed the bug by changing just one line.",
+          "meaning": "한 줄만 바꿔서 버그를 고쳤어."
+        },
+        {
+          "speaker": "B",
+          "text": "That’s ingenious! I spent hours on it.",
+          "meaning": "기발한데! 나는 몇 시간이나 매달렸는데."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "신기한 주방 도구를 소개할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What’s that strange thing in your kitchen?",
+          "meaning": "네 주방에 있는 저 이상한 물건은 뭐야?"
+        },
+        {
+          "speaker": "B",
+          "text": "It’s an ingenious tool that peels and slices apples at once.",
+          "meaning": "사과 껍질을 벗기면서 동시에 썰어 주는 기발한 도구야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "좁은 집을 활용한 아이디어를 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Your apartment is so small, but it feels spacious.",
+          "meaning": "네 집은 정말 작은데도 넓어 보여."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks! The storage under the bed is an ingenious idea.",
+          "meaning": "고마워! 침대 밑 수납은 정말 기발한 아이디어야."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "영화 속 반전을 칭찬할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you see how the detective caught the thief?",
+          "meaning": "형사가 도둑을 잡는 방법 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it was an ingenious plan. I never saw it coming.",
+          "meaning": "응, 정말 기발한 계획이었어. 전혀 예상 못 했어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "사업 아이디어를 평가할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What do you think of my startup idea?",
+          "meaning": "내 창업 아이디어 어떻게 생각해?"
+        },
+        {
+          "speaker": "B",
+          "text": "It’s ingenious. Nobody has solved this problem in such a simple way.",
+          "meaning": "기발해. 아무도 이 문제를 이렇게 간단하게 풀지 못했어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "발명가를 소개할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who designed this bridge?",
+          "meaning": "이 다리는 누가 설계했어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "An ingenious engineer named Ms. Park. She used very little steel.",
+          "meaning": "박 선생님이라는 기발한 발상을 하는 기술자예요. 철강을 아주 조금만 썼어요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "아이의 장난감 활용법을 칭찬할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My son built a tower from empty cartons.",
+          "meaning": "우리 아들이 빈 우유갑으로 탑을 만들었어."
+        },
+        {
+          "speaker": "B",
+          "text": "How ingenious! Kids can be so creative.",
+          "meaning": "정말 기발하네! 아이들은 참 창의적이야."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "여행 중 위기를 넘긴 경험을 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you get into the locked room?",
+          "meaning": "잠긴 방에 어떻게 들어갔어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I used an ingenious trick with a credit card.",
+          "meaning": "신용카드로 기발한 방법을 썼어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "발명품 박물관을 둘러볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Which exhibit did you like the most?",
+          "meaning": "어떤 전시물이 제일 마음에 들었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The ingeniously designed clock made of gears. It was amazing.",
+          "meaning": "기어로 만든, 기발하게 설계된 시계. 정말 놀라웠어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "ingenious와 ingenuous를 구분할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is ‘ingenious’ the same as ‘ingenuous’?",
+          "meaning": "‘ingenious’와 ‘ingenuous’는 같은 뜻이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "No. Ingenious means very clever, while ingenuous means innocent and honest.",
+          "meaning": "아니야. ingenious는 아주 영리하다는 뜻이고, ingenuous는 순진하고 솔직하다는 뜻이야."
+        }
+      ]
+    }
+  ]
+}

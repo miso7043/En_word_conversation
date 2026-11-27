@@ -1,0 +1,101 @@
+{
+  "title": "adapt",
+  "description": [
+    "\"적응하다\", \"맞추다\", \"각색하다\", \"개조하다\"라는 뜻의 동사입니다.",
+    "새로운 환경이나 상황에 스스로 맞춰 가거나(adapt to A), 무언가를 새로운 용도나 형태에 맞게 바꿀 때(adapt A for B, adapt A to B) 씁니다. 소설이나 만화를 영화나 드라마로 각색한다는 뜻으로도 자주 쓰입니다.",
+    "명사형은 adaptation(적응, 각색), 형용사형은 adaptable(적응력 있는)입니다. adopt(채택하다)와 철자가 비슷하니 헷갈리지 않도록 주의하세요.",
+    "예: \"It took me a few weeks to adapt to the new schedule.\" (새 일정에 적응하는 데 몇 주가 걸렸어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "새로운 도시에 적응할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How’s life in Seoul so far?", "meaning": "서울 생활은 지금까지 어때?" },
+        { "speaker": "B", "text": "It’s busy, but I’m starting to adapt to the fast pace.", "meaning": "정신없긴 한데, 빠른 속도에 슬슬 적응해 가고 있어." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "책이 영화로 만들어질 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did you like the movie version of the novel?", "meaning": "그 소설의 영화 버전은 어땠어?" },
+        { "speaker": "B", "text": "It was fine, but they adapted the ending too much.", "meaning": "괜찮았는데, 결말을 너무 많이 바꿔서 각색했더라." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "발표 자료를 청중에 맞출 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Can we use the same slides for the students?", "meaning": "학생들한테도 같은 슬라이드를 써도 될까요?" },
+        { "speaker": "B", "text": "Not exactly. Let’s adapt them for a younger audience.", "meaning": "그대로는 안 돼요. 더 어린 청중에 맞게 고쳐 봅시다." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "날씨 변화에 대응할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "It’s raining, so the outdoor picnic is ruined.", "meaning": "비가 와서 야외 소풍은 망했네." },
+        { "speaker": "B", "text": "Let’s adapt our plan and have the picnic in the living room.", "meaning": "계획을 바꿔서 거실에서 소풍하자." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "새로운 업무 방식에 익숙해질 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Our team switched to remote work last month.", "meaning": "우리 팀은 지난달에 원격 근무로 바뀌었어요." },
+        { "speaker": "B", "text": "Have you adapted yet, or do you still miss the office?", "meaning": "벌써 적응했어요, 아니면 아직 사무실이 그리워요?" }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "레시피를 바꿔 만들 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "This recipe uses milk, but my son can’t have dairy.", "meaning": "이 레시피는 우유를 쓰는데, 우리 아들은 유제품을 못 먹어." },
+        { "speaker": "B", "text": "You can adapt it by using oat milk instead.", "meaning": "귀리 우유로 대신해서 변형하면 돼." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "사람의 성격을 평가할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why do you think she succeeded in so many different jobs?", "meaning": "그 사람이 왜 그렇게 여러 직업에서 성공했다고 생각해?" },
+        { "speaker": "B", "text": "She’s very adaptable. She can adapt to almost anything.", "meaning": "적응력이 정말 좋아. 거의 모든 상황에 적응할 수 있어." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "동물의 생존 방식을 설명할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How do camels survive in the desert?", "meaning": "낙타는 사막에서 어떻게 살아남아?" },
+        { "speaker": "B", "text": "Their bodies have adapted to the heat and the lack of water.", "meaning": "몸이 더위와 물 부족에 적응해 왔기 때문이야." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "도구를 다른 용도로 개조할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Do you have a stand for my tablet?", "meaning": "내 태블릿용 거치대 있어?" },
+        { "speaker": "B", "text": "No, but I adapted an old cookbook holder for it.", "meaning": "없는데, 오래된 요리책 받침대를 개조해서 쓰고 있어." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "배움의 방식을 바꿀 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "My teacher says I need to adapt my study habits.", "meaning": "선생님이 내 공부 습관을 바꿔야 한대." },
+        { "speaker": "B", "text": "That’s smart. If something isn’t working, adapt and try again.", "meaning": "좋은 조언이야. 잘 안 되면 방식을 조정해서 다시 해 봐." }
+      ]
+    }
+  ]
+}

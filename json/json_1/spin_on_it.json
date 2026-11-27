@@ -1,0 +1,101 @@
+{
+  "title": "spin on it",
+  "description": [
+    "\"그것에 대한 나만의 해석\", \"색다른 변형\", \"유리하게 포장한 해석\"이라는 뜻의 관용 표현입니다.",
+    "어떤 사실이나 아이디어, 요리, 이야기 등에 자신만의 관점이나 변화를 더하거나, 상황을 특정한 방향으로 해석하여 전달할 때 씁니다.",
+    "보통 put a spin on it, put my own spin on it, What’s your spin on it? 같은 형태로 쓰이며, 'put a positive spin on it'처럼 나쁜 상황을 좋게 포장한다는 뉘앙스도 있고, 정치나 홍보 맥락에서는 사실을 왜곡한다는 부정적 느낌이 될 수도 있습니다.",
+    "예: \"Everyone has a different spin on it.\" (이 일에 대해 사람마다 해석이 달라요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "요리에 자기만의 변화를 줄 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is this a normal kimchi fried rice?", "meaning": "이거 평범한 김치볶음밥이야?" },
+        { "speaker": "B", "text": "Almost, but I put my own spin on it with a little butter and cheese.", "meaning": "거의 그런데, 버터랑 치즈를 조금 넣어서 나만의 변화를 줬어." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "나쁜 소식을 긍정적으로 포장할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "We missed the sales target again. How do I tell the boss?", "meaning": "또 매출 목표를 못 채웠어. 팀장님께 어떻게 말하지?" },
+        { "speaker": "B", "text": "Be honest, but you can put a positive spin on it by showing our growth.", "meaning": "솔직하게 말하되, 우리 성장세를 보여 주면서 긍정적으로 풀어낼 수 있어." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "뉴스에 대한 의견을 물을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did you read the news about the new tax law?", "meaning": "새 세법에 대한 뉴스 읽어 봤어?" },
+        { "speaker": "B", "text": "I did. What’s your spin on it?", "meaning": "읽었지. 너는 그걸 어떻게 해석해?" }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "정치인의 발표를 비판할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The mayor says the project is a huge success.", "meaning": "시장은 그 사업이 큰 성공이라고 하네." },
+        { "speaker": "B", "text": "Of course he does. He’s putting a spin on it to win votes.", "meaning": "당연하지. 표를 얻으려고 유리하게 포장하는 거야." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "유명한 이야기를 새롭게 쓸 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Isn’t Cinderella a boring story by now?", "meaning": "이제 신데렐라는 너무 뻔한 이야기 아냐?" },
+        { "speaker": "B", "text": "Not this time. The author put a modern spin on it.", "meaning": "이번엔 아니야. 작가가 현대적인 변주를 더했어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "회의에서 아이디어를 발전시킬 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Our competitor already launched a similar app.", "meaning": "경쟁사가 이미 비슷한 앱을 출시했어요." },
+        { "speaker": "B", "text": "Then let’s put our own spin on it and focus on privacy.", "meaning": "그럼 우리만의 색깔을 더해서 개인정보 보호에 집중해 봅시다." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "학교 발표 주제를 정할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Everyone will probably talk about climate change.", "meaning": "다들 아마 기후 변화에 대해 발표할 거야." },
+        { "speaker": "B", "text": "That’s fine. I’ll just give a different spin on it, from a farmer’s view.", "meaning": "괜찮아. 나는 농부의 관점에서 다른 시각으로 풀어 볼게." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "친구가 변명을 늘어놓을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I wasn’t late. I just arrived at a very flexible time.", "meaning": "늦은 게 아니야. 그냥 아주 유연한 시간에 도착한 거지." },
+        { "speaker": "B", "text": "Nice spin on it, but you were an hour late.", "meaning": "그럴듯하게 포장했네, 하지만 한 시간 늦은 거야." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "음악을 새롭게 편곡했을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "This song sounds familiar, but different.", "meaning": "이 노래 익숙한데 뭔가 달라." },
+        { "speaker": "B", "text": "It’s an old classic. The band put a jazzy spin on it.", "meaning": "옛날 명곡이야. 밴드가 재즈 느낌으로 새롭게 편곡했어." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "실패를 배움으로 해석할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I failed the exam, and I feel terrible.", "meaning": "시험에 떨어졌고 기분이 너무 안 좋아." },
+        { "speaker": "B", "text": "I know it hurts, but try to put a different spin on it: now you know what to study.", "meaning": "아픈 거 알지만, 다르게 생각해 봐. 이제 뭘 공부해야 하는지 알게 됐잖아." }
+      ]
+    }
+  ]
+}

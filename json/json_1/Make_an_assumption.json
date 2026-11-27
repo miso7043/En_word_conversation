@@ -1,0 +1,186 @@
+{
+  "title": "make an assumption",
+  "description": [
+    "가정하다, 추측하다, 전제하다 (동사구)",
+    "충분한 증거, 확인, 또는 사실 관계가 아직 입증되지 않은 상태에서 어떤 사실을 참이라고 여기고 판단하거나 계획을 세울 때 사용하는 표현입니다.",
+    "'assume'과 뜻이 같지만, 'make an assumption'은 '하나의 전제나 추측을 세우다'라는 행위 자체를 조금 더 명시적이고 분석적으로 드러냅니다. 'make a false/wrong assumption'(잘못된 가정을 하다)처럼 형용사를 붙여 검증되지 않은 추측의 위험성을 지적할 때 자주 쓰이며, 'make an assumption that ~'(~라고 가정하다) 형태로도 쓰입니다.",
+    "Don't make an assumption about why the server went down before checking the error logs. (에러 로그를 확인하기 전에 서버가 다운된 이유를 지레짐작하지 마세요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "확인 전 추측 경계하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The client hasn't replied to our proposal yet, so I guess they aren't interested.",
+          "meaning": "클라이언트가 우리 제안서에 아직 답장이 없네. 관심이 없나 봐."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's not make an assumption until we follow up with them tomorrow.",
+          "meaning": "내일 팔로업 연락을 해 보기 전까지는 성급히 가정하지 말자."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "프로젝트 일정 산정 시 전제 확인하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I estimated that the API integration will take three days.",
+          "meaning": "API 연동 작업에 사흘 정도 걸릴 것으로 예상했어."
+        },
+        {
+          "speaker": "B",
+          "text": "Are you making an assumption that the third-party documentation is up to date?",
+          "meaning": "서드파티 문서가 최신 상태라고 가정하고 계산하는 거야?"
+        },
+        {
+          "speaker": "A",
+          "text": "Good point—I should check the current endpoints first.",
+          "meaning": "좋은 지적이야. 먼저 현재 엔드포인트를 확인해 봐야겠어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "잘못된 가정 바로잡기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I thought everyone knew the workshop was moved to the main hall.",
+          "meaning": "워크숍이 대강당으로 옮겨진 걸 모두가 알고 있는 줄 알았어요."
+        },
+        {
+          "speaker": "B",
+          "text": "We made a wrong assumption there—half the group went to the old room.",
+          "meaning": "거기서 우리가 잘못 가정했네. 인원의 절반이 예전 방으로 갔어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "수학·모델링 문제의 전제 세우기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How do we simplify this equation so we can solve it cleanly?",
+          "meaning": "깔끔하게 풀 수 있도록 이 방정식을 어떻게 단순화할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let's make an assumption that air resistance is negligible for now.",
+          "meaning": "우선 공기 저항은 무시할 수 있다고 가정해 보자."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "부품 호환성 임의 판단 피하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This power supply looks similar to the old one, so it should fit.",
+          "meaning": "이 전원 공급 장치가 기존 것과 비슷해 보이니 맞을 거야."
+        },
+        {
+          "speaker": "B",
+          "text": "Don't make an assumption on pinouts—check the datasheet first.",
+          "meaning": "핀 배열을 대충 짐작하지 말고 데이터시트부터 확인해 봐."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "예산 계획에서 기본 가정 공유하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the material cost estimate ten percent higher than last quarter?",
+          "meaning": "자재비 견적이 지난 분기보다 10퍼센트 높게 잡힌 이유가 뭐예요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We made an assumption that shipping rates would rise slightly this month.",
+          "meaning": "이번 달에 배송비가 약간 오를 것이라고 가정했기 때문입니다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "일상 대화에서 오해 풀기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Sorry I didn't bring coffee for you—I assumed you drank tea today.",
+          "meaning": "네 커피를 안 사 왔네. 오늘은 차를 마시는 줄 가정했어."
+        },
+        {
+          "speaker": "B",
+          "text": "No worries at all! I can grab one downstairs.",
+          "meaning": "전혀 신경 쓰지 마! 아래층에서 하나 사 올게."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "사용자 행동 분석 시 가설 검증하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Users are dropping off on the sign-up page right after entering their email.",
+          "meaning": "사용자들이 가입 페이지에서 이메일을 입력한 직후에 이탈하고 있어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Instead of making an assumption about the cause, let's check the form validation logs.",
+          "meaning": "원인을 지레짐작하기보다는 폼 유효성 검사 로그를 확인해 봅시다."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "예약 여부 확인하며 약속 잡기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we need a reservation for dinner at that restaurant on Friday?",
+          "meaning": "금요일에 그 식당에서 저녁 먹으려면 예약이 필요할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Better not make an assumption that tables will be open—let's book ahead.",
+          "meaning": "자리가 있을 거라고 가정하지 말고 미리 예약하는 게 낫겠어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "보고서 작성 시 전제 조건 명시하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we include a note explaining how we projected next year's revenue?",
+          "meaning": "내년 매출을 어떻게 전망했는지 설명하는 주석을 넣어야 할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, state every assumption clearly so readers know the basis of the forecast.",
+          "meaning": "네, 독자들이 예측의 근거를 알 수 있도록 모든 가정을 명확히 적어 주세요."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "title": "outlet",
+  "description": [
+    "명사 (Noun): (감정·에너지의) 배출구/분출구, (전기) 콘센트, 아웃렛(할인 매장/직영점), (언론·방송) 매체, 배수구/출구",
+    "안에서 밖으로 빠져나가는 통로라는 핵심 이미지에서 출발하여, 일상에서는 벽면 전기 콘센트와 아웃렛 쇼핑몰을 뜻하며, 추상적으로는 스트레스나 창의성을 표출하는 '분출구', 비즈니스·미디어에서는 '언론 매체(media outlet)'나 '판매처'로 폭넓게 쓰입니다.",
+    "유사 표현인 'socket(소켓)'은 영국 영어에서 전기 콘센트를 뜻할 때 주로 쓰이는 반면 북미에서는 'outlet'을 훨씬 자주 씁니다. 또한 'channel(경로, 수단)'보다 감정이나 억눌린 에너지를 밖으로 쏟아낸다는 물리적·정서적 해소의 뉘앙스가 강합니다.",
+    "Running has become my favorite outlet for relieving stress after work. (달리기는 퇴근 후 스트레스를 푸는 내가 가장 좋아하는 배출구가 되었다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "카페에서 노트북 충전할 콘센트 찾기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My laptop is down to five percent. Do you see an outlet near our table?",
+          "meaning": "내 노트북 배터리가 5%밖에 안 남았어. 우리 테이블 근처에 콘센트 보여?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, there's one right under the bench behind your chair.",
+          "meaning": "응, 네 의자 뒤쪽 벤치 바로 아래에 하나 있어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "스트레스 해소를 위한 취미 생활 추천",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Work has been so overwhelming lately that I feel like I'm going to burn out.",
+          "meaning": "요즘 일이 너무 벅차서 번아웃이 올 것 같은 기분이야."
+        },
+        {
+          "speaker": "B",
+          "text": "You really need a creative outlet outside the office, like painting or playing music.",
+          "meaning": "그림을 그리거나 악기를 연주하는 것처럼 직장 밖에서 창의적인 분출구가 꼭 필요해."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "주말에 아웃렛 쇼핑몰 방문하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where did you get that winter coat? It looks like a designer brand.",
+          "meaning": "그 겨울 코트 어디서 샀어? 디자이너 브랜드 제품 같은데."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks! I found it at the factory outlet outside town for half the retail price.",
+          "meaning": "고마워! 시외에 있는 팩토리 아웃렛에서 정가의 반값에 건졌어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "언론 매체마다 다른 보도 관점 비교",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are the headlines about the new economic policy so different everywhere I look?",
+          "meaning": "왜 내가 보는 곳마다 새 경제 정책에 대한 헤드라인이 이렇게 다 다른 거지?"
+        },
+        {
+          "speaker": "B",
+          "text": "Each news outlet tends to frame the story according to its own editorial stance.",
+          "meaning": "각 언론 매체가 자사의 편집 논조에 맞춰 기사의 틀을 잡는 경향이 있거든."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "해외 여행용 멀티 어댑터 준비하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you pack a universal travel adapter for our trip to Europe next week?",
+          "meaning": "다음 주 유럽 여행 갈 때 쓸 만능 여행용 어댑터 챙겼어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Almost forgot! Our plugs won't fit into European wall outlets without one.",
+          "meaning": "하마터면 잊어버릴 뻔했네! 그게 없으면 우리 플러그가 유럽 벽 콘센트에 안 맞잖아."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "아이의 넘치는 에너지를 운동으로 풀어주기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Danny has been bouncing off the walls all afternoon since it's raining outside.",
+          "meaning": "밖에 비가 와서 대니가 오후 내내 집 안에서 안절부절못하며 날뛰고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's sign him up for an indoor swim class so he has a healthy physical outlet.",
+          "meaning": "건강하게 에너지를 발산할 수 있도록 실내 수영 강습에 등록시켜 주자."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "과부하가 걸린 멀티탭 안전 점검",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is it safe to plug the space heater, microwave, and toaster into the same outlet?",
+          "meaning": "전기히터랑 전자레인지, 토스터를 같은 콘센트에 다 꽂아도 안전할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Definitely not—you'll trip the circuit breaker or risk an electrical fire.",
+          "meaning": "절대 안 돼. 차단기가 내려가거나 전기 화재가 날 위험이 있어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "지역 농산물 직판장(판매처) 확대 계획",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How is the local farmers' cooperative planning to boost sales this harvest season?",
+          "meaning": "지역 농민 협동조합이 이번 수확철에 매출을 늘리기 위해 어떤 계획을 세우고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "They're opening three new retail outlets in downtown grocery stores next month.",
+          "meaning": "다음 달에 시내 식료품점 내에 세 곳의 새로운 직영 판매처를 열 예정이래."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "폭우로 막힌 빗물 배수구 청소",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is water pooling up on the corner of our driveway?",
+          "meaning": "우리 집 진입로 모퉁이에 왜 이렇게 물이 고여 있지?"
+        },
+        {
+          "speaker": "B",
+          "text": "Fallen leaves must be blocking the drainage outlet—I'll clear them out with a rake.",
+          "meaning": "낙엽이 배수구를 막고 있나 봐. 갈퀴로 치워낼게."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "신제품 홍보를 위한 미디어 채널 확보",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have any major tech blogs picked up our press release yet?",
+          "meaning": "주요 테크 블로그 중에 우리 보도자료를 다룬 곳이 아직 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, two prominent industry outlets just published articles featuring our prototype.",
+          "meaning": "응, 업계의 유력 매체 두 곳에서 방금 우리 시제품을 소개하는 기사를 실었어."
+        }
+      ]
+    }
+  ]
+}

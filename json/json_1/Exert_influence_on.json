@@ -1,0 +1,181 @@
+{
+  "title": "exert influence on",
+  "description": [
+    "~에 영향을 미치다, ~을 좌우하다 (동사구)",
+    "어떤 사람, 집단, 상황, 결정이나 결과 등에 실제로 작용하여 변화를 일으키거나 방향성을 이끌어 낼 때 사용하는 표현입니다. 단순한 우연적 영향보다는 힘, 경험, 환경, 요인 등이 실질적으로 작용한다는 뉘앙스가 있습니다.",
+    "일상 회화에서는 'have an influence on ~' 또는 동사 'influence ~'가 더 가볍게 쓰이는 반면, 'exert influence on ~'은 요인이나 주체가 미치는 영향력의 작용을 조금 더 명확하고 무게감 있게 표현할 때 어울립니다. 'exert an influence on ~' 또는 'exert strong/considerable influence on ~' 형태로 자주 쓰입니다.",
+    "Humidity and temperature changes can exert a noticeable influence on wood movement. (습도와 온도 변화는 목재 움직임에 눈에 띄는 영향을 미칠 수 있습니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "환경 요인이 부품 성능에 미치는 영향 논의하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think heat buildup inside the case will affect the sensor readings?",
+          "meaning": "케이스 내부의 열 축적이 센서 측정값에 영향을 줄까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, high temperatures can exert influence on drift if there's no airflow.",
+          "meaning": "네, 공기 흐름이 없으면 고온이 드리프트에 영향을 미칠 수 있어요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "초기 설계 습관이 장기 품질에 주는 영향 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is everyone so careful about naming variables and structuring modules early on?",
+          "meaning": "초반에 변수 이름을 짓고 모듈 구조를 잡는 데 다들 왜 그렇게 신경 쓰나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Early decisions exert a huge influence on how easy the codebase is to maintain later.",
+          "meaning": "초기 결정은 나중에 코드베이스를 얼마나 쉽게 유지보수할지에 엄청난 영향을 미치거든요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "경제 뉴스와 시장 분위기의 연관성 설명하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did bond yields move right after that policy announcement?",
+          "meaning": "그 정책 발표 직후에 왜 채권 수익률이 움직였을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Interest rate expectations exert strong influence on short-term market sentiment.",
+          "meaning": "금리 기대감이 단기 시장 심리에 강한 영향을 미치기 때문이죠."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "배경음악과 연주 호흡의 관계 나누기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I felt much more relaxed playing that ballad once the tempo slowed down.",
+          "meaning": "템포가 느려지니까 그 발라드를 연주할 때 훨씬 마음이 편해졌어."
+        },
+        {
+          "speaker": "B",
+          "text": "Accompaniment pacing can exert a subtle influence on your phrasing and breath.",
+          "meaning": "반주의 템포 흐름이 프레이징과 호흡에 미묘한 영향을 줄 수 있지."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "예산 제약이 디자인 선택에 미치는 영향 말하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did we go with a simple modular frame instead of custom metal brackets?",
+          "meaning": "맞춤 금속 브래킷 대신 단순한 모듈형 프레임을 선택한 이유가 뭐야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Our tight budget exerted real influence on the materials we could pick.",
+          "meaning": "빠듯한 예산이 우리가 고를 수 있는 자재에 실질적인 영향을 미쳤거든."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "원어민 표현 노출이 말하기에 주는 효과 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I've been shadowing short news clips every morning for a month.",
+          "meaning": "한 달 동안 매일 아침 짧은 뉴스 클립을 섀도잉해 왔어."
+        },
+        {
+          "speaker": "B",
+          "text": "Consistent listening can exert a steady influence on your natural rhythm.",
+          "meaning": "꾸준한 듣기는 자연스러운 말의 리듬에 꾸준한 영향을 줄 수 있어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "일조량과 실내 식물의 성장 반응 설명하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The rosemary near the south window looks much bushier than the other pot.",
+          "meaning": "남향 창가 쪽 로즈마리가 다른 화분보다 훨씬 무성해 보여."
+        },
+        {
+          "speaker": "B",
+          "text": "Direct sunlight exerts a major influence on how compact and sturdy it grows.",
+          "meaning": "직사광선이 얼마나 촘촘하고 튼튼하게 자라는지에 큰 영향을 미치거든."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "사용자 피드백이 기능 우선순위에 미치는 영향 논의하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We pushed that export feature up to this sprint instead of waiting.",
+          "meaning": "기다리지 않고 그 내보내기 기능을 이번 스프린트로 앞당겼어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Repeated user requests exerted enough influence to change our priorities.",
+          "meaning": "반복된 사용자 요청이 우선순위를 바꿀 만큼 충분한 영향을 미쳤죠."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "조명 색온도가 공간 분위기에 주는 영향 말하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Switching to warm light in the evening makes the whole room feel calmer.",
+          "meaning": "저녁에 따뜻한 조명으로 바꾸니까 방 전체가 훨씬 차분하게 느껴져."
+        },
+        {
+          "speaker": "B",
+          "text": "Lighting tone can exert a strong influence on the mood of a space.",
+          "meaning": "조명 색조는 공간의 분위기에 강한 영향을 미칠 수 있어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "명확한 문서화가 팀 협업에 미치는 긍정적 영향 확인하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "New contributors picked up the setup steps without asking a single question.",
+          "meaning": "새 참여자들이 질문 한마디 없이도 설정 절차를 바로 익혔어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Clear documentation exerts a positive influence on team speed and confidence.",
+          "meaning": "명확한 문서화는 팀의 속도와 자신감에 긍정적인 영향을 미치죠."
+        }
+      ]
+    }
+  ]
+}

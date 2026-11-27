@@ -1,0 +1,101 @@
+{
+  "title": "revise",
+  "description": [
+    "\"수정하다\", \"개정하다\", \"복습하다\"라는 뜻의 동사입니다.",
+    "글, 계획, 의견, 법안 등을 더 좋게 만들기 위해 고치거나, 시험 전에 공부한 내용을 다시 살펴볼 때 씁니다.",
+    "영국 영어에서는 \"시험 공부하다(복습하다)\"의 의미로 매우 흔하게 쓰이고, 미국 영어에서는 주로 \"문서·계획을 수정하다\"의 의미로 쓰입니다. 격식 있는 문서나 업무 상황에서 자주 등장합니다.",
+    "예: \"I need to revise my essay before submitting it.\" (제출하기 전에 에세이를 수정해야 해요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "에세이 제출 전에",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are you done with your essay?", "meaning": "에세이 다 썼어?" },
+        { "speaker": "B", "text": "Almost. I just need to revise the conclusion.", "meaning": "거의. 결론만 좀 수정하면 돼." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "시험 기간에 (영국식 용법)",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why don’t you come out tonight?", "meaning": "오늘 밤에 같이 나가지 그래?" },
+        { "speaker": "B", "text": "I can’t. I have to revise for my chemistry exam tomorrow.", "meaning": "안 돼. 내일 화학 시험 때문에 복습해야 해." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "회사에서 계획이 바뀔 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The client rejected our proposal.", "meaning": "고객사가 우리 제안서를 거절했어요." },
+        { "speaker": "B", "text": "Then we’ll have to revise it and send a new version by Friday.", "meaning": "그럼 수정해서 금요일까지 새 버전을 보내야겠네요." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "예산안을 조정할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Costs went up again this quarter.", "meaning": "이번 분기에도 비용이 또 올랐어요." },
+        { "speaker": "B", "text": "We’ve already revised the budget twice this year.", "meaning": "올해 벌써 예산을 두 번이나 수정했어요." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "생각이 바뀌었을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I thought you didn’t like him.", "meaning": "너 그 사람 싫어하는 줄 알았는데." },
+        { "speaker": "B", "text": "I did, but I’ve revised my opinion since we worked together.", "meaning": "그랬지, 근데 같이 일해보고 나서 생각이 바뀌었어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "논문을 고칠 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What did the reviewers say about your paper?", "meaning": "심사위원들이 논문에 대해 뭐래?" },
+        { "speaker": "B", "text": "They asked me to revise the methods section and resubmit.", "meaning": "방법론 부분을 수정해서 다시 제출하래." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "여행 일정을 바꿀 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Our flight got canceled. What do we do now?", "meaning": "우리 비행기 취소됐어. 이제 어떡하지?" },
+        { "speaker": "B", "text": "Let’s revise our itinerary and skip the first city.", "meaning": "일정을 수정해서 첫 번째 도시는 건너뛰자." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "법이 개정될 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is the tax law still the same?", "meaning": "세법은 아직 그대로야?" },
+        { "speaker": "B", "text": "No, the government revised it last month.", "meaning": "아니, 정부가 지난달에 개정했어." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "선생님이 숙제를 돌려줄 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did Ms. Kim give your report back?", "meaning": "김 선생님이 네 보고서 돌려주셨어?" },
+        { "speaker": "B", "text": "Yes, she told me to revise it and add more examples.", "meaning": "응, 수정해서 예시를 더 넣으라고 하셨어." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "예상치를 고칠 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did the company change its sales forecast?", "meaning": "회사가 매출 전망을 바꿨나요?" },
+        { "speaker": "B", "text": "Yes, they revised it downward after the weak results.", "meaning": "네, 부진한 실적 때문에 하향 조정했어요." }
+      ]
+    }
+  ]
+}

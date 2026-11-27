@@ -1,0 +1,101 @@
+{
+  "title": "compensate",
+  "description": [
+    "\"보상하다\", \"보충하다\", \"만회하다\"라는 뜻의 동사입니다.",
+    "손해나 부족한 점, 불편을 다른 것으로 메워 주거나 대신 채울 때 쓰며, 금전적인 보상(배상)을 할 때도 씁니다.",
+    "부족한 것을 메운다는 의미에서는 compensate for ~로 쓰고, 사람에게 보상한다는 의미에서는 compensate someone for ~로 씁니다. 명사형은 compensation(보상, 보수)이며, 급여나 보상 체계를 뜻할 때도 자주 나옵니다.",
+    "예: \"The company will compensate you for the delay.\" (회사에서 지연에 대해 보상해 드릴 겁니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "항공편 지연 보상을 요청할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Our flight was delayed by six hours!", "meaning": "우리 비행기가 여섯 시간이나 지연됐어!" },
+        { "speaker": "B", "text": "Let’s ask the airline to compensate us for the delay.", "meaning": "항공사에 지연에 대한 보상을 요청해 보자." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "키가 작은 선수의 장점을 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "He’s not very tall for a basketball player, is he?", "meaning": "농구 선수치고는 키가 크지 않네, 그렇지?" },
+        { "speaker": "B", "text": "No, but his speed more than compensates for it.", "meaning": "응, 하지만 빠른 속도로 충분히 만회하지." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "야근한 직원에게 보상할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Will we get anything for working all weekend?", "meaning": "주말 내내 일했는데 뭐 받는 게 있나요?" },
+        { "speaker": "B", "text": "Yes, the company will compensate you with extra days off.", "meaning": "네, 회사에서 추가 휴가로 보상해 드릴 거예요." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "교통사고 피해에 대해 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did the other driver’s insurance cover your repairs?", "meaning": "상대 운전자 보험에서 수리비를 처리해 줬어?" },
+        { "speaker": "B", "text": "Yes, they compensated me for the damage to my car.", "meaning": "응, 내 차 손상에 대해 보상해 줬어." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "요리 실력이 부족한 걸 센스로 채울 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Your pasta was amazing, but I thought you couldn’t cook.", "meaning": "네 파스타 정말 맛있었어, 요리 못한다고 생각했는데." },
+        { "speaker": "B", "text": "I compensate for my lack of skill by using good ingredients.", "meaning": "실력이 부족한 건 좋은 재료를 써서 보완해." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "미안한 마음에 선물을 줄 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did you buy me such an expensive gift?", "meaning": "왜 이렇게 비싼 선물을 사줬어?" },
+        { "speaker": "B", "text": "I’m trying to compensate for missing your birthday party.", "meaning": "네 생일 파티에 못 간 걸 만회하려고." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "환율 변동으로 손해를 본 경우를 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is the exchange rate hurting your business?", "meaning": "환율이 사업에 타격을 주고 있어?" },
+        { "speaker": "B", "text": "A bit, so we’re raising prices to compensate.", "meaning": "조금, 그래서 손실을 메우려고 가격을 올리고 있어." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "한쪽 눈이 나빠진 사람의 적응을 설명할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How does Grandpa manage with his bad eyesight?", "meaning": "할아버지는 시력이 나쁜데 어떻게 지내세요?" },
+        { "speaker": "B", "text": "His hearing has gotten sharper to compensate.", "meaning": "그걸 보완하려는 듯 청력이 더 예민해지셨어요." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "팀원이 빠진 자리를 채울 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Two people quit this month. How will we finish on time?", "meaning": "이번 달에 두 명이나 그만뒀는데, 어떻게 제때 끝내죠?" },
+        { "speaker": "B", "text": "We’ll have to work longer hours to compensate.", "meaning": "그걸 메우려면 근무 시간을 더 늘려야 해요." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "임대 건물의 불편에 대한 보상을 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "There was no hot water in our apartment for a week.", "meaning": "우리 아파트에 일주일 동안 온수가 안 나왔어." },
+        { "speaker": "B", "text": "The landlord should compensate the tenants for that.", "meaning": "집주인이 세입자들에게 그걸 보상해야지." }
+      ]
+    }
+  ]
+}

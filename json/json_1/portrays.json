@@ -1,0 +1,101 @@
+{
+  "title": "portrays",
+  "description": [
+    "\"묘사하다\", \"표현하다\", \"연기하다\"라는 뜻의 동사입니다.",
+    "사람이나 사물, 상황 등을 그림·글·연기 등으로 특정한 모습으로 나타낼 때 씁니다.",
+    "중립적으로 사실대로 그릴 수도 있고, 긍정적이거나 부정적인 이미지를 의도적으로 부여할 때도 자주 쓰입니다. 배우가 역할을 맡는다는 뜻으로도 흔히 사용됩니다.",
+    "예: \"The movie portrays him as a hero.\" (그 영화는 그를 영웅으로 묘사한다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "영화 배우의 연기에 대해 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Who plays the main character in that new film?", "meaning": "그 새 영화에서 주인공 누가 해?" },
+        { "speaker": "B", "text": "Tom Hanks portrays a struggling teacher.", "meaning": "톰 행크스가 힘든 시기를 보내는 선생님 역할을 해." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "뉴스 기사가 정치인을 어떻게 그렸는지 논할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did you read the article about the mayor?", "meaning": "시장에 대한 기사 읽었어?" },
+        { "speaker": "B", "text": "Yeah, it portrays her as completely out of touch.", "meaning": "응, 그녀를 현실과 완전 동떨어진 사람으로 묘사하더라." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "그림이나 사진이 무엇을 나타내는지 설명할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What does this painting show?", "meaning": "이 그림은 뭘 보여주는 거야?" },
+        { "speaker": "B", "text": "It portrays a quiet village at sunset.", "meaning": "해 질 녘의 조용한 마을을 그리고 있어." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "소설 속 인물 묘사에 대해 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How does the book describe the villain?", "meaning": "그 책에서 악당을 어떻게 묘사해?" },
+        { "speaker": "B", "text": "The author portrays him as charming but dangerous.", "meaning": "작가가 그를 매력적이지만 위험한 인물로 그려." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "광고가 제품을 어떻게 보여주는지 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "This commercial feels a bit exaggerated.", "meaning": "이 광고 좀 과장된 느낌이야." },
+        { "speaker": "B", "text": "They always portray their products as life-changing.", "meaning": "항상 자기 제품을 인생을 바꿔주는 것처럼 묘사하잖아." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "친구가 자신을 어떻게 보이게 하려는지 농담할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did you post so many gym photos?", "meaning": "왜 헬스장 사진 그렇게 많이 올렸어?" },
+        { "speaker": "B", "text": "I’m just trying to portray myself as disciplined.", "meaning": "그냥 나 자신을 절제력 있는 사람처럼 보이게 하려는 거지." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "역사 다큐멘터리에 대해 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How does the documentary treat the king?", "meaning": "그 다큐에서 왕을 어떻게 다뤄?" },
+        { "speaker": "B", "text": "It portrays him as both brilliant and ruthless.", "meaning": "그를 똑똑하면서도 무자비한 인물로 묘사해." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "연극 리허설 중 연기를 논할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Can you make the character softer?", "meaning": "그 캐릭터를 좀 더 부드럽게 해줄 수 있어?" },
+        { "speaker": "B", "text": "I’ll try. Right now I’m portraying her as too cold.", "meaning": "해볼게. 지금 내가 그녀를 너무 차갑게 연기하고 있네." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "미디어가 특정 집단을 어떻게 보여주는지 비판할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why do so many shows make scientists look weird?", "meaning": "왜 많은 쇼에서 과학자를 이상하게 그려?" },
+        { "speaker": "B", "text": "They often portray them as socially awkward geniuses.", "meaning": "보통 사회성 없는 천재로 묘사하잖아." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "아이의 그림을 칭찬할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Look at what my daughter drew today.", "meaning": "우리 딸이 오늘 그린 거 봐." },
+        { "speaker": "B", "text": "Wow, she really portrays emotions well for her age.", "meaning": "와, 나이에 비해 감정을 정말 잘 표현하네." }
+      ]
+    }
+  ]
+}

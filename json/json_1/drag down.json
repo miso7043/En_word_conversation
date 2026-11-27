@@ -1,0 +1,181 @@
+{
+  "title": "drag down",
+  "description": [
+    "구동사 (Phrasal Verb): (성과·수치·성장 등을) 끌어내리다/저하시키다, (기분·건강 등을) 처지게 하다/약화시키다, (물리적으로) 아래로 끌어내리다",
+    "어떤 요소가 전체 성과·주가·경제 성장률·팀 분위기 등을 발목 잡아 아래로 끌어내릴 때 일상과 비즈니스·경제 대화에서 매우 자주 쓰입니다.",
+    "유사 표현인 'lower(낮추다)'나 'weaken(약화시키다)'보다 외부 요인이나 부정적 영향이 무겁게 짓누르며 끌어내린다는 역동적이고 체감적인 뉘앙스를 가집니다. 'drag + 목적어 + down' 또는 'drag down + 목적어' 형태로 사용합니다.",
+    "Rising fuel costs dragged down our profit margins last quarter. (지난 분기 치솟는 연료비가 우리의 영업이익률을 끌어내렸다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "높은 이자율로 인한 경제 성장 둔화",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did the economic forecast get revised lower this morning?",
+          "meaning": "오늘 아침에 왜 경제 전망치가 더 낮게 수정됐대?"
+        },
+        {
+          "speaker": "B",
+          "text": "High borrowing costs are dragging down consumer spending and business investment.",
+          "meaning": "높은 대출 금리가 소비 지출과 기업 투자를 끌어내리고 있거든."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "수면 부족이 집중력과 업무 효율에 미치는 영향",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You've been yawning nonstop since ten o'clock. Did you stay up late?",
+          "meaning": "열 시부터 계속 하품하네. 어젯밤에 늦게 잤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, lack of sleep is really dragging down my focus today.",
+          "meaning": "응, 수면 부족이 오늘 내 집중력을 정말 바닥으로 끌어내리고 있어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "특정 섹터 부진으로 인한 전체 주가 하락",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Most of the market was green today, so why did the index finish slightly lower?",
+          "meaning": "오늘 증시 대부분이 상승세였는데 왜 지수는 약간 하락 마감했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Weak earnings from a couple of major chipmakers dragged down the whole index.",
+          "meaning": "몇몇 대형 반도체 기업의 부진한 실적이 전체 지수를 끌어내렸거든."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "반복되는 야근과 사기 저하 문제",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The team seems a bit quiet and discouraged after this week's sprint.",
+          "meaning": "이번 주 스프린트를 마치고 나서 팀 분위기가 좀 가라앉고 의욕이 떨어진 것 같네."
+        },
+        {
+          "speaker": "B",
+          "text": "Constant overtime is dragging down morale, so we should give everyone a breather next week.",
+          "meaning": "계속되는 야근이 사기를 떨어뜨리고 있으니까 다음 주에는 다들 한숨 돌릴 시간을 주자."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "잦은 감기로 인한 체력 저하",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you still planning to join the weekend trail run?",
+          "meaning": "주말 트레일 러닝에도 계속 참여할 계획이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I might sit this one out—catching two colds in a row really dragged me down.",
+          "meaning": "이번엔 좀 빠질까 해. 감기를 연달아 두 번이나 앓고 나니 체력이 완전 바닥났거든."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "레거시 코드 유지보수 부담으로 인한 개발 속도 저하",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is adding a simple new feature taking twice as long as it used to?",
+          "meaning": "간단한 새 기능 하나 추가하는 데 왜 예전보다 두 배나 더 오래 걸리는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Outdated legacy code is dragging down our development speed on almost every ticket.",
+          "meaning": "오래된 레거시 코드가 거의 모든 작업에서 우리의 개발 속도를 발목 잡고 끌어내리고 있어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "장마와 흐린 날씨가 기분에 미치는 영향",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you noticed how gloomy it's felt around here for the past five days?",
+          "meaning": "지난 닷새 동안 이 주변 분위기가 얼마나 우중충하게 느껴졌는지 눈치챘어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Totally. All this gray weather is dragging down everyone's mood.",
+          "meaning": "완전 공감해. 이런 흐린 날씨가 다들 기분을 가라앉게 만들고 있잖아."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "환율 변동이 해외 매출 실적에 미친 여파",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Unit sales in Europe actually grew this quarter, right?",
+          "meaning": "이번 분기에 유럽 쪽 판매량 자체는 늘었지?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, though unfavorable exchange rates dragged down the reported revenue in local terms.",
+          "meaning": "맞아, 하지만 불리한 환율 변동 때문에 장부상 매출액이 낮게 잡혔어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "수동 입력 작업이 차지하는 시간 줄이기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What's the main reason we're automating the weekly report generation?",
+          "meaning": "주간 보고서 생성을 자동화하려는 가장 큰 이유가 뭐야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Manual data entry drags down productivity every Friday afternoon.",
+          "meaning": "수동 데이터 입력 작업이 매주 금요일 오후마다 생산성을 갉아먹고 있거든."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "무거운 짐 때문에 느려진 오르막길 행군",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Take your time—we still have plenty of daylight before reaching the ridge.",
+          "meaning": "천천히 가. 능선에 도착하기 전에 햇빛은 아직 충분해."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks, this extra camera gear is definitely dragging down my pace on the incline.",
+          "meaning": "고마워, 이 추가 카메라 장비가 오르막길에서 확실히 내 페이스를 늦추고 있네."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "title": "fraud",
+  "description": [
+    "명사 (Noun): 사기, 기만, 사기 행위, 사기꾼(가짜)",
+    "금전적·개인적 이익을 얻기 위해 의도적으로 남을 속이는 불법적인 행위나 수법을 가리키며, 일상에서는 겉과 속이 다르거나 실력 없이 남을 속이는 '가짜·사기꾼'이라는 뜻으로도 자주 쓰입니다.",
+    "유사 표현인 'scam(사기, 수법)'이 주로 개인을 노린 온라인·전화 금융 사기 등 구어적이고 구체적인 사기 수법에 초점을 맞춘다면, 'fraud'는 신용카드 도용, 보험 사기, 회계 부정처럼 법적·제도적 범죄 행위를 아우르는 더 포괄적이고 공식적인 용어입니다. 형용사형은 'fraudulent(사기의, 부정한)'입니다.",
+    "He was arrested for credit card fraud after using stolen account numbers. (그는 도용된 계좌 번호를 사용한 뒤 신용카드 사기 혐의로 체포되었다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "신용카드 도용 의심 문자 수신",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I just got a weird text from my bank asking if I spent five hundred dollars in Miami.",
+          "meaning": "방금 은행에서 내가 마이애미에서 500달러를 썼는지 묻는 이상한 문자를 받았어."
+        },
+        {
+          "speaker": "B",
+          "text": "Call their fraud department right away—someone might have cloned your card.",
+          "meaning": "당장 은행 사기 전담 부서에 전화해. 누가 네 카드를 복제했을지도 몰라."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "피싱 이메일 판별하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This email says I won a free laptop and just need to enter my social security number.",
+          "meaning": "이 이메일에 내가 공짜 노트북에 당첨됐고 주민등록번호만 입력하면 된다고 나와 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "Don't click anything! That's classic identity fraud.",
+          "meaning": "아무것도 클릭하지 마! 전형적인 신원 도용 사기야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "기업 회계 부정 스캔들 뉴스",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you see why that tech company's stock crashed by sixty percent today?",
+          "meaning": "오늘 그 테크 기업 주가가 왜 60%나 폭락했는지 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, regulators uncovered massive accounting fraud in their annual financial reports.",
+          "meaning": "응, 규제 당국이 연간 재무제표에서 대규모 회계 부정을 적발했대."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "보험금 허위 청구 적발",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did the insurance company deny his car accident claim?",
+          "meaning": "보험사가 왜 그 사람 교통사고 보험금 청구를 거절했대?"
+        },
+        {
+          "speaker": "B",
+          "text": "Investigators found out the damage was fake and charged him with insurance fraud.",
+          "meaning": "조사관들이 차량 파손이 조작된 걸 밝혀내고 그를 보험 사기 혐의로 고발했어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "자기 의심과 가면 증후군(Impostor Syndrome)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Ever since I got promoted to team lead, I feel like I don't know what I'm doing.",
+          "meaning": "팀장으로 승진한 이후로 내가 뭘 하고 있는지 전혀 모르는 기분이 들어."
+        },
+        {
+          "speaker": "B",
+          "text": "You're not a fraud—you earned that role through years of hard work.",
+          "meaning": "넌 사기꾼(가짜)이 아니야. 수년간 열심히 노력해서 그 자리를 얻은 거잖아."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "온라인 쇼핑몰의 사기 방지 보안 시스템",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did my online order get canceled automatically right after checkout?",
+          "meaning": "결제하자마자 왜 내 온라인 주문이 자동으로 취소된 거지?"
+        },
+        {
+          "speaker": "B",
+          "text": "Their automated fraud detection system probably flagged it because you're using a VPN.",
+          "meaning": "네가 VPN을 쓰고 있어서 쇼핑몰의 자동 사기 탐지 시스템이 의심 거래로 분류했나 봐."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "가짜 자선단체 모금 주의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I was thinking of donating to this relief fund I saw on social media.",
+          "meaning": "소셜 미디어에서 본 이 구호 기금에 기부할까 생각 중이었어."
+        },
+        {
+          "speaker": "B",
+          "text": "Check if they're registered first—there's a lot of charity fraud going around after the storm.",
+          "meaning": "먼저 정식 등록된 단체인지 확인해 봐. 폭풍 이후에 자선 사기가 기승을 부리고 있거든."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "가짜 명품 거래 피해",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did your cousin get a refund for that designer watch he bought online?",
+          "meaning": "네 사촌 온라인에서 산 그 명품 시계 환불받았대?"
+        },
+        {
+          "speaker": "B",
+          "text": "Thankfully yes, once he proved the seller committed fraud by selling a counterfeit item.",
+          "meaning": "다행히 받았어. 판매자가 위조품을 팔아 사기를 쳤다는 걸 입증하자마자 처리됐대."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "무자격 전문가를 비난하는 대화",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "That financial guru on YouTube lost everyone's money with his terrible stock picks.",
+          "meaning": "유튜브에 나오는 그 금융 전문가가 엉터리 종목 추천으로 사람들 돈을 다 날리게 했어."
+        },
+        {
+          "speaker": "B",
+          "text": "I always knew he was a complete fraud who just wanted to sell expensive courses.",
+          "meaning": "비싼 강의만 팔아먹으려는 완전한 사기꾼인 줄 난 진작부터 알았어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "국세청 사칭 전화 사기 경고",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Someone called claiming to be from the tax agency and demanded immediate payment in gift cards.",
+          "meaning": "누가 국세청 직원이라고 전화해서 기프트카드로 당장 세금을 내라고 요구했어."
+        },
+        {
+          "speaker": "B",
+          "text": "Hang up immediately if they call back—that's a well-known tax fraud scheme.",
+          "meaning": "다시 전화 오면 바로 끊어. 아주 잘 알려진 세금 사기 수법이야."
+        }
+      ]
+    }
+  ]
+}

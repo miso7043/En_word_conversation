@@ -1,0 +1,101 @@
+{
+  "title": "scold",
+  "description": [
+    "\"꾸짖다\", \"야단치다\", \"혼내다\"라는 뜻의 동사입니다. 주로 윗사람이나 보호자가 잘못한 사람에게 화를 내며 나무랄 때 사용합니다.",
+    "'scold + 사람 + for + 잘못한 일' 형태로 자주 쓰이며, 'be scolded by ~'처럼 수동태로도 많이 씁니다.",
+    "명사로는 잔소리가 심한 사람(특히 여성)을 가리키기도 하지만 요즘은 거의 쓰이지 않습니다. 비슷한 표현으로 tell off, reprimand, lecture 등이 있습니다.",
+    "예: \"My mom scolded me for coming home late.\" (엄마는 내가 늦게 귀가했다고 야단치셨다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "늦게 귀가한 날",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why do you look so nervous?", "meaning": "왜 그렇게 긴장해 보여?" },
+        { "speaker": "B", "text": "I came home after midnight, and I know my dad is going to scold me.", "meaning": "자정 넘어서 귀가했는데, 아빠한테 혼날 게 뻔해서." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "학교에서 숙제를 안 했을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did your teacher say anything about your homework?", "meaning": "선생님이 네 숙제에 대해 뭐라고 하셨어?" },
+        { "speaker": "B", "text": "Yes, she scolded me in front of the whole class for not finishing it.", "meaning": "응, 숙제를 안 했다고 반 전체 앞에서 나를 야단치셨어." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "강아지가 사고를 쳤을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Oh no, the dog chewed up your new shoes!", "meaning": "어머, 강아지가 새 신발을 다 물어뜯었네!" },
+        { "speaker": "B", "text": "I tried to scold him, but he looked so cute that I couldn’t stay mad.", "meaning": "혼내 보려고 했는데 너무 귀여운 표정을 지어서 화를 낼 수가 없었어." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "직장에서 실수를 했을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How did the meeting with your manager go?", "meaning": "매니저랑 면담은 어땠어?" },
+        { "speaker": "B", "text": "She scolded me for sending the report to the wrong client.", "meaning": "보고서를 엉뚱한 고객에게 보냈다고 야단치셨어." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "아이를 혼낸 뒤 후회할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You seem upset. What happened?", "meaning": "속상해 보이네. 무슨 일이야?" },
+        { "speaker": "B", "text": "I scolded my son too harshly, and now I feel terrible about it.", "meaning": "아들을 너무 심하게 혼내서 지금 마음이 너무 안 좋아." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "친구가 대신 변호해 줄 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Our coach is going to scold us after that terrible game.", "meaning": "그 형편없는 경기 후에 코치님이 우리를 혼내실 거야." },
+        { "speaker": "B", "text": "Maybe, but it’s not fair to scold the whole team for one mistake.", "meaning": "그럴 수도 있지만, 한 번의 실수로 팀 전체를 꾸짖는 건 공정하지 않아." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "부모님의 잔소리에 대해 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Does your mother still worry about you?", "meaning": "어머니는 아직도 네 걱정을 많이 하셔?" },
+        { "speaker": "B", "text": "Always. She scolds me whenever I skip breakfast.", "meaning": "늘 그래. 내가 아침을 거를 때마다 야단치셔." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "공공장소에서 아이를 훈육할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Should I scold my daughter here in the restaurant?", "meaning": "식당에서 딸을 야단쳐야 할까?" },
+        { "speaker": "B", "text": "It’s better to take her outside and talk calmly instead of scolding her in public.", "meaning": "사람들 앞에서 혼내기보다 밖으로 데리고 나가서 차분하게 이야기하는 게 나아." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "룸메이트의 지저분한 습관",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The kitchen is a mess again.", "meaning": "주방이 또 엉망이야." },
+        { "speaker": "B", "text": "I don’t want to scold him like a child, but I need to talk to him about it.", "meaning": "애처럼 혼내고 싶진 않지만, 그 문제로 얘기는 해야겠어." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "혼난 경험을 털어놓을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Have you ever been scolded by a teacher?", "meaning": "선생님께 혼난 적 있어?" },
+        { "speaker": "B", "text": "Once. I got scolded for passing notes in class, and I never did it again.", "meaning": "한 번 있어. 수업 시간에 쪽지를 돌리다가 혼나서 다시는 안 했어." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "title": "aside from",
+  "description": [
+    "전치사구: ~을 제외하고(는), ~ 외에도, ~뿐만 아니라",
+    "문맥에 따라 어떤 대상을 '제외(except for)'하거나, 반대로 기존 사실에 '추가(in addition to / besides)'할 때 모두 쓰이는 매우 활용도 높은 연결 표현입니다.",
+    "'apart from'과 거의 같은 의미로 호환되며, 구어체와 문어체 모두 자연스럽습니다. 뒤에 명사나 동명사(-ing)가 오며, 문장 맨 앞에 올 때는 보통 뒤에 콤마(,)를 찍습니다.",
+    "Aside from a few minor typos, the report looks ready to submit. (사소한 오타 몇 개를 제외하고는, 보고서를 제출할 준비가 다 된 것 같아.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "사소한 문제를 제외한 긍정적 평가",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did your presentation go this morning?",
+          "meaning": "오늘 아침 발표는 어떻게 됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Pretty well! Aside from a brief microphone glitch at the start, everything went smoothly.",
+          "meaning": "꽤 잘 됐어! 시작할 때 마이크가 잠깐 말썽이었던 걸 제외하고는 모든 게 순조로웠어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "주업무 외 추가 역할 묻기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What else do you handle on the team aside from frontend development?",
+          "meaning": "프론트엔드 개발 외에도 팀에서 또 어떤 일을 맡고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I also help review UI designs and write user documentation.",
+          "meaning": "UI 디자인 검토랑 사용자 문서 작성하는 것도 돕고 있어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "날씨 외에는 완벽했던 여행",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you enjoy your weekend trip to the coast?",
+          "meaning": "주말에 해안가로 다녀온 여행 즐거웠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Aside from the rain on Sunday afternoon, it was a fantastic getaway.",
+          "meaning": "일요일 오후에 비가 온 걸 빼면 정말 환상적인 휴가였어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "식단 제한 사항 확인하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is there anything you don't eat before I pick a restaurant?",
+          "meaning": "내가 식당을 고르기 전에 혹시 안 먹는 음식 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Aside from shellfish, I can eat pretty much anything.",
+          "meaning": "갑각류만 빼면 거의 다 잘 먹어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "비용 외에 고려해야 할 요소",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why didn't we go with the cheapest vendor?",
+          "meaning": "왜 가장 저렴한 업체로 선택하지 않았어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Aside from cost, we also had to consider delivery speed and customer support.",
+          "meaning": "비용 외에도 배송 속도랑 고객 지원까지 함께 고려해야 했거든."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "여가 시간에 하는 다른 취미",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I know you love playing the harmonica, but do you have any other hobbies?",
+          "meaning": "하모니카 연주 좋아하는 건 아는데, 다른 취미도 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Aside from music, I spend a lot of time woodworking in my garage.",
+          "meaning": "음악 외에도 차고에서 목공하는 데 시간을 많이 보내."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "교통 체증을 뺀 출퇴근 만족도",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How are you liking your new office location?",
+          "meaning": "새 사무실 위치는 어때, 마음에 들어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Aside from the heavy morning traffic, the neighborhood is great and has awesome lunch spots.",
+          "meaning": "아침에 차가 많이 막히는 것만 빼면 동네도 좋고 점심 먹을 곳도 끝내줘."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "결석한 한 명을 제외한 전원 참석",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did everyone make it to the workshop today?",
+          "meaning": "오늘 워크숍에 다들 참석했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, aside from David, who called in sick this morning.",
+          "meaning": "응, 오늘 아침에 아파서 결근 연락한 데이비드를 제외하고는 다 왔어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "이론 외에 실전 경험의 중요성",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I've finished reading two textbooks on JavaScript. What next?",
+          "meaning": "자바스크립트 교재 두 권을 다 읽었어. 다음엔 뭘 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Aside from reading theory, building a small real-world project is the best way to learn.",
+          "meaning": "이론을 읽는 것 외에도, 작더라도 실제 프로젝트를 만들어 보는 게 배우는 데 가장 좋은 방법이야."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "약간의 피로감 외에는 괜찮은 컨디션",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You had a long flight yesterday. Are you feeling okay today?",
+          "meaning": "어제 장거리 비행했잖아. 오늘 컨디션은 괜찮아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Aside from a little jet lag, I feel completely fine.",
+          "meaning": "약간의 시차 적응 피로감만 빼면 컨디션 완전히 괜찮아."
+        }
+      ]
+    }
+  ]
+}

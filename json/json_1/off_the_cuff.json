@@ -1,0 +1,101 @@
+{
+  "title": "off the cuff",
+  "description": [
+    "\"즉흥적으로\", \"준비 없이\", \"즉석에서\"라는 뜻의 관용 표현입니다.",
+    "미리 준비하거나 연습하지 않고 바로 말하거나 행동할 때 씁니다.",
+    "연설, 대답, 농담, 의견 등에서 자주 쓰이며, 긍정적으로는 자연스럽고 솔직하다는 뉘앙스, 부정적으로는 부주의하다는 뉘앙스도 가질 수 있습니다. 형용사로 쓸 때는 하이픈을 넣어 off-the-cuff로 씁니다.",
+    "예: \"I just answered off the cuff.\" (그냥 즉석에서 대답했어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "연설을 준비 없이 하게 되었을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did you prepare a speech for the event?", "meaning": "행사 연설 준비했어?" },
+        { "speaker": "B", "text": "No, I had to speak off the cuff.", "meaning": "아니, 즉석에서 말해야 했어." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "인터뷰에서 예상 못 한 질문에 답할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How did you handle that unexpected question?", "meaning": "그 예상 못한 질문은 어떻게 대처했어?" },
+        { "speaker": "B", "text": "I just answered off the cuff and hoped for the best.", "meaning": "그냥 즉흥적으로 대답하고 최선이기를 바랐어." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "친구의 농담이 준비된 건지 물을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Was that joke planned?", "meaning": "그 농담 미리 생각해 둔 거였어?" },
+        { "speaker": "B", "text": "No, it was completely off the cuff.", "meaning": "아니, 완전 즉흥이었어." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "회의에서 갑자기 의견을 물어봤을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What do you think about the new proposal?", "meaning": "새 제안에 대해 어떻게 생각해?" },
+        { "speaker": "B", "text": "Well, off the cuff, I think we need more data.", "meaning": "음, 즉석에서 말하자면 데이터가 더 필요할 것 같아." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "정치인의 발언을 비판할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did you hear what the mayor said yesterday?", "meaning": "어제 시장이 한 말 들었어?" },
+        { "speaker": "B", "text": "Yeah, another one of his off-the-cuff comments that caused trouble.", "meaning": "응, 또 문제 일으킨 그의 즉흥 발언 중 하나야." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "프레젠테이션 후 피드백을 받을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Your presentation felt very natural.", "meaning": "발표가 정말 자연스러웠어." },
+        { "speaker": "B", "text": "Thanks. Most of it was off the cuff, actually.", "meaning": "고마워. 사실 대부분이 즉흥이었어." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "여행 중 갑자기 계획을 바꿀 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Where are we going for dinner?", "meaning": "저녁은 어디로 갈까?" },
+        { "speaker": "B", "text": "Let’s just decide off the cuff when we get there.", "meaning": "거기 도착해서 즉석에서 결정하자." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "동료가 갑자기 발표를 대신해 달라고 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Can you cover my part in the meeting? I’m stuck in traffic.", "meaning": "회의에서 내 부분 대신 해 줄 수 있어? 교통 체증에 막혔어." },
+        { "speaker": "B", "text": "Sure, I’ll wing it off the cuff.", "meaning": "응, 그냥 즉흥으로 할게." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "팟캐스트나 라이브 방송에 대해 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I love how relaxed that host is.", "meaning": "그 진행자 되게 여유로워 보여." },
+        { "speaker": "B", "text": "Yeah, most of his comments are completely off the cuff.", "meaning": "응, 그 사람 말 대부분이 완전 즉흥이야." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "시험에서 준비 안 된 주제로 답을 쓸 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How did the essay question go?", "meaning": "에세이 문제는 어땠어?" },
+        { "speaker": "B", "text": "I had to write the whole thing off the cuff. Hope it’s okay.", "meaning": "전체 다 즉흥으로 써야 했어. 괜찮았으면 좋겠네." }
+      ]
+    }
+  ]
+}

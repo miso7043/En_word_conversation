@@ -1,0 +1,231 @@
+{
+  "title": "crucial",
+  "description": [
+    "[형용사] 중대한, 결정적인, 지극히 중요한",
+    "어떤 일의 성공 여부나 결과에 절대적으로 큰 영향을 미치는 핵심적인 순간이나 요소를 나타낼 때 쓰입니다.",
+    "'important'(중요한)보다 훨씬 강한 뉘앙스로, 'crucial'은 목표 달성이나 문제 해결을 위해 '빠져서는 안 될 필수적이고 결정적인' 상태를 뜻합니다. 주로 'crucial role', 'crucial factor', 'It is crucial that ~' 등의 형태로 자주 사용됩니다.",
+    "Good communication is crucial for a successful team project. (원활한 소통은 성공적인 팀 프로젝트를 위해 결정적으로 중요하다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "프로젝트 마감 전 팀원들에게 중요성 강조하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is everyone clear on their tasks for this final week?",
+          "meaning": "이번 마지막 주 업무 분담 다들 확실히 알겠나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we are. Timely delivery is crucial if we want to meet the client's deadline.",
+          "meaning": "네, 그렇습니다. 클라이언트 마감일을 맞추려면 제때 납품하는 것이 결정적으로 중요합니다."
+        },
+        {
+          "speaker": "A",
+          "text": "Exactly. Let's stay focused and double-check everything.",
+          "meaning": "맞아요. 집중력을 유지하고 모든 걸 다시 한번 확인해 봅시다."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "스포츠 경기 승부처 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What do you think was the turning point of the game last night?",
+          "meaning": "어젯밤 경기에서 승부의 분수령이 뭐라고 생각해요?"
+        },
+        {
+          "speaker": "B",
+          "text": "That three-pointer in the final minute was crucial in securing the win.",
+          "meaning": "마지막 1분에 넣은 그 3점슛이 승리를 확정 짓는 데 결정적인 역할을 했어요."
+        },
+        {
+          "speaker": "A",
+          "text": "Totally agree. It completely shifted the momentum.",
+          "meaning": "완전 동감해요. 흐름이 완전히 바뀌었죠."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "소프트웨어 보안 업데이트 필요성 논의하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we really need to install this security patch right away?",
+          "meaning": "이 보안 패치를 정말 당장 설치해야 할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, applying this update is crucial to protecting our user data from breaches.",
+          "meaning": "네, 이 업데이트를 적용하는 것은 사용자 데이터를 해킹으로부터 보호하는 데 지극히 중요합니다."
+        },
+        {
+          "speaker": "A",
+          "text": "Got it. I'll notify the engineering team immediately.",
+          "meaning": "알겠습니다. 엔지니어링 팀에 바로 알릴게요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "건강을 위해 영양 섭취 강조하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I've been feeling so fatigued lately despite sleeping well.",
+          "meaning": "요즘 잠을 잘 자는데도 피로감이 너무 심해요."
+        },
+        {
+          "speaker": "B",
+          "text": "Getting enough vitamins and balanced nutrition is crucial for your energy levels.",
+          "meaning": "충분한 비타민과 균형 잡힌 영양 섭취는 에너지를 유지하는 데 아주 중요해요."
+        },
+        {
+          "speaker": "A",
+          "text": "I should probably check my diet and eat more vegetables.",
+          "meaning": "식단을 점검하고 채소를 더 많이 먹어야겠네요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "협상 과정에서 핵심 조건 다루기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What is the most important term we need to agree on in this contract?",
+          "meaning": "이번 계약에서 우리가 반드시 합의해야 할 가장 중요한 조건이 뭔가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Intellectual property rights are crucial for protecting our core technology.",
+          "meaning": "지식재산권은 우리의 핵심 기술을 보호하는 데 결정적으로 중요합니다."
+        },
+        {
+          "speaker": "A",
+          "text": "Then we shouldn't compromise on that clause.",
+          "meaning": "그렇다면 그 조항만큼은 양보해서는 안 되겠네요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "시험 준비 과정에서 기초 다지기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should I start practicing difficult exam questions right away?",
+          "meaning": "어려운 시험 문제부터 바로 풀기 시작해야 할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Mastering the basic concepts first is crucial before moving on to advanced problems.",
+          "meaning": "심화 문제로 넘어가기 전에 기본 개념을 먼저 마스터하는 것이 매우 중요해요."
+        },
+        {
+          "speaker": "A",
+          "text": "That makes sense. I'll review the textbook chapters again.",
+          "meaning": "일리가 있네요. 교과서 단원들을 다시 복습해야겠어요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "위기 상황에서 침착함 유지하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The system crashed right in the middle of our live presentation!",
+          "meaning": "라이브 발표 도중에 시스템이 다운됐어요!"
+        },
+        {
+          "speaker": "B",
+          "text": "Stay calm; keeping a clear head is crucial when handling unexpected emergencies.",
+          "meaning": "진정해요; 예상치 못한 비상사태를 처리할 때는 정신을 바짝 차리는 게 결정적으로 중요해요."
+        },
+        {
+          "speaker": "A",
+          "text": "Right, I'll switch to the backup laptop immediately.",
+          "meaning": "맞아요, 예비 노트북으로 바로 전환할게요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "스타트업 초기 단계의 자금 확보",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the founder pitching to so many investors this month?",
+          "meaning": "창업자가 이번 달에 왜 그렇게 많은 투자자들을 만나러 다니죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "Securing seed funding is crucial for our initial product development phase.",
+          "meaning": "시드 투자를 확보하는 것이 초기 제품 개발 단계에 매우 중요하거든요."
+        },
+        {
+          "speaker": "A",
+          "text": "I hope the upcoming presentations go well.",
+          "meaning": "다가오는 발표들이 잘되면 좋겠네요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "요리할 때 타이밍 맞추기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I leave the steak on the grill for just a few more minutes?",
+          "meaning": "스테이크를 그릴 위에 몇 분만 더 올려놔도 될까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Timing is crucial here; if you leave it too long, it will get tough.",
+          "meaning": "여기서는 타이밍이 결정적으로 중요해요; 너무 오래 두면 질겨질 거예요."
+        },
+        {
+          "speaker": "A",
+          "text": "Okay, I'll take it off right now.",
+          "meaning": "알겠어요, 지금 바로 내려놓을게요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "언어 학습에서 꾸준함의 중요성",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What's the secret to becoming fluent in a foreign language?",
+          "meaning": "외국어에 능숙해지는 비결이 뭔가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Daily practice is crucial if you want to see noticeable progress.",
+          "meaning": "눈에 띄는 진전이 있기를 원한다면 매일 연습하는 것이 무엇보다 중요합니다."
+        },
+        {
+          "speaker": "A",
+          "text": "Consistency really is key, then.",
+          "meaning": "역시 꾸준함이 핵심이네요."
+        }
+      ]
+    }
+  ]
+}

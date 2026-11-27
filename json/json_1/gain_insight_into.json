@@ -1,0 +1,101 @@
+{
+  "title": "gain insight into",
+  "description": [
+    "\"~에 대한 통찰을 얻다\", \"~을 깊이 이해하게 되다\", \"~의 속사정을 파악하다\"라는 뜻의 관용 표현입니다.",
+    "어떤 대상이나 상황을 겉으로만 보는 데서 그치지 않고, 그 원리나 이유를 더 깊이 이해하게 될 때 씁니다.",
+    "연구, 데이터 분석, 고객 조사, 사람의 심리나 동기를 이해하는 맥락에서 자주 쓰이며, 약간 격식 있는 말투라 회의나 발표, 글쓰기에서 특히 많이 보입니다. 'insight' 앞에 a deeper, better, valuable 같은 형용사를 붙이기도 합니다.",
+    "예: \"Surveys help us gain insight into what customers really want.\" (설문조사는 고객이 진짜 원하는 것이 무엇인지 깊이 이해하는 데 도움이 됩니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "고객 설문조사를 하는 이유를 물을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why are we sending out another customer survey?", "meaning": "우리 왜 고객 설문조사를 또 보내는 거예요?" },
+        { "speaker": "B", "text": "We want to gain insight into why people stop using the app after a month.", "meaning": "사람들이 한 달 뒤에 왜 앱을 안 쓰게 되는지 그 속사정을 알고 싶어서요." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "해외 인턴십에 지원한 이유를 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What made you apply for the internship in Berlin?", "meaning": "베를린 인턴십에는 왜 지원하게 된 거예요?" },
+        { "speaker": "B", "text": "I was hoping to gain insight into how German companies actually work.", "meaning": "독일 회사들이 실제로 어떻게 돌아가는지 제대로 알고 싶었거든요." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "데이터 분석 결과를 공유할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did the sales report tell you anything new?", "meaning": "그 매출 보고서에서 새로 알게 된 거 있어요?" },
+        { "speaker": "B", "text": "Yeah, we gained a lot of insight into which regions are growing fastest.", "meaning": "네, 어느 지역이 제일 빨리 성장하는지 많은 걸 알게 됐어요." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "친구의 속마음을 이해하고 싶을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I still don’t get why Jun quit so suddenly.", "meaning": "나는 아직도 준이 왜 그렇게 갑자기 그만뒀는지 모르겠어." },
+        { "speaker": "B", "text": "Talk to him. You might gain some insight into what he’s been going through.", "meaning": "그와 얘기해 봐. 그가 무슨 일을 겪고 있었는지 조금은 이해하게 될 수도 있어." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "여행으로 현지 문화를 배울 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Was the homestay in Vietnam worth it?", "meaning": "베트남 홈스테이는 가볼 만했어?" },
+        { "speaker": "B", "text": "Totally. Living with a local family let me gain insight into their daily life.", "meaning": "완전. 현지 가족과 함께 지내면서 그 사람들의 일상을 깊이 이해하게 됐어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "연구 방법을 설명할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How is your team studying sleep patterns in teenagers?", "meaning": "팀에서는 십 대의 수면 패턴을 어떻게 연구하고 있어요?" },
+        { "speaker": "B", "text": "We track their habits for six months to gain insight into long-term trends.", "meaning": "장기적인 경향을 파악하려고 6개월 동안 습관을 추적해요." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "경쟁사 분석을 제안할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is it really worth spending time on competitor research?", "meaning": "경쟁사 조사에 시간을 쓰는 게 정말 가치가 있을까요?" },
+        { "speaker": "B", "text": "Definitely. Gaining insight into their strategy will help us plan our next move.", "meaning": "물론이죠. 그쪽 전략을 파악하면 우리의 다음 수를 계획하는 데 도움이 될 거예요." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "책을 읽고 얻은 점을 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You finished that biography already? Was it good?", "meaning": "그 전기 벌써 다 읽었어? 괜찮았어?" },
+        { "speaker": "B", "text": "It was amazing. It gave me real insight into how he made decisions under pressure.", "meaning": "엄청 좋았어. 그 사람이 압박 속에서 어떻게 결정을 내렸는지 제대로 알게 해 줬어." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "면접에서 직무 이해도를 보여줄 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did you shadow our marketing team last month?", "meaning": "지난달에 왜 저희 마케팅 팀을 따라다니며 참관하셨나요?" },
+        { "speaker": "B", "text": "I wanted to gain insight into the role before I applied.", "meaning": "지원하기 전에 이 직무가 어떤 일인지 깊이 이해하고 싶었습니다." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "아이의 행동을 이해하려고 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "My son has been so quiet at school lately.", "meaning": "우리 아들이 요즘 학교에서 유난히 조용해요." },
+        { "speaker": "B", "text": "Maybe his teacher can help you gain insight into how he’s doing with his friends.", "meaning": "선생님께서 아드님이 친구들과 어떻게 지내는지 파악하시는 데 도움을 주실 수도 있어요." }
+      ]
+    }
+  ]
+}

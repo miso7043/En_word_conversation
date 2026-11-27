@@ -1,0 +1,101 @@
+{
+  "title": "morale",
+  "description": [
+    "\"사기\", \"의욕\", \"분위기\"라는 뜻의 명사입니다.",
+    "팀, 군대, 직원, 학생 등 어떤 집단이나 개인이 느끼는 자신감과 의욕, 전반적인 정서 상태를 말할 때 씁니다.",
+    "보통 셀 수 없는 명사로 쓰이며 high morale(사기가 높은), low morale(사기가 낮은), boost morale(사기를 높이다), damage morale(사기를 꺾다)처럼 자주 쓰입니다. 발음은 [məˈræl]로 moral(도덕)과 철자가 비슷하지만 뜻이 다르니 주의하세요.",
+    "예: \"The bonus really boosted the team's morale.\" (보너스가 팀의 사기를 크게 끌어올렸어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "회사 분위기가 가라앉았을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is everyone so quiet in the office lately?", "meaning": "요즘 사무실 사람들 왜 이렇게 조용해?" },
+        { "speaker": "B", "text": "Morale is really low since the layoffs were announced.", "meaning": "구조조정 발표 이후로 사기가 정말 바닥이야." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "팀 회식을 제안할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Should we do something fun for the team on Friday?", "meaning": "금요일에 팀을 위해 재밌는 거 할까요?" },
+        { "speaker": "B", "text": "Good idea. A team dinner would boost morale after this tough month.", "meaning": "좋은 생각이에요. 힘든 한 달 지났으니 팀 회식이 사기를 높여줄 거예요." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "스포츠 경기에서 지고 있을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "We’re down by ten points. Do we still have a chance?", "meaning": "10점 차로 지고 있어. 아직 기회가 있을까?" },
+        { "speaker": "B", "text": "Keep your heads up! We can’t let our morale drop now.", "meaning": "고개 들어! 지금 사기가 떨어지면 안 돼." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "상사의 비판 때문에 의욕이 꺾였을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did you hear how the manager spoke to the new hires?", "meaning": "매니저가 신입사원들한테 어떻게 말했는지 들었어?" },
+        { "speaker": "B", "text": "Yeah, comments like that can seriously damage morale.", "meaning": "응, 그런 말은 사기를 심각하게 꺾을 수 있어." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "프로젝트 성공 후",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The launch went perfectly!", "meaning": "출시가 완벽하게 끝났어요!" },
+        { "speaker": "B", "text": "Great! Team morale has never been higher.", "meaning": "좋네요! 팀 사기가 이렇게 높았던 적이 없어요." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "학교에서 학생들을 격려할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How are the students doing after the exam results?", "meaning": "시험 결과 나온 뒤에 학생들은 어때요?" },
+        { "speaker": "B", "text": "Their morale is a bit low, so I’m planning a small celebration.", "meaning": "사기가 좀 떨어져서 작은 축하 행사를 계획 중이에요." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "군대나 재난 현장에서",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The rescue workers have been out there for three days.", "meaning": "구조대원들이 사흘째 현장에 있어요." },
+        { "speaker": "B", "text": "Hot meals and a few words of thanks really help keep their morale up.", "meaning": "따뜻한 식사와 감사의 말 한마디가 그분들 사기를 유지하는 데 큰 도움이 돼요." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "재택근무 중 팀 관리",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How do you keep your remote team motivated?", "meaning": "원격 팀원들 동기부여는 어떻게 해요?" },
+        { "speaker": "B", "text": "I hold short weekly chats. It makes a big difference to morale.", "meaning": "매주 짧게 대화 시간을 가져요. 사기에 큰 차이를 만들어요." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "연봉 동결 소식에",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "They’re freezing salaries again this year.", "meaning": "올해도 연봉을 동결한대." },
+        { "speaker": "B", "text": "That’s going to hurt morale, especially after such a good year.", "meaning": "그건 사기에 타격이 될 거야, 특히 이렇게 좋은 한 해를 보냈는데." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "친구를 응원할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Thanks for coming to my presentation. I was so nervous.", "meaning": "내 발표 보러 와줘서 고마워. 너무 긴장했거든." },
+        { "speaker": "B", "text": "Of course! I just wanted to give you some moral support and boost your morale.", "meaning": "당연하지! 그냥 응원해 주고 네 기운을 북돋워 주고 싶었어." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "title": "bring in",
+  "description": [
+    "\"도입하다\", \"외부 인력을 불러들이다\", \"수입을 올리다\"라는 뜻의 구동사입니다.",
+    "새 규정이나 제도를 시행하거나, 전문가를 부르거나, 행사로 돈을 벌거나 모을 때 씁니다.",
+    "기사에서 measures were brought in은 bring in measures의 수동태로, “조치가 도입됐다”라는 뜻입니다.",
+    "예: \"The school brought in new rules to prevent cheating.\" (학교는 부정행위를 막기 위해 새 규정을 도입했어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "시험 규정 도입",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How are they planning to prevent cheating?",
+          "meaning": "부정행위를 어떻게 막을 계획이래요?"
+        },
+        {
+          "speaker": "B",
+          "text": "They’re bringing in stricter exam rules next term.",
+          "meaning": "다음 학기에 더 엄격한 시험 규정을 도입할 거래요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "막판에 도입된 조치",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why were students confused on exam day?",
+          "meaning": "시험 당일에 학생들이 왜 혼란스러워했어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "New measures were brought in at the last minute.",
+          "meaning": "막판에 새로운 조치가 도입됐거든요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "도서관 예약 제도",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do I need to book a study room now?",
+          "meaning": "이제 스터디룸을 예약해야 하나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the library brought in a booking system last month.",
+          "meaning": "네, 도서관에서 지난달에 예약 제도를 도입했어요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "사무실 방문 절차",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do visitors have to show ID now?",
+          "meaning": "이제 방문객들은 왜 신분증을 보여 줘야 해요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We’ve brought in a new check-in procedure.",
+          "meaning": "새로운 방문자 등록 절차를 도입했어요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "외부 강사 초빙",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who’s going to run the workshop?",
+          "meaning": "누가 워크숍을 진행해요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We’re going to bring in an outside instructor.",
+          "meaning": "외부 강사를 초빙할 거예요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "바쁜 시기의 추가 인력",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you get through the holiday rush?",
+          "meaning": "연휴에 그렇게 바빴는데 어떻게 버텼어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We brought in two extra staff members for the week.",
+          "meaning": "그 주에 직원 두 명을 추가로 투입했어요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "전문가의 도움",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we fix the printer ourselves?",
+          "meaning": "프린터를 우리끼리 고칠 수 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I think we should bring in a technician.",
+          "meaning": "기사를 불러야 할 것 같아요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "등록 서류 지참",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do I have to upload my ID before registration?",
+          "meaning": "등록 전에 신분증을 업로드해야 하나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "You can bring it in when you come to register.",
+          "meaning": "등록하러 오실 때 신분증을 가져오셔도 돼요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "모금 행사 수입",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much did the fundraiser bring in?",
+          "meaning": "모금 행사에서 얼마를 모았어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Just over two thousand dollars.",
+          "meaning": "2천 달러 조금 넘게 모았어요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "광고로 늘어난 손님",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the new ad working?",
+          "meaning": "새 광고 효과가 있어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it’s bringing in more customers on weekends.",
+          "meaning": "네, 주말에 손님이 더 많이 오고 있어요."
+        }
+      ]
+    }
+  ]
+}

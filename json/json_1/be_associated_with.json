@@ -1,0 +1,181 @@
+{
+  "title": "be associated with",
+  "description": [
+    "\"~와 관련이 있다\", \"~와 연관되어 있다\", \"~하면 떠오르다\"라는 뜻의 collocation입니다.",
+    "어떤 것이 다른 것과 연결되어 있거나 함께 나타나거나, 특정 이미지로 사람들에게 떠오를 때 씁니다. 질병과 원인, 브랜드와 이미지, 사람과 업적, 행동과 결과 등 다양한 관계를 표현할 수 있고, 학술 글이나 뉴스에서 특히 자주 쓰입니다. 같은 뜻으로 be linked to ~, be related to ~를 쓸 수 있습니다.",
+    "부사 없이 be associated with ~만으로도 충분히 쓰이고, 관련의 정도와 성격을 강조하고 싶을 때 부사를 붙입니다. closely, strongly(밀접하게), directly(직접적으로), inextricably(떼려야 뗄 수 없게), commonly, typically, often(흔히, 보통), historically(역사적으로), increasingly(점점 더), positively, negatively(긍정적으로, 부정적으로) 등이 자주 쓰이며, 부사는 be동사 뒤, 과거분사 앞에 옵니다.",
+    "예: \"Smoking is closely associated with lung cancer.\" (흡연은 폐암과 밀접한 관련이 있어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "생활 습관과 질병",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do doctors keep warning people about smoking?",
+          "meaning": "의사들은 왜 계속 흡연에 대해 경고하나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because smoking is closely associated with lung cancer.",
+          "meaning": "흡연이 폐암과 밀접한 관련이 있기 때문이에요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "브랜드 이미지",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What do you think of when you hear the name Apple?",
+          "meaning": "애플이라는 이름을 들으면 뭐가 떠올라요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Simple design. The brand is strongly associated with innovation.",
+          "meaning": "심플한 디자인이요. 그 브랜드는 혁신과 강하게 연결되어 있어요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "건강 연구 결과",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does lack of sleep really affect our weight?",
+          "meaning": "수면 부족이 정말 체중에 영향을 주나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, poor sleep is associated with weight gain.",
+          "meaning": "네, 부족한 수면은 체중 증가와 관련이 있어요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "교통사고 원인",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What causes most highway accidents?",
+          "meaning": "고속도로 사고는 대부분 무엇 때문에 일어나나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Many are directly associated with drowsy driving.",
+          "meaning": "많은 사고가 졸음운전과 직접적으로 관련이 있어요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "유명 인물과 업적",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who comes to mind when you think of the theory of relativity?",
+          "meaning": "상대성 이론 하면 누가 떠올라?"
+        },
+        {
+          "speaker": "B",
+          "text": "Einstein, of course. His name is inextricably associated with that theory.",
+          "meaning": "당연히 아인슈타인이지. 그의 이름은 그 이론과 떼려야 뗄 수 없게 연결되어 있어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "지역 문화",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is this town famous for its pottery?",
+          "meaning": "이 마을이 왜 도자기로 유명한가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The region has been associated with ceramics for over five hundred years.",
+          "meaning": "이 지역은 500년이 넘게 도자기와 연관되어 왔어요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "직업과 스트레스",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do so many nurses burn out?",
+          "meaning": "왜 그렇게 많은 간호사들이 번아웃을 겪나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Long shifts are associated with high stress levels.",
+          "meaning": "긴 근무 시간은 높은 스트레스 수준과 연관돼요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "기술 변화와 사회",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are young people changing how they shop?",
+          "meaning": "젊은 사람들의 쇼핑 방식이 바뀌고 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, online shopping is increasingly associated with younger generations.",
+          "meaning": "네, 온라인 쇼핑은 점점 더 젊은 세대와 연관되고 있어요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "긍정적 감정과 습관",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does having a hobby make people happier?",
+          "meaning": "취미가 있으면 사람들이 더 행복해지나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Studies say that having hobbies is positively associated with life satisfaction.",
+          "meaning": "연구에 따르면 취미를 갖는 것은 삶의 만족도와 긍정적인 관련이 있어요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "부정적인 연관성",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did the company’s reputation drop so quickly?",
+          "meaning": "그 회사의 평판이 왜 그렇게 빨리 떨어졌나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because the brand became negatively associated with the data leak scandal.",
+          "meaning": "그 브랜드가 정보 유출 스캔들과 부정적으로 연관되었기 때문이에요."
+        }
+      ]
+    }
+  ]
+}

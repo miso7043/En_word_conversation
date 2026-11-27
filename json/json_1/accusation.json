@@ -1,0 +1,101 @@
+{
+  "title": "accusation",
+  "description": [
+    "\"비난\", \"고발\", \"혐의 제기\"라는 뜻의 명사입니다.",
+    "누군가가 잘못이나 범죄를 저질렀다고 주장하거나 책임을 물을 때 사용합니다.",
+    "make an accusation(비난하다), face an accusation(혐의를 받다), deny an accusation(혐의를 부인하다)처럼 자주 쓰이며, 증거가 있든 없든 '주장'이라는 점에서 확정된 사실과는 구별됩니다.",
+    "예: \"She denied the accusation and demanded proof.\" (그녀는 그 혐의를 부인하고 증거를 요구했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "직장 동료가 의심받을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is everyone whispering about Daniel?", "meaning": "다들 왜 다니엘 얘기를 수군거려?" },
+        { "speaker": "B", "text": "Someone made an accusation that he leaked the client list.", "meaning": "누가 그가 고객 명단을 유출했다고 주장했거든." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "억울한 누명을 부인할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did you really take the money from the cash box?", "meaning": "너 정말 금고에서 돈 가져갔어?" },
+        { "speaker": "B", "text": "That’s a false accusation, and I can prove it.", "meaning": "그건 근거 없는 모함이야. 증명할 수도 있어." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "뉴스에서 유명인의 의혹을 다룰 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What’s the actor saying about the scandal?", "meaning": "그 배우는 스캔들에 대해 뭐라고 해?" },
+        { "speaker": "B", "text": "He has strongly denied the accusations against him.", "meaning": "자신에게 제기된 혐의들을 강하게 부인했어." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "친구와 다투다가 억울할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You always forget my birthday!", "meaning": "넌 항상 내 생일을 잊어버리잖아!" },
+        { "speaker": "B", "text": "That’s a pretty unfair accusation. I sent you a gift last year.", "meaning": "그건 꽤 불공평한 비난이야. 작년에도 선물 보냈잖아." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "변호사가 의뢰인과 상담할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What should I do about the charges?", "meaning": "이 혐의들에 대해 제가 어떻게 해야 하죠?" },
+        { "speaker": "B", "text": "Don’t respond to the accusation until we review all the evidence.", "meaning": "증거를 모두 검토하기 전까지는 그 혐의에 대응하지 마세요." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "학교에서 부정행위를 의심받을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The teacher thinks I cheated on the exam.", "meaning": "선생님이 내가 시험에서 커닝했다고 생각해." },
+        { "speaker": "B", "text": "That’s a serious accusation. Have you talked to her yet?", "meaning": "그건 심각한 혐의인데. 선생님과 얘기는 해 봤어?" }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "회사 대표가 공식 입장을 낼 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is the company going to respond to the reports?", "meaning": "회사가 그 보도에 대응할 예정인가요?" },
+        { "speaker": "B", "text": "Yes, we’ll address every accusation in tomorrow’s press conference.", "meaning": "네, 내일 기자회견에서 제기된 모든 의혹에 답하겠습니다." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "신중하게 말하라고 조언할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I’m pretty sure Mark is the one who broke my laptop.", "meaning": "내 노트북 망가뜨린 사람은 분명 마크야." },
+        { "speaker": "B", "text": "Be careful about throwing around accusations without proof.", "meaning": "증거 없이 막 의심하는 말을 던지는 건 조심해." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "스포츠 경기 후 심판 논란이 있을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is the coach so angry after the game?", "meaning": "경기 끝나고 감독이 왜 그렇게 화났어?" },
+        { "speaker": "B", "text": "He’s leveling an accusation of bias at the referee.", "meaning": "심판이 편파 판정을 했다고 비난하고 있거든." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "가족 사이에서 오해를 풀 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I didn’t mean to make an accusation. I was just worried.", "meaning": "탓하려던 건 아니었어. 그냥 걱정돼서 그랬어." },
+        { "speaker": "B", "text": "I know, but it hurt to hear it. Let’s talk calmly.", "meaning": "알아, 그래도 듣고 나니 마음이 아팠어. 차분히 얘기해 보자." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "title": "lessen",
+  "description": [
+    "한국어 뜻: (정도·양·강도·크기 등을) 줄이다, 약화시키다, 덜다 (타동사) / 줄어들다, 약해지다 (자동사)",
+    "핵심 뉘앙스 및 사용 맥락: 형용사 'less(더 적은)'에 접미사 '-en'이 결합된 동사로, 고통, 긴장, 위험, 부담, 격차 등 무형적이고 추상적인 정도나 강도를 낮추고 완화할 때 특히 자연스럽게 쓰입니다.",
+    "유사 표현 비교 및 문법적 특징: 'reduce'는 비용·속도·규모 등 수치나 양을 줄이는 가장 폭넓은 기본 단어이고, 'decrease'는 통계·온도 등 수치가 내려가는 과정을 객관적으로 나타내며, 'diminish'는 가치·중요성·흥미 등이 서서히 약해지는 느낌을 줍니다. 타동사로 목적어를 직접 취하거나 자동사로 단독 사용됩니다.",
+    "대표 예문과 해석: Stretching before bed can help lessen muscle stiffness. (자기 전 스트레칭은 근육 뻣뻣함을 줄이는 데 도움이 될 수 있다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "발표 전 긴장감 줄이기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm really nervous about speaking in front of a big crowd tomorrow.",
+          "meaning": "내일 많은 사람들 앞에서 발표하려니 정말 긴장돼요."
+        },
+        {
+          "speaker": "B",
+          "text": "Practicing out loud a few times will definitely lessen your nerves.",
+          "meaning": "몇 번 소리 내어 연습하면 긴장이 확실히 좀 덜해질 거예요."
+        },
+        {
+          "speaker": "A",
+          "text": "That's a good idea. Recording myself might also help me spot weak parts.",
+          "meaning": "좋은 생각이네요. 제 모습을 녹화해 보면 부족한 부분을 찾는 데도 도움이 되겠어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Exactly. Once you feel prepared, the anxiety naturally starts to lessen.",
+          "meaning": "맞아요. 준비가 되었다고 느끼면 불안감도 자연스럽게 줄어들기 시작하죠."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "자기 전 스트레칭으로 근육 뻣뻣함 완화하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My shoulders have been so tight after sitting at my desk all week.",
+          "meaning": "일주일 내내 책상에 앉아 있었더니 어깨가 너무 뭉쳤어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Stretching for ten minutes before bed can help lessen muscle stiffness.",
+          "meaning": "자기 전에 10분 정도 스트레칭을 하면 근육 뻣뻣함을 줄이는 데 도움이 될 수 있어요."
+        },
+        {
+          "speaker": "A",
+          "text": "Do you have any specific stretches you recommend for the upper back?",
+          "meaning": "등 위쪽에 추천해 줄 만한 특정 스트레칭 동작이 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'll send you a short routine that really helped lessen my neck pain.",
+          "meaning": "제 목 통증을 줄이는 데 정말 도움이 됐던 짧은 루틴을 보내 줄게요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "이사의 스트레스와 부담 덜기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Moving next month feels overwhelming—there's still so much to pack.",
+          "meaning": "다음 달 이사가 너무 막막하게 느껴져요. 아직 짐 쌀 게 산더미예요."
+        },
+        {
+          "speaker": "B",
+          "text": "Making a room-by-room checklist will lessen the stress of moving.",
+          "meaning": "방별로 체크리스트를 만들면 이사로 인한 스트레스를 덜 수 있을 거예요."
+        },
+        {
+          "speaker": "A",
+          "text": "True. Packing just two boxes a day sounds way more manageable.",
+          "meaning": "맞아요. 하루에 상자 두 개씩만 싸는 건 훨씬 해볼 만하게 들리네요."
+        },
+        {
+          "speaker": "B",
+          "text": "And donating things you don't use will lessen the load even more.",
+          "meaning": "그리고 안 쓰는 물건을 기부하면 짐 부담을 훨씬 더 줄일 수 있어요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "팀 내 소통 격차 좁히기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Remote and in-office team members sometimes miss important project updates.",
+          "meaning": "원격 근무자와 사무실 근무자 사이에 가끔 중요한 프로젝트 업데이트가 누락되곤 해요."
+        },
+        {
+          "speaker": "B",
+          "text": "Posting weekly summaries in one shared channel could lessen that communication gap.",
+          "meaning": "하나의 공유 채널에 주간 요약을 올리면 그런 소통 격차를 줄일 수 있을 거예요."
+        },
+        {
+          "speaker": "A",
+          "text": "That would also lessen the confusion around who owns which task.",
+          "meaning": "누가 어떤 업무를 담당하는지에 대한 혼선도 줄여 주겠네요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's test it out this Friday and see how the team responds.",
+          "meaning": "이번 주 금요일에 한번 시도해 보고 팀원들 반응을 살펴봐요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "시간이 지나며 서서히 가라앉는 통증",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How is your ankle feeling after twisting it during Sunday's hike?",
+          "meaning": "일요일 등산 때 발목을 삐끗한 이후로 요즘 어때요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Much better now. The swelling went down, and the pain gradually lessened over the week.",
+          "meaning": "이제 훨씬 나아졌어요. 붓기도 빠졌고 통증도 일주일에 걸쳐 점차 약해졌어요."
+        },
+        {
+          "speaker": "A",
+          "text": "I'm glad to hear that. Just don't rush back into running too soon.",
+          "meaning": "다행이네요. 너무 성급하게 다시 달리기를 시작하지만 마세요."
+        },
+        {
+          "speaker": "B",
+          "text": "Definitely not. I'll stick to light walks until it's 100 percent healed.",
+          "meaning": "절대 안 그러죠. 완전히 나을 때까지는 가벼운 산책만 할 거예요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "태풍의 세력이 약해지는 일기예보",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we cancel our weekend ferry trip because of the storm warning?",
+          "meaning": "폭풍 주의보 때문에 주말 배편 여행을 취소해야 할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The forecast says the winds should lessen by Saturday afternoon.",
+          "meaning": "일기예보에 따르면 토요일 오후쯤에는 바람이 잦아들 거라고 해요."
+        },
+        {
+          "speaker": "A",
+          "text": "Still, rough waves might lessen the comfort of the ride.",
+          "meaning": "그래도 거친 파도 때문에 배 타는 편안함이 떨어질 수 있잖아요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's check the marine report tomorrow morning before making a final call.",
+          "meaning": "최종 결정을 내리기 전에 내일 아침 해상 예보를 한번 더 확인해 봐요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "사이버 보안 위험 줄이기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do we need two-factor authentication for every internal tool now?",
+          "meaning": "왜 이제 모든 사내 도구에 2단계 인증을 적용해야 하나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "It significantly lessens the risk of unauthorized access if a password gets leaked.",
+          "meaning": "비밀번호가 유출되더라도 무단 접근 위험을 크게 줄여 주기 때문이에요."
+        },
+        {
+          "speaker": "A",
+          "text": "Makes sense. An extra ten seconds is worth it to lessen potential damage.",
+          "meaning": "이해가 되네요. 잠재적인 피해를 줄일 수 있다면 10초 더 걸리는 건 감수할 가치가 있죠."
+        },
+        {
+          "speaker": "B",
+          "text": "Exactly. Prevention is always easier than dealing with a breach.",
+          "meaning": "맞아요. 예방이 보안 사고를 수습하는 것보다 항상 훨씬 쉽죠."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "진솔한 사과로 오해 풀기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I feel terrible about snapping at you earlier—I was just exhausted.",
+          "meaning": "아까 너한테 쏘아붙여서 정말 미안해. 내가 너무 지쳐 있었어."
+        },
+        {
+          "speaker": "B",
+          "text": "Thank you for saying that. Hearing you explain really lessens the hurt.",
+          "meaning": "그렇게 말해 줘서 고마워. 네 설명을 들으니 서운한 마음이 정말 많이 누그러진다."
+        },
+        {
+          "speaker": "A",
+          "text": "I never want work stress to lessen the respect we have for each other.",
+          "meaning": "업무 스트레스 때문에 우리가 서로를 존중하는 마음이 줄어드는 일은 절대 없었으면 해."
+        },
+        {
+          "speaker": "B",
+          "text": "Same here. Let's put it behind us and enjoy our lunch.",
+          "meaning": "나도 마찬가지야. 그 일은 잊고 점심 맛있게 먹자."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "일회용 플라스틱 환경 영향 줄이기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our cafe goes through hundreds of disposable cups every single day.",
+          "meaning": "우리 카페에서는 매일 수백 개의 일회용 컵이 소모돼요."
+        },
+        {
+          "speaker": "B",
+          "text": "Offering a small discount for tumblers could lessen our environmental impact.",
+          "meaning": "텀블러 지참 시 소액 할인을 제공하면 환경에 미치는 영향을 줄일 수 있을 거예요."
+        },
+        {
+          "speaker": "A",
+          "text": "Customers love incentives, so that might lessen plastic waste pretty quickly.",
+          "meaning": "손님들이 혜택을 좋아하니까 플라스틱 쓰레기가 꽤 빠르게 줄어들 수 있겠네요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's put up a sign at the counter starting Monday.",
+          "meaning": "월요일부터 카운터에 안내문을 붙여 봅시다."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "학습 도구로 학업 격차 줄이기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Some students struggle to keep up because they don't have tutors at home.",
+          "meaning": "집에서 따로 지도를 받지 못해 수업을 따라가기 힘들어하는 학생들이 있어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Interactive practice apps can help lessen the learning gap after class.",
+          "meaning": "양방향 연습 앱이 방과 후 학습 격차를 줄이는 데 도움이 될 수 있어요."
+        },
+        {
+          "speaker": "A",
+          "text": "Yes, getting instant feedback also lessens their fear of making mistakes.",
+          "meaning": "네, 즉각적인 피드백을 받으면 실수하는 것에 대한 두려움도 덜어 주죠."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's recommend a few free resources to parents this semester.",
+          "meaning": "이번 학기에 학부모님들께 무료 학습 자료 몇 가지를 추천해 드리죠."
+        }
+      ]
+    }
+  ]
+}

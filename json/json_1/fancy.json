@@ -1,0 +1,231 @@
+{
+  "title": "fancy",
+  "description": [
+    "[형용사] 화려한, 고급스러운, 장식이 많은 / [동사] (주로 영국식) ~하고 싶다, 마음에 들다, ~라고 생각하다 / [명사] 공상, 기호, 취향",
+    "물건·장소·음식이 일반적이지 않고 세련되거나 값비싸고 화려할 때 형용사로 가장 흔히 쓰이며, 영국 영어에서는 일상적으로 'want'나 'like' 대신 '마음에 들다', '~하고 싶다'라는 동사로도 매우 자주 쓰입니다.",
+    "'luxurious'(사치스럽고 호화로운)가 엄청난 부와 안락함을 강조한다면, 'fancy'는 '평범하지 않고 멋을 부린, 고급스러운' 느낌으로 레스토랑·옷·파티 등 일상 대화에서 훨씬 가볍고 폭넓게 쓰입니다. 동사로 쓰일 때는 뒤에 동명사(-ing)를 취합니다(e.g., Do you fancy going out?).",
+    "They took us to a really fancy restaurant for our anniversary. (그들은 우리 기념일을 맞아 정말 고급스러운 레스토랑에 데려가 주었다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "기념일 저녁 식사 장소 추천하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where are you taking Sarah for your anniversary dinner tonight?",
+          "meaning": "오늘 밤 기념일 저녁 식사로 사라를 어디에 데려갈 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I booked a table at that fancy French restaurant downtown.",
+          "meaning": "시내에 있는 그 고급 프랑스 레스토랑에 자리를 예약했어."
+        },
+        {
+          "speaker": "A",
+          "text": "Ooh, nice choice! Make sure you wear a suit, because they have a strict dress code.",
+          "meaning": "오, 좋은 선택인데! 복장 규정이 엄격하니까 꼭 정장 입고 가."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "퇴근 후 한잔할지 물어보기 (영국식 동사 용법)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm exhausted after that long presentation. Do you fancy grabbing a drink?",
+          "meaning": "긴 발표를 마쳤더니 녹초가 됐네. 한잔하러 갈래?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sounds brilliant! Let's head to the pub right across the street.",
+          "meaning": "좋지! 바로 길 건너에 있는 펍으로 가자."
+        },
+        {
+          "speaker": "A",
+          "text": "Great, first round is on me.",
+          "meaning": "좋아, 첫 잔은 내가 살게."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "화려한 파티 의상 칭찬하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Wow, look at you! That's a very fancy dress you're wearing.",
+          "meaning": "와, 너 좀 봐! 정말 화려한 드레스를 입었구나."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks! Since it's a charity gala, I thought I'd dress up a bit.",
+          "meaning": "고마워! 자선 갈라 행사니까 좀 멋을 내봐야겠다고 생각했어."
+        },
+        {
+          "speaker": "A",
+          "text": "Well, you definitely stand out in the best way possible.",
+          "meaning": "음, 가장 멋진 모습으로 단연 돋보이네."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "최신 기능이 많은 가전제품에 농담하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are all these buttons on your new coffee machine?",
+          "meaning": "네 새 커피 머신에 있는 이 버튼들은 다 뭐야?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's pretty fancy—it even connects to my phone so I can brew coffee from bed.",
+          "meaning": "꽤 고급 사양이야—휴대폰이랑 연결돼서 침대에서도 커피를 내릴 수 있거든."
+        },
+        {
+          "speaker": "A",
+          "text": "Whoa, I just use a simple drip maker, so this feels like a spaceship to me.",
+          "meaning": "우와, 난 그냥 단순한 드립 머신만 써서 이건 마치 우주선처럼 느껴지네."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "호감 있는 사람 이야기하기 (영국식 동사 용법)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you see how nervous Tom got when Lisa walked into the room?",
+          "meaning": "리사가 방에 들어왔을 때 톰이 얼마나 긴장했는지 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, it's obvious he really fancies her, though he hasn't asked her out yet.",
+          "meaning": "응, 아직 데이트 신청은 안 했지만 톰이 리사를 정말 좋아하는 게 티가 나더라."
+        },
+        {
+          "speaker": "A",
+          "text": "Someone should encourage him to talk to her at lunch.",
+          "meaning": "누군가 점심시간에 리사한테 말 걸어보라고 용기를 북돋워 줘야겠어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "소박한 식사를 원할 때 표현하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we order sushi or steak for dinner tonight?",
+          "meaning": "오늘 저녁으로 초밥 시킬까, 아니면 스테이크 시킬까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Honestly, I don't want anything too fancy. Just a simple bowl of noodles would be great.",
+          "meaning": "솔직히 너무 거창하고 고급스러운 건 별로 안 당겨. 그냥 간단한 국수 한 그릇이면 딱 좋겠어."
+        },
+        {
+          "speaker": "A",
+          "text": "Fair enough. Let's order from that cozy noodle place nearby.",
+          "meaning": "좋아. 근처에 있는 그 아담한 국숫집에서 시키자."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "고급 호텔 로비 둘러보기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you ever stayed at a five-star resort like this before?",
+          "meaning": "전에 이런 5성급 리조트에 묵어본 적 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Never. Look at those crystal chandeliers—this lobby is way too fancy for me.",
+          "meaning": "한 번도 없어. 저 크리스털 샹들리에 좀 봐—이 로비는 나한테 너무 과분하게 화려해."
+        },
+        {
+          "speaker": "A",
+          "text": "Just enjoy it! We earned this vacation after working all year.",
+          "meaning": "그냥 즐겨! 일 년 내내 일했으니 이 정도 휴가는 누릴 자격이 있어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "어려운 전문 용어 대신 쉬운 말 쓰기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The doctor said I have 'acute nasopharyngitis.' Is that serious?",
+          "meaning": "의사 선생님이 나더러 '급성 비인두염'이래. 심각한 건가?"
+        },
+        {
+          "speaker": "B",
+          "text": "Don't worry, that's just a fancy medical term for the common cold.",
+          "meaning": "걱정 마, 그건 그냥 일반 감기를 일컫는 거창한 의학 용어일 뿐이야."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, thank goodness! I thought I needed surgery or something.",
+          "meaning": "아, 천만다행이다! 난 수술이라도 해야 하는 줄 알았잖아."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "반려동물 미용 후 모습 보기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I just picked up Max from the dog groomer. Look at his little bow tie!",
+          "meaning": "방금 애견 미용실에서 맥스를 데려왔어. 이 작은 나비넥타이 좀 봐!"
+        },
+        {
+          "speaker": "B",
+          "text": "Aww, he looks so fancy and handsome! Is he going to a dog wedding?",
+          "meaning": "어머, 너무 멋부리고 잘생겨 보이네! 강아지 결혼식이라도 가나?"
+        },
+        {
+          "speaker": "A",
+          "text": "Haha, the groomer put it on for free, and he seems to love the attention.",
+          "meaning": "하하, 미용사분이 공짜로 달아주셨는데 얘도 관심받는 걸 좋아하는 것 같아."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "주말 계획 제안하기 (영국식 동사 용법)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The weather forecast says it's going to be sunny all weekend.",
+          "meaning": "일기예보 보니까 주말 내내 맑을 거래."
+        },
+        {
+          "speaker": "B",
+          "text": "Do you fancy going for a hike in the national park on Saturday?",
+          "meaning": "토요일에 국립공원으로 하이킹하러 가는 거 어때?"
+        },
+        {
+          "speaker": "A",
+          "text": "I'd love to! Let's pack some sandwiches and leave early.",
+          "meaning": "너무 좋지! 샌드위치 좀 싸서 일찍 출발하자."
+        }
+      ]
+    }
+  ]
+}

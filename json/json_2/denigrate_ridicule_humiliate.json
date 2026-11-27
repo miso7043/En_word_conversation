@@ -1,0 +1,181 @@
+{
+  "title": "denigrate / ridicule / humiliate",
+  "description": [
+    "denigrate는 \"헐뜯다, 폄하하다, 깎아내리다\", ridicule은 \"조롱하다, 비웃다\", humiliate는 \"굴욕감을 주다, 창피를 주다\"라는 뜻의 동사입니다. 모두 상대를 부정적으로 대하는 행동이지만 초점이 다릅니다.",
+    "denigrate는 상대의 명예, 능력, 업적, 제품 등을 깎아내려서 평판을 떨어뜨리려는 행동에 쓰고, 다소 격식 있는 표현이며 뉴스, 정치, 비즈니스 맥락에서 자주 나옵니다. ridicule은 비웃고 놀림감으로 만드는 행동이고, 사람뿐 아니라 아이디어, 계획, 주장 같은 대상에도 쓸 수 있습니다. humiliate는 상대가 수치심과 굴욕을 느끼게 만드는 것으로, 특히 많은 사람 앞에서 창피를 주는 상황에 잘 어울립니다.",
+    "구분 요령: denigrate는 \"평판과 가치를 깎아내리기\", ridicule은 \"웃음거리로 만들기\", humiliate는 \"수치심을 느끼게 하기\"입니다. 가장 큰 차이는 ridicule은 행위(조롱)에, humiliate는 상대가 느끼는 감정(굴욕)에 초점이 있다는 점입니다. 그래서 humiliated는 \"굴욕을 당한\"이라는 형용사로 feel humiliated처럼 감정 표현에도 자주 쓰이고, 경기에서 크게 진 경우처럼 사람이 직접 괴롭히지 않아도 쓸 수 있습니다.",
+    "예: \"They denigrated her work, ridiculed her ideas, and humiliated her in public.\" (그들은 그녀의 업적을 헐뜯고, 아이디어를 비웃고, 공개적으로 망신을 줬어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "[denigrate] 경쟁사의 제품 비방",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do their ads always attack our product?",
+          "meaning": "저쪽 광고는 왜 항상 우리 제품을 공격하죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "They denigrate our brand to win customers instead of improving their own.",
+          "meaning": "자기들 제품을 개선하는 대신 우리 브랜드를 헐뜯어서 고객을 얻으려는 거예요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "[denigrate] 전문가의 업적 폄하",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have the critics even read her book?",
+          "meaning": "비평가들은 그녀의 책을 읽어보기는 했을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I doubt it. They denigrated her work before it was even published.",
+          "meaning": "아닐걸요. 출간되기도 전에 이미 그녀의 작업을 폄하했어요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "[denigrate] 면접에서 이전 직장을 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should I tell them how bad my last boss was?",
+          "meaning": "면접에서 전 직장 상사가 얼마나 나빴는지 말해도 될까?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, never denigrate a former employer in an interview. It makes you look unprofessional.",
+          "meaning": "아니, 면접에서 전 직장을 헐뜯으면 안 돼. 프로답지 못해 보여."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "[ridicule] 새로운 아이디어가 조롱받을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Was the inventor taken seriously at first?",
+          "meaning": "그 발명가는 처음에 진지하게 받아들여졌나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not at all. His idea was ridiculed by almost every expert in the field.",
+          "meaning": "전혀요. 그의 아이디어는 그 분야의 거의 모든 전문가에게 비웃음을 샀어요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "[ridicule] 억양 때문에 놀림받는 학생",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why doesn’t Minho want to speak in class?",
+          "meaning": "민호는 왜 수업에서 말을 안 하려고 해요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Some kids ridiculed him for his accent, and he’s been afraid ever since.",
+          "meaning": "몇몇 아이들이 억양 때문에 그를 놀려서 그 뒤로 겁을 먹고 있어요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "[ridicule] 풍자 만화와 정치인",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is everyone sharing that cartoon?",
+          "meaning": "다들 왜 그 만화를 공유하고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It ridicules the mayor’s plan to build a bridge to nowhere.",
+          "meaning": "시장이 추진하는 아무 데도 안 이어지는 다리 건설 계획을 조롱하고 있거든."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "[humiliate] 학급에서 공개적으로 망신을 줄 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why was Sara crying after class?",
+          "meaning": "수업 끝나고 사라는 왜 울고 있었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The teacher humiliated her in front of the whole class for a small mistake.",
+          "meaning": "선생님이 작은 실수 때문에 반 전체 앞에서 그 애한테 창피를 줬어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "[humiliate] 대패한 경기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did the match end last night?",
+          "meaning": "어젯밤 경기는 어떻게 끝났어?"
+        },
+        {
+          "speaker": "B",
+          "text": "We were humiliated. We lost 8–0 at our own stadium.",
+          "meaning": "굴욕적이었어. 우리 홈구장에서 8대 0으로 졌어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "[humiliate] 실수가 퍼졌을 때의 감정",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You look so down. What happened?",
+          "meaning": "너 되게 기운이 없어 보여. 무슨 일이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I felt humiliated when a video of my mistake went viral.",
+          "meaning": "내 실수 영상이 확 퍼져서 굴욕감을 느꼈어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "[비교] ridicule vs humiliate",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are ridicule and humiliate the same thing?",
+          "meaning": "ridicule과 humiliate는 같은 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not exactly. To ridicule is to make fun of someone, while to humiliate is to make them feel deeply ashamed.",
+          "meaning": "정확히 같진 않아. ridicule은 놀리고 비웃는 거고, humiliate는 상대가 깊은 수치심을 느끼게 하는 거야."
+        }
+      ]
+    }
+  ]
+}

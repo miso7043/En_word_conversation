@@ -1,0 +1,181 @@
+{
+  "title": "debut",
+  "description": [
+    "명사: (첫) 데뷔, 첫 등장, 첫 출시 / 동사: 데뷔하다, 처음으로 선보이다 (발음: /deɪˈbjuː/ 또는 /ˈdeɪbjuː/, 끝의 t는 묵음)",
+    "연예인·스포츠 선수의 첫 공식 무대뿐만 아니라, 기업이나 기술 업계에서 신제품·신기술·새로운 정책을 대중에게 처음 공개할 때도 매우 자주 쓰이는 표현입니다.",
+    "한국어 외래어 '데뷔'는 주로 연예인에게 한정해 쓰이는 경향이 있지만, 영어에서는 '제품 출시(launch)', '신작 공개(premiere)', '사교계 첫 등장' 등 첫 공식 발표 전반에 폭넓게 사용됩니다. 동사로 쓸 때는 'debut at ~', 'debut on ~'처럼 전치사와 함께 쓰이거나 타동사로 직접 목적어를 취합니다.",
+    "The company will debut its latest electric vehicle at the auto show next week. (그 회사는 다음 주 모터쇼에서 최신 전기차를 처음으로 선보일 예정이다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "신제품 첫 공개 소식",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you hear when the new smartphone is going to debut?",
+          "meaning": "새 스마트폰이 언제 처음 공개되는지 들었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, they announced it will make its official debut next Tuesday.",
+          "meaning": "응, 다음 주 화요일에 공식 데뷔(첫 출시)를 할 거라고 발표했어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "신인 배우의 첫 영화 출연",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The lead actor in this movie looks completely unfamiliar to me.",
+          "meaning": "이 영화 주연 배우 나한테는 완전히 낯선 얼굴인데."
+        },
+        {
+          "speaker": "B",
+          "text": "That's because this film is actually his acting debut.",
+          "meaning": "그건 이 영화가 사실상 그의 연기 데뷔작이기 때문이야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "신인 선수의 첫 경기 출전",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you going to watch tonight's baseball game?",
+          "meaning": "오늘 밤 야구 경기 볼 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Definitely! Their top rookie pitcher is making his major league debut.",
+          "meaning": "당연하지! 팀의 최고 신인 투수가 메이저리그 데뷔전을 치르거든."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "음악 그룹의 데뷔 앨범 이야기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I've been listening to this band's new track all morning.",
+          "meaning": "오늘 아침 내내 이 밴드의 새 트랙을 듣고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "They're great, aren't they? Their debut album topped the charts last year.",
+          "meaning": "정말 끝내주지? 작년에 이들의 데뷔 앨범이 차트 1위를 찍었잖아."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "패션쇼에서 새 컬렉션 발표",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the designer flying to Paris so early this month?",
+          "meaning": "디자이너가 이달에 왜 이렇게 일찍 파리로 날아가는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "She's preparing to debut her spring collection at Paris Fashion Week.",
+          "meaning": "파리 패션 위크에서 봄 컬렉션을 처음으로 선보일 준비를 하고 있거든."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "레스토랑의 신메뉴 출시",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I noticed a few new pasta dishes on the menu today.",
+          "meaning": "오늘 메뉴판에 새 파스타 요리 몇 가지가 올라온 걸 봤어."
+        },
+        {
+          "speaker": "B",
+          "text": "Right, the chef just debuted them for the autumn season.",
+          "meaning": "맞아, 셰프가 가을 시즌을 맞아 방금 새로 선보인 메뉴들이야."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "TV 프로그램 첫 방송",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you checked out that new sci-fi series on streaming yet?",
+          "meaning": "스트리밍에 올라온 그 새 SF 시리즈 벌써 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet, I think it only debuted a couple of days ago.",
+          "meaning": "아직, 내 기억엔 며칠 전에야 첫 공개된 것 같은데."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "감독으로서의 첫 작품",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I didn't know she moved behind the camera.",
+          "meaning": "그녀가 카메라 뒤로(연출 쪽으로) 옮긴 줄은 몰랐네."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, she made her directorial debut at the Sundance Film Festival.",
+          "meaning": "응, 선댄스 영화제에서 감독으로 첫 데뷔를 했어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "발음 주의하기 (묵음 t)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I used to pronounce the 't' at the end of 'debut' when I first saw it.",
+          "meaning": "나 예전에 'debut'를 처음 봤을 때 끝에 있는 't'를 발음하곤 했어."
+        },
+        {
+          "speaker": "B",
+          "text": "That's a super common mistake since it comes from French.",
+          "meaning": "프랑스어에서 온 단어라 정말 흔히 하는 실수야."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "새로운 소프트웨어 기능 공개",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When will users get access to the new AI editing tool?",
+          "meaning": "사용자들이 언제 새 AI 편집 도구를 써볼 수 있게 될까?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's scheduled to debut in the upcoming software update next month.",
+          "meaning": "다음 달에 있을 소프트웨어 업데이트에서 처음으로 공개될 예정이야."
+        }
+      ]
+    }
+  ]
+}

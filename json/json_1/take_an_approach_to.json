@@ -1,0 +1,101 @@
+{
+  "title": "take an approach to",
+  "description": [
+    "\"~에 대해 ~한 접근 방식을 취하다\", \"~을 ~한 방식으로 다루다\"라는 뜻의 collocation입니다.",
+    "문제, 업무, 교육, 건강 관리처럼 어떤 일을 처리하는 태도나 방법을 말할 때 씁니다. approach 앞에는 부정관사가 필요하므로 take an approach to ~가 맞는 형태이고, to 뒤에는 명사나 동명사(-ing)가 옵니다.",
+    "approach 앞에 형용사를 붙여 접근 방식의 성격을 구체적으로 표현합니다. proactive(선제적인), practical(현실적인), cautious(신중한), flexible(유연한), systematic(체계적인), hands-on(직접 참여하는), balanced(균형 잡힌), holistic(전체론적인), aggressive(공격적인) 등이 자주 쓰입니다.",
+    "예: \"We need to take a proactive approach to customer complaints.\" (우리는 고객 불만에 선제적으로 접근해야 해요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "고객 불만 대응",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Customers keep complaining about late deliveries.", "meaning": "고객들이 계속 배송 지연에 대해 불만을 말해요." },
+        { "speaker": "B", "text": "Then we should take a proactive approach to solving the problem before they call us.", "meaning": "그럼 고객이 전화하기 전에 문제를 선제적으로 해결해야겠네요." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "건강 관리",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "My doctor says prevention is better than treatment.", "meaning": "의사 선생님이 치료보다 예방이 낫대요." },
+        { "speaker": "B", "text": "He’s right. It’s wise to take a proactive approach to your health.", "meaning": "맞아요. 건강에 대해 선제적으로 접근하는 게 현명해요." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "예산이 부족할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Our budget is tight, so what should we do?", "meaning": "예산이 빠듯한데 어떻게 하죠?" },
+        { "speaker": "B", "text": "Let’s take a practical approach to spending and focus on essentials only.", "meaning": "지출에 현실적으로 접근해서 필수 항목에만 집중해요." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "새 시장 진출",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Should we launch in three countries at once?", "meaning": "세 나라에 동시에 출시해야 할까요?" },
+        { "speaker": "B", "text": "I’d prefer to take a cautious approach to expansion and start with one.", "meaning": "저는 확장에 신중하게 접근해서 한 곳부터 시작하고 싶어요." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "아이 교육 방식",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How do you teach your kids about money?", "meaning": "아이들에게 돈에 대해 어떻게 가르치세요?" },
+        { "speaker": "B", "text": "I take a hands-on approach to it. They manage their own small allowance.", "meaning": "직접 해보게 하는 방식으로 접근해요. 용돈은 아이들이 스스로 관리해요." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "변화가 잦은 프로젝트",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The client changes the requirements every week.", "meaning": "고객이 매주 요구사항을 바꿔요." },
+        { "speaker": "B", "text": "We’ll have to take a flexible approach to planning and adjust as we go.", "meaning": "계획에 유연하게 접근해서 상황에 맞게 조정해야겠네요." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "공부 계획 세우기",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I have five exams in two weeks. I’m panicking.", "meaning": "2주 안에 시험이 다섯 개야. 패닉이야." },
+        { "speaker": "B", "text": "Take a systematic approach to studying: one subject per day, with a review at night.", "meaning": "공부에 체계적으로 접근해 봐. 하루에 한 과목씩, 밤에 복습하는 거야." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "직원 복지 정책",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is the new wellness program so different?", "meaning": "새 웰니스 프로그램은 왜 이렇게 다른가요?" },
+        { "speaker": "B", "text": "The company wanted to take a holistic approach to employee well-being, not just physical health.", "meaning": "회사가 직원 복지에 신체 건강만이 아닌 전체적인 접근을 하고 싶어 했어요." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "경쟁사와의 가격 전쟁",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Our competitor just cut their prices by thirty percent.", "meaning": "경쟁사가 가격을 30%나 내렸어요." },
+        { "speaker": "B", "text": "We shouldn’t take an aggressive approach to pricing. Let’s compete on quality instead.", "meaning": "가격에 공격적으로 접근하면 안 돼요. 대신 품질로 경쟁합시다." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "갈등 해결",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "My two team members aren’t talking to each other.", "meaning": "우리 팀원 두 명이 서로 말을 안 해요." },
+        { "speaker": "B", "text": "Try to take a balanced approach to the conflict and hear both sides first.", "meaning": "갈등에 균형 잡힌 방식으로 접근해서 먼저 양쪽 이야기를 들어보세요." }
+      ]
+    }
+  ]
+}

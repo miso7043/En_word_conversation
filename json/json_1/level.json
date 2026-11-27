@@ -1,0 +1,131 @@
+{
+  "title": "level",
+  "description": [
+    "\"수준\", \"단계\", \"층\", \"평평한\"이라는 뜻을 가진 다의어입니다. 명사로는 높이·정도·단계를, 형용사로는 평평한·동등한을, 동사로는 평평하게 하다·수평을 맞추다를 뜻합니다.",
+    "실력 수준(skill level), 소음 수준(noise level), 게임의 단계(level up)처럼 정도나 단계를 나타낼 때 가장 흔하게 쓰입니다.",
+    "level with someone(솔직하게 말하다), level playing field(공정한 경쟁 환경), level-headed(침착한)처럼 관용 표현도 많습니다.",
+    "예: \"What’s your English level right now?\" (지금 네 영어 수준은 어느 정도야?)",
+    "동사로 쓰일 때 \"(비난·비판·혐의를) 겨냥하다, 퍼붓다\"라는 뜻이 있습니다. 보통 level A at B 또는 level A against B 형태로 씁니다.",
+    "level an accusation at ~, level criticism at ~, level charges against ~처럼 accusation, criticism, charge 같은 단어와 짝을 이루어 격식 있는 문맥(뉴스, 법정, 정치)에서 자주 쓰입니다.",
+    "총을 겨누듯 비난의 화살을 누군가에게 똑바로 향한다는 이미지에서 나온 뜻입니다."
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "어학원에서 레벨 테스트를 받을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What level should I start at in this English class?", "meaning": "이 영어 수업에서 저는 어느 레벨로 시작해야 하나요?" },
+        { "speaker": "B", "text": "Let’s take a quick test to find out your level.", "meaning": "간단한 테스트로 수준을 확인해 봅시다." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "층간소음 때문에 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The noise level from upstairs is unbearable at night.", "meaning": "밤에 위층 소음 수준이 참기 힘들 정도야." },
+        { "speaker": "B", "text": "Maybe you should talk to the neighbor politely.", "meaning": "이웃에게 정중하게 이야기해 보는 게 좋겠어." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "솔직하게 털어놓고 싶을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You seem upset. Is something wrong?", "meaning": "너 속상해 보여. 무슨 일 있어?" },
+        { "speaker": "B", "text": "I’ll level with you. I’m thinking about quitting my job.", "meaning": "솔직히 말할게. 회사를 그만둘까 생각 중이야." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "책장을 조립하며 수평을 맞출 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The bookshelf looks crooked. Is it level?", "meaning": "책장이 삐뚤어 보여. 수평 맞아?" },
+        { "speaker": "B", "text": "Let me put a level on it. You’re right, it’s tilted.", "meaning": "수평계를 대 볼게. 맞네, 기울어졌어." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "게임에서 다음 단계로 올라갈 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I finally reached level 50 in the game!", "meaning": "나 드디어 게임에서 50레벨 달성했어!" },
+        { "speaker": "B", "text": "Nice! You must have played all weekend.", "meaning": "대박! 주말 내내 했나 보네." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "침착한 사람을 칭찬할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How did she stay so calm during the emergency?", "meaning": "비상 상황에서 그녀는 어떻게 그렇게 침착했을까?" },
+        { "speaker": "B", "text": "She’s really level-headed. She never panics.", "meaning": "그녀는 정말 침착한 사람이야. 절대 당황하지 않아." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "공정한 경쟁 환경을 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why do small shops struggle against big chains?", "meaning": "작은 가게들은 왜 대형 체인에 맞서기 힘들어해?" },
+        { "speaker": "B", "text": "Because the playing field isn’t level. They can’t compete on price.", "meaning": "경쟁 환경이 공정하지 않거든. 가격으로는 경쟁이 안 돼." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "건강 검진 결과를 확인할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How are my test results, doctor?", "meaning": "선생님, 제 검사 결과는 어떤가요?" },
+        { "speaker": "B", "text": "Your cholesterol level is a little high, but nothing serious.", "meaning": "콜레스테롤 수치가 조금 높지만 심각하진 않아요." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "건물 층수를 안내할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Excuse me, where is the parking garage?", "meaning": "실례합니다, 주차장은 어디에 있나요?" },
+        { "speaker": "B", "text": "Take the elevator down to level B2.", "meaning": "엘리베이터로 지하 2층까지 내려가세요." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "폭풍으로 집이 파손된 후",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did the storm damage much in your neighborhood?", "meaning": "폭풍으로 너희 동네 피해가 컸어?" },
+        { "speaker": "B", "text": "Yes, a few old houses were completely leveled.", "meaning": "응, 오래된 집 몇 채는 완전히 무너졌어." }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "야당이 장관을 비판할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is the minister under so much pressure?", "meaning": "그 장관은 왜 이렇게 압박을 받고 있어?" },
+        { "speaker": "B", "text": "The opposition leveled serious accusations at him over the budget.", "meaning": "야당이 예산 문제로 그에게 심각한 의혹을 제기했거든." }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "회사가 소송을 당했을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What are people saying about the company’s lawsuit?", "meaning": "그 회사 소송에 대해 사람들은 뭐라고 해?" },
+        { "speaker": "B", "text": "Former employees have leveled charges of unfair treatment against the CEO.", "meaning": "전직 직원들이 CEO를 부당 대우 혐의로 고발했어." }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "감독이 심판을 비난할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The coach looked furious after the match.", "meaning": "경기 끝나고 감독이 엄청 화나 보이던데." },
+        { "speaker": "B", "text": "He leveled harsh criticism at the referee in the press conference.", "meaning": "기자회견에서 심판에게 맹렬한 비난을 퍼부었어." }
+      ]
+    }
+  ]
+}

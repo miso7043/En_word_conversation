@@ -1,0 +1,181 @@
+{
+  "title": "lay the foundation for",
+  "description": [
+    "~의 토대를 마련하다, ~의 기초를 다지다 (동사구)",
+    "어떤 프로젝트, 관계, 기술, 제도, 성장이나 성공 등이 본격적으로 자리 잡고 발전할 수 있도록 필수적인 기반이나 준비 과정을 갖추어 나갈 때 사용하는 표현입니다.",
+    "문자 그대로 건축에서 '기초 공사를 하다'라는 뜻에서 확장된 비유적 표현입니다. 'build/establish/set the foundation for ~'와 유사하게 쓰이며, 주로 'lay the foundation for + (명사/동명사)' 형태로 프로젝트 계획, 학습, 협업, 시스템 구축 등의 문맥에서 자연스럽게 활용됩니다.",
+    "Clean code and clear documentation lay the foundation for long-term maintenance. (깔끔한 코드와 명확한 문서는 장기적인 유지보수의 토대를 마련합니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "프로토타입 제작으로 본제품 기반 다지기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why spend so much time on a breadboard prototype before ordering custom PCBs?",
+          "meaning": "맞춤형 PCB를 주문하기 전에 브레드보드 프로토타입에 왜 이렇게 시간을 많이 써?"
+        },
+        {
+          "speaker": "B",
+          "text": "Testing the circuit now lays the foundation for a reliable final board.",
+          "meaning": "지금 회로를 테스트해 두면 믿을 수 있는 최종 보드의 토대를 마련할 수 있거든."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "기초 어휘와 표현 학습으로 회화 실력 준비하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm reviewing core idioms and short dialogues every day instead of rushing into long novels.",
+          "meaning": "긴 소설에 곧바로 뛰어들기보다 매일 핵심 숙어와 짧은 대화를 복습하고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "That's a smart way to lay the foundation for fluent speaking later on.",
+          "meaning": "나중에 유창한 말하기의 기초를 다지는 아주 똑똑한 방법이야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "견고한 짜맞춤으로 가구 내구성 확보하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we flatten and square all the stock before cutting any joinery?",
+          "meaning": "짜맞춤을 자르기 전에 목재 면과 직각을 먼저 다 잡아야 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, accurate reference faces lay the foundation for tight, sturdy joints.",
+          "meaning": "응, 정확한 기준면이 튼튼하고 빈틈없는 이음새의 토대가 되거든."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "초기 파일럿 테스트로 서비스 확장 준비하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are we rolling out the new tracking workflow to every team next week?",
+          "meaning": "다음 주에 새 추적 워크플로를 전 팀에 배포하나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet—we're running a small pilot first to lay the foundation for a smooth rollout.",
+          "meaning": "아직은요. 원활한 도입의 기반을 다지기 위해 소규모 파일럿을 먼저 진행 중입니다."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "신뢰 구축으로 장기 파트너십 준비하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Even though this first order is small, let's deliver ahead of schedule.",
+          "meaning": "첫 주문 규모가 작더라도 일정보다 앞서 납품합시다."
+        },
+        {
+          "speaker": "B",
+          "text": "Agreed—consistent quality lays the foundation for a long-term partnership.",
+          "meaning": "동의합니다. 일관된 품질이 장기적인 파트너십의 토대를 마련해 주죠."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "명확한 데이터 스키마로 시스템 확장 대비하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we really need standardized fields for every entry right from version one?",
+          "meaning": "버전 1부터 모든 항목에 표준화된 필드가 정말 필요할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, a clean schema lays the foundation for easy automation and reporting later.",
+          "meaning": "네, 깔끔한 스키마가 나중에 손쉬운 자동화와 리포팅의 기초가 됩니다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "토양 관리로 건강한 재배 환경 만들기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm focusing on drainage and soil aeration before planting in early spring.",
+          "meaning": "초봄에 심기 전에 배수와 토양 통기성에 신경 쓰고 있어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Healthy soil lays the foundation for strong roots throughout the season.",
+          "meaning": "건강한 흙이 시즌 내내 튼튼한 뿌리의 토대를 만들어 주지."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "문서화 작업으로 온보딩 효율 높이기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Writing setup guides takes a couple of hours today.",
+          "meaning": "설정 가이드를 작성하는 데 오늘 두세 시간이 걸리네요."
+        },
+        {
+          "speaker": "B",
+          "text": "It's worth it—good docs lay the foundation for fast onboarding of new members.",
+          "meaning": "그만한 가치가 있어요. 잘 된 문서는 새 멤버의 빠른 온보딩을 위한 기반이 되거든요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "기본기 연습으로 연주 완성도 높이기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I've been practicing slow scales and breath control before tackling fast passages.",
+          "meaning": "빠른 악절에 도전하기 전에 느린 스케일과 호흡 조절을 연습해 왔어."
+        },
+        {
+          "speaker": "B",
+          "text": "Steady fundamentals lay the foundation for clean phrasing and expression.",
+          "meaning": "탄탄한 기본기가 깔끔한 프레이징과 표현력의 토대가 되지."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "철저한 리서치로 기획 방향 잡기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We spent this entire week gathering user feedback and constraints.",
+          "meaning": "이번 주 내내 사용자 피드백과 제약 조건을 수집하는 데 시간을 썼어요."
+        },
+        {
+          "speaker": "B",
+          "text": "That research lays the foundation for a realistic and focused roadmap.",
+          "meaning": "그 리서치가 현실적이고 집중력 있는 로드맵의 토대를 마련해 줍니다."
+        }
+      ]
+    }
+  ]
+}

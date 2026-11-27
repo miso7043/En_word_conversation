@@ -1,0 +1,181 @@
+{
+  "title": "degrade",
+  "description": [
+    "degrade는 \"품위를 떨어뜨리다, 모욕하다, 비하하다\", 그리고 앞서 배운 것처럼 \"분해되다, 품질이 떨어지다\"라는 뜻도 있는 동사입니다. 이번 파일에서는 사람의 존엄을 해치는 \"비하하다\"의 뜻을 중심으로 다룹니다.",
+    "degrade는 사람을 존엄성 없는 존재처럼 취급하거나 가치를 크게 떨어뜨리는 강한 표현입니다. degrading treatment(굴욕적인 대우), degrading language(모욕적인 표현)처럼 형용사 degrading으로 자주 쓰이고, degrade oneself(스스로를 비하하다, 품위를 떨어뜨리다)도 흔합니다. 법률, 인권, 광고, 미디어 비평 등 진지한 맥락에서 많이 보입니다.",
+    "비슷한 표현과의 강도 비교: look down on(속으로 얕보다) < belittle(깎아내리다) < demean(품위를 떨어뜨리다) < degrade(존엄을 해치다)로 갈수록 상대에게 미치는 영향이 큽니다. denigrate는 평판을 헐뜯는 것, ridicule은 웃음거리로 만드는 것, humiliate는 수치심을 느끼게 하는 것이라 degrade와는 초점이 다릅니다. demean과 degrade는 자주 겹치지만 degrade가 더 강하고, \"사람을 물건이나 열등한 존재처럼 대한다\"는 느낌이 있습니다. 이 파일의 4~10번 대화는 지금까지 배운 7개 표현의 차이를 비교하는 대화입니다.",
+    "예: \"No one should be subjected to degrading treatment, whatever they have done.\" (누구든 무슨 일을 했든 굴욕적인 대우를 받아서는 안 돼요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "[degrade] 인권과 비인간적인 대우",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did the report criticize the prison so strongly?",
+          "meaning": "그 보고서는 왜 그 교도소를 그렇게 강하게 비판했나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "It described how prisoners were subjected to degrading treatment every day.",
+          "meaning": "수감자들이 매일 굴욕적인 대우를 받았다고 설명했거든요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "[degrade] 광고 속 여성 묘사",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are people angry about that new commercial?",
+          "meaning": "사람들이 그 새 광고에 왜 화를 내요?"
+        },
+        {
+          "speaker": "B",
+          "text": "They say it degrades women by showing them as objects.",
+          "meaning": "여성을 물건처럼 보여줘서 여성을 비하한다고 해요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "[degrade] 스스로의 가치를 지키고 싶을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why don’t you just lie to get the promotion?",
+          "meaning": "그냥 거짓말해서라도 승진하면 안 돼?"
+        },
+        {
+          "speaker": "B",
+          "text": "I won’t degrade myself like that. I’d rather lose it honestly.",
+          "meaning": "나는 그렇게까지 스스로를 낮추지 않을 거야. 차라리 정직하게 놓치겠어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "[비교] demean vs degrade",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is demean the same as degrade?",
+          "meaning": "demean은 degrade와 같은 뜻이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "They overlap, but degrade is stronger. It means treating someone as if they have no dignity at all.",
+          "meaning": "겹치긴 하지만 degrade가 더 강해. 상대에게 존엄이 전혀 없는 것처럼 대한다는 뜻이거든."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "[비교] belittle vs denigrate",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I’m confused about belittle and denigrate.",
+          "meaning": "belittle이랑 denigrate가 헷갈려."
+        },
+        {
+          "speaker": "B",
+          "text": "To belittle is to make something seem unimportant, but to denigrate is to attack someone’s reputation or worth.",
+          "meaning": "belittle은 어떤 것을 별것 아닌 것처럼 만드는 거고, denigrate는 상대의 평판이나 가치를 공격하는 거야."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "[비교] look down on vs ridicule",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you look down on someone without saying a word?",
+          "meaning": "아무 말도 안 하고 누군가를 얕볼 수도 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, that’s an attitude. But to ridicule someone, you have to actually mock them out loud.",
+          "meaning": "응, 그건 태도니까. 하지만 누군가를 조롱하려면 실제로 소리 내어 놀려야 해."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "[비교] humiliate vs degrade",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Which one focuses on the feeling, humiliate or degrade?",
+          "meaning": "humiliate와 degrade 중 어느 쪽이 감정에 초점이 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Humiliate. It’s about the shame someone feels, while degrade is about lowering their dignity.",
+          "meaning": "humiliate야. 상대가 느끼는 수치심에 관한 거고, degrade는 상대의 존엄을 떨어뜨리는 거야."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "[종합] 악의적인 상사의 행동",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My boss laughed at my accent in front of the client.",
+          "meaning": "상사가 고객 앞에서 내 억양을 보고 비웃었어."
+        },
+        {
+          "speaker": "B",
+          "text": "That’s not only rude. It’s humiliating, and it’s a way to ridicule you in public.",
+          "meaning": "그건 무례한 정도가 아니야. 굴욕적이고, 공개적으로 너를 조롱하는 거야."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "[종합] 말은 안 해도 느껴지는 태도",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "He never says anything unkind, but I can feel something.",
+          "meaning": "그는 불친절한 말은 안 하는데도 뭔가 느껴져."
+        },
+        {
+          "speaker": "B",
+          "text": "He probably looks down on you quietly, which is different from openly belittling you.",
+          "meaning": "아마 조용히 너를 얕보고 있는 걸 거야. 공개적으로 깎아내리는 것과는 달라."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "[종합] 가장 강한 표현은 무엇일까",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Of all these words, which one is the strongest?",
+          "meaning": "이 단어들 중에서 어떤 게 가장 강해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Degrade and humiliate are the strongest, while look down on is the mildest.",
+          "meaning": "degrade와 humiliate가 가장 강하고, look down on이 가장 약한 편이야."
+        }
+      ]
+    }
+  ]
+}

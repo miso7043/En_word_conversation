@@ -1,0 +1,191 @@
+{
+  "title": "come to terms with",
+  "description": [
+    "~을 받아들이다, ~에 체념하고 적응하다, ~와 타협하다 (숙어/동사구)",
+    "슬픔, 실패, 변화, 현실 등 처음에는 받아들이기 어렵거나 고통스러운 상황·사실을 시간이 지나면서 감정적으로 수용하고 마음의 정리를 마칠 때 주로 사용합니다.",
+    "단순히 사실에 동의한다는 'accept'보다 심리적 갈등과 수용의 과정이 담겨 있습니다. 원래는 협상이나 분쟁에서 '합의에 이르다'라는 뜻에서 유래했으며, 전치사 'with' 뒤에 명사나 동명사(-ing)가 옵니다.",
+    "It took him a long time to come to terms with the end of his athletic career. (그가 선수 생활이 끝났다는 사실을 받아들이는 데는 오랜 시간이 걸렸습니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "은퇴 후의 변화 받아들이기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How is your dad adjusting since he retired last month?",
+          "meaning": "지난달에 은퇴하신 이후로 아버지는 어떻게 적응하고 계셔?"
+        },
+        {
+          "speaker": "B",
+          "text": "He's still trying to come to terms with having so much free time.",
+          "meaning": "자유 시간이 너무 많아진 상황을 아직 받아들이려고 노력 중이셔."
+        },
+        {
+          "speaker": "A",
+          "text": "That's completely normal. It takes a while to slow down after thirty years of work.",
+          "meaning": "지극히 자연스러운 일이야. 30년 동안 일하다가 속도를 늦추는 데는 시간이 좀 걸리지."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "취업 탈락 결과 수용하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you still upset about not getting the job at the design firm?",
+          "meaning": "그 디자인 회사에 합격하지 못한 것 때문에 아직도 속상해?"
+        },
+        {
+          "speaker": "B",
+          "text": "I've finally come to terms with it and started applying elsewhere.",
+          "meaning": "드디어 그 결과를 받아들이고 다른 곳에 지원하기 시작했어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "이별 후 마음 정리하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You seem a lot calmer than you were a few weeks ago.",
+          "meaning": "몇 주 전보다 훨씬 차분해 보이네."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I think I've come to terms with the breakup. We wanted different things.",
+          "meaning": "응, 이제 이별을 받아들인 것 같아. 우리는 서로 원하는 게 달랐으니까."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "노화와 체력 저하 인정하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My knees hurt every time I play basketball these days.",
+          "meaning": "요즘은 농구할 때마다 무릎이 아프네."
+        },
+        {
+          "speaker": "B",
+          "text": "You have to come to terms with the fact that we're not in our twenties anymore.",
+          "meaning": "우리가 더 이상 20대가 아니라는 사실을 받아들여야 해."
+        },
+        {
+          "speaker": "A",
+          "text": "I hate to admit it, but you're right. Maybe I should switch to swimming.",
+          "meaning": "인정하기 싫지만 네 말이 맞아. 수영으로 바꿔야 할까 봐."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "프로젝트 무산 받아들이기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The board decided to cancel the new app project due to budget cuts.",
+          "meaning": "이사회가 예산 삭감 때문에 새 앱 프로젝트를 취소하기로 결정했어."
+        },
+        {
+          "speaker": "B",
+          "text": "It's hard to come to terms with losing six months of hard work.",
+          "meaning": "6개월 동안 열심히 일한 결과물이 날아간 걸 받아들이기가 쉽지 않네."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "과거의 실수 털어내기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Stop blaming yourself for what happened at the presentation.",
+          "meaning": "발표 때 있었던 일로 계속 자책하지 마."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm working on coming to terms with my mistakes so I can move forward.",
+          "meaning": "앞으로 나아갈 수 있도록 내 실수를 받아들이려고 노력하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "타지 생활의 외로움에 적응하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Moving to a new country where you don't know anyone must be tough.",
+          "meaning": "아는 사람이 아무도 없는 새로운 나라로 이사하는 건 정말 힘들겠어."
+        },
+        {
+          "speaker": "B",
+          "text": "It was at first, but I've come to terms with being on my own and actually enjoy it now.",
+          "meaning": "처음엔 그랬는데, 혼자 지내는 것에 적응해서 지금은 오히려 즐기고 있어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "반려동물의 죽음 애도하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you thought about adopting another dog?",
+          "meaning": "다른 강아지를 입양하는 건 생각해 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet. I'm still coming to terms with losing Max.",
+          "meaning": "아직은. 맥스를 잃은 슬픔을 여전히 추스르는 중이야."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "예상치 못한 진단 결과 수용하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The doctor said I have to cut out gluten completely for the rest of my life.",
+          "meaning": "의사 선생님이 평생 글루텐을 완전히 끊어야 한다고 하셨어."
+        },
+        {
+          "speaker": "B",
+          "text": "That's a big lifestyle shift, so give yourself time to come to terms with it.",
+          "meaning": "생활 방식의 큰 변화니까 그걸 받아들일 시간을 충분히 가져."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "회사의 구조조정 현실 직시하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think our department will stay the same after the merger?",
+          "meaning": "합병 이후에도 우리 부서가 그대로 유지될 것 같아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Honestly, we need to come to terms with the likelihood of major restructuring.",
+          "meaning": "솔직히 대규모 구조조정이 있을 가능성을 현실로 받아들여야 해."
+        }
+      ]
+    }
+  ]
+}

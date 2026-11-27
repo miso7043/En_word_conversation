@@ -1,0 +1,101 @@
+{
+  "title": "keep up with",
+  "description": [
+    "\"~를 따라가다\", \"~에 뒤처지지 않다\", \"~와 계속 연락하다\"라는 뜻의 구동사입니다.",
+    "빠르게 변하는 유행, 소식, 속도, 업무량을 놓치지 않고 따라갈 때 쓰며, 사람과 꾸준히 연락을 이어간다는 의미로도 씁니다.",
+    "with 뒤에는 뉴스, 기술, 트렌드, 사람, 속도, 비용 등이 올 수 있고, 뒤에 with 없이 keep up만 쓰면 \"계속 따라가다\"라는 뜻이 됩니다. 비슷한 표현인 keep up with the Joneses는 \"이웃에게 뒤지지 않으려고 애쓰다\"라는 관용구입니다.",
+    "예: \"It’s hard to keep up with all the changes in technology.\" (기술의 모든 변화를 따라가기는 어렵다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "빠르게 걷는 친구를 따라갈 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Sorry, am I walking too fast?", "meaning": "미안, 내가 너무 빨리 걷나?" },
+        { "speaker": "B", "text": "A little. I can’t keep up with you!", "meaning": "조금. 너를 따라갈 수가 없어!" }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "업무량이 너무 많을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You’ve been working late every night this week.", "meaning": "이번 주 내내 매일 야근했네." },
+        { "speaker": "B", "text": "Yeah, I’m struggling to keep up with all the new projects.", "meaning": "응, 새 프로젝트가 너무 많아서 따라가느라 힘들어." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "뉴스를 챙겨 볼 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How do you always know what’s happening in the world?", "meaning": "넌 어떻게 세상 돌아가는 일을 항상 알고 있어?" },
+        { "speaker": "B", "text": "I read the news every morning to keep up with current events.", "meaning": "시사 소식에 뒤처지지 않으려고 매일 아침 뉴스를 읽어." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "오랜 친구와 연락하는 이야기를 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Do you still talk to your friends from high school?", "meaning": "고등학교 친구들이랑 아직도 연락해?" },
+        { "speaker": "B", "text": "Yes, we keep up with each other through a group chat.", "meaning": "응, 단톡방으로 계속 연락하고 지내." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "기술 변화에 대해 불평할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did you try the new AI app everyone’s talking about?", "meaning": "다들 얘기하는 그 새로운 AI 앱 써 봤어?" },
+        { "speaker": "B", "text": "Not yet. Technology changes so fast that I can’t keep up.", "meaning": "아직. 기술이 너무 빨리 바뀌어서 따라갈 수가 없어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "수업 진도를 따라가기 어려울 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did you ask the teacher to slow down?", "meaning": "왜 선생님께 천천히 해 달라고 부탁했어?" },
+        { "speaker": "B", "text": "I was having trouble keeping up with the lesson.", "meaning": "수업을 따라가는 데 어려움을 겪고 있었거든." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "비싼 월세와 물가를 감당하기 힘들 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are you thinking about moving out of the city?", "meaning": "도시를 떠나는 걸 생각 중이야?" },
+        { "speaker": "B", "text": "Yes, my salary can’t keep up with the rising rent.", "meaning": "응, 월급이 오르는 월세를 따라가지 못해서." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "운동 수업의 속도를 따라갈 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How was your first spinning class?", "meaning": "첫 스피닝 수업 어땠어?" },
+        { "speaker": "B", "text": "Exhausting. I could barely keep up with the instructor.", "meaning": "진짜 힘들었어. 강사님을 겨우 따라갔어." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "유행을 따라가려는 사촌 이야기를 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why does Soyeon buy a new phone every year?", "meaning": "소연이는 왜 매년 새 휴대폰을 사?" },
+        { "speaker": "B", "text": "She likes to keep up with the latest trends.", "meaning": "그 애는 최신 유행에 뒤처지는 걸 싫어하거든." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "아이들 일정을 챙기느라 바쁜 부모가 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You look tired. Is everything okay?", "meaning": "피곤해 보여. 괜찮아?" },
+        { "speaker": "B", "text": "I’ve been trying to keep up with my kids’ busy schedules.", "meaning": "아이들의 빡빡한 일정을 따라가느라 정신이 없었어." }
+      ]
+    }
+  ]
+}

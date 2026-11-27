@@ -1,0 +1,101 @@
+{
+  "title": "cruel",
+  "description": [
+    "\"잔인한\", \"가혹한\", \"무자비한\"이라는 뜻의 형용사입니다.",
+    "사람이나 행동, 운명 등이 남을 아프게 하거나 동정심 없이 대할 때 쓰입니다.",
+    "단순한 '못된'보다 훨씬 강한 표현으로, 고통이나 불필요한 상처를 강조할 때 자주 쓰이며 격식 있는 문장에서도 자연스럽습니다.",
+    "예: \"It was a cruel thing to say.\" (그건 정말 잔인한 말이었어.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "친구가 심한 말을 했을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did you hear what he said to her?", "meaning": "그 사람이 걔한테 뭐라고 했는지 들었어?" },
+        { "speaker": "B", "text": "Yeah… that was really cruel. There was no need to go that far.", "meaning": "응… 진짜 잔인했어. 그렇게까지 말할 필요는 없었는데." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "반려동물을 학대한 뉴스",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I can’t believe someone would do that to a dog.", "meaning": "사람이 개한테 그렇게 할 수 있다니 믿기지 않아." },
+        { "speaker": "B", "text": "It’s just cruel. There’s no excuse for treating an animal like that.", "meaning": "완전 잔인한 일이야. 동물을 그렇게 다루는 건 어떤 변명도 안 돼." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "운이 너무 나쁠 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "He lost his job the same week his car broke down.", "meaning": "그 사람 차 고장 난 그 주에 직장도 잃었대." },
+        { "speaker": "B", "text": "Life can be so cruel sometimes.", "meaning": "인생이 가끔 너무 가혹하다니까." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "어린 시절 기억을 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Were the other kids nice to you at school?", "meaning": "학교에서 다른 애들이 잘해 줬어?" },
+        { "speaker": "B", "text": "Not really. Some of them were pretty cruel back then.", "meaning": "별로. 그때 몇몇 애들은 꽤 잔인했어." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "영화를 본 후 소감",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What did you think of the villain?", "meaning": "악당 캐릭터 어땠어?" },
+        { "speaker": "B", "text": "He was brilliantly written… and incredibly cruel.", "meaning": "연출이 정말 훌륭했는데… 그리고 믿을 수 없을 정도로 잔인했어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "이별 통보를 들은 후",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "She just ended it over a text message.", "meaning": "그 애가 문자로 그냥 끝냈대." },
+        { "speaker": "B", "text": "That’s so cruel. After three years together?", "meaning": "너무 잔인하다. 3년이나 사귀고?" }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "날씨가 너무 추울 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I can’t feel my fingers anymore.", "meaning": "손가락이 다 얼어서 감각이 없어." },
+        { "speaker": "B", "text": "This winter has been especially cruel.", "meaning": "올겨울은 유난히 가혹해." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "상사가 직원에게 심한 평가를 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did you see the feedback he gave her?", "meaning": "그 사람이 걔한테 준 피드백 봤어?" },
+        { "speaker": "B", "text": "It was unnecessarily cruel. He could’ve been honest without being harsh.", "meaning": "불필요하게 잔인했어. 솔직하게 말해도 그렇게까지 세게 할 필요는 없었는데." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "역사 속 사건을 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How could people allow that to happen?", "meaning": "사람들이 어떻게 그런 일이 일어나게 둘 수 있었을까?" },
+        { "speaker": "B", "text": "History is full of cruel decisions made by those in power.", "meaning": "역사는 권력을 가진 사람들이 내린 잔인한 결정들로 가득해." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "장난이 선을 넘었을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "It was just a joke!", "meaning": "그냥 농담이었어!" },
+        { "speaker": "B", "text": "Jokes that hurt people aren’t funny. That was cruel.", "meaning": "사람 상처 주는 농담은 웃기지 않아. 그건 잔인한 거야." }
+      ]
+    }
+  ]
+}
