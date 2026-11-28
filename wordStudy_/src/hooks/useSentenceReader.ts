@@ -166,9 +166,10 @@ export function useSentenceReader(settings: Settings) {
     }
     setMessage('현재 문장을 삭제하고 재생을 정지했습니다.');
   }
-  function nextSentence() {
-    if (sentences.length) playSentence((currentSentence.current + 1) % sentences.length);
+  function moveSentence(direction: number) {
+    if (sentences.length) playSentence((currentSentence.current + direction + sentences.length) % sentences.length);
   }
-  return { text, sentences, singleRepeat, sentenceIndex, playSentence, nextSentence, changeSingleRepeat, deleteCurrentSentence,
+  function nextSentence() { moveSentence(1); }
+  return { text, sentences, singleRepeat, sentenceIndex, playSentence, nextSentence, moveSentence, changeSingleRepeat, deleteCurrentSentence,
     playing, paused, repeat, status, wakeStatus, toggle, stop, changeText, changeRepeat };
 }

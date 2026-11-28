@@ -373,6 +373,13 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     if (!cast.length) { start(next); return; }
     changeMode('playing'); speak(next, cast);
   }
+  function moveRepeatedLine(direction: number) {
+    if (loopTarget.current === null || !flat.length || !checkVoices()) return;
+    const index = (loopTarget.current + direction + flat.length) % flat.length;
+    loopTarget.current = index;
+    setLoopLine(index);
+    start(index);
+  }
   function clearLineRepeat() {
     if (loopTarget.current === null) return;
     loopTarget.current = null;
@@ -398,7 +405,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
       ? '일부 화자가 같은 목소리를 사용합니다.' : '';
 
   return {
-    cast, mode, position, toggle, stop, nextLine, turnProgress, checkVoices, loopLine, toggleLineRepeat,
+    cast, mode, position, toggle, stop, nextLine, turnProgress, checkVoices, loopLine, toggleLineRepeat, moveRepeatedLine,
     canPlay: !!voices.length && !!flat.length,
     playLine: (index: number) => {
       if (loopTarget.current !== null && loopTarget.current !== index) clearLineRepeat();

@@ -337,3 +337,20 @@ synth.getVoices=()=>[voice,british];descriptionCase({settings:{repeat:2}});playe
 const regularVoice=spoken.at(-1).voice;spoken.at(-1).onend();render();flush();
 assert.equal(spoken.at(-1).voice,regularVoice,'일반 문장 반복 설정은 기존 화자 음성을 유지한다');
 console.log('PASS: 한 문장 반복 음성 교체·중복/어린이/한국어 제외·화자 표시·일시정지·단일 음성·음성 소멸·일반 반복 유지');
+
+// 방향키 이동은 현재 음성을 취소하고 반복 대상을 옮긴다. 첫/끝 문장은 순환한다.
+synth.getVoices=()=>[voice];descriptionCase();
+player.moveRepeatedLine(1);render();flush();assert.equal(spoken.length,0,'일반 모드에서는 이동하지 않는다');
+player.toggleLineRepeat(0);render();flush();const beforeArrow=spoken.at(-1);
+player.moveRepeatedLine(1);render();flush();
+assert.equal(player.loopLine,1);assert.equal(player.position,1);assert.equal(spoken.at(-1).text,'Second sentence.');
+const arrowCount=spoken.length;beforeArrow.onend();beforeArrow.onerror({error:'interrupted'});render();flush();
+assert.equal(spoken.length,arrowCount,'취소된 이전 음성 이벤트 무시');
+spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).text,'Second sentence.');
+player.moveRepeatedLine(1);render();flush();assert.equal(player.loopLine,0,'마지막에서 처음으로');
+player.moveRepeatedLine(-1);render();flush();assert.equal(player.loopLine,1,'처음에서 마지막으로');
+player.toggle();render();player.moveRepeatedLine(-1);render();flush();
+assert.equal(player.mode,'playing');assert.equal(player.loopLine,0,'일시정지 중 이동해도 반복 재생');
+player.moveRepeatedLine(1);render();player.moveRepeatedLine(-1);render();flush();
+assert.equal(spoken.at(-1).text,'First sentence.');assert.equal(timers.size,0,'빠른 이동은 마지막 대상만 재생');
+console.log('PASS: 반복 대상 좌우 이동·순환·일시정지 중 이동·빠른 전환·이전 음성 이벤트 무시');
