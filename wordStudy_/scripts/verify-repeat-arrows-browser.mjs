@@ -54,6 +54,38 @@ try {
   await page.keyboard.press('ArrowLeft');
   await waitText('First sentence.');
   assert.equal(await repeated(), 'line-0');
+  lesson.conversations.push({title:'Next conversation',description:[],lines:[{speaker:'A',text:'Next dialogue first.'},{speaker:'B',text:'Next dialogue last.'}]});
+  await page.reload();
+  await page.getByRole('button',{name:'1번째 대화 반복',exact:true}).click();
+  await waitText('First sentence.');
+  const activeConversation = () => page.locator('[data-conversation-repeat=true]').locator('button[aria-pressed=true]').getAttribute('aria-label');
+  const firstCount=await page.evaluate(()=>window.spoken.length);
+  await page.keyboard.press('ArrowUp');
+  assert.equal(await page.evaluate(()=>window.spoken.length),firstCount);
+  await page.keyboard.press('ArrowDown');
+  await waitText('Next dialogue first.');
+  assert.equal(await activeConversation(),'2번째 대화 반복');
+  const lastCount=await page.evaluate(()=>window.spoken.length);
+  await page.keyboard.press('ArrowDown');
+  assert.equal(await page.evaluate(()=>window.spoken.length),lastCount);
+  await page.keyboard.press('Shift+ArrowUp');
+  assert.equal(await activeConversation(),'2번째 대화 반복');
+  await page.getByRole('button',{name:'일시정지',exact:true}).click();
+  await page.keyboard.press('ArrowUp');
+  await waitText('First sentence.');
+  assert.equal(await activeConversation(),'1번째 대화 반복');
+  await page.getByRole('button',{name:'일시정지',exact:true}).waitFor();
+  await page.keyboard.down('ArrowDown');
+  await page.keyboard.down('ArrowDown');
+  await page.keyboard.up('ArrowDown');
+  await waitText('Next dialogue first.');
+  assert.equal(await activeConversation(),'2번째 대화 반복');
+  await page.evaluate(()=> {
+    const input=document.createElement('input');input.id='arrow-input';document.body.append(input);input.focus();
+  });
+  await page.keyboard.press('ArrowUp');
+  assert.equal(await activeConversation(),'2번째 대화 반복','입력 요소에서는 이동하지 않음');
+  console.log('PASS: 대화 반복 ↑/↓ 구간 이동·즉시 재생·처음/끝 무시·일시정지 중 이동·수정키/입력 요소 제외·길게 누르기');
   assert.deepEqual(errors, []);
   console.log('PASS: 대사 반복 방향키 이동·음성 취소·반복 유지·처음/끝 순환·늦은 이벤트·길게 누르기·수정키·일시정지 중 이동');
 } finally { await browser.close(); }

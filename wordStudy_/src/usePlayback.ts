@@ -450,13 +450,21 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     start(startIndex);
   }
 
+  function moveRepeatedConversation(direction: -1 | 1) {
+    const target = conversationTarget.current;
+    if (!target) return;
+    const group = target.group + direction;
+    if (group < 0 || group >= lesson.conversations.length) return;
+    toggleConversationRepeat(group);
+  }
+
   const voiceStatus = !synth ? '이 브라우저는 음성 재생을 지원하지 않습니다.'
     : !voices.length ? '사용 가능한 미국·캐나다·영국·호주·인도 영어 음성이 없습니다.'
     : lesson.conversations.some(group => new Set(group.lines.map(line => line.speaker)).size > voices.length)
       ? '일부 화자가 같은 목소리를 사용합니다.' : '';
 
   return {
-    loopConversation, toggleConversationRepeat,
+    loopConversation, toggleConversationRepeat, moveRepeatedConversation,
     cast, mode, position, toggle, stop, nextLine, turnProgress, checkVoices, loopLine, toggleLineRepeat, moveRepeatedLine,
     canPlay: !!voices.length && !!flat.length,
     playLine: (index: number) => {
