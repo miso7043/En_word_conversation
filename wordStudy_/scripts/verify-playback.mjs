@@ -303,9 +303,9 @@ assert.equal(player.loopLine,1);assert.equal(spoken.at(-1).text,'Second sentence
 spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).text,'Second sentence.');
 player.stop();render();assert.equal(player.loopLine,null);assert.equal(player.mode,'idle');
 const afterLoopStop=spoken.length;spoken.at(-1).onend();render();flush();assert.equal(spoken.length,afterLoopStop);
-// 일반 화자 버튼·다음 문장은 반복을 해제하고 지정한 정상 위치로 이동한다.
+// 일반 화자 버튼은 반복을 해제하고, 다음 버튼은 반복을 유지한다.
 descriptionCase();player.toggleLineRepeat(0);render();flush();player.playLine(1);render();flush();assert.equal(player.loopLine,null);assert.equal(spoken.at(-1).text,'Second sentence.');
-descriptionCase();player.toggleLineRepeat(0);render();flush();player.nextLine();render();flush();assert.equal(player.loopLine,null);assert.equal(spoken.at(-1).text,'Second sentence.');
+descriptionCase();player.toggleLineRepeat(0);render();flush();player.nextLine();render();flush();assert.equal(player.loopLine,1);assert.equal(spoken.at(-1).text,'Second sentence.');
 // 음성 없음·음성 오류도 반복 상태를 남기지 않는다.
 synth.getVoices=()=>[];descriptionCase();player.toggleLineRepeat(0);render();flush();assert.equal(player.loopLine,null);assert.equal(player.mode,'idle');
 synth.getVoices=()=>[voice];descriptionCase();player.toggleLineRepeat(1);render();flush();spoken.at(-1).onerror({error:'synthesis-failed'});render();assert.equal(player.loopLine,null);assert.equal(player.mode,'idle');
@@ -381,7 +381,7 @@ player.toggleLineRepeat(0);render();flush();assert.equal(player.loopConversation
 player.toggleConversationRepeat(1);render();flush();assert.equal(player.loopLine,null);assert.equal(player.loopConversation,1);
 player.toggleConversationRepeat(1);render();assert.equal(player.mode,'idle');assert.equal(player.loopConversation,null);
 const stoppedConversationCount=spoken.length;spoken.at(-1).onend();render();advance(500);assert.equal(spoken.length,stoppedConversationCount);assert.equal(conversationCompleted,0);
-player.toggleConversationRepeat(0);render();flush();player.nextLine();render();flush();assert.equal(player.loopConversation,null);
+player.toggleConversationRepeat(0);render();flush();player.nextLine();render();flush();assert.equal(player.loopConversation,1);
 player.toggleConversationRepeat(1);render();flush();player.playLine(0);render();flush();assert.equal(player.loopConversation,null);
 player.toggleConversationRepeat(1);render();flush();player.stop();render();assert.equal(player.loopConversation,null);
 player.toggleConversationRepeat(1);render();flush();spoken.at(-1).onerror({error:'synthesis-failed'});render();assert.equal(player.loopConversation,null);assert.equal(player.mode,'idle');
@@ -425,3 +425,17 @@ player.moveRepeatedConversation(-1);render();flush();assert.equal(player.loopCon
 player.moveRepeatedConversation(1);render();player.moveRepeatedConversation(-1);render();flush();assert.equal(player.loopConversation,0);assert.equal(spoken.at(-1).text,'First sentence.');
 assert.equal(player.loopLine,null);
 console.log('PASS: 대화 반복 좌/우 이동·즉시 재생·처음/끝 무시·일시정지 중 이동·빠른 전환·이전 이벤트 무시');
+
+// 재생바 다음 버튼은 활성 반복 모드의 방향키 이동과 같은 동작을 한다.
+synth.getVoices=()=>[voice];descriptionCase();
+player.toggleLineRepeat(0);render();flush();const nextButtonOld=spoken.at(-1);
+player.nextLine();render();flush();assert.equal(player.loopLine,1);assert.equal(spoken.at(-1).text,'Second sentence.');
+nextButtonOld.onend();render();flush();assert.equal(player.loopLine,1);
+spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).text,'Second sentence.');
+player.toggle();render();player.nextLine();render();flush();assert.equal(player.loopLine,2);assert.equal(player.mode,'playing');
+player.toggleLineRepeat(3);render();flush();player.nextLine();render();flush();assert.equal(player.loopLine,0,'문장 반복은 기존 방향키처럼 마지막에서 처음으로 순환');
+player.toggleConversationRepeat(0);render();flush();player.toggle();render();player.nextLine();render();flush();
+assert.equal(player.loopConversation,1);assert.equal(player.loopLine,null);assert.equal(player.mode,'playing');assert.equal(spoken.at(-1).text,'Other conversation.');
+const finalConversationCount=spoken.length;player.nextLine();render();flush();assert.equal(player.loopConversation,1);assert.equal(spoken.length,finalConversationCount,'마지막 대화에서는 무시');
+spoken.at(-1).onend();render();flush();spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).text,'Other conversation.');
+console.log('PASS: 다음 버튼 문장/대화 반복 유지·즉시 재생·문장 순환·마지막 대화 무시·이전 이벤트 무시');

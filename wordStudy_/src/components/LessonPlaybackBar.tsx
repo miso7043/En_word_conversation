@@ -12,6 +12,7 @@ export function LessonPlaybackBar({ player, playLabel, count, speakers, selectio
   settings: Settings; changeSettings: (settings: Settings) => void; wakeStatus: string;
 }) {
   const notify = useToast();
+  const nextLabel = player.loopConversation !== null ? '다음 대화 반복' : player.loopLine !== null ? '다음 문장 반복' : '다음 문장';
   return (
     <section aria-label="음성 제어" className="playback-panel">
       <div className="playback-row">
@@ -25,7 +26,7 @@ export function LessonPlaybackBar({ player, playLabel, count, speakers, selectio
           player.stop();
           requestAnimationFrame(() => document.getElementById('lesson-title')?.scrollIntoView({ block: 'start', behavior: 'instant' }));
         }}><Icon name="stop" /></button>
-        <button className="icon-button border border-edge" aria-label="다음 문장" title="다음 문장" disabled={!player.canPlay} onClick={player.nextLine}><Icon name="next" /></button>
+        <button className="icon-button border border-edge" aria-label={nextLabel} title={nextLabel} disabled={!player.canPlay} onClick={player.nextLine}><Icon name="next" /></button>
         <button className="icon-button border border-edge" aria-label={`연속 재생 방향: ${order === 'reverse' ? '아래에서 위' : '위에서 아래'}`} title={order === 'reverse' ? '아래에서 위 · 방향 바꾸기' : '위에서 아래 · 방향 바꾸기'} onClick={() => {
           const next = order === 'reverse' ? 'forward' : 'reverse';
           changeOrder(next);

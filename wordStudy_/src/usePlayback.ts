@@ -392,8 +392,14 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   }
 
   function nextLine() {
-    clearConversationRepeat();
-    clearLineRepeat();
+    if (conversationTarget.current !== null) {
+      moveRepeatedConversation(1);
+      return;
+    }
+    if (loopTarget.current !== null) {
+      moveRepeatedLine(1);
+      return;
+    }
     const skippingDescription = !!introRun.current;
     if (!skippingDescription) coverage.current = null;
     const next = introRun.current?.index ?? current.current + 1;

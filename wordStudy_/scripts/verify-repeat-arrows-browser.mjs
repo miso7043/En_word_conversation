@@ -89,6 +89,26 @@ try {
   await page.keyboard.press('ArrowLeft');
   assert.equal(await activeConversation(),'2번째 대화 반복','입력 요소에서는 이동하지 않음');
   console.log('PASS: 대화 반복 ←/→ 구간 이동·즉시 재생·처음/끝 무시·일시정지 중 이동·수정키/입력 요소 제외·길게 누르기');
+  await page.locator('#arrow-input').evaluate(el=>el.remove());
+  await page.getByRole('button',{name:'1번째 대화 반복',exact:true}).click();
+  await waitText('First sentence.');
+  await page.getByRole('button',{name:'다음 대화 반복',exact:true}).click();
+  await waitText('Next dialogue first.');
+  assert.equal(await activeConversation(),'2번째 대화 반복');
+  const endCount=await page.evaluate(()=>window.spoken.length);
+  await page.getByRole('button',{name:'다음 대화 반복',exact:true}).click();
+  assert.equal(await page.evaluate(()=>window.spoken.length),endCount);
+  await page.getByRole('button',{name:'A · 1번째 대사 한 문장 반복',exact:true}).click();
+  await waitText('First sentence.');
+  await page.getByRole('button',{name:'다음 문장 반복',exact:true}).click();
+  await waitText('Second sentence.');
+  assert.equal(await repeated(),'line-1');
+  assert.equal(await page.locator('[data-conversation-repeat=true]').count(),0);
+  const repeatedCount=await page.evaluate(()=>window.spoken.length);
+  await page.evaluate(()=>window.spoken.at(-1).onend());
+  await page.waitForFunction(n=>window.spoken.length===n+1,repeatedCount);
+  assert.equal(await page.evaluate(()=>window.spoken.at(-1).text),'Second sentence.');
+  console.log('PASS: 재생바 다음 버튼 대화/문장 반복 유지·마지막 대화 무시·접근성 레이블');
   assert.deepEqual(errors, []);
   console.log('PASS: 대사 반복 방향키 이동·음성 취소·반복 유지·처음/끝 순환·늦은 이벤트·길게 누르기·수정키·일시정지 중 이동');
 } finally { await browser.close(); }
