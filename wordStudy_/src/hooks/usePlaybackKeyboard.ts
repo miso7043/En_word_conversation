@@ -22,14 +22,14 @@ export function usePlaybackKeyboard(player: Pick<ReturnType<typeof usePlayback>,
       }
     }
     function handleKeyDown(event: KeyboardEvent) {
-      if ((event.code === 'ArrowUp' || event.code === 'ArrowDown') && player.loopConversation !== null
+      if ((event.code === 'ArrowLeft' || event.code === 'ArrowRight') && player.loopConversation !== null
         && !event.defaultPrevented && !event.isComposing
         && !event.ctrlKey && !event.altKey && !event.metaKey && !event.shiftKey) {
         const target = event.target;
         if (target instanceof HTMLElement && (target.isContentEditable
           || target.closest('input, textarea, select, a, [role="textbox"], dialog'))) return;
         event.preventDefault();
-        if (!event.repeat) player.moveRepeatedConversation(event.code === 'ArrowUp' ? -1 : 1);
+        if (!event.repeat) player.moveRepeatedConversation(event.code === 'ArrowLeft' ? -1 : 1);
         return;
       }
       if ((event.code === 'ArrowLeft' || event.code === 'ArrowRight') && player.loopLine !== null

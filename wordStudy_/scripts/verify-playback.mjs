@@ -424,4 +424,4 @@ player.moveRepeatedConversation(1);render();flush();assert.equal(player.mode,'pa
 player.moveRepeatedConversation(-1);render();flush();assert.equal(player.loopConversation,0);assert.equal(player.mode,'playing');assert.equal(spoken.at(-1).text,'First sentence.');
 player.moveRepeatedConversation(1);render();player.moveRepeatedConversation(-1);render();flush();assert.equal(player.loopConversation,0);assert.equal(spoken.at(-1).text,'First sentence.');
 assert.equal(player.loopLine,null);
-console.log('PASS: 대화 반복 위/아래 이동·즉시 재생·처음/끝 무시·일시정지 중 이동·빠른 전환·이전 이벤트 무시');
+console.log('PASS: 대화 반복 좌/우 이동·즉시 재생·처음/끝 무시·일시정지 중 이동·빠른 전환·이전 이벤트 무시');
