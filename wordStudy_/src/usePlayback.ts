@@ -1,52 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Settings } from './study';
 import type { Lesson } from '../shared/lesson';
-
-const locales = ['en-us', 'en-ca', 'en-gb', 'en-au', 'en-in'];
-const childVoice = /\b(?:child(?:ren)?|kid(?:s)?|junior|teen(?:ager)?|boy|girl|zippy|bahh|boing|bubbles|jester|good news|bad news|superstar)\b/i;
-const locale = (voice: SpeechSynthesisVoice) => voice.lang.replaceAll('_', '-').toLowerCase();
-const voiceKey = (voice: SpeechSynthesisVoice) => `${locale(voice)}:${voice.voiceURI || voice.name}`;
-const isEligibleVoice = (voice: SpeechSynthesisVoice) => locales.includes(locale(voice)) && !childVoice.test(voice.name);
-
-function availableVoices(synth: SpeechSynthesis | undefined) {
-  const found = new Map<string, SpeechSynthesisVoice>();
-  for (const voice of synth?.getVoices() ?? []) {
-    if (isEligibleVoice(voice) && !found.has(voiceKey(voice))) found.set(voiceKey(voice), voice);
-  }
-  return [...found.values()];
-}
-
-function shuffle<T>(items: T[]): T[] {
-  for (let index = items.length - 1; index > 0; index--) {
-    const other = Math.floor(Math.random() * (index + 1));
-    [items[index], items[other]] = [items[other], items[index]];
-  }
-  return items;
-}
-
-function assignVoices(lesson: Lesson, voices: SpeechSynthesisVoice[], previous: string[]) {
-  return lesson.conversations.map((dialogue, index) => {
-    const regions = locales.map(region => shuffle(voices.filter(voice => locale(voice) === region)));
-    const pool: SpeechSynthesisVoice[] = [];
-    while (regions.some(region => region.length)) {
-      for (const region of shuffle(regions)) {
-        const voice = region.pop();
-        if (voice) pool.push(voice);
-      }
-    }
-    if (pool.length > 1 && voiceKey(pool[0]) === previous[index]) {
-      [pool[0], pool[1]] = [pool[1], pool[0]];
-    }
-    const speakers = [...new Set(dialogue.lines.map(line => line.speaker))];
-    return new Map(speakers.map((speaker, offset) => [speaker, pool[offset % pool.length]]));
-  });
-}
-
-type Mode = 'idle' | 'playing' | 'paused';
-type IntroPhase = 'title' | 'description';
-type TurnProgress = { phase: 'speech' | 'extra'; speechMs: number; remainingMs: number };
-type TurnClock = TurnProgress & { startedAt: number; deadline: number; finish: () => void };
-const extraTime = 3000;
+import type { Mode } from './playback/types';
+import { availableVoices, assignVoices, voiceKey, changeConversationVoices, changeLineVoice } from './playback/voices';
+import { useRoleTurn } from './playback/useRoleTurn';
+import { useIntroduction } from './playback/useIntroduction';
 
 export function usePlayback(lesson: Lesson, save: (position: number) => void,
   options: { autoPlay?: boolean; onComplete?: () => void; onStudied?: () => void; settings?: Settings } = {}) {
@@ -56,9 +14,6 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   const coverage = useRef<number | null>(null);
   const studied = useRef(options.onStudied);
   studied.current = options.onStudied;
-  const [turnProgress, setTurnProgress] = useState<TurnProgress | null>(null);
-  const turn = useRef<TurnClock | null>(null);
-  const turnTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const synth = window.speechSynthesis;
   const flat = useMemo(() => lesson.conversations.flatMap((dialogue, group) =>
     dialogue.lines.map(line => ({ ...line, group })),
@@ -74,16 +29,18 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   const [cast, setCast] = useState<ReturnType<typeof assignVoices>>([]);
   const title = lesson.title?.trim() ?? '';
   const description = lesson.description?.join('\n\n').trim() ?? '';
-  const [introPhase, setIntroPhase] = useState<IntroPhase | null>(null);
-  const introRun = useRef<{ text: string; title: string; phase: IntroPhase; voice: SpeechSynthesisVoice; index: number; assignments: typeof cast } | null>(null);
   const active = useRef<SpeechSynthesisUtterance | null>(null);
   const pending = useRef<ReturnType<typeof setTimeout> | null>(null);
   const current = useRef(position);
   const state = useRef<Mode>('idle');
+  const { turnProgress, createTurn, startTurn, finishTurn, pauseTurn, resumeTurn, cancelTurn } = useRoleTurn(state);
   const previous = useRef<string[]>([]);
   const completion = useRef(options.onComplete);
   completion.current = options.onComplete;
   const autoStarted = useRef(false);
+  const { introPhase, introRun, setIntroPhase, clearIntroduction, speakIntroduction } = useIntroduction({
+    synth, settings, active, pending, state, speak,
+  });
 
   useEffect(() => {
     if (!options.autoPlay || autoStarted.current || !voices.length || !flat.length) return;
@@ -153,8 +110,6 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     save(next);
   }
 
-  function clearIntroduction() { introRun.current = null; setIntroPhase(null); }
-
   function stop(label = '재생을 정지했습니다.') {
     clearConversationRepeat();
     clearLineRepeat();
@@ -169,26 +124,10 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   function cancelSpeech(preserveTurn = false, updateUI = true) {
     if (pending.current !== null) clearTimeout(pending.current);
     pending.current = null;
-    if (turnTimer.current !== null) clearTimeout(turnTimer.current);
-    turnTimer.current = null;
-    if (!preserveTurn) { turn.current = null; if (updateUI) setTurnProgress(null); }
+    cancelTurn(preserveTurn, updateUI);
     active.current = null;
     synth?.cancel();
     if (synth?.paused) synth.resume();
-  }
-
-  function publishTurn(clock: TurnClock) {
-    setTurnProgress({ phase: clock.phase, speechMs: clock.speechMs, remainingMs: clock.remainingMs });
-  }
-
-  function tickExtra(clock: TurnClock) {
-    if (turn.current !== clock || state.current !== 'playing') return;
-    clock.remainingMs = Math.max(0, clock.deadline - performance.now());
-    publishTurn(clock);
-    if (clock.remainingMs <= 0) {
-      turnTimer.current = null; turn.current = null; setTurnProgress(null); clock.finish(); return;
-    }
-    turnTimer.current = setTimeout(() => tickExtra(clock), Math.min(50, clock.remainingMs));
   }
 
   function finishLine(index: number, assignments: typeof cast) {
@@ -200,16 +139,9 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
         if (index + 1 < conversation.end) {
           speak(index + 1, assignments);
         } else {
-          // Rotate the eligible voices so every existing speaker changes voice together.
-          shuffle(pool);
-          const shift = pool.length > 1 ? 1 + Math.floor(Math.random() * (pool.length - 1)) : 0;
-          const nextGroup = new Map([...assignments[conversation.group]].map(([speaker, lastVoice], offset) => {
-            const previousIndex = pool.findIndex(voice => voiceKey(voice) === voiceKey(lastVoice));
-            return [speaker, pool[((previousIndex < 0 ? offset : previousIndex) + shift) % pool.length]];
-          }));
-          const nextAssignments = assignments.map((group, groupIndex) => groupIndex === conversation.group ? nextGroup : group);
+          const nextAssignments = changeConversationVoices(assignments, conversation.group, pool);
           setCast(nextAssignments);
-          const firstVoice = nextGroup.values().next().value;
+          const firstVoice = nextAssignments[conversation.group].values().next().value;
           previous.current[conversation.group] = firstVoice ? voiceKey(firstVoice) : '';
           speak(conversation.start, nextAssignments);
         }
@@ -221,12 +153,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
         const pool = availableVoices(synth);
         if (!pool.length) { stop('재생할 목소리가 없습니다.'); return; }
         const line = flat[index];
-        const lastVoice = assignments[line.group].get(line.speaker);
-        const alternatives = pool.filter(voice => !lastVoice || voiceKey(voice) !== voiceKey(lastVoice));
-        const choices = alternatives.length ? alternatives : pool;
-        const nextVoice = choices[Math.floor(Math.random() * choices.length)];
-        const nextAssignments = assignments.map((group, groupIndex) => groupIndex === line.group
-          ? new Map(group).set(line.speaker, nextVoice) : group);
+        const nextAssignments = changeLineVoice(assignments, line.group, line.speaker, pool);
         setCast(nextAssignments);
         speak(index, nextAssignments);
       }
@@ -274,21 +201,13 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     utterance.lang = voice.lang;
     utterance.rate = settings.current?.rate ?? 0.95;
     utterance.volume = myTurn ? 0 : 1;
-    const clock: TurnClock | null = myTurn ? { phase: 'speech', speechMs: 0, remainingMs: extraTime, startedAt: performance.now(), deadline: 0, finish: () => finishLine(index, assignments) } : null;
-    turn.current = clock;
-    setTurnProgress(clock ? { phase: 'speech', speechMs: 0, remainingMs: extraTime } : null);
+    const clock = createTurn(myTurn, () => finishLine(index, assignments));
     active.current = utterance;
-    utterance.onstart = () => { if (active.current === utterance && clock) clock.startedAt = performance.now(); };
+    utterance.onstart = () => { if (active.current === utterance && clock) startTurn(clock); };
     utterance.onend = event => {
       if (active.current !== utterance) return;
       active.current = null;
-      if (clock && turn.current === clock) {
-        const elapsed = event?.elapsedTime;
-        clock.speechMs = typeof elapsed === 'number' && Number.isFinite(elapsed) && elapsed > 0
-          ? elapsed * 1000 : Math.max(0, performance.now() - clock.startedAt);
-        clock.phase = 'extra'; clock.deadline = performance.now() + extraTime;
-        tickExtra(clock);
-      } else finishLine(index, assignments);
+      if (!finishTurn(clock, event)) finishLine(index, assignments);
     };
     utterance.onerror = (event) => {
       if (active.current !== utterance) return;
@@ -304,42 +223,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
       pending.current = null;
       if (active.current !== utterance || state.current !== 'playing') return;
       if (synth.paused) synth.resume();
-      if (clock) clock.startedAt = performance.now();
-      synth.speak(utterance);
-    }, 120);
-  }
-
-  function speakIntroduction(run: NonNullable<typeof introRun.current>) {
-    const isTitle = run.phase === 'title';
-    const utterance = new SpeechSynthesisUtterance(isTitle ? run.title : run.text);
-    const voice = isTitle ? run.voice : synth.getVoices().find(voice => /^ko(?:[-_]|$)/i.test(voice.lang));
-    if (voice) utterance.voice = voice;
-    utterance.lang = isTitle ? run.voice.lang : 'ko-KR';
-    utterance.rate = settings.current?.rate ?? 0.95;
-    utterance.volume = 1;
-    active.current = utterance;
-    function advanceIntro() {
-      if (active.current !== utterance) return;
-      active.current = null;
-      if (isTitle && run.text) {
-        run.phase = 'description';
-        setIntroPhase('description');
-        speakIntroduction(run);
-      } else {
-        clearIntroduction();
-        speak(run.index, run.assignments);
-      }
-    }
-    utterance.onend = advanceIntro;
-    utterance.onerror = event => {
-      if (active.current !== utterance) return;
-      console.warn('[영어 대화 연습] 제목·설명 재생 오류:', event.error);
-      advanceIntro();
-    };
-    pending.current = setTimeout(() => {
-      pending.current = null;
-      if (active.current !== utterance || state.current !== 'playing') return;
-      if (synth.paused) synth.resume();
+      if (clock) startTurn(clock);
       synth.speak(utterance);
     }, 120);
   }
@@ -375,19 +259,18 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
 
   function toggle() {
     if (state.current === 'playing') {
-      const extra = turn.current?.phase === 'extra' ? turn.current : null;
-      if (extra) { extra.remainingMs = Math.max(0, extra.deadline - performance.now()); publishTurn(extra); }
+      const preserveTurn = pauseTurn();
       changeMode('paused');
       // Native pause/resume can leave the speech engine stuck after rapid toggles.
       // Keep the sentence position and restart it when playback resumes.
-      cancelSpeech(!!extra);
+      cancelSpeech(preserveTurn);
     } else if (state.current === 'paused') {
       if (!checkVoices()) return;
       changeMode('playing');
-      const extra = turn.current?.phase === 'extra' ? turn.current : null;
-      if (extra) { extra.deadline = performance.now() + extra.remainingMs; tickExtra(extra); }
-      else if (introRun.current) speakIntroduction(introRun.current);
-      else speak(current.current, cast);
+      if (!resumeTurn()) {
+        if (introRun.current) speakIntroduction(introRun.current);
+        else speak(current.current, cast);
+      }
     } else start(current.current, true);
   }
 

@@ -49,9 +49,12 @@ const context = vm.createContext({
     slots[index] = deps;
   },
 });
-const source = readFileSync(new URL('../src/usePlayback.ts', import.meta.url), 'utf8')
-  .replace(/^import .*;\n/gm, '').replace('export function usePlayback', 'function usePlayback');
-vm.runInContext(stripTypeScriptTypes(source) + '\nglobalThis.hook = usePlayback;', context);
+for (const file of ['playback/voices.ts', 'playback/useRoleTurn.ts', 'playback/useIntroduction.ts', 'usePlayback.ts']) {
+  const source = readFileSync(new URL(`../src/${file}`, import.meta.url), 'utf8')
+    .replace(/^import .*;\n/gm, '').replace(/^export /gm, '');
+  vm.runInContext(stripTypeScriptTypes(source), context, { filename: file });
+}
+vm.runInContext('globalThis.hook = usePlayback;', context);
 const lesson = { position: 0, conversations: [{ lines: [
   { speaker: 'A', text: 'First sentence.' }, { speaker: 'B', text: 'Second sentence.' },
 ] }] };
