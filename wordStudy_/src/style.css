@@ -93,3 +93,8 @@ html { scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
 .dialogue-line[data-repeating] { border-color:#fbbf24; background:color-mix(in srgb,#fbbf24 12%,var(--color-panel)); }
 .dialogue-line[data-repeating] p, .dialogue-line[data-repeating] mark, .dialogue-line[data-repeating] button { color:#fbbf24; }
 :root[data-theme=light] .dialogue-line[data-repeating] p, :root[data-theme=light] .dialogue-line[data-repeating] mark, :root[data-theme=light] .dialogue-line[data-repeating] button { color:#92400e; }
+
+/* 선택한 연결 대화 전체를 반복 구간으로 표시한다. */
+.conversation-card[data-conversation-repeat] { border-color:var(--color-accent); background:color-mix(in srgb,var(--color-accent) 16%,var(--color-panel)); }
+.conversation-card[data-conversation-repeat] .dialogue-line { background:color-mix(in srgb,var(--color-accent) 8%,var(--color-panel)); }
+.conversation-card[data-conversation-repeat] button[aria-pressed=true] { background:var(--color-accent); color:var(--color-canvas); }

@@ -354,3 +354,37 @@ assert.equal(player.mode,'playing');assert.equal(player.loopLine,0,'일시정지
 player.moveRepeatedLine(1);render();player.moveRepeatedLine(-1);render();flush();
 assert.equal(spoken.at(-1).text,'First sentence.');assert.equal(timers.size,0,'빠른 이동은 마지막 대상만 재생');
 console.log('PASS: 반복 대상 좌우 이동·순환·일시정지 중 이동·빠른 전환·이전 음성 이벤트 무시');
+
+// 연결 대화 반복은 다른 구간·전체 완주로 넘어가지 않고 모든 화자를 한 번씩 읽는다.
+lesson.conversations.push({lines:[{speaker:'C',text:'Other conversation.'},{speaker:'D',text:'Other ending.'}]});
+let conversationCompleted=0, conversationStudied=0;
+const conversationOptions={settings:{repeat:3,role:'A'},onComplete:()=>conversationCompleted++,onStudied:()=>conversationStudied++};
+descriptionCase(conversationOptions);
+player.toggle();render();flush();const fullBefore=spoken.at(-1);
+player.toggleConversationRepeat(0);render();flush();
+assert.equal(player.loopConversation,0);assert.equal(player.loopLine,null);
+assert.equal(spoken.at(-1).text,'First sentence.');assert.equal(spoken.at(-1).volume,1);
+const conversationCount=spoken.length;fullBefore.onend();render();flush();assert.equal(spoken.length,conversationCount);
+for(let cycle=0;cycle<3;cycle++) {
+ spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).text,'Second sentence.');
+ spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).text,'First sentence.');
+}
+assert.equal(conversationCompleted,0);assert.equal(conversationStudied,0);
+player.toggle();render();assert.equal(player.mode,'paused');assert.equal(player.loopConversation,0);
+player.toggle();render();flush();assert.equal(player.mode,'playing');
+const previousConversation=spoken.at(-1);
+player.toggleConversationRepeat(1);render();flush();assert.equal(player.loopConversation,1);assert.equal(spoken.at(-1).text,'Other conversation.');
+const otherCount=spoken.length;previousConversation.onend();render();flush();assert.equal(spoken.length,otherCount);
+spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).text,'Other ending.');
+spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).text,'Other conversation.');
+player.toggleLineRepeat(0);render();flush();assert.equal(player.loopConversation,null);assert.equal(player.loopLine,0);
+player.toggleConversationRepeat(1);render();flush();assert.equal(player.loopLine,null);assert.equal(player.loopConversation,1);
+player.toggleConversationRepeat(1);render();assert.equal(player.mode,'idle');assert.equal(player.loopConversation,null);
+const stoppedConversationCount=spoken.length;spoken.at(-1).onend();render();advance(500);assert.equal(spoken.length,stoppedConversationCount);assert.equal(conversationCompleted,0);
+player.toggleConversationRepeat(0);render();flush();player.nextLine();render();flush();assert.equal(player.loopConversation,null);
+player.toggleConversationRepeat(1);render();flush();player.playLine(0);render();flush();assert.equal(player.loopConversation,null);
+player.toggleConversationRepeat(1);render();flush();player.stop();render();assert.equal(player.loopConversation,null);
+player.toggleConversationRepeat(1);render();flush();spoken.at(-1).onerror({error:'synthesis-failed'});render();assert.equal(player.loopConversation,null);assert.equal(player.mode,'idle');
+synth.getVoices=()=>[];player.toggleConversationRepeat(0);render();assert.equal(player.loopConversation,null);
+synth.getVoices=()=>[voice];player.toggleConversationRepeat(1);render();flush();synth.getVoices=()=>[];spoken.at(-1).onend();render();assert.equal(player.loopConversation,null);assert.equal(player.mode,'idle');
+console.log('PASS: 대화 구간 반복·구간 경계·역할/문장 횟수 제외·전체/문장 반복 전환·일시정지·해제/정지·완주 제외·이전 이벤트·음성 오류/소멸');

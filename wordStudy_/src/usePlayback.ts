@@ -67,6 +67,8 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   const [mode, setMode] = useState<Mode>('idle');
   const [loopLine, setLoopLine] = useState<number | null>(null);
   const loopTarget = useRef<number | null>(null);
+  const [loopConversation, setLoopConversation] = useState<number | null>(null);
+  const conversationTarget = useRef<{ group: number; start: number; end: number } | null>(null);
   const [message, setMessage] = useState('');
   const [position, setPosition] = useState(lesson.position < flat.length ? lesson.position : 0);
   const [cast, setCast] = useState<ReturnType<typeof assignVoices>>([]);
@@ -118,7 +120,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
       }
       setVoices(eligible);
     }
-    function cancel() { clearLineRepeat(); clearIntroduction(); changeMode('idle'); cancelSpeech(); }
+    function cancel() { clearConversationRepeat(); clearLineRepeat(); clearIntroduction(); changeMode('idle'); cancelSpeech(); }
     refresh();
     synth?.addEventListener('voiceschanged', refresh);
     window.addEventListener('pagehide', cancel);
@@ -127,6 +129,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
       window.removeEventListener('pagehide', cancel);
       state.current = 'idle';
       loopTarget.current = null;
+      conversationTarget.current = null;
       cancelSpeech(false, false);
     };
   }, [synth]);
@@ -153,6 +156,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   function clearIntroduction() { introRun.current = null; setIntroPhase(null); }
 
   function stop(label = '재생을 정지했습니다.') {
+    clearConversationRepeat();
     clearLineRepeat();
     clearIntroduction();
     coverage.current = null;
@@ -188,6 +192,14 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   }
 
   function finishLine(index: number, assignments: typeof cast) {
+    const conversation = conversationTarget.current;
+    if (conversation) {
+      if (state.current === 'playing') {
+        if (!availableVoices(synth).length) { stop('재생할 목소리가 없습니다.'); return; }
+        speak(index + 1 < conversation.end ? index + 1 : conversation.start, assignments);
+      }
+      return;
+    }
     if (loopTarget.current === index) {
       if (state.current === 'playing') {
         const pool = availableVoices(synth);
@@ -236,7 +248,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
       stop('재생이 끝났습니다.');
       return;
     }
-    const myTurn = loopTarget.current === null && !!settings.current?.role && line.speaker === settings.current.role;
+    const myTurn = conversationTarget.current === null && loopTarget.current === null && !!settings.current?.role && line.speaker === settings.current.role;
     const voice = assignments[line.group].get(line.speaker);
     if (!voice) return;
     move(index);
@@ -264,6 +276,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     };
     utterance.onerror = (event) => {
       if (active.current !== utterance) return;
+      clearConversationRepeat();
       clearLineRepeat();
       cancelSpeech();
       changeMode('idle');
@@ -328,7 +341,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     cancelSpeech();
     clearIntroduction();
     repeats.current = 0;
-    coverage.current = loopTarget.current === null && index === 0 ? 0 : null;
+    coverage.current = conversationTarget.current === null && loopTarget.current === null && index === 0 ? 0 : null;
     const assignments = assignVoices(lesson, currentVoices, previous.current);
     previous.current = assignments.map(group => {
       const first = group.values().next().value;
@@ -363,6 +376,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   }
 
   function nextLine() {
+    clearConversationRepeat();
     clearLineRepeat();
     const skippingDescription = !!introRun.current;
     if (!skippingDescription) coverage.current = null;
@@ -393,10 +407,31 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
       return;
     }
     if (!flat[index] || !checkVoices()) return;
+    clearConversationRepeat();
     loopTarget.current = index;
     setLoopLine(index);
     coverage.current = null;
     start(index);
+  }
+
+  function clearConversationRepeat() {
+    conversationTarget.current = null;
+    setLoopConversation(null);
+  }
+
+  function toggleConversationRepeat(group: number) {
+    if (conversationTarget.current?.group === group) {
+      stop('대화 반복을 해제했습니다.');
+      return;
+    }
+    const dialogue = lesson.conversations[group];
+    if (!dialogue?.lines.length || !checkVoices()) return;
+    const startIndex = lesson.conversations.slice(0, group).reduce((sum, item) => sum + item.lines.length, 0);
+    clearLineRepeat();
+    conversationTarget.current = { group, start: startIndex, end: startIndex + dialogue.lines.length };
+    setLoopConversation(group);
+    coverage.current = null;
+    start(startIndex);
   }
 
   const voiceStatus = !synth ? '이 브라우저는 음성 재생을 지원하지 않습니다.'
@@ -405,14 +440,16 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
       ? '일부 화자가 같은 목소리를 사용합니다.' : '';
 
   return {
+    loopConversation, toggleConversationRepeat,
     cast, mode, position, toggle, stop, nextLine, turnProgress, checkVoices, loopLine, toggleLineRepeat, moveRepeatedLine,
     canPlay: !!voices.length && !!flat.length,
     playLine: (index: number) => {
+      clearConversationRepeat();
       if (loopTarget.current !== null && loopTarget.current !== index) clearLineRepeat();
       if (!introRun.current && state.current !== 'idle' && current.current === index) toggle();
       else start(index);
     },
-    status: mode === 'playing' ? introPhase ? introPhase === 'title' ? '영어 단어를 읽는 중' : '한국어 설명을 읽는 중' : turnProgress ? (turnProgress.phase === 'speech' ? '내 차례 · 음소거로 연습 중' : '내 차례 · 추가 3초 연습 중') : `읽는 중 · ${position + 1} / ${flat.length}`
+    status: mode === 'playing' ? introPhase ? introPhase === 'title' ? '영어 단어를 읽는 중' : '한국어 설명을 읽는 중' : turnProgress ? (turnProgress.phase === 'speech' ? '내 차례 · 음소거로 연습 중' : '내 차례 · 추가 3초 연습 중') : `${loopConversation !== null ? '대화 반복 · ' : ''}읽는 중 · ${position + 1} / ${flat.length}`
       : mode === 'paused' ? '일시정지됨' : message || voiceStatus,
   };
 }

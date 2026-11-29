@@ -10,8 +10,15 @@ export function ConversationCard({ dialogue, group, start, player, playLabel, se
   player: ReturnType<typeof usePlayback>; playLabel: string; settings: Settings; lessonTitle: string;
 }) {
   return (
-    <article className="mb-4 rounded-2xl border border-edge bg-panel p-4 sm:p-6">
-      <h3 className="mb-2 text-xl font-semibold">{dialogue.title}</h3>
+    <article data-conversation-repeat={player.loopConversation === group || undefined} className="conversation-card mb-4 rounded-2xl border border-edge bg-panel p-4 sm:p-6">
+      <div className="mb-2 flex items-start justify-between gap-3">
+        <h3 className="min-w-0 text-xl font-semibold">{dialogue.title}</h3>
+        <button type="button" className="control flex shrink-0 items-center gap-2 border border-edge bg-panel px-3 text-accent"
+          disabled={!player.canPlay || !dialogue.lines.length} aria-pressed={player.loopConversation === group}
+          aria-label={`${group + 1}번째 대화 반복`} onClick={() => player.toggleConversationRepeat(group)}>
+          <Icon name="repeat" />{player.loopConversation === group ? '대화 반복 해제' : '대화 반복'}
+        </button>
+      </div>
       <Paragraphs values={dialogue.description} />
       {player.cast[group] && (
         <p className="mb-3 text-xs leading-relaxed text-slate-400">
