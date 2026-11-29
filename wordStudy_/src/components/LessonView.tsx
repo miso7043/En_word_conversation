@@ -1,3 +1,4 @@
+import { useLayoutEffect } from 'react';
 import type { Lesson } from '../../shared/lesson';
 import { usePlayback } from '../usePlayback';
 import { useWakeLock, type Settings } from '../study';
@@ -14,6 +15,10 @@ export function LessonView({ lesson, save, startSelected, autoPlay, onComplete, 
   autoPlay: boolean; onComplete: () => void;
   selectionCount: number; order: 'reverse' | 'forward'; changeOrder: (order: 'reverse' | 'forward') => void; settings: Settings; changeSettings: (s: Settings) => void;
 }) {
+  useLayoutEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+  }, [lesson.id]);
+
   const player = usePlayback(lesson, save, { autoPlay, onComplete, settings, onStudied });
   const wakeStatus = useWakeLock(settings.wake);
   const flat = lesson.conversations.flatMap(group => group.lines);
