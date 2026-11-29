@@ -195,8 +195,24 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     const conversation = conversationTarget.current;
     if (conversation) {
       if (state.current === 'playing') {
-        if (!availableVoices(synth).length) { stop('재생할 목소리가 없습니다.'); return; }
-        speak(index + 1 < conversation.end ? index + 1 : conversation.start, assignments);
+        const pool = availableVoices(synth);
+        if (!pool.length) { stop('재생할 목소리가 없습니다.'); return; }
+        if (index + 1 < conversation.end) {
+          speak(index + 1, assignments);
+        } else {
+          // Rotate the eligible voices so every existing speaker changes voice together.
+          shuffle(pool);
+          const shift = pool.length > 1 ? 1 + Math.floor(Math.random() * (pool.length - 1)) : 0;
+          const nextGroup = new Map([...assignments[conversation.group]].map(([speaker, lastVoice], offset) => {
+            const previousIndex = pool.findIndex(voice => voiceKey(voice) === voiceKey(lastVoice));
+            return [speaker, pool[((previousIndex < 0 ? offset : previousIndex) + shift) % pool.length]];
+          }));
+          const nextAssignments = assignments.map((group, groupIndex) => groupIndex === conversation.group ? nextGroup : group);
+          setCast(nextAssignments);
+          const firstVoice = nextGroup.values().next().value;
+          previous.current[conversation.group] = firstVoice ? voiceKey(firstVoice) : '';
+          speak(conversation.start, nextAssignments);
+        }
       }
       return;
     }

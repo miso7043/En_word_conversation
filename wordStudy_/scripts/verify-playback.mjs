@@ -388,3 +388,26 @@ player.toggleConversationRepeat(1);render();flush();spoken.at(-1).onerror({error
 synth.getVoices=()=>[];player.toggleConversationRepeat(0);render();assert.equal(player.loopConversation,null);
 synth.getVoices=()=>[voice];player.toggleConversationRepeat(1);render();flush();synth.getVoices=()=>[];spoken.at(-1).onend();render();assert.equal(player.loopConversation,null);assert.equal(player.mode,'idle');
 console.log('PASS: 대화 구간 반복·구간 경계·역할/문장 횟수 제외·전체/문장 반복 전환·일시정지·해제/정지·완주 제외·이전 이벤트·음성 오류/소멸');
+
+// 대화 한 바퀴 안에서는 화자 음성을 유지하고, 처음으로 돌아갈 때 모든 화자의 음성을 바꾼다.
+synth.getVoices=()=>[voice,british,duplicate,korean,child];descriptionCase();
+player.toggleConversationRepeat(0);render();flush();
+for(let cycle=0;cycle<8;cycle++) {
+ const before=new Map(player.cast[0]);
+ const first=spoken.at(-1);assert.equal(first.voice,before.get('A'));
+ player.toggle();render();player.toggle();render();flush();assert.equal(spoken.at(-1).voice,first.voice);
+ spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).voice,before.get('B'));
+ spoken.at(-1).onend();render();flush();
+ for(const speaker of ['A','B']) {
+  assert.notEqual(player.cast[0].get(speaker).voiceURI,before.get(speaker).voiceURI);
+  assert.ok([voice,british].includes(player.cast[0].get(speaker)));
+ }
+ assert.notEqual(player.cast[0].get('A'),player.cast[0].get('B'));
+ assert.equal(spoken.at(-1).voice,player.cast[0].get('A'));
+ assert.equal(spoken.at(-1).text,'First sentence.');
+}
+synth.getVoices=()=>[voice,duplicate];
+spoken.at(-1).onend();render();flush();spoken.at(-1).onend();render();flush();
+assert.equal(player.cast[0].get('A'),voice);assert.equal(player.cast[0].get('B'),voice);
+spoken.at(-1).onend();render();flush();spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).voice,voice);
+console.log('PASS: 대화 재시작마다 모든 화자 음성 변경·한 바퀴/일시정지 재개 시 유지·화자 표시 갱신·음성 하나/중복/소멸 대응');

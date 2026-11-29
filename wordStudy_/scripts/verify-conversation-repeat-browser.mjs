@@ -10,7 +10,7 @@ try {
     window.spoken = [];
     window.SpeechSynthesisUtterance = class { constructor(text) { this.text = text; } };
     Object.defineProperty(window, 'speechSynthesis', { value: {
-      paused:false, getVoices:()=>[{name:'English',lang:'en-US',voiceURI:'test'}],
+      paused:false, getVoices:()=>[{name:'English',lang:'en-US',voiceURI:'test'},{name:'British',lang:'en-GB',voiceURI:'british'}],
       addEventListener(){}, removeEventListener(){}, cancel(){}, resume(){},
       speak(item){ window.spoken.push(item); item.onstart?.(); },
     }});
@@ -38,7 +38,13 @@ try {
     assert.equal(await card.locator('button[aria-pressed=true]').count(),1);
     assert.equal(await repeat.getAttribute('aria-pressed'),'true');
     assert.notEqual(await card.evaluate(el=>getComputedStyle(el).backgroundColor),background);
+    const firstVoice = await page.evaluate(()=>window.spoken.at(-1).voice.voiceURI);
+    const firstCast = await card.locator('p').filter({hasText:' · '}).first().innerText();
     for(let i=0;i<texts.length*2;i++) {
+      if(i===texts.length) {
+        assert.notEqual(await page.evaluate(()=>window.spoken.at(-1).voice.voiceURI),firstVoice);
+        assert.notEqual(await card.locator('p').filter({hasText:' · '}).first().innerText(),firstCast);
+      }
       assert.equal(await page.evaluate(()=>window.spoken.at(-1).text),texts[i%texts.length]);
       assert.equal(await page.evaluate(()=>window.spoken.at(-1).volume),1);
       const count=await page.evaluate(()=>window.spoken.length);
@@ -58,5 +64,5 @@ try {
     await page.screenshot({path:`/tmp/conversation-repeat-${width}.png`});
   }
   assert.deepEqual(errors,[]);
-  console.log('PASS: 데스크톱·모바일 대화 박스 색상·문장 반복 해제·두 차례 구간 순환·일시정지/재개·해제·가로 넘침 없음');
+  console.log('PASS: 데스크톱·모바일 대화 박스 색상·문장 반복 해제·두 차례 구간 순환·재시작 음성 변경/표시 갱신·일시정지/재개·해제·가로 넘침 없음');
 } finally { await browser.close(); }
