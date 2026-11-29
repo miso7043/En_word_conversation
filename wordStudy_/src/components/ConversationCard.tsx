@@ -11,9 +11,9 @@ export function ConversationCard({ dialogue, group, start, player, playLabel, se
 }) {
   return (
     <article data-conversation-repeat={player.loopConversation === group || undefined} className="conversation-card mb-4 rounded-2xl border border-edge bg-panel p-4 sm:p-6">
-      <div className="mb-2 flex items-start justify-between gap-3">
-        <h3 className="min-w-0 text-xl font-semibold">{dialogue.title}</h3>
-        <button type="button" className="control flex shrink-0 items-center gap-2 border border-edge bg-panel px-3 text-accent"
+      <div className="mb-3 flex flex-col items-start gap-2 md:mb-2 md:flex-row md:justify-between md:gap-3">
+        <h3 className="min-w-0 break-words text-base font-semibold md:text-xl">{dialogue.title}</h3>
+        <button type="button" className="control flex shrink-0 items-center gap-2 border border-edge bg-panel px-3 text-sm text-accent md:text-base"
           disabled={!player.canPlay || !dialogue.lines.length} aria-pressed={player.loopConversation === group}
           aria-label={`${group + 1}번째 대화 반복`} onClick={() => player.toggleConversationRepeat(group)}>
           <Icon name="repeat" />{player.loopConversation === group ? '대화 반복 해제' : '대화 반복'}
