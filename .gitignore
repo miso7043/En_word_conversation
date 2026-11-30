@@ -15,3 +15,6 @@ commitList.md
 
 # 실제 접속 정보를 담은 로컬 전용 DB 수정 매뉴얼
 /docs/db-manual.md
+
+# Next.js 이전 전체 백업 (설정·개인 데이터 포함)
+/backup/
