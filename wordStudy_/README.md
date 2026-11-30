@@ -126,6 +126,6 @@ React 서버 방식(`wordStudy_/`)의 대화 재생은 아래 역할로 나눕�
 
 ## 영어뉴스 통합
 
-세 번째 영어뉴스 탭과 운영 SQLite 이관·새 도메인 설정은 [통합 운영 안내](docs/news-integration.md)를 참조하세요. 새 기사 등록은 통합 앱의 CLI를 사용하며 별도 Python 서비스는 필요하지 않습니다.
+세 번째 영어뉴스 탭과 운영 SQLite 이관·새 도메인 설정은 [통합 운영 안내](docs/news-integration.md)를 참조하세요. 새 기사 등록은 관리자 영어뉴스 탭 또는 통합 앱의 CLI를 사용하며 별도 Python 서비스는 필요하지 않습니다.
 
 관리자 `/administration`의 **영어뉴스** 탭에서 **뉴스 JSON 업로드**로 기사 배열 JSON(4MB 이하)을 등록할 수 있습니다. 동일 ID는 건너뛰고 기존 내용을 유지합니다. 저장 API와 인증 요건은 [통합 운영 안내](docs/news-integration.md)를 참조하세요.
