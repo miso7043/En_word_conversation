@@ -10,8 +10,8 @@ try {
   if (mode === 'import') console.log(await importNews(articles));
   else {
     const actual = await listNews();
-    const ids = new Set(articles.map(article => article.id));
-    assert.deepEqual(actual.filter(article => ids.has(article.id)), articles);
+    const byId = new Map(actual.map(article => [article.id, article]));
+    assert.deepEqual(articles.map(article => byId.get(article.id)), articles);
     console.log(`PASS: ${articles.length}개 기사와 ${articles.reduce((sum, article) => sum + article.sentences.length, 0)}개 문장·메타데이터·순서 일치`);
   }
 } catch (error) { console.error(error.message); process.exitCode = 1; }

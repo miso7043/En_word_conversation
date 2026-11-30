@@ -34,7 +34,7 @@ export function NewsAdministration({ canImport }: { canImport: boolean }) {
 
   return <section aria-busy={busy || loading} className="space-y-4" aria-labelledby="news-management-title">
     <h2 id="news-management-title" className="text-lg font-semibold">영어뉴스 관리</h2>
-    <p className="text-sm text-slate-300">영문·한국어 해석이 담긴 뉴스 JSON 파일을 선택하면 저장합니다. 같은 기사 ID는 건너뛰며 기존 내용을 보존합니다.</p>
+    <p className="text-sm text-slate-300">영문·한국어 해석이 담긴 뉴스 JSON 파일을 선택하면 저장합니다. 파일명과 관계없이 같은 기사 ID는 건너뛰며 기존 내용을 보존합니다.</p>
     {canImport ? <label className={`control inline-flex border border-edge ${busy || loading ? 'opacity-50' : 'cursor-pointer'}`}>
       {busy ? '뉴스 저장 중…' : '뉴스 JSON 업로드'}
       <input type="file" accept=".json,application/json" className="sr-only" aria-label="뉴스 JSON 업로드" disabled={busy || loading} onChange={event => {

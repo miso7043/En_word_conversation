@@ -6,7 +6,7 @@ export async function listNews(): Promise<NewsArticle[]> {
   const { rows } = await pool.query(`SELECT a.id,a.title,a.heading,a.subtitle,a.publisher,a.published_date,a.source_url,a.source_label,
     COALESCE((SELECT json_agg(json_build_object('en',s.en,'ko',s.ko) ORDER BY s.position)
     FROM news_sentences s WHERE s.article_id=a.id),'[]'::json) AS sentences
-    FROM news_articles a ORDER BY a.ordinal,a.id`);
+    FROM news_articles a ORDER BY a.ordinal DESC,a.id`);
   return rows;
 }
 

@@ -17,21 +17,28 @@ try {
   const { parseNews } = await import('../shared/news.ts');
   const raw = JSON.parse(await readFile('news/source/articles.json', 'utf8'));
   const articles = parseNews(raw);
+  const newestFirst = [...articles].reverse();
   assert.deepEqual(await importNews(raw), { added: 3, skipped: 0 });
-  assert.deepEqual(await listNews(), articles);
+  assert.deepEqual(await listNews(), newestFirst);
   assert.deepEqual(await importNews(raw), { added: 0, skipped: 3 });
   const edited = structuredClone(raw); edited[0].title = '덮어쓰면 안 되는 제목'; edited[0].sentences[0].en = 'Changed';
-  await importNews(edited); assert.deepEqual(await listNews(), articles);
+  await importNews(edited); assert.deepEqual(await listNews(), newestFirst);
   await assert.rejects(importNews([...raw, {id:'invalid',title:'invalid',sentences:[{en:'',ko:''}]}]));
-  assert.deepEqual(await listNews(), articles);
+  assert.deepEqual(await listNews(), newestFirst);
+  const newest = {...articles[0],id:'newest-import',published_date:'2000-01-01'};
+  assert.deepEqual(await importNews([newest]), {added:1,skipped:0});
+  newestFirst.unshift(newest);
+  assert.deepEqual(await listNews(), newestFirst);
+  await importNews([articles[0]]);
+  assert.deepEqual(await listNews(), newestFirst); // 재업로드는 등록 순서를 바꾸지 않는다.
   await pool.query(`CREATE FUNCTION reject_news_test() RETURNS trigger LANGUAGE plpgsql AS $$ BEGIN RAISE EXCEPTION 'rollback test'; END $$`);
   await pool.query('CREATE TRIGGER reject_news_test BEFORE INSERT ON news_sentences FOR EACH ROW EXECUTE FUNCTION reject_news_test()');
   await assert.rejects(importNews([{...raw[0],id:'rollback-test'}]), /rollback test/);
   assert.equal((await pool.query("SELECT count(*) FROM news_articles WHERE id='rollback-test'")).rows[0].count, '0');
-  assert.deepEqual(await listNews(), articles);
+  assert.deepEqual(await listNews(), newestFirst);
   const verification = spawnSync(process.execPath, ['--experimental-transform-types','scripts/import-news.mjs','verify','news/source/articles.json'], { encoding:'utf8', env:process.env });
   assert.equal(verification.status, 0, verification.stderr);
-  console.log('PASS: 기사·문장·메타데이터·순서 일치, 재이관 중복 없음, 기존 수정 보존, 실패 시 전체 롤백, CLI 검증');
+  console.log('PASS: 기사·문장·메타데이터·문장 순서 일치, 최근 등록 우선·재업로드 순서 보존, 재이관 중복 없음, 기존 수정 보존, 실패 시 전체 롤백, CLI 검증');
 } finally {
   await pool?.end();
   await admin.query(`DROP DATABASE ${database} WITH (FORCE)`);

@@ -49,9 +49,10 @@ try {
   const direction = await bar.getByRole('button', { name:/연속 재생 방향/ }).getAttribute('aria-label');
   await page.reload();
   await bar.getByRole('button', { name:direction, exact:true }).waitFor();
-  await page.getByRole('button', { name:'밝게', exact:true }).click();
-  assert.equal(await page.locator('html').getAttribute('data-theme'), 'light');
-  await page.getByRole('button', { name:'어둡게', exact:true }).click();
+  assert.equal(await page.getByRole('button', { name:'밝게', exact:true }).count(), 0);
+  assert.equal(await page.getByRole('button', { name:'어둡게', exact:true }).count(), 0);
+  assert.equal(await page.getByRole('combobox', { name:'테마', exact:true }).count(), 0);
+  assert.equal(await page.locator('html').evaluate(element => getComputedStyle(element).colorScheme), 'light');
   await page.getByRole('button', { name:'자료 선택', exact:true }).click();
   const picker = page.getByRole('dialog', { name:'자료 선택', exact:true });
   await picker.waitFor();

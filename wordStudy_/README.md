@@ -54,7 +54,7 @@ Vite 개발 서버는 `/api`를 43871 백엔드로 프록시합니다. 관리자
 | --- | --- |
 | `src/main.tsx` | 스타일과 ToastProvider를 연결하고 앱을 실행하는 진입점 |
 | `src/App.tsx` | 대화연습·문장읽기·관리자 화면과 목록/선택 팝업을 조립 |
-| `src/components/` | 재생 바, 대화 카드, 자료 목록/항목, 선택 팝업, 상단 메뉴/테마, 문장읽기, 관리자 화면/가져오기 결과 등 작은 화면 컴포넌트 |
+| `src/components/` | 재생 바, 대화 카드, 자료 목록/항목, 선택 팝업, 상단 메뉴, 문장읽기, 관리자 화면/가져오기 결과 등 작은 화면 컴포넌트 |
 | `src/hooks/useStudyApp.ts` | 로그인 상태, 자료 조회, 선택·연속 재생, 진도·관리자 학습 기록 |
 | `src/hooks/useLessonImport.ts` | JSON 가져오기와 결과·진행 상태 |
 | `src/hooks/useSentenceReader.ts` | 문장읽기 음성·일시정지·반복·원문 저장 |
@@ -70,7 +70,7 @@ Vite 개발 서버는 `/api`를 43871 백엔드로 프록시합니다. 관리자
 
 영어 문장의 `keyPhrase`가 있으면 해당 표현을, 없으면 학습 자료의 메인 `title`을 강조 대상으로 사용합니다. 단어 단위로 비교하며 규칙 변화(과거형·진행형·복수형 등), 내장 목록의 불규칙 변화, 숙어의 `one's` 소유격과 `oneself` 재귀대명사 변형을 브라우저에서 처리합니다. 외부 API나 인터넷 연결은 필요하지 않습니다. 원문 철자·띄어쓰기·문장부호는 유지합니다.
 
-예를 들어 `foot the bill`은 `footed the bill`을, `sink one's teeth into`는 `sank her teeth into`를 강조합니다. 다크 테마는 황금색 `#FBBF24`, 밝은 테마는 `#92400E`와 볼드체 700을 사용합니다. 복잡한 의역, 단어가 삽입되거나 분리된 숙어, 목록에 없는 불규칙형은 자동 인식하지 않을 수 있으며 이때 문장별 `keyPhrase`에 실제 표현을 지정할 수 있습니다. 문맥에 따른 품사·의미 구분은 하지 않습니다. 이 기능은 `wordStudy_/` React 서버 버전에만 적용되며 `htmlVersion/`은 별도의 정적 실행 방식입니다.
+예를 들어 `foot the bill`은 `footed the bill`을, `sink one's teeth into`는 `sank her teeth into`를 강조합니다. 종이색 고정 디자인에서 갈색 `#8A5A24`와 볼드체 700을 사용합니다. 복잡한 의역, 단어가 삽입되거나 분리된 숙어, 목록에 없는 불규칙형은 자동 인식하지 않을 수 있으며 이때 문장별 `keyPhrase`에 실제 표현을 지정할 수 있습니다. 문맥에 따른 품사·의미 구분은 하지 않습니다. 이 기능은 `wordStudy_/` React 서버 버전에만 적용되며 `htmlVersion/`은 별도의 정적 실행 방식입니다.
 
 `npm run verify:highlight`로 변형 인식과 오탐 방지 사례를 검증합니다.
 

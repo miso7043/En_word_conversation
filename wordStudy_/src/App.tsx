@@ -29,7 +29,7 @@ export function App() {
 
   return (
     <div className="mx-auto max-w-6xl">
-      <StudyHeader page={page} settings={settings} changeSettings={changeSettings}
+      <StudyHeader page={page}
         onOpenPicker={() => picker.current?.showModal()} onChangePage={value => {
           app.setAutoPlay(false); app.setPage(value); window.scrollTo(0, 0);
         }} />

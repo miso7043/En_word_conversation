@@ -1,11 +1,8 @@
 import { Icon } from '../ui';
-import type { Settings } from '../study';
 import type { StudyPage } from '../types';
-import { ThemeControls } from './ThemeControls';
 
-export function StudyHeader({ page, onChangePage, onOpenPicker, settings, changeSettings }: {
+export function StudyHeader({ page, onChangePage, onOpenPicker }: {
   page: StudyPage; onChangePage: (page: StudyPage) => void; onOpenPicker: () => void;
-  settings: Settings; changeSettings: (settings: Settings) => void;
 }) {
   return (
     <header className="study-header">
@@ -18,7 +15,6 @@ export function StudyHeader({ page, onChangePage, onOpenPicker, settings, change
       </nav>
       <div className="study-header-actions ml-auto flex shrink-0 items-center gap-1">
         {page === 'dialogues' && <button className="icon-button mobile-picker-trigger border border-edge" aria-label="자료 선택" title="자료 선택" aria-haspopup="dialog" onClick={onOpenPicker}><Icon name="list" /></button>}
-        <ThemeControls settings={settings} changeSettings={changeSettings} />
       </div>
     </header>
   );

@@ -94,6 +94,7 @@ try {
   const newsResults=await Promise.all([request('news/import','POST',parallelNews),request('news/import','POST',parallelNews)]);
   assert.equal(newsResults.reduce((sum,result)=>sum+result.added,0),1);
   assert.equal((await request('news/articles')).length,2);
+  assert.equal((await request('news/articles'))[0].id,'parallel-news');
   console.log('PASS: 뉴스 JSON 업로드 API 관리자 인증·권한·CSRF·Origin·4MB 제한·잘못된 묶음 무변경·저장/읽기·재업로드 보존·동시 중복 방지');
 
   assert.equal((await request('import','POST',payload())).status,'added');

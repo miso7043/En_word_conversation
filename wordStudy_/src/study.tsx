@@ -3,22 +3,17 @@ import { readStored, writeStored } from './storage';
 import { Icon, useToast } from './ui';
 import { highlightParts } from './highlight';
 export type Settings = { rate: number; repeat: number; hideEnglish: boolean; hideMeaning: boolean;
-  role: string; wake: boolean; theme: string; readDescription: boolean };
-const defaults: Settings = { rate: .95, repeat: 1, hideEnglish: false, hideMeaning: false, role: '', wake: true, theme: 'dark', readDescription: true };
+  role: string; wake: boolean; readDescription: boolean };
+const defaults: Settings = { rate: .95, repeat: 1, hideEnglish: false, hideMeaning: false, role: '', wake: true, readDescription: true };
 export function useSettings() {
   const [settings, setSettings] = useState<Settings>(() => {
     const raw = readStored<Partial<Settings>>('study-settings-v1', {});
     return { ...defaults, rate: clamp(raw?.rate, .5, 1.5, .95), repeat: Math.round(clamp(raw?.repeat, 1, 10, 1)),
       readDescription: raw.readDescription !== false,
-      hideEnglish: raw.hideEnglish === true, hideMeaning: raw.hideMeaning === true, wake: raw.wake !== false,
-      theme: ['light', 'dark', 'system'].includes(raw.theme ?? '') ? raw.theme! : 'dark' };
+      hideEnglish: raw.hideEnglish === true, hideMeaning: raw.hideMeaning === true, wake: raw.wake !== false };
   });
   useEffect(() => {
     writeStored('study-settings-v1', { ...settings, role: '' });
-    const query = matchMedia('(prefers-color-scheme: light)');
-    const apply = () => { document.documentElement.dataset.theme = settings.theme === 'system' ? query.matches ? 'light' : 'dark' : settings.theme; };
-    apply(); query.addEventListener('change', apply);
-    return () => query.removeEventListener('change', apply);
   }, [settings]);
   return [settings, setSettings] as const;
 }
