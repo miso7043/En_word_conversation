@@ -20,6 +20,8 @@ COPY server ./server
 COPY shared ./shared
 COPY drizzle ./drizzle
 COPY seed ./seed
+COPY scripts/import-news.mjs ./scripts/import-news.mjs
+COPY news ./news
 USER node
 EXPOSE 43871
 CMD ["node", "--experimental-transform-types", "server/index.ts"]

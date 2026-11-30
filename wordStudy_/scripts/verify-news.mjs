@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { parseNews } from '../shared/news.ts';
+const raw = JSON.parse(await readFile(new URL('../news/source/articles.json', import.meta.url), 'utf8'));
+const articles = parseNews(raw);
+assert.equal(articles.length, 3);
+assert.equal(articles[1].sentences.length, 23);
+assert.equal(articles[2].sentences.length, 14);
+assert.throws(() => parseNews([...raw, raw[0]]), /중복/);
+assert.throws(() => parseNews([{ ...raw[0], sentences: [{en:'Hello',ko:''}] }]), /해석/);
+assert.throws(() => parseNews([{ ...raw[0], sentences: [] }]), /문장/);
+assert.equal(parseNews([{id:'minimal',title:'Title',sentences:[{en:'Hi',ko:'안녕'}]}])[0].source_url, '');
+console.log('PASS: 기사 원본, 메타데이터 정규화, 중복 ID·빈 문장·누락 해석 거부');

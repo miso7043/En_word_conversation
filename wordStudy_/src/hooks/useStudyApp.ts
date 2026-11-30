@@ -8,6 +8,11 @@ import { nextPlaylistLesson, selectedPlaylist, updateSelection } from '../playli
 import { readStored, writeStored, bookmark, restore, type Bookmark } from '../storage';
 import { useLessonImport } from './useLessonImport';
 
+function pageFromAddress(): StudyPage {
+  const tab = new URL(location.href).searchParams.get('tab');
+  return tab === 'news' || tab === 'sentences' ? tab : 'dialogues';
+}
+
 export function useStudyApp() {
   const notify = useToast();
   const administration = location.pathname === `${import.meta.env.BASE_URL}administration`;
@@ -19,7 +24,22 @@ export function useStudyApp() {
   useEffect(() => { writeStored('sidebar-collapsed-v1', sidebarCollapsed); }, [sidebarCollapsed]);
   const [order, setOrder] = useState<PlaybackOrder>(() => readStored<string>('playlist-order-v1', 'reverse') === 'forward' ? 'forward' : 'reverse');
   const scope = user?.sub ?? 'anonymous';
-  const [page, setPage] = useState<StudyPage>('dialogues');
+  const [page, setPage] = useState<StudyPage>(() => pageFromAddress());
+  useEffect(() => {
+    const changed = () => { setAutoPlay(false); setPage(pageFromAddress()); };
+    window.addEventListener('popstate', changed);
+    return () => window.removeEventListener('popstate', changed);
+  }, []);
+  function changePage(value: StudyPage) {
+    if (value === page) return;
+    const url = new URL(location.href);
+    if (value === 'dialogues') url.searchParams.delete('tab');
+    else url.searchParams.set('tab', value);
+    url.searchParams.delete('article');
+    history.pushState(null, '', url);
+    setAutoPlay(false);
+    setPage(value);
+  }
   const [lessons, setLessons] = useState<Lesson[]>([]);
   const orderedLessons = user?.admin ? [...lessons].sort((a, b) => Number(!!a.memorized) - Number(!!b.memorized)) : lessons;
   const [memorizedPending, setMemorizedPending] = useState<Set<string>>(new Set());
@@ -154,7 +174,7 @@ export function useStudyApp() {
   }
   return {
     administration, user, authReady, authEnabled, settings, changeSettings,
-    sidebarCollapsed, setSidebarCollapsed, order, setOrder, page, setPage,
+    sidebarCollapsed, setSidebarCollapsed, order, setOrder, page, setPage: changePage,
     lessons, orderedLessons, memorizedPending, selected, session, autoPlay, setAutoPlay,
     repeat, setRepeat, checkedIds, playlist, allChecked, status, setStatus, progressError, canImport,
     positions, checkLesson, checkAll, selectLesson, startSelected, playPreviousLesson,

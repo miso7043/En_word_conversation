@@ -1,3 +1,4 @@
+import { listNews } from './news.ts';
 import type { ImportConfirmation } from '../shared/import.ts';
 import { readdir, readFile, stat } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
@@ -11,6 +12,7 @@ import { db, listLessons, pool, saveProgress, importLesson, ImportConflictError,
 
 const app = Fastify({ logger: { redact: ['req.headers.cookie', 'req.headers.authorization', 'req.headers.x-csrf-token'] }, disableRequestLogging: true });
 registerAuth(app);
+app.get(route('/api/news/articles'), async (_request, reply) => reply.header('cache-control', 'no-store').send(await listNews()));
 
 app.get(route('/api/health'), async () => {
   await pool.query('SELECT 1');

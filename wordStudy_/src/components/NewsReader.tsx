@@ -1,0 +1,136 @@
+import { useEffect, useRef, useState } from 'react';
+import type { NewsArticle } from '../../shared/news';
+import { api } from '../api';
+import { Player } from '../news/player.mjs';
+import { useWakeLock, type Settings } from '../study';
+import { Icon } from '../ui';
+
+export function NewsReader({ settings }: { settings: Settings }) {
+  const [articles, setArticles] = useState<NewsArticle[]>([]);
+  const [selectedId, setSelectedId] = useState('');
+  const [notice, setNotice] = useState('');
+  const [error, setError] = useState('');
+  const [status, setStatus] = useState('기사를 불러오는 중입니다.');
+  const [visible, setVisible] = useState(true);
+  const [rate, setRate] = useState(1);
+  const [playback, setPlayback] = useState({ index: 0, state: 'stopped', mode: 'all' });
+  const player = useRef<Player | null>(null);
+  const current = useRef<HTMLElement | null>(null);
+  const container = useRef<HTMLElement | null>(null);
+  const controls = useRef<HTMLElement | null>(null);
+  const article = articles.find(item => item.id === selectedId);
+  useWakeLock(settings.wake);
+
+  useEffect(() => {
+    const footer = controls.current;
+    if (!footer) return;
+    const resize = () => container.current?.style.setProperty('--news-player-height', `${footer.getBoundingClientRect().height}px`);
+    resize();
+    const observer = new ResizeObserver(resize);
+    observer.observe(footer);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    const instance = new Player(window.speechSynthesis, text => new SpeechSynthesisUtterance(text), (value, message) => {
+      setPlayback({ index: value.index, state: value.state, mode: value.mode });
+      setStatus(message);
+    });
+    player.current = instance;
+    const stop = () => instance.stop();
+    const keyboard = (event: KeyboardEvent) => {
+      if (event.code === 'Space' && event.target === document.body && !event.repeat) {
+        event.preventDefault(); instance.toggle();
+      }
+    };
+    window.addEventListener('pagehide', stop);
+    document.addEventListener('keydown', keyboard);
+    return () => {
+      instance.cancel();
+      player.current = null;
+      window.removeEventListener('pagehide', stop);
+      document.removeEventListener('keydown', keyboard);
+    };
+  }, []);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    void api<NewsArticle[]>('news/articles').then(items => {
+      if (controller.signal.aborted) return;
+      setArticles(items);
+      if (!items.length) setStatus('등록된 기사가 없습니다.');
+    }).catch(() => {
+      if (!controller.signal.aborted) setError('기사를 불러오지 못했습니다. 새로고침해 주세요.');
+    });
+    return () => controller.abort();
+  }, []);
+
+  useEffect(() => {
+    if (!articles.length) return;
+    function fromAddress() {
+      const url = new URL(location.href);
+      if (url.searchParams.get('tab') !== 'news') return;
+      const id = url.searchParams.get('article');
+      const found = articles.find(item => item.id === id) ?? articles[0];
+      setNotice(id && id !== found.id ? '해당 기사를 찾을 수 없어 첫 번째 기사를 표시합니다.' : '');
+      setSelectedId(found.id);
+      url.searchParams.set('article', found.id);
+      if (url.href !== location.href) history.replaceState(null, '', url);
+    }
+    fromAddress();
+    window.addEventListener('popstate', fromAddress);
+    return () => window.removeEventListener('popstate', fromAddress);
+  }, [articles]);
+
+  useEffect(() => {
+    if (!article) return;
+    player.current?.load([{ en: article.heading || article.title }, ...article.sentences]);
+    const previousTitle = document.title;
+    document.title = `${article.heading || article.title} · 영어 학습`;
+    return () => { document.title = previousTitle; };
+  }, [article]);
+
+  useEffect(() => { if (player.current) player.current.rate = rate; }, [rate]);
+  useEffect(() => {
+    if (playback.state === 'playing') current.current?.scrollIntoView({ block: 'nearest' });
+  }, [playback.index, playback.state]);
+
+  function select(id: string) {
+    const url = new URL(location.href);
+    url.searchParams.set('tab', 'news'); url.searchParams.set('article', id);
+    if (url.href !== location.href) history.pushState(null, '', url);
+    setNotice(''); setSelectedId(id);
+  }
+  let source = '';
+  try {
+    const url = new URL(article?.source_url ?? '');
+    if (url.protocol === 'https:' || url.protocol === 'http:') source = url.href;
+  } catch { /* 유효한 출처만 링크로 표시한다. */ }
+
+  return <main ref={container} className="news-reader" aria-labelledby="news-title">
+    <label className="news-picker">기사 선택<select aria-label="기사 선택" value={selectedId} disabled={!articles.length} onChange={event => select(event.target.value)}>
+      {articles.map(item => <option key={item.id} value={item.id}>{item.title}</option>)}
+    </select></label>
+    {error && <p role="alert">{error}</p>}
+    {notice && <p role="status">{notice}</p>}
+    <h1 id="news-title" ref={node => { if (playback.index === 0) current.current = node; }} className={playback.index === 0 && playback.state !== 'stopped' ? 'news-current' : ''} lang="en">{article?.heading || article?.title || '영어뉴스'}</h1>
+    {visible && article?.subtitle && article.subtitle !== article.title && <p>{article.subtitle}</p>}
+    {source && <a className="text-accent underline" href={source} target="_blank" rel="noopener noreferrer">{article?.source_label || '출처 보기'}</a>}
+    {article?.sentences.map((sentence, index) => <section key={`${article.id}:${index}`} ref={node => { if (playback.index === index + 1) current.current = node; }} className={`news-sentence ${playback.index === index + 1 ? 'news-current' : ''}`}>
+      <span aria-hidden="true" className="news-number">{String(index + 1).padStart(2, '0')}</span>
+      <div><button className="news-english" lang="en" aria-current={playback.index === index + 1 ? 'true' : undefined} onClick={() => player.current?.click(index + 1)}>{sentence.en}</button>
+        {visible && <p lang="ko" className="news-translation">{sentence.ko}</p>}</div>
+    </section>)}
+    <footer ref={controls} className="news-controls" aria-label="뉴스 재생">
+      <div className="news-control-row">
+        <button className="icon-button border border-edge" disabled={!article} aria-label={playback.state === 'playing' ? '일시정지' : playback.state === 'paused' ? '이어 듣기' : '재생'} onClick={() => player.current?.toggle()}><Icon name={playback.state === 'playing' ? 'pause' : 'play'} /></button>
+        <button className="icon-button border border-edge" disabled={!article} aria-label="정지" onClick={() => player.current?.stop()}><Icon name="stop" /></button>
+        <button className="control border border-edge" aria-label="전체 반복" aria-pressed={playback.mode === 'all'} onClick={() => player.current?.setMode('all')}>All</button>
+        <button className="control border border-edge" aria-label="한 문장 반복" aria-pressed={playback.mode === 'one'} onClick={() => player.current?.setMode('one')}>1</button>
+        <button className="control border border-edge" aria-label="한국어 해석 표시" aria-pressed={visible} onClick={() => setVisible(value => !value)}>A가</button>
+        <label className="news-rate">속도 <input type="range" aria-label="뉴스 재생 속도" min="0.5" max="1.5" step="0.1" value={rate} onChange={event => setRate(Number(event.target.value))} />{rate.toFixed(1)}×</label>
+      </div>
+      <p role="status">{status}</p>
+    </footer>
+  </main>;
+}

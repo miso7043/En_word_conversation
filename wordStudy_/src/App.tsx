@@ -1,3 +1,4 @@
+import { NewsReader } from './components/NewsReader';
 import { ImportUpdateDialog } from './components/ImportUpdateDialog';
 import { useRef } from 'react';
 import { useStudyApp } from './hooks/useStudyApp';
@@ -39,6 +40,7 @@ export function App() {
         <LessonPicker dialogRef={picker}>{page === 'dialogues' && <LessonList {...listProps} />}</LessonPicker>
         <div className="min-w-0">
           {app.importResult && <ImportSummary result={app.importResult} close={() => app.setImportResult(null)} />}
+          {page === 'news' && <NewsReader settings={settings} />}
           {page === 'sentences' && <SentenceReader settings={settings} changeSettings={changeSettings} />}
           {page === 'dialogues' && selected && !app.busy && <LessonView key={`${selected.id}-${app.session}`}
             lesson={{ ...selected, position: app.positions.current.get(selected.id) ?? selected.position }}

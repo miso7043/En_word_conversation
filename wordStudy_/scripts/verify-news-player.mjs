@@ -1,0 +1,48 @@
+import assert from 'node:assert/strict';
+import { Player } from '../src/news/player.mjs';
+let spoken, canceled = 0;
+const synth = {getVoices: () => [{lang:'en-US'}], speak:u=>spoken=u, cancel:()=>canceled++, pause(){}, resume(){}};
+const p = new Player(synth, text=>({text}), ()=>{});
+p.load([{en:'First.'},{en:'Second.'}]);
+assert.equal(p.mode,'all'); p.toggle(); assert.equal(spoken.text,'First.');
+spoken.onend(); assert.equal(spoken.text,'Second.'); spoken.onend(); assert.equal(spoken.text,'First.');
+p.setMode('one'); assert.equal(p.mode,'one'); spoken.onend(); assert.equal(spoken.text,'First.');
+p.setMode('one'); assert.equal(p.mode,'none'); spoken.onend(); assert.equal(spoken.text,'Second.'); spoken.onend(); assert.equal(p.state,'stopped');
+p.toggle(); p.toggle(); assert.equal(p.state,'paused'); p.toggle(); assert.equal(p.state,'playing');
+p.setMode('all'); const stale = spoken; p.click(1); assert.equal(p.mode,'all'); assert.equal(spoken.text,'Second.'); stale.onend(); assert.equal(p.index,1);
+p.stop(); assert.equal(p.index,0); assert.equal(p.state,'stopped'); spoken.onend(); assert.equal(p.state,'stopped');
+p.setMode('all'); assert.equal(p.mode,'none'); p.setMode('all'); assert.equal(p.mode,'all');
+synth.getVoices = () => []; p.toggle(); assert.equal(p.state,'stopped'); assert.ok(canceled > 0);
+console.log('PASS: 전체 반복, 단일 반복, 반복 해제, 순차 재생, 일시정지, 문장 클릭, 정지, 오래된 이벤트, 음성 없음');
+
+const voices = [{voiceURI:'a',lang:'en-US'}, {voiceURI:'b',lang:'en-GB'}];
+synth.getVoices = () => voices;
+const v = new Player(synth, text=>({text}), ()=>{});
+v.load([{en:'First.'},{en:'Second.'},{en:'Third.'}]); v.toggle();
+let voice = spoken.voice;
+spoken.onend(); assert.equal(spoken.voice, voice); spoken.onend(); assert.equal(spoken.voice, voice);
+spoken.onend(); assert.notEqual(spoken.voice, voice); voice = spoken.voice;
+v.toggle(); v.toggle(); assert.equal(spoken.voice, voice);
+v.stop(); v.toggle(); assert.notEqual(spoken.voice, voice); voice = spoken.voice;
+v.click(1); assert.notEqual(spoken.voice, voice); voice = spoken.voice;
+spoken.onend(); assert.equal(spoken.voice, voice);
+v.setMode('one'); spoken.onend(); assert.notEqual(spoken.voice, voice); voice = spoken.voice;
+spoken.onend(); assert.notEqual(spoken.voice, voice); voice = spoken.voice;
+v.setMode('one'); spoken.onend(); assert.equal(v.state,'stopped');
+synth.getVoices = () => [voices[0]]; v.toggle(); spoken.onend(); assert.equal(spoken.voice, voices[0]);
+console.log('PASS: 순차 재생 목소리 유지, 전체 재시작·정지·클릭·단일 반복 시 변경, 일시정지 유지, 단일 음성 지원');
+
+for (const mode of ['all', 'one', 'none']) {
+  const reader = new Player(synth, text => ({text}), () => {});
+  reader.load([{en:'First.'}, {en:'Second.'}]);
+  if (mode === 'one') reader.setMode('one');
+  if (mode === 'none') reader.setMode('all');
+  reader.toggle(); const stale = spoken;
+  reader.click(1); assert.equal(reader.mode, mode); assert.equal(spoken.text, 'Second.');
+  stale.onend(); assert.equal(reader.index, 1);
+  spoken.onend();
+  if (mode === 'one') { assert.equal(reader.index, 1); assert.equal(spoken.text, 'Second.'); }
+  if (mode === 'all') { assert.equal(reader.index, 0); assert.equal(spoken.text, 'First.'); }
+  if (mode === 'none') assert.equal(reader.state, 'stopped');
+}
+console.log('PASS: 문장 클릭 시 전체 반복·한 문장 반복·반복 꺼짐 유지 및 종료 후 동작');

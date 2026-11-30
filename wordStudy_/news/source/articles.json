@@ -1,0 +1,293 @@
+[
+  {
+    "id": "ai-resource-drain",
+    "title": "The AI Resource Drain",
+    "subtitle": "The AI Build-Out Is Sucking Up Resources and Crowding Out the Rest of the Economy",
+    "sentences": [
+      {
+        "en": "The artificial-intelligence build-out has become the major force behind U.S. economic growth.",
+        "ko": "인공지능 인프라 확충은 미국 경제 성장을 이끄는 주된 동력이 되었다."
+      },
+      {
+        "en": "But in doing so it is also pushing other areas of the economy aside.",
+        "ko": "그러나 그 과정에서 경제의 다른 부문을 밀어내고 있기도 하다."
+      },
+      {
+        "en": "Anthropic's tumultuous performance dragged down the whole market on Friday, just a day after debuting the largest public offering ever.",
+        "ko": "역대 최대 규모의 기업공개로 증시에 데뷔한 지 불과 하루 만인 금요일, 앤트로픽의 불안정한 주가 흐름은 시장 전체를 끌어내렸다."
+      },
+      {
+        "en": "The selloff, combined with problems at chip maker Nvidia, underscored risks to an economy so dependent on AI for growth.",
+        "ko": "반도체 제조업체 엔비디아의 문제까지 겹친 이번 매도세는 성장을 AI에 크게 의존하는 경제의 위험을 부각했다."
+      },
+      {
+        "en": "The build-out is far-reaching.",
+        "ko": "이러한 인프라 확충의 영향은 광범위하다."
+      },
+      {
+        "en": "There is spending on data-center construction, on semiconductors and computing gear, on generators, backup batteries and cooling systems.",
+        "ko": "데이터센터 건설, 반도체와 컴퓨팅 장비, 발전기, 예비 배터리, 냉각 시스템 등에 자금이 투입되고 있다."
+      },
+      {
+        "en": "Hotels near data centers are seeing revenue growth rise.",
+        "ko": "데이터센터 인근 호텔에서는 매출 증가세가 빨라지고 있다."
+      },
+      {
+        "en": "\"The tentacles of AI are remarkable,\" said UBS economist Jonathan Pingle.",
+        "ko": "UBS의 경제학자 조너선 핑글은 “AI가 뻗치는 영향력은 실로 놀랍다”고 말했다."
+      },
+      {
+        "en": "He estimates that the AI boom has accounted for more than half of the nation's economic growth over the past year.",
+        "ko": "그는 지난 1년간 미국 경제 성장의 절반 이상이 AI 호황에서 비롯된 것으로 추산한다."
+      },
+      {
+        "en": "Columbia University economist Stijn Van Nieuwerburgh estimates that nearly $1.3 trillion will go into the AI build-out alone in the U.S. this year.",
+        "ko": "컬럼비아대학교 경제학자 스테인 반 니우베르뷔르흐는 올해 미국에서 AI 인프라 확충에만 거의 1조 3천억 달러가 투입될 것으로 추산한다."
+      },
+      {
+        "en": "That is more than 1.6 times the gross domestic product of his native Belgium.",
+        "ko": "이는 그의 모국인 벨기에 국내총생산의 1.6배가 넘는 규모다."
+      },
+      {
+        "en": "U.S. AI-infrastructure companies have issued $212 billion in stock this year through October, according to S&P Global Market Intelligence.",
+        "ko": "S&P 글로벌 마켓 인텔리전스에 따르면 미국의 AI 인프라 기업들은 올해 10월까지 2,120억 달러 규모의 주식을 발행했다."
+      },
+      {
+        "en": "Many of the things AI is vacuuming up—chips and electricity, labor and money—are resources that other businesses also need.",
+        "ko": "AI가 빨아들이는 반도체와 전력, 노동력과 자금 중 상당수는 다른 기업들도 필요로 하는 자원이다."
+      },
+      {
+        "en": "The result is a version of what economists call \"crowding out.\"",
+        "ko": "그 결과 경제학자들이 ‘구축 효과’라고 부르는 현상의 한 형태가 나타나고 있다."
+      },
+      {
+        "en": "The impact is most evident in surging prices for the memory and storage chips—especially those known as DRAM and NAND flash memory—that go into data centers.",
+        "ko": "이 영향은 데이터센터에 들어가는 메모리·저장용 반도체, 특히 DRAM과 NAND 플래시 메모리의 가격 급등에서 가장 뚜렷하게 드러난다."
+      },
+      {
+        "en": "Some NAND products have more than quadrupled in price over the past year, according to FactSet.",
+        "ko": "팩트셋에 따르면 일부 NAND 제품 가격은 지난 1년간 네 배 이상으로 올랐다."
+      },
+      {
+        "en": "These same components also go into a slew of popular consumer-electronics products, leading to higher prices for items such as iPhones and Nintendo Switches.",
+        "ko": "같은 부품들이 여러 인기 가전제품에도 쓰이면서 아이폰이나 닌텐도 스위치 같은 제품의 가격 상승으로 이어지고 있다."
+      },
+      {
+        "en": "As chip costs have gone up, \"we have had to pass those price increases through to customers,\" said Nirav Patel, chief executive of personal-computer maker Framework Computer.",
+        "ko": "개인용 컴퓨터 제조업체 프레임워크 컴퓨터의 니라브 파텔 최고경영자는 반도체 비용이 오르면서 “그 가격 인상분을 고객에게 전가할 수밖에 없었다”고 말했다."
+      },
+      {
+        "en": "The San-Francisco-based company has paused production on chip-powered memory expansion cards it lists at $50 and $125, letting them sell out.",
+        "ko": "샌프란시스코에 본사를 둔 이 회사는 50달러와 125달러에 판매하던 반도체 기반 메모리 확장 카드의 생산을 중단하고 남은 재고만 판매하고 있다."
+      },
+      {
+        "en": "The company said that it would have had to raise prices beyond what most customers would willingly pay.",
+        "ko": "회사는 생산을 계속했다면 대부분의 고객이 기꺼이 지불할 수준을 넘어 가격을 올려야 했을 것이라고 밝혔다."
+      },
+      {
+        "en": "So far this year, the so-called hyperscalers—Alphabet, Amazon.com, Meta Platforms, Microsoft and Oracle—have issued $277 billion in debt, according to Fitch Ratings, which compares with $108 billion for all of last year.",
+        "ko": "피치 레이팅스에 따르면 이른바 하이퍼스케일러인 알파벳, 아마존닷컴, 메타 플랫폼스, 마이크로소프트, 오라클은 올해 들어 지금까지 2,770억 달러의 채권을 발행했으며, 이는 지난해 전체의 1,080억 달러와 대비된다."
+      },
+      {
+        "en": "On top of that, data centers have also issued billions of dollars of debt.",
+        "ko": "여기에 더해 데이터센터들도 수십억 달러 규모의 채권을 발행했다."
+      },
+      {
+        "en": "AI debt has the potential to affect other types of corporate debt, however.",
+        "ko": "그러나 AI 관련 부채는 다른 종류의 기업 부채에도 영향을 미칠 가능성이 있다."
+      },
+      {
+        "en": "AI debt issuance has accounted for about a fifth of debt issuance this year, up from about a 10th in 2025, according to Dealogic and Goldman.",
+        "ko": "딜로직과 골드만에 따르면 올해 전체 채권 발행에서 AI 관련 채권이 차지하는 비중은 약 5분의 1로, 2025년 약 10분의 1에서 늘어났다."
+      },
+      {
+        "en": "In a recent report, Fitch analysts cautioned that the heavy concentration of AI-related debt could make the broader bond market more volatile.",
+        "ko": "피치의 애널리스트들은 최근 보고서에서 AI 관련 부채에 대한 높은 집중도가 채권시장 전반의 변동성을 키울 수 있다고 경고했다."
+      },
+      {
+        "en": "If investors continue to sour on AI debt, Friday's turmoil could spread.",
+        "ko": "투자자들이 AI 관련 채권을 계속 부정적으로 본다면 금요일의 혼란이 확산될 수 있다."
+      },
+      {
+        "en": "Companies in other sectors could end up paying more to borrow, especially those that have to refinance large amounts of debt soon.",
+        "ko": "다른 업종의 기업들, 특히 조만간 대규모 부채를 차환해야 하는 기업들은 자금을 빌리는 데 더 많은 비용을 치르게 될 수 있다."
+      }
+    ],
+    "source_url": "https://www.wsj.com/tech/ai/the-ai-build-out-is-sucking-up-resources-and-crowding-out-the-rest-of-the-economy-13143007",
+    "source_label": "The Wall Street Journal",
+    "heading": "The AI Build-Out Is Sucking Up Resources and Crowding Out the Rest of the Economy",
+    "publisher": "The Wall Street Journal"
+  },
+  {
+    "id": "china-ai-nuclear-anxieties",
+    "title": "Behind China's A.I. Anxieties, Fear of a Nuclear Checkmate",
+    "subtitle": "중국의 AI 불안 뒤에 자리한 핵전력 무력화의 공포",
+    "publisher": "The New York Times",
+    "published_date": "2026-11-25",
+    "source_url": "https://www.nytimes.com/2026/11/23/world/asia/china-us-nuclear-ai.html",
+    "source_label": "The New York Times",
+    "sentences": [
+      {
+        "en": "When Xi Jinping, the Chinese leader, set about expanding China's nuclear forces a decade ago, his goal was to ensure that enough missiles could survive an initial attack so Beijing could deliver a devastating counterattack.",
+        "ko": "중국 지도자 시진핑이 10년 전 핵전력 확대에 착수했을 때, 그의 목표는 선제공격을 받고도 충분한 미사일이 살아남아 중국이 파괴적인 반격을 가할 수 있도록 하는 것이었다."
+      },
+      {
+        "en": "That ability to withstand a strike and hit back would deter any enemy from risking nuclear blackmail or war against China in the first place, Chinese strategists have said.",
+        "ko": "중국의 전략가들은 공격을 견뎌내고 반격할 수 있는 능력이 있다면, 어떤 적도 애초에 중국을 상대로 핵 위협이나 전쟁을 감행하지 못하게 억제할 수 있다고 말해 왔다."
+      },
+      {
+        "en": "But now, researchers in the Chinese military worry that American advances in artificial intelligence could weaken Beijing's nuclear hand in a crisis or conflict.",
+        "ko": "그러나 이제 중국군 연구자들은 미국의 인공지능 발전이 위기나 분쟁 상황에서 중국의 핵 억지력을 약화할 수 있다고 우려한다."
+      },
+      {
+        "en": "They have been warning that artificial intelligence could make it easier for U.S. forces to find and wipe out Chinese nuclear missiles, giving Washington a menacing advantage.",
+        "ko": "그들은 인공지능 덕분에 미군이 중국의 핵미사일을 더 쉽게 찾아 파괴할 수 있게 되어, 미국이 위협적인 우위를 확보할 수 있다고 경고해 왔다."
+      },
+      {
+        "en": "The worries over A.I. complicate the growing nuclear tensions between Washington and Beijing, and could make China more reluctant to consider limits to its smaller arsenal.",
+        "ko": "AI에 대한 우려는 고조되는 미국과 중국 간 핵 긴장을 더욱 복잡하게 만들며, 중국이 상대적으로 작은 자국 핵무기의 규모를 제한하는 방안을 검토하는 데 더욱 소극적이게 할 수 있다."
+      },
+      {
+        "en": "At a summit on Thursday, Mr. Xi, President Trump and President Vladimir V. Putin of Russia spoke of reducing nuclear risks.",
+        "ko": "목요일 정상회담에서 시진핑, 트럼프 대통령, 러시아의 블라디미르 V. 푸틴 대통령은 핵 위험을 줄이는 문제를 언급했다."
+      },
+      {
+        "en": "But Mr. Xi has shown no interest in Mr. Trump's calls for China to join arms control commitments.",
+        "ko": "그러나 시진핑은 중국도 군비통제 약속에 동참하라는 트럼프의 요구에 관심을 보이지 않았다."
+      },
+      {
+        "en": "A review of more than 100 recent studies by Chinese civilian and military researchers, as well as interviews with experts and former U.S. officials, points to a deep wariness in China about the American pursuit of A.I. in nuclear systems.",
+        "ko": "중국의 민간·군사 연구자들이 발표한 최근 연구 100여 편을 검토하고 전문가 및 전직 미국 관리들을 인터뷰한 결과, 미국이 핵 관련 체계에 AI를 도입하려는 움직임에 중국이 깊은 경계심을 품고 있음이 드러났다."
+      },
+      {
+        "en": "At the same time, Chinese military institutes are also exploring how A.I. could make Chinese missiles harder to detect and knock from the sky.",
+        "ko": "동시에 중국의 군사 연구기관들도 AI를 활용해 자국 미사일을 탐지하거나 공중에서 요격하기 어렵게 만드는 방법을 연구하고 있다."
+      },
+      {
+        "en": "China, the United States and Russia use radars, satellites and sensors to monitor each other's nuclear weapons.",
+        "ko": "중국, 미국, 러시아는 레이더와 위성, 센서를 이용해 서로의 핵무기를 감시한다."
+      },
+      {
+        "en": "Breakthroughs in A.I. could help create technology to detect, track and strike nuclear weapons more quickly and accurately.",
+        "ko": "AI의 획기적인 발전은 핵무기를 더욱 빠르고 정확하게 탐지하고 추적하며 타격하는 기술 개발에 도움이 될 수 있다."
+      },
+      {
+        "en": "Experts in China worry that it could lag the United States in applying such advances.",
+        "ko": "중국의 전문가들은 이러한 발전을 실제로 적용하는 데 중국이 미국에 뒤처질 수 있다고 우려한다."
+      },
+      {
+        "en": "A study from China's top military institute described a scenario in which artificial intelligence accelerated U.S. actions in a crisis to mere moments, potentially overwhelming slower rivals.",
+        "ko": "중국 최고 군사 연구기관의 한 연구는 인공지능이 위기 상황에서 미국의 행동 시간을 불과 순간적인 수준으로 단축해, 대응이 느린 경쟁국을 압도할 수 있는 시나리오를 제시했다."
+      },
+      {
+        "en": "\"By embedding A.I. and other technologies into nuclear decision-making systems, the United States could compress the decision-making process from the traditional 15 to 30 minutes to 90 seconds or less, drastically increasing the speed of response.\"",
+        "ko": "“미국은 핵 의사결정 체계에 AI와 다른 기술을 통합함으로써, 기존에 15~30분 걸리던 의사결정 과정을 90초 이하로 압축해 대응 속도를 획기적으로 높일 수 있다.”"
+      },
+      {
+        "en": "China has about 620 nuclear warheads that could be delivered by land- or submarine-based missiles, or by bombers, the Federation of American Scientists estimates.",
+        "ko": "미국과학자연맹은 중국이 지상 또는 잠수함 발사 미사일이나 폭격기로 운반할 수 있는 핵탄두를 약 620개 보유한 것으로 추산한다."
+      },
+      {
+        "en": "China's arsenal is widely forecast to grow to about 1,000 warheads by 2030.",
+        "ko": "중국의 핵무기는 2030년까지 탄두 약 1,000개 규모로 늘어날 것으로 널리 예상된다."
+      },
+      {
+        "en": "(The United States and Russia each have around 1,800 nuclear warheads deployed for missiles and bombers, with thousands more stockpiled.)",
+        "ko": "(미국과 러시아는 각각 미사일과 폭격기용 핵탄두 약 1,800개를 실전 배치하고 있으며, 그 밖에도 수천 개를 비축하고 있다.)"
+      },
+      {
+        "en": "China fears that A.I. advances could enable the United States \"to rapidly engage in strikes as soon as something pops out from a hiding spot or mobilizes,\" said Gerald C. Brown.",
+        "ko": "제럴드 C. 브라운은 중국이 AI의 발전으로 미국이 “무언가 은신처에서 모습을 드러내거나 이동을 시작하는 즉시 신속하게 타격할 수 있게 될 것”을 두려워한다고 말했다."
+      },
+      {
+        "en": "\"Basically, in their view, it could make survivability a lot more difficult.\"",
+        "ko": "“기본적으로 중국의 시각에서는, 그것이 핵전력의 생존을 훨씬 더 어렵게 만들 수 있는 것입니다.”"
+      },
+      {
+        "en": "China's missile force is closely watching the U.S. Strategic Command, which controls nuclear missiles and has said that it wants to use A.I. to enhance \"decision-making capabilities.\"",
+        "ko": "중국의 미사일 부대는 핵미사일을 통제하며 AI를 활용해 ‘의사결정 능력’을 강화하고 싶다고 밝힌 미 전략사령부를 면밀히 주시하고 있다."
+      },
+      {
+        "en": "The U.S. edge in making advanced chips is adding to Chinese concerns that the United States can move faster to incorporate A.I. into its military, including in nuclear-related systems, said Jacob Stokes.",
+        "ko": "제이컵 스토크스는 첨단 반도체 제조에서 미국이 지닌 우위 때문에, 미국이 핵 관련 체계를 포함한 군사 분야에 AI를 더 빠르게 도입할 수 있다는 중국의 우려가 커지고 있다고 말했다."
+      },
+      {
+        "en": "China has already been diversifying its nuclear weapons to enhance their \"survivability.\"",
+        "ko": "중국은 이미 핵무기의 ‘생존성’을 높이기 위해 핵무기를 다변화해 왔다."
+      },
+      {
+        "en": "But Chinese experts now warn that breakthroughs in military A.I. could help the United States overcome China's efforts to protect its arsenal and, in an extreme case, could tempt Washington to attempt a crippling first strike against those forces.",
+        "ko": "그러나 중국 전문가들은 이제 군사용 AI의 획기적인 발전이 핵무기를 보호하려는 중국의 노력을 미국이 무력화하는 데 도움이 될 수 있으며, 극단적인 경우 미국이 중국 핵전력에 치명적인 선제공격을 시도하려는 유혹을 느끼게 할 수 있다고 경고한다."
+      }
+    ],
+    "heading": "Behind China's A.I. Anxieties, Fear of a Nuclear Checkmate"
+  },
+  {
+    "id": "superagers-brain-plasticity",
+    "title": "Scientists discover a key to staying mentally sharp in old age",
+    "heading": "Scientists discover a key to staying mentally sharp in old age",
+    "subtitle": "노년에도 명석한 정신을 유지하는 열쇠, 슈퍼에이저의 뇌",
+    "publisher": "CNN",
+    "published_date": "2026-02-25",
+    "source_url": "https://www.cnn.com/2026/02/25/health/superagers-brain-plasticity-neurogenesis-wellness",
+    "source_label": "CNN",
+    "sentences": [
+      {
+        "en": "People who have razor-sharp minds in their 80s and 90s - known as \"SuperAgers\" - produce twice the number of young neurons as cognitively healthy adults and 2.5 times as many as people with Alzheimer's disease, a new study found.",
+        "ko": "80~90대에도 매우 명석한 정신을 유지해 ‘슈퍼에이저’로 불리는 사람들은 인지 기능이 건강한 성인보다 두 배, 알츠하이머병 환자보다 2.5배 많은 어린 신경세포를 만들어 낸다는 새로운 연구 결과가 나왔다."
+      },
+      {
+        "en": "\"This shows the aging brain has the capacity to regenerate - that's huge,\" said study coauthor Dr. Tamar Gefen.",
+        "ko": "연구 공동 저자인 타마르 게펜 박사는 “이는 노화하는 뇌에도 재생 능력이 있음을 보여 줍니다. 엄청난 의미가 있죠”라고 말했다."
+      },
+      {
+        "en": "While a mature neuron is stable, a young neuron is the most adaptable and plastic type of brain cell, with an enhanced ability to grow, integrate and \"wire itself into a brain,\" said Gefen, who helps lead the Northwestern SuperAging Program.",
+        "ko": "노스웨스턴 슈퍼에이징 프로그램을 이끄는 게펜은 성숙한 신경세포는 안정적인 반면, 어린 신경세포는 적응력과 가소성이 가장 뛰어난 뇌세포로, 성장하고 통합되며 “뇌의 신경망에 스스로 연결되는” 능력이 더 뛰어나다고 말했다."
+      },
+      {
+        "en": "Researchers there have been studying elderly men and women with superior memories for 25 years.",
+        "ko": "그곳의 연구진은 뛰어난 기억력을 지닌 고령의 남녀를 25년 동안 연구해 왔다."
+      },
+      {
+        "en": "\"This research shows SuperAgers have a unique cellular environment in their hippocampus which supports neurogenesis,\" Gefen said.",
+        "ko": "게펜은 “이번 연구는 슈퍼에이저의 해마에 신경세포 생성을 뒷받침하는 독특한 세포 환경이 있음을 보여 줍니다”라고 말했다."
+      },
+      {
+        "en": "\"This is biological proof SuperAgers have more plastic brains.\"",
+        "ko": "“이는 슈퍼에이저의 뇌가 더 높은 가소성을 지녔다는 생물학적 증거입니다.”"
+      },
+      {
+        "en": "Neurogenesis, which is the birth and survival of new neurons, enhances brain plasticity - the ability of the brain to repair itself to maintain good cognitive function in the face of injury and the process of aging.",
+        "ko": "새로운 신경세포가 태어나고 살아남는 과정인 신경세포 생성은 뇌 가소성을 높인다. 뇌 가소성은 손상이나 노화 과정에 직면해서도 좋은 인지 기능을 유지하도록 뇌가 스스로를 회복하는 능력이다."
+      },
+      {
+        "en": "SuperAgers may have a genetic advantage, but research shows that people who practice good brain health may also prevent cognitive decline, said Alzheimer's prevention researcher Dr. Richard Isaacson.",
+        "ko": "알츠하이머병 예방 연구자인 리처드 아이작슨 박사는 슈퍼에이저에게 유전적 이점이 있을 수 있지만, 뇌 건강에 좋은 습관을 실천하는 사람들도 인지 기능 저하를 예방할 수 있다는 연구 결과가 있다고 말했다."
+      },
+      {
+        "en": "\"Our studies have found lifestyle changes including diet, exercise, reducing stress and optimizing sleep, along with managing vascular risk factors with certain prescribed medications, can also grow brain areas including the hippocampus, and reduce telltale signs of Alzheimer's such as tau tangles and amyloid plaques,\" Isaacson said.",
+        "ko": "아이작슨은 “저희 연구에 따르면 식단, 운동, 스트레스 감소, 수면 개선을 포함한 생활 습관 변화와 특정 처방약을 통한 혈관 위험 요인 관리 역시 해마를 비롯한 뇌 영역을 성장시키고, 타우 단백질 엉킴과 아밀로이드 플라크 같은 알츠하이머병의 특징적인 징후를 줄일 수 있습니다”라고 말했다."
+      },
+      {
+        "en": "\"I was certainly never taught in medical school that it's possible for brain cells to grow, but we've now seen compelling evidence of this on serial MRI scans in people who continually make brain-healthy choices,\" he said.",
+        "ko": "그는 “의과대학에서 뇌세포가 성장할 수 있다고 배운 적은 분명 없지만, 이제는 뇌 건강에 좋은 선택을 꾸준히 하는 사람들의 연속적인 MRI 촬영에서 이를 뒷받침하는 설득력 있는 증거를 확인했습니다”라고 말했다."
+      },
+      {
+        "en": "SuperAgers also share similar traits.",
+        "ko": "슈퍼에이저들은 비슷한 특성도 공유한다."
+      },
+      {
+        "en": "They tend to be positive and challenge their brain every day by reading or learning something new.",
+        "ko": "이들은 대체로 긍정적이며, 독서나 새로운 것을 배우는 활동으로 매일 뇌에 도전 과제를 준다."
+      },
+      {
+        "en": "Many are physically active and continue to work into their 80s.",
+        "ko": "많은 이들이 신체적으로 활발하게 활동하며 80대에도 계속 일한다."
+      },
+      {
+        "en": "SuperAgers are also social butterflies, surrounded by family and friends, and they can often be found volunteering in their community.",
+        "ko": "슈퍼에이저들은 또한 가족과 친구들에게 둘러싸여 지내는 사교적인 사람들이며, 지역사회에서 자원봉사를 하는 모습도 자주 볼 수 있다."
+      }
+    ]
+  }
+]

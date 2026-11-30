@@ -53,6 +53,7 @@ try {
   await db.query("INSERT INTO lines VALUES ('legacy.json',0,0,'A','Existing one.',NULL), ('legacy.json',0,1,'B','Existing two.',NULL)");
   await db.query("INSERT INTO progress VALUES ('local','legacy.json',1), ('admin','legacy.json',1)");
   await start();
+  assert.deepEqual(await request('news/articles'), []);
   const legacy = (await request('lessons')).find(l => l.id === 'legacy.json');
   assert.equal(legacy.studyCount,undefined);assert.equal((await db.query("SELECT study_count FROM lessons WHERE id='legacy.json'")).rows[0].study_count,1);assert.equal(legacy.title, '기존 자료');assert.equal(legacy.conversations[0].lines.length, 2);assert.equal('tags' in legacy,false);assert.equal('level' in legacy,false);
   assert.equal((await db.query("SELECT position FROM progress WHERE user_id='local' AND lesson_id='legacy.json'")).rows[0].position,1);

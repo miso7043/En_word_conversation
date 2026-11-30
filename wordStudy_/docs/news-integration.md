@@ -1,0 +1,89 @@
+# 영어 학습 통합 운영
+
+React 서버 앱은 **대화연습 / 문장읽기 / 영어뉴스** 세 탭을 제공합니다. HTML 버전은 별도로 유지합니다. 최종 주소는 `https://english-study.thyoon7043.com/`, 뉴스 공유 주소는 `/?tab=news&article=기사ID`입니다. 기사 읽기는 공개이며 별도 뉴스 서버나 SQLite가 런타임에 필요하지 않습니다.
+
+## 기사 등록·검증
+
+아래 명령은 `wordStudy_/`에서 실행합니다. `DATABASE_URL`은 기존 PostgreSQL 접속 환경을 사용하며 출력하거나 Git에 저장하지 않습니다.
+
+```bash
+node --experimental-transform-types scripts/import-news.mjs import news/source/articles.json
+node --experimental-transform-types scripts/import-news.mjs verify news/source/articles.json
+```
+
+등록 명령은 없는 ID만 트랜잭션으로 추가합니다. 이미 있는 ID의 본문·해석·메타데이터를 수정하지 않습니다. 새 기사는 `news/source/articles.json` 형식의 파일로 준비하고 같은 명령으로 등록합니다. 기존 기사 수정은 DB 백업 후 별도 관리 작업으로 처리합니다. 공개 쓰기 API는 없습니다.
+
+최초 이관에는 원본 JSON보다 **실제 운영 SQLite에서 추출한 JSON**을 사용합니다. Python은 이 일회성 백업 도구에만 필요합니다.
+
+```bash
+umask 077
+python3 scripts/export-news.py /실제/운영.sqlite3 /안전한/새백업.sqlite3 /안전한/추출.json
+node --experimental-transform-types scripts/import-news.mjs import /안전한/추출.json
+node --experimental-transform-types scripts/import-news.mjs verify /안전한/추출.json
+```
+
+`export-news.py`는 SQLite backup API로 일관된 백업을 만든 뒤 무결성 검사·추출합니다. 원본을 생성하거나 수정하지 않고 이미 있는 백업·출력 파일은 덮어쓰지 않습니다. API는 기사 순서와 문장 순서대로 모든 메타데이터를 반환합니다. `verify`는 ID·내용·출처·문장·순서를 비교합니다. 다른 기사가 추가된 DB에서도 이관 대상 기사를 확인할 수 있습니다.
+
+운영 컨테이너에는 import CLI가 포함됩니다. 비공개 추출 JSON을 `/tmp/news-migration.json`으로 복사한 다음 다음처럼 실행할 수 있습니다.
+
+```bash
+podman exec wordStudy_ node --experimental-transform-types scripts/import-news.mjs import /tmp/news-migration.json
+podman exec wordStudy_ node --experimental-transform-types scripts/import-news.mjs verify /tmp/news-migration.json
+```
+
+## 도메인 전환 순서
+
+DNS·인증서 권한이 없는 상태에서는 기존 경로 배포를 유지합니다. 아래 절차는 서버의 기존 앱 디렉터리에서 실행합니다. 기존 앱·DB·환경 설정·Nginx 파일을 먼저 백업하세요. PostgreSQL 볼륨은 삭제하지 않습니다.
+
+1. DNS 관리 화면에 `english-study.thyoon7043.com`을 기존 서버의 공인 주소로 연결합니다. 기존 `thyoon7043.com`이 같은 서버를 가리킨다면 `english-study` CNAME을 `thyoon7043.com`으로 등록합니다. DNS 프록시를 쓰면 인증서 검증 요청이 서버로 전달되는지 확인합니다. `getent ahostsv4 english-study.thyoon7043.com`으로 확인합니다.
+2. 인증서 발급용 HTTP 사이트를 설치합니다. 같은 이름의 기존 설정이 있으면 백업·비교 후 적용합니다.
+
+```bash
+sudo mkdir -p /var/www/wordstudy-acme
+sudo install -m 644 deploy/english-study-http.conf /etc/nginx/sites-available/english-study.conf
+sudo ln -s /etc/nginx/sites-available/english-study.conf /etc/nginx/sites-enabled/english-study.conf
+sudo nginx -t && sudo systemctl reload nginx
+sudo certbot certonly --webroot -w /var/www/wordstudy-acme -d english-study.thyoon7043.com
+```
+
+3. Google 인증을 사용하면 승인된 리디렉션 URI에 `https://english-study.thyoon7043.com/api/auth/callback`을 먼저 등록합니다. 현재 운영 앱은 로컬 관리자 인증을 사용하므로 Google 설정 변경이 필요하지 않습니다.
+4. 기존 `.env`의 다른 값은 유지하고 `PUBLIC_ORIGIN=https://english-study.thyoon7043.com`, `APP_BASE_PATH=`로 변경합니다. 환경 파일은 셸에서 source하지 않습니다. `sh ./start.sh`로 루트 경로 앱을 다시 빌드합니다. 이 단계부터 기존 경로 접속에 잠시 중단이 발생합니다.
+5. 내부 `/api/health`, `/api/news/articles`, `/administration`을 확인하고 HTTPS 사이트를 설치합니다.
+
+```bash
+curl -fsS http://127.0.0.1:43871/api/health
+sudo install -m 644 deploy/english-study.conf /etc/nginx/sites-available/english-study.conf
+sudo nginx -t && sudo systemctl reload nginx
+curl -fsS https://english-study.thyoon7043.com/api/health
+```
+
+6. 새 주소에서 기사 3개·64개 문장, 기존 대화 자료·기록, 관리자 로그인, 모바일 화면과 실제 음성을 확인합니다. 도메인 변경 후 다시 로그인해야 합니다. 예전 브라우저 설정·익명 진도·붙여넣은 원문은 자동 이전되지 않습니다.
+7. **새 주소 검증 후에만** 옛 경로 종료를 적용합니다. 먼저 미리 보기를 검토합니다. 이 도구는 기존 두 가상 호스트의 학습 경로만 410으로 변경하며 다른 앱·블로그 설정은 유지합니다. 검사·reload 실패 시 Nginx 파일을 복구합니다.
+
+```bash
+python3 scripts/retire-legacy-paths.py
+sudo python3 scripts/retire-legacy-paths.py --apply
+curl -s -o /dev/null -w '%{http_code}\n' https://rp-yoon.duckdns.org/enWordStudy/
+curl -s -o /dev/null -w '%{http_code}\n' https://rp-yoon.duckdns.org/study_enNews/
+systemctl --user disable --now study-enNews.service
+```
+
+두 기존 주소는 410이어야 합니다. `thyoon7043.com/study_enNews/`와 이전 `study_wallstreet` 별칭도 종료합니다. 서비스 상태·다른 사이트를 확인하고 나서 사용자가 이전 뉴스 폴더를 삭제할 수 있습니다. 통합 앱은 이전 폴더를 참조하지 않습니다. 서버의 원본 DB 백업은 앱 폴더 밖에 보관합니다.
+
+## 복구
+
+새 도메인 검증에 실패하면 기존 `.env`와 앱 소스를 백업에서 복구하고 `sh ./start.sh`로 기존 경로 빌드를 재생성합니다. 변경한 Nginx 설정을 백업으로 돌리고 `nginx -t` 후 reload합니다. 이미 중지한 뉴스 서비스가 있으면 `systemctl --user enable --now study-enNews.service`로 복원합니다. 뉴스 마이그레이션은 별도 테이블 추가여서 기존 앱 코드와 호환됩니다. 일반적인 코드 복구에 DB 덤프 복원은 필요하지 않습니다.
+
+## 검증
+
+```bash
+npm run build
+npm run verify
+npm run verify:news
+python3 scripts/verify-news-export.py
+# 임시 DB 생성 권한이 있는 테스트 PostgreSQL 환경
+npm run verify:api
+npm run verify:news:api
+```
+
+`verify:api`와 `verify:news:api`는 별도 임시 DB를 생성하고 제거합니다. 운영 자료를 테스트용으로 변경하지 않습니다. 실제 음성·기기 화면 유지·Google 외부 인증은 해당 기기·설정에서 별도로 확인합니다.
