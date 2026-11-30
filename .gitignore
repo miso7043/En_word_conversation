@@ -12,3 +12,6 @@ commitList.md
 
 # 로컬 전용 운영 서버 배포 매뉴얼
 /docs/deployment.md
+
+# 실제 접속 정보를 담은 로컬 전용 DB 수정 매뉴얼
+/docs/db-manual.md
