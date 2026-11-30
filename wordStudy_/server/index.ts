@@ -1,5 +1,5 @@
 import { parseNews } from '../shared/news.ts';
-import { importNews, listNews } from './news.ts';
+import { importNews, listNews, updateNews, NewsEditConflictError, NewsEditValidationError } from './news.ts';
 import type { ImportConfirmation } from '../shared/import.ts';
 import { readdir, readFile, stat } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
@@ -66,6 +66,25 @@ app.put<{ Body: { id: string; memorized: boolean } }>(route('/api/memorized'), {
 
 app.get(route('/api/config'), async request => ({ canImport: process.env.ENABLE_IMPORT === '1' && !!(await identity(request))?.admin }));
 if (process.env.ENABLE_IMPORT === '1') {
+  app.put<{ Params: { id: string }; Body: { expectedRevision?: unknown; article?: unknown } }>(route('/api/news/articles/:id'), { bodyLimit: 4 * 1024 * 1024 }, async (request, reply) => {
+    if (!await requireAdmin(request, reply)) return;
+    let article: ReturnType<typeof parseNews>[number];
+    try {
+      article = parseNews([request.body?.article])[0];
+      if (article.id !== request.params.id) throw new Error('기사 ID는 변경할 수 없습니다.');
+      if (typeof request.body.expectedRevision !== 'string' || !/^[a-f0-9]{64}$/.test(request.body.expectedRevision)) throw new Error('수정 원본 정보가 없습니다. 목록에서 기사를 다시 열어 주세요.');
+    } catch (error) { return reply.code(400).send({ message: (error as Error).message }); }
+    try {
+      const saved = await updateNews(request.params.id, request.body.expectedRevision as string, article);
+      if (!saved) return reply.code(404).send({ message: '기사를 찾을 수 없습니다.' });
+      return saved;
+    } catch (error) {
+      if (error instanceof NewsEditValidationError) return reply.code(400).send({ message: error.message });
+      if (error instanceof NewsEditConflictError) return reply.code(409).send({ message: error.message });
+      throw error;
+    }
+  });
+
   app.post<{ Body: unknown }>(route('/api/news/import'), { bodyLimit: 4 * 1024 * 1024 }, async (request, reply) => {
     if (!await requireAdmin(request, reply)) return;
     let articles: ReturnType<typeof parseNews>;

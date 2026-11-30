@@ -1,8 +1,10 @@
+import { NewsEditor } from './NewsEditor';
 import { useEffect, useState } from 'react';
 import { parseNews, type NewsArticle } from '../../shared/news';
 import { api } from '../api';
 
-export function NewsAdministration({ canImport }: { canImport: boolean }) {
+export function NewsAdministration({ canImport, onDirtyChange }: { canImport: boolean; onDirtyChange: (dirty: boolean) => void }) {
+  const [selectedId, setSelectedId] = useState('');
   const [articles, setArticles] = useState<NewsArticle[]>([]);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState('');
@@ -32,6 +34,11 @@ export function NewsAdministration({ canImport }: { canImport: boolean }) {
     finally { setBusy(false); }
   }
 
+  const selected = articles.find(article => article.id === selectedId);
+  if (selected) return <NewsEditor key={selected.id} article={selected} canEdit={canImport} onDirtyChange={onDirtyChange}
+    onBack={() => { setSelectedId(''); setMessage(''); setError(''); }}
+    onSaved={saved => setArticles(items => items.map(article => article.id === saved.id ? saved : article))} />;
+
   return <section aria-busy={busy || loading} className="space-y-4" aria-labelledby="news-management-title">
     <h2 id="news-management-title" className="text-lg font-semibold">영어뉴스 관리</h2>
     <p className="text-sm text-slate-300">영문·한국어 해석이 담긴 뉴스 JSON 파일을 선택하면 저장합니다. 파일명과 관계없이 같은 기사 ID는 건너뛰며 기존 내용을 보존합니다.</p>
@@ -48,7 +55,7 @@ export function NewsAdministration({ canImport }: { canImport: boolean }) {
     {loading ? <p role="status">뉴스 목록을 불러오는 중입니다.</p> : <>
       <h3>등록된 뉴스 ({articles.length})</h3>
       <ul className="space-y-2">{articles.map(article => <li className="rounded border border-edge p-3" key={article.id}>
-        <a className="text-accent underline" href={`${import.meta.env.BASE_URL}?tab=news&article=${encodeURIComponent(article.id)}`}>{article.title}</a>
+        <button type="button" className="w-full text-left text-accent underline" disabled={busy} onClick={() => setSelectedId(article.id)} aria-label={`${article.title} 수정`}>{article.title}</button>
         <p className="break-all text-sm text-slate-300">{article.id} · {article.sentences.length}개 학습 구간</p>
       </li>)}</ul>
     </>}

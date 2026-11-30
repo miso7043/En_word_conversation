@@ -12,6 +12,8 @@ export function AdministrationPage({ user, authReady, authEnabled, lessons, canI
     importResult: ImportResult | null; onCloseImport: () => void;
     onImportFiles: (files: FileList | null, folder?: boolean) => Promise<void>;
   }) {
+  const [newsDirty, setNewsDirty] = useState(false);
+  const canLeave = () => !newsDirty || window.confirm('저장하지 않은 뉴스 수정 내용이 있습니다. 저장하지 않고 이동할까요?');
   const [tab, setTab] = useState<'dialogues' | 'news'>('dialogues');
   return (
     <main className="mx-auto max-w-3xl space-y-5 p-6">
@@ -30,11 +32,11 @@ export function AdministrationPage({ user, authReady, authEnabled, lessons, canI
           <button className="control border" disabled={busy || !authEnabled}>로그인</button>
           {!authEnabled && <p>서버의 관리자 인증 설정이 필요합니다.</p>}
         </form> : <>
-          <button className="control border" onClick={() => { void api('auth/logout', 'POST', {}).then(() => location.reload()).catch(error => setStatus(error.message)); }}>로그아웃</button>
+          <button className="control border" onClick={() => { if (!canLeave()) return; void api('auth/logout', 'POST', {}).then(() => location.reload()).catch(error => setStatus(error.message)); }}>로그아웃</button>
           <nav aria-label="자료 관리 메뉴" className="flex gap-2">
-            {([['dialogues', '대화 자료'], ['news', '영어뉴스']] as const).map(([value, label]) => <button key={value} className={`control border ${tab === value ? 'border-accent text-accent' : 'border-edge'}`} aria-current={tab === value ? 'page' : undefined} onClick={() => setTab(value)}>{label}</button>)}
+            {([['dialogues', '대화 자료'], ['news', '영어뉴스']] as const).map(([value, label]) => <button key={value} className={`control border ${tab === value ? 'border-accent text-accent' : 'border-edge'}`} aria-current={tab === value ? 'page' : undefined} onClick={() => { if (value === tab || !canLeave()) return; setNewsDirty(false); setTab(value); }}>{label}</button>)}
           </nav>
-          {tab === 'news' ? <NewsAdministration canImport={canImport} /> : <>
+          {tab === 'news' ? <NewsAdministration canImport={canImport} onDirtyChange={setNewsDirty} /> : <>
             {canImport && <div className="flex flex-wrap gap-3">
               <label className="control cursor-pointer border">파일 등록<input aria-label="파일 등록" className="sr-only" type="file" accept=".json" multiple disabled={busy} onChange={event => { void onImportFiles(event.target.files); event.target.value = ''; }} /></label>
               <label className="control cursor-pointer border">폴더 등록<input aria-label="폴더 등록" className="sr-only" type="file" {...{ webkitdirectory: '' }} multiple disabled={busy} onChange={event => { void onImportFiles(event.target.files, true); event.target.value = ''; }} /></label>

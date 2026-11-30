@@ -90,6 +90,40 @@ try {
   const editedNews=structuredClone(news); editedNews[0].title='Existing content must survive';
   assert.deepEqual(await request('news/import','POST',editedNews),{added:0,skipped:1});
   assert.deepEqual(await request('news/articles'),news);
+  const editPath='news/articles/'+encodeURIComponent(news[0].id);
+  const changedNews=structuredClone(news[0]);
+  changedNews.title="Canada's edited title"; changedNews.heading='본문 제목 수정'; changedNews.subtitle='';
+  changedNews.source_label='수정한 출처'; changedNews.sentences[0]={en:"I haven't changed the order.",ko:'수정한 해석'};
+  const hashNews=article=>createHash('sha256').update(JSON.stringify(article)).digest('hex');
+  const editBody={expectedRevision:hashNews(news[0]),article:changedNews};
+  for (const [token,code] of [['',401],['member-token',403],['expired-token',401]]) {
+    who=token; await request(editPath,'PUT',editBody,code);
+  }
+  who='admin-token'; csrf='wrong'; await request(editPath,'PUT',editBody,403); csrf='test-csrf';
+  await request(editPath,'PUT',editBody,403,{origin:'https://evil.example'});
+  for (const invalid of [{},{...editBody,article:{...changedNews,id:'changed-id'}},{...editBody,article:{...changedNews,sentences:changedNews.sentences.slice(1)}},{...editBody,article:{...changedNews,sentences:[{en:'',ko:'해석'},changedNews.sentences[1]]}}]) {
+    await request(editPath,'PUT',invalid,400);
+    assert.deepEqual(await request('news/articles'),news);
+  }
+  await request(editPath,'PUT',{...editBody,expectedRevision:'invalid'},400);
+  await request(editPath,'PUT',{...editBody,article:{...changedNews,title:'x'.repeat(4*1024*1024)}},413);
+  await request('news/articles/missing-news','PUT',{expectedRevision:hashNews({...news[0],id:'missing-news'}),article:{...changedNews,id:'missing-news'}},404);
+  const ordinalBefore=(await db.query('SELECT ordinal FROM news_articles WHERE id=$1',[news[0].id])).rows[0].ordinal;
+  assert.deepEqual(await request(editPath,'PUT',editBody),changedNews);
+  assert.deepEqual(await request('news/articles'),[changedNews]);
+  assert.equal((await db.query('SELECT ordinal FROM news_articles WHERE id=$1',[news[0].id])).rows[0].ordinal,ordinalBefore);
+  await request(editPath,'PUT',{expectedRevision:hashNews(news[0]),article:{...changedNews,title:'stale overwrite'}},409);
+  assert.deepEqual(await request('news/articles'),[changedNews]);
+  assert.deepEqual(await request('news/import','POST',news),{added:0,skipped:1});
+  assert.deepEqual(await request('news/articles'),[changedNews]);
+  const concurrentEdits=await Promise.all(['Concurrent A','Concurrent B'].map(async title => {
+    const response=await fetch(base+editPath,{method:'PUT',headers:{'content-type':'application/json',origin,'x-csrf-token':csrf,cookie:`ws_session=${who}`},body:JSON.stringify({expectedRevision:hashNews(changedNews),article:{...changedNews,title}})});
+    await response.text(); return response.status;
+  }));
+  assert.deepEqual(concurrentEdits.sort(),[200,409]);
+  const editedStored=(await request('news/articles'))[0];
+  assert.ok(['Concurrent A','Concurrent B'].includes(editedStored.title));
+  console.log('PASS: 뉴스 수정 API 인증·권한·CSRF·Origin·검증·없는 기사·빈 부제·인용문·문장 수정·등록 순서 유지·오래된/동시 편집 차단·재업로드 보존');
   const parallelNews=[{...news[0],id:'parallel-news'}];
   const newsResults=await Promise.all([request('news/import','POST',parallelNews),request('news/import','POST',parallelNews)]);
   assert.equal(newsResults.reduce((sum,result)=>sum+result.added,0),1);
@@ -184,10 +218,10 @@ try {
   assert.equal((await db.query("SELECT count(*) FROM progress WHERE user_id='local'")).rows[0].count,'2');
   const login=await fetch(`${base}auth/login`,{redirect:'manual'});assert.equal(login.status,302);assert.ok(login.headers.get('set-cookie').includes('HttpOnly'));assert.ok(new URL(login.headers.get('location')).searchParams.get('code_challenge'));
   await request('auth/callback?code=invalid&state=invalid','GET',undefined,400);
-  await stop();await start();assert.equal((await request('news/articles')).length,2);assert.equal((await find()).memorized,true);await request('memorized','PUT',{id:name,memorized:false});assert.equal((await find()).memorized,false);assert.equal((await find()).title,'수정 자료');assert.equal((await find()).studyCount,4);assert.equal((await request('lessons')).find(l=>l.id==='legacy.json').studyCount,1);
+  await stop();await start();assert.equal((await request('news/articles')).length,2);assert.deepEqual((await request('news/articles')).find(item=>item.id===editedStored.id),editedStored);assert.equal((await find()).memorized,true);await request('memorized','PUT',{id:name,memorized:false});assert.equal((await find()).memorized,false);assert.equal((await find()).title,'수정 자료');assert.equal((await find()).studyCount,4);assert.equal((await request('lessons')).find(l=>l.id==='legacy.json').studyCount,1);
   for (const path of ['audio', 'audio/old/file', 'audio/old/export']) await request(path,'GET',undefined,404);
   await request('admin/audio','POST',{},404);
   await request('auth/logout','POST',{});await request('import','POST',payload(),401);
-  await stop();await start('0');assert.deepEqual(await request('config'),{canImport:false});await request('import','POST',payload(),404);await request('news/import','POST',news,404);
+  await stop();await start('0');assert.deepEqual(await request('config'),{canImport:false});await request('import','POST',payload(),404);await request('news/import','POST',news,404);await request(editPath,'PUT',editBody,404);
   console.log('PASS: 업데이트 확인 전 무변경·승인 갱신·기존 ID/기록 보존·오래된 확인 거부·학습 횟수 기존 1/신규 0·관리자 완주 저장·익명/일반/만료 쓰기 차단·공개 관리 필드 숨김·중복/동시 요청·갱신/재시작 보존, 구형 DB 마이그레이션·기존 seed·진도 보존, 관리자/일반/익명/만료 권한, CSRF, 변경 해시, 갱신·문장 이동·보정, 동시 가져오기, 롤백, 공동 진도 복사, 음성 생성 API 제거, 로그아웃, 가져오기 기본 차단');
 } finally { await stop();await db.end();await admin.query(`DROP DATABASE ${database} WITH (FORCE)`);await admin.end();await rm(temp,{recursive:true,force:true}); }
