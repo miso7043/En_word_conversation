@@ -2,6 +2,17 @@
 
 React 서버 앱은 **대화연습 / 문장읽기 / 영어뉴스** 세 탭을 제공합니다. HTML 버전은 별도로 유지합니다. 최종 주소는 `https://english-study.thyoon7043.com/`, 뉴스 공유 주소는 `/?tab=news&article=기사ID`입니다. 기사 읽기는 공개이며 별도 뉴스 서버나 SQLite가 런타임에 필요하지 않습니다.
 
+## 관리자 페이지에서 JSON 업로드
+
+`/administration`에서 관리자 로그인 후 **영어뉴스** 탭을 선택하고 **뉴스 JSON 업로드**로 파일을 선택하면 저장합니다. 영문·해석과 출처 정보를 가진 기사 배열 형식이며, docs/enNews의 전문 JSON을 그대로 사용할 수 있습니다. 저장 후 등록·건너뛰기 개수와 뉴스 목록을 표시합니다. 목록의 제목으로 해당 뉴스 학습 화면을 엽니다.
+
+- 업로드 한도: 4MB. 파일을 선택하면 저장을 시작합니다.
+- 같은 기사 ID는 건너뛰며 기존 내용을 덮어쓰지 않습니다. 추가 자료는 새 ID를 사용합니다.
+- 묶음에 잘못된 기사·빈 해석·중복 ID가 있으면 전체 묶음을 저장하지 않습니다. DB 처리 중 실패해도 전체를 롤백합니다.
+- `ENABLE_IMPORT=1`과 기존 관리자 인증 설정을 사용합니다. 일반 계정·비로그인 사용자는 저장할 수 없습니다.
+
+API는 `POST /api/news/import`이며 `APP_BASE_PATH`가 있으면 앞에 붙습니다. 현재 운영 주소는 `/enWordStudy/api/news/import`입니다. 요청 본문은 파일의 JSON 배열 자체이고 `Content-Type: application/json`, 같은 출처의 `Origin`, 관리자 세션 쿠키, 세션의 `X-CSRF-Token`이 필요합니다. 별도 API 키나 공개 쓰기 권한을 만들지 않습니다. 성공 응답은 `{"added": 1, "skipped": 0}` 형식입니다. 잘못된 내용은 400, 미인증은 401, 권한·CSRF 오류는 403, 용량 초과는 413, 등록 비활성화 시 404를 반환합니다.
+
 ## 기사 등록·검증
 
 아래 명령은 `wordStudy_/`에서 실행합니다. `DATABASE_URL`은 기존 PostgreSQL 접속 환경을 사용하며 출력하거나 Git에 저장하지 않습니다.
@@ -11,7 +22,7 @@ node --experimental-transform-types scripts/import-news.mjs import news/source/a
 node --experimental-transform-types scripts/import-news.mjs verify news/source/articles.json
 ```
 
-등록 명령은 없는 ID만 트랜잭션으로 추가합니다. 이미 있는 ID의 본문·해석·메타데이터를 수정하지 않습니다. 새 기사는 `news/source/articles.json` 형식의 파일로 준비하고 같은 명령으로 등록합니다. 기존 기사 수정은 DB 백업 후 별도 관리 작업으로 처리합니다. 공개 쓰기 API는 없습니다.
+등록 명령은 없는 ID만 트랜잭션으로 추가합니다. 이미 있는 ID의 본문·해석·메타데이터를 수정하지 않습니다. 새 기사는 `news/source/articles.json` 형식의 파일로 준비하고 같은 명령으로 등록합니다. 기존 기사 수정은 DB 백업 후 별도 관리 작업으로 처리합니다. 공개 쓰기 API는 없으며 관리자 전용 업로드 API를 제공합니다.
 
 최초 이관에는 원본 JSON보다 **실제 운영 SQLite에서 추출한 JSON**을 사용합니다. Python은 이 일회성 백업 도구에만 필요합니다.
 

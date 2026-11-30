@@ -1,4 +1,5 @@
-import { listNews } from './news.ts';
+import { parseNews } from '../shared/news.ts';
+import { importNews, listNews } from './news.ts';
 import type { ImportConfirmation } from '../shared/import.ts';
 import { readdir, readFile, stat } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
@@ -65,6 +66,13 @@ app.put<{ Body: { id: string; memorized: boolean } }>(route('/api/memorized'), {
 
 app.get(route('/api/config'), async request => ({ canImport: process.env.ENABLE_IMPORT === '1' && !!(await identity(request))?.admin }));
 if (process.env.ENABLE_IMPORT === '1') {
+  app.post<{ Body: unknown }>(route('/api/news/import'), { bodyLimit: 4 * 1024 * 1024 }, async (request, reply) => {
+    if (!await requireAdmin(request, reply)) return;
+    let articles: ReturnType<typeof parseNews>;
+    try { articles = parseNews(request.body); }
+    catch (error) { return reply.code(400).send({ message: (error as Error).message }); }
+    return importNews(articles);
+  });
   app.post<{ Body: { name: string; modified: number; data: unknown; policy?: 'skip' | 'update'; confirmation?: ImportConfirmation } }>(route('/api/import'), {
     bodyLimit: 4 * 1024 * 1024,
     schema: { body: {

@@ -6,6 +6,7 @@ const articles = parseNews(raw);
 assert.equal(articles.length, 3);
 assert.equal(articles[1].sentences.length, 23);
 assert.equal(articles[2].sentences.length, 14);
+assert.throws(() => parseNews([]), /기사 배열/);
 assert.throws(() => parseNews([...raw, raw[0]]), /중복/);
 assert.throws(() => parseNews([{ ...raw[0], sentences: [{en:'Hello',ko:''}] }]), /해석/);
 assert.throws(() => parseNews([{ ...raw[0], sentences: [] }]), /문장/);

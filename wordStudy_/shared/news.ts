@@ -5,7 +5,7 @@ export type NewsArticle = {
 };
 
 export function parseNews(value: unknown): NewsArticle[] {
-  if (!Array.isArray(value)) throw new Error('기사 배열이 필요합니다.');
+  if (!Array.isArray(value) || !value.length) throw new Error('비어 있지 않은 기사 배열이 필요합니다.');
   const ids = new Set<string>();
   return value.map(item => {
     if (!item || typeof item !== 'object') throw new Error('잘못된 기사입니다.');

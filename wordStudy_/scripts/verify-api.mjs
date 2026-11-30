@@ -73,6 +73,29 @@ try {
   who='admin-token';csrf='wrong';await request('import','POST',payload(),403);csrf='test-csrf';
   await request('import','POST',payload(),403,{origin:'https://evil.example'});
   assert.deepEqual(await request('config'),{canImport:true});
+  const news = [{id:'news-api-test',title:'News API test',heading:'News heading',subtitle:'설명',publisher:'CBC News',published_date:'2026-11-29',source_url:'https://example.com/news',source_label:'Source',sentences:[{en:'First sentence.',ko:'첫 문장입니다.'},{en:'Second sentence.',ko:'두 번째 문장입니다.'}]}];
+  for (const [token, code] of [['',401],['member-token',403],['expired-token',401]]) {
+    who=token; await request('news/import','POST',news,code);
+  }
+  who='admin-token'; csrf='wrong'; await request('news/import','POST',news,403); csrf='test-csrf';
+  await request('news/import','POST',news,403,{origin:'https://evil.example'});
+  assert.deepEqual(await request('news/articles'),[]);
+  for (const invalid of [[],{},[...news,news[0]],[...news,{id:'invalid-news',title:'Bad',sentences:[{en:'Text',ko:''}]}]]) {
+    await request('news/import','POST',invalid,400);
+    assert.deepEqual(await request('news/articles'),[]);
+  }
+  await request('news/import','POST',[{...news[0],title:'x'.repeat(4*1024*1024)}],413);
+  assert.deepEqual(await request('news/import','POST',news),{added:1,skipped:0});
+  assert.deepEqual(await request('news/articles'),news);
+  const editedNews=structuredClone(news); editedNews[0].title='Existing content must survive';
+  assert.deepEqual(await request('news/import','POST',editedNews),{added:0,skipped:1});
+  assert.deepEqual(await request('news/articles'),news);
+  const parallelNews=[{...news[0],id:'parallel-news'}];
+  const newsResults=await Promise.all([request('news/import','POST',parallelNews),request('news/import','POST',parallelNews)]);
+  assert.equal(newsResults.reduce((sum,result)=>sum+result.added,0),1);
+  assert.equal((await request('news/articles')).length,2);
+  console.log('PASS: 뉴스 JSON 업로드 API 관리자 인증·권한·CSRF·Origin·4MB 제한·잘못된 묶음 무변경·저장/읽기·재업로드 보존·동시 중복 방지');
+
   assert.equal((await request('import','POST',payload())).status,'added');
   assert.equal((await request('import','POST',{...payload(),name:'renamed.json'})).status,'unchanged');
   assert.equal((await request('lessons')).some(l=>l.id==='renamed.json'),false);
@@ -160,10 +183,10 @@ try {
   assert.equal((await db.query("SELECT count(*) FROM progress WHERE user_id='local'")).rows[0].count,'2');
   const login=await fetch(`${base}auth/login`,{redirect:'manual'});assert.equal(login.status,302);assert.ok(login.headers.get('set-cookie').includes('HttpOnly'));assert.ok(new URL(login.headers.get('location')).searchParams.get('code_challenge'));
   await request('auth/callback?code=invalid&state=invalid','GET',undefined,400);
-  await stop();await start();assert.equal((await find()).memorized,true);await request('memorized','PUT',{id:name,memorized:false});assert.equal((await find()).memorized,false);assert.equal((await find()).title,'수정 자료');assert.equal((await find()).studyCount,4);assert.equal((await request('lessons')).find(l=>l.id==='legacy.json').studyCount,1);
+  await stop();await start();assert.equal((await request('news/articles')).length,2);assert.equal((await find()).memorized,true);await request('memorized','PUT',{id:name,memorized:false});assert.equal((await find()).memorized,false);assert.equal((await find()).title,'수정 자료');assert.equal((await find()).studyCount,4);assert.equal((await request('lessons')).find(l=>l.id==='legacy.json').studyCount,1);
   for (const path of ['audio', 'audio/old/file', 'audio/old/export']) await request(path,'GET',undefined,404);
   await request('admin/audio','POST',{},404);
   await request('auth/logout','POST',{});await request('import','POST',payload(),401);
-  await stop();await start('0');assert.deepEqual(await request('config'),{canImport:false});await request('import','POST',payload(),404);
+  await stop();await start('0');assert.deepEqual(await request('config'),{canImport:false});await request('import','POST',payload(),404);await request('news/import','POST',news,404);
   console.log('PASS: 업데이트 확인 전 무변경·승인 갱신·기존 ID/기록 보존·오래된 확인 거부·학습 횟수 기존 1/신규 0·관리자 완주 저장·익명/일반/만료 쓰기 차단·공개 관리 필드 숨김·중복/동시 요청·갱신/재시작 보존, 구형 DB 마이그레이션·기존 seed·진도 보존, 관리자/일반/익명/만료 권한, CSRF, 변경 해시, 갱신·문장 이동·보정, 동시 가져오기, 롤백, 공동 진도 복사, 음성 생성 API 제거, 로그아웃, 가져오기 기본 차단');
 } finally { await stop();await db.end();await admin.query(`DROP DATABASE ${database} WITH (FORCE)`);await admin.end();await rm(temp,{recursive:true,force:true}); }
