@@ -46,3 +46,25 @@ for (const mode of ['all', 'one', 'none']) {
   if (mode === 'none') assert.equal(reader.state, 'stopped');
 }
 console.log('PASS: 문장 클릭 시 전체 반복·한 문장 반복·반복 꺼짐 유지 및 종료 후 동작');
+
+const { handleNewsArrow } = await import('../src/news/keyboard.mjs');
+synth.getVoices = () => voices;
+const arrowPlayer = new Player(synth, text => ({text}), () => {});
+arrowPlayer.load([{en:'Title'},{en:'First body.'},{en:'Last body.'}]);
+arrowPlayer.setMode('one');
+const key = (code, extra={}) => ({code,target:{closest:()=>null},preventDefault(){this.defaultPrevented=true;},...extra});
+const right=key('ArrowRight'); assert.equal(handleNewsArrow(right,arrowPlayer),true); assert.equal(right.defaultPrevented,true);
+assert.equal(arrowPlayer.index,1); assert.equal(spoken.text,'First body.');
+const oldArrowSpeech=spoken;
+handleNewsArrow(key('ArrowRight'),arrowPlayer); assert.equal(arrowPlayer.index,2); assert.equal(spoken.text,'Last body.');
+oldArrowSpeech.onend(); assert.equal(arrowPlayer.index,2);
+arrowPlayer.toggle(); assert.equal(arrowPlayer.state,'paused');
+handleNewsArrow(key('ArrowRight'),arrowPlayer); assert.equal(arrowPlayer.index,1); assert.equal(arrowPlayer.state,'playing');
+handleNewsArrow(key('ArrowLeft'),arrowPlayer); assert.equal(arrowPlayer.index,2);
+for (const extra of [{repeat:true},{ctrlKey:true},{altKey:true},{metaKey:true},{shiftKey:true},{isComposing:true},{defaultPrevented:true},{target:{isContentEditable:true}},{target:{closest:()=>({tagName:'SELECT'})}},{target:{closest:()=>({tagName:'INPUT'})}}]) {
+  handleNewsArrow(key('ArrowRight',extra),arrowPlayer); assert.equal(arrowPlayer.index,2);
+}
+arrowPlayer.setMode('all'); assert.equal(handleNewsArrow(key('ArrowRight'),arrowPlayer),false); assert.equal(arrowPlayer.index,2);
+arrowPlayer.load([{en:'Title'},{en:'Only body.'}]); arrowPlayer.setMode('one'); handleNewsArrow(key('ArrowRight'),arrowPlayer); assert.equal(arrowPlayer.index,1);
+handleNewsArrow(key('ArrowLeft'),arrowPlayer); assert.equal(arrowPlayer.index,1);
+console.log('PASS: 뉴스 한 문장 반복 좌/우 이동·본문 순환·버튼 초점·일시정지 중 재생·늦은 이벤트·선택/입력/단축키 보호');

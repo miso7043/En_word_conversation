@@ -9,5 +9,6 @@ export class Player {
   cancel(): void;
   click(index: number): void;
   toggle(): void;
+  moveRepeated(direction: number, first?: number): void;
   setMode(mode: 'all' | 'one'): void;
 }

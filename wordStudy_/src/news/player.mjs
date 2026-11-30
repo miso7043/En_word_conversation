@@ -9,6 +9,13 @@ export class Player {
   setMode(mode) { this.mode = this.mode === mode ? 'none' : mode; this.emit(this.mode === 'all' ? '전체 반복 켜짐' : this.mode === 'one' ? '한 문장 반복 켜짐' : '반복 꺼짐 · 순차 재생'); }
   stop() { this.cancel(); this.changeVoice(); this.index = 0; this.state = 'stopped'; this.emit('정지 · 첫 문장으로 돌아왔습니다.'); }
   click(index) { if (!this.sentences[index]) return; this.cancel(); this.index = index; this.changeVoice(); this.speak(); }
+  moveRepeated(direction, first = 0) {
+    if (this.mode !== 'one' || this.sentences.length <= first) return;
+    const count = this.sentences.length - first;
+    const next = this.index < first ? (direction > 0 ? first : this.sentences.length - 1)
+      : first + ((this.index - first + direction) % count + count) % count;
+    this.click(next);
+  }
   toggle() {
     if (this.state === 'playing') { this.synth.pause(); this.state = 'paused'; this.emit('일시정지'); }
     else if (this.state === 'paused') { this.synth.resume(); this.state = 'playing'; this.emit('이어 읽는 중'); }

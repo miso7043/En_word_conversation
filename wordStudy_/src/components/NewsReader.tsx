@@ -1,3 +1,4 @@
+import { handleNewsArrow } from '../news/keyboard.mjs';
 import { useEffect, useRef, useState } from 'react';
 import type { NewsArticle } from '../../shared/news';
 import { api } from '../api';
@@ -39,6 +40,7 @@ export function NewsReader({ settings }: { settings: Settings }) {
     player.current = instance;
     const stop = () => instance.stop();
     const keyboard = (event: KeyboardEvent) => {
+      if (handleNewsArrow(event, instance)) return;
       if (event.code === 'Space' && event.target === document.body && !event.repeat) {
         event.preventDefault(); instance.toggle();
       }
@@ -126,7 +128,7 @@ export function NewsReader({ settings }: { settings: Settings }) {
         <button className="icon-button border border-edge" disabled={!article} aria-label={playback.state === 'playing' ? '일시정지' : playback.state === 'paused' ? '이어 듣기' : '재생'} onClick={() => player.current?.toggle()}><Icon name={playback.state === 'playing' ? 'pause' : 'play'} /></button>
         <button className="icon-button border border-edge" disabled={!article} aria-label="정지" onClick={() => player.current?.stop()}><Icon name="stop" /></button>
         <button className="control border border-edge" aria-label="전체 반복" aria-pressed={playback.mode === 'all'} onClick={() => player.current?.setMode('all')}>All</button>
-        <button className="control border border-edge" aria-label="한 문장 반복" aria-pressed={playback.mode === 'one'} onClick={() => player.current?.setMode('one')}>1</button>
+        <button className="control border border-edge" aria-label="한 문장 반복" title="한 문장 반복 · ← 이전 문장 / → 다음 문장" aria-keyshortcuts={playback.mode === 'one' ? 'ArrowLeft ArrowRight' : undefined} aria-pressed={playback.mode === 'one'} onClick={() => player.current?.setMode('one')}>1</button>
         <button className="control border border-edge" aria-label="한국어 해석 표시" aria-pressed={visible} onClick={() => setVisible(value => !value)}>A가</button>
         <label className="news-rate">속도 <input type="range" aria-label="뉴스 재생 속도" min="0.5" max="1.5" step="0.1" value={rate} onChange={event => setRate(Number(event.target.value))} />{rate.toFixed(1)}×</label>
       </div>
