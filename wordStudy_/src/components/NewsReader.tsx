@@ -115,7 +115,7 @@ export function NewsReader({ settings }: { settings: Settings }) {
     </select></label>
     {error && <p role="alert">{error}</p>}
     {notice && <p role="status">{notice}</p>}
-    <h1 id="news-title" ref={node => { if (playback.index === 0) current.current = node; }} className={playback.index === 0 && playback.state !== 'stopped' ? 'news-current' : ''} lang="en">{article?.heading || article?.title || '영어뉴스'}</h1>
+    <h1 id="news-title" ref={node => { if (playback.index === 0) current.current = node; }} className={playback.index === 0 && playback.state !== 'stopped' ? 'news-current' : ''} lang="en"><button type="button" className="news-title-play" title="제목부터 재생" disabled={!article} onClick={() => player.current?.click(0)}>{article?.heading || article?.title || '영어뉴스'}</button></h1>
     {visible && article?.subtitle && article.subtitle !== (article.heading || article.title) && <p>{article.subtitle}</p>}
     {source && <a className="text-accent underline" href={source} target="_blank" rel="noopener noreferrer">{article?.source_label || '출처 보기'}</a>}
     {article?.sentences.map((sentence, index) => <section key={`${article.id}:${index}`} ref={node => { if (playback.index === index + 1) current.current = node; }} className={`news-sentence ${playback.index === index + 1 ? 'news-current' : ''}`}>

@@ -68,3 +68,20 @@ arrowPlayer.setMode('all'); assert.equal(handleNewsArrow(key('ArrowRight'),arrow
 arrowPlayer.load([{en:'Title'},{en:'Only body.'}]); arrowPlayer.setMode('one'); handleNewsArrow(key('ArrowRight'),arrowPlayer); assert.equal(arrowPlayer.index,1);
 handleNewsArrow(key('ArrowLeft'),arrowPlayer); assert.equal(arrowPlayer.index,1);
 console.log('PASS: 뉴스 한 문장 반복 좌/우 이동·본문 순환·버튼 초점·일시정지 중 재생·늦은 이벤트·선택/입력/단축키 보호');
+
+for (const mode of ['all','one','none']) {
+  const titlePlayer=new Player(synth,text=>({text}),()=>{});
+  titlePlayer.load([{en:'Article heading'},{en:'Article body.'}]);
+  if (mode==='one') titlePlayer.setMode('one');
+  if (mode==='none') titlePlayer.setMode('all');
+  titlePlayer.click(1); const oldBody=spoken;
+  titlePlayer.toggle(); assert.equal(titlePlayer.state,'paused');
+  titlePlayer.click(0);
+  assert.equal(titlePlayer.index,0); assert.equal(titlePlayer.state,'playing');
+  assert.equal(titlePlayer.mode,mode); assert.equal(spoken.text,'Article heading');
+  oldBody.onend(); assert.equal(titlePlayer.index,0);
+  spoken.onend();
+  assert.equal(titlePlayer.index,mode==='one'?0:1);
+  assert.equal(spoken.text,mode==='one'?'Article heading':'Article body.');
+}
+console.log('PASS: 제목 클릭 재생·일시정지에서 제목 재시작·반복 모드 유지·이전 본문 종료 무시·제목 후 본문 진행');

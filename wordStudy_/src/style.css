@@ -136,3 +136,5 @@ html { scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
 @media (max-width:767px) {
   .news-picker select { border-color:#8b9f77; background:linear-gradient(#f2f7e9,#dbe8c3); }
 }
+
+.news-title-play { display:block; width:100%; text-align:left; font:inherit; color:inherit; border-radius:6px; }
