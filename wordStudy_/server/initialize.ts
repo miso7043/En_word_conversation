@@ -1,0 +1,20 @@
+import { readdir, readFile, stat } from 'node:fs/promises';
+import { join } from 'node:path';
+import { migrate } from 'drizzle-orm/node-postgres/migrator';
+import { parseLesson } from '../shared/lesson.ts';
+import { db, pool, importLesson } from './store.ts';
+export async function initialize() {
+  if (!process.env.DATABASE_URL) throw new Error('DATABASE_URL이 필요합니다.');
+  await migrate(db, { migrationsFolder: 'drizzle' });
+  for (const entry of await readdir('seed', { withFileTypes: true })) {
+    if (!entry.isFile() || !/\.json$/i.test(entry.name)) continue;
+    const path = join('seed', entry.name);
+    const [raw, info] = await Promise.all([readFile(path, 'utf8'), stat(path)]);
+    try {
+      await importLesson(parseLesson(entry.name, JSON.parse(raw.replace(/^\uFEFF/, '')), info.mtimeMs), 'skip');
+    } catch (error) {
+      throw new Error(`${entry.name} 가져오기 실패`, { cause: error });
+    }
+  }
+}
+export async function initializeAndClose() { try { await initialize(); } finally { await pool.end(); } }

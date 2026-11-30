@@ -168,3 +168,19 @@ React의 화면 유지 옵션은 학습 화면이 보이는 동안 재생·일�
 `dismiss_post.json`과 `words_for_blame_and_criticism.json`에서 제목의 someone·A/B를 실제 단어처럼 비교해 강조가 누락되는 것을 재현했습니다. 운영 등록 자료의 제목·대사가 로컬과 동일한 것도 확인했습니다. someone·somebody·something 및 문형의 A/B를 자리표시자로 해석하고, 과거분사+전치사 구문에서 목적어가 생략된 수동태를 인식하도록 React 강조 로직을 보완했습니다.
 
 `verify:highlight`에 두 자료의 대상 대사 23개를 로컬 JSON에 의존하지 않는 회귀 fixture로 추가했습니다. 구두점·접속사를 건너뛰는 오탐과 관사 A·고정 표기 B의 회귀도 검사합니다. `verify-highlight-patterns-browser.mjs`는 두 제목의 fallback 강조, 실제 mark 범위, 어두운·밝은 테마와 모바일 표시를 확인합니다. 원본 JSON이나 DB 자료는 수정하지 않으며, HTML 정적 버전의 기존 keyPhrase 처리와 구분합니다.
+
+
+## Next.js 이전 검증 방법 (2026-11-30)
+
+현재 wordStudy_는 Next.js App Router와 PostgreSQL을 사용한다. 위 Vite·fixture 서버 기록은 이전 버전의 이력이다. htmlVersion은 독립 실행 방식으로 유지한다.
+
+- Node 24에서 `npm ci`, `npm run build`, `npm run typecheck`, `npm run verify`, `npm run verify:highlight`, `npm run verify:news`를 수행한다.
+- 별도 일회용 PostgreSQL의 DATABASE_URL로 `npm run verify:api`, `npm run verify:news:api`를 수행한다. 기존 운영 DB 접속 정보를 검증 명령에 쓰지 않는다.
+- `PLAYWRIGHT_MODULE`을 설치된 Playwright index.mjs 경로로 설정하고 `npm run verify:next`를 실행하면 별도 DB를 자동 생성하여 실제 Next HTTP 로그인·OAuth state·뉴스 등록/편집/재시작·헤더 위조 차단을 검증한다. DB 생성 권한이 필요하며 테스트 DB는 종료 시 제거한다.
+- UI 회귀는 일회용 DB로 `npm start`한 뒤 `BASE_URL=http://127.0.0.1:43871`, `USE_FIXTURE=1`과 Playwright 경로를 지정하여 `scripts/verify-*-browser.mjs`를 실행한다. compact·desktop 검증에는 대화 자료가 하나 이상 필요하다. 빈 DB의 실패를 UI 오류로 간주하지 않는다. 문장·대화 반복은 모의 음성 엔진으로 검증한다.
+- 하위 경로는 별도 빌드 디렉터리에서 `APP_BASE_PATH=/enWordStudy npm run build` 후 같은 환경으로 실행하고 BASE_URL 끝에 /enWordStudy를 지정한다. `verify:next`도 같은 빌드·환경에서 실행한다.
+- `browser-preview.py`는 정적 HTML 전용 미리 보기 서버로 바뀌었다. Next.js 화면에 사용할 수 없다.
+
+확정된 검증 결과와 완료 커밋은 [이전 계획](nextjs-migration-plan.md)의 진행 기록에 남긴다.
+
+현재 작업 환경에는 Git에서 제외되는 htmlVersion/json/ 사본이 없어 기존 verify-html.mjs의 자료 존재 검사가 실패한다. HTML·JS·목록은 이전 전 백업과 동일하다. 위 Next.js 검증 통과와 HTML/CI 전체 통과를 구분한다. HTML 자료 목록을 빈 값으로 바꿔 검사를 우회하지 않는다.

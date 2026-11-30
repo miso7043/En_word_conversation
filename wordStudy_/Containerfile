@@ -1,20 +1,16 @@
 FROM docker.io/library/node:24-bookworm-slim AS build
 WORKDIR /app
 ARG APP_BASE_PATH=
-ENV APP_BASE_PATH=$APP_BASE_PATH API_INTERNAL_ORIGIN=http://api:43870 NEXT_TELEMETRY_DISABLED=1
+ENV APP_BASE_PATH=$APP_BASE_PATH NEXT_TELEMETRY_DISABLED=1
 COPY package.json package-lock.json ./
 RUN npm ci --no-audit --no-fund
 COPY . .
 RUN npm run build && npm prune --omit=dev --no-audit --no-fund
 
-FROM docker.io/library/node:24-bookworm-slim AS api
+FROM docker.io/library/node:24-bookworm-slim
 WORKDIR /app
-ENV NODE_ENV=production PORT=43870
+ENV NODE_ENV=production PORT=43871 NEXT_TELEMETRY_DISABLED=1
 COPY --from=build --chown=node:node /app /app
 USER node
-CMD ["node", "--experimental-transform-types", "server/index.ts"]
-
-FROM api AS web
-ENV PORT=43871
 EXPOSE 43871
-CMD ["node", "node_modules/next/dist/bin/next", "start", "--hostname", "0.0.0.0", "--port", "43871"]
+CMD ["node", "--experimental-transform-types", "server/index.ts"]

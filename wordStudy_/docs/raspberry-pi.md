@@ -1,6 +1,6 @@
 # 라즈베리파이 서버 배포
 
-`wordStudy_/`는 React 빌드 결과와 Fastify 백엔드를 하나의 앱 컨테이너에서 제공하고 PostgreSQL 17을 별도 컨테이너에서 실행합니다. 기본 웹 포트는 TCP 43871입니다. `htmlVersion/`은 별도 정적 실행 방식이며 이 배포 대상이 아닙니다.
+`wordStudy_/`는 React 빌드 결과와 Next.js 백엔드를 하나의 앱 컨테이너에서 제공하고 PostgreSQL 17을 별도 컨테이너에서 실행합니다. 기본 웹 포트는 TCP 43871입니다. `htmlVersion/`은 별도 정적 실행 방식이며 이 배포 대상이 아닙니다.
 
 ## 설치와 실행
 
@@ -33,7 +33,7 @@ sudo ufw allow 43871/tcp
 
 ```ini
 [Unit]
-Description=WordStudy React 및 Fastify PostgreSQL 서비스
+Description=WordStudy React 및 Next.js PostgreSQL 서비스
 Wants=network-online.target
 After=network-online.target
 

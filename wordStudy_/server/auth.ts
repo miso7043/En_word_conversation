@@ -1,6 +1,6 @@
 import { createHash, createPublicKey, randomBytes, scryptSync, timingSafeEqual, verify } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
-import type { FastifyInstance, FastifyRequest, FastifyReply } from 'fastify';
+import type { ApiRouter, ApiRequest, ApiReply } from './http.ts';
 import { publicOrigin as origin, route } from './paths.ts';
 import { pool, claimLegacyProgress } from './store.ts';
 
@@ -27,20 +27,20 @@ async function admins(): Promise<string[]> {
     return Array.isArray(config.adminGoogleIds) ? config.adminGoogleIds.filter((id: unknown) => typeof id === 'string') : [];
   } catch { return []; }
 }
-function cookie(request: FastifyRequest) {
+function cookie(request: ApiRequest) {
   const raw = request.headers.cookie?.split(';').map(value => value.trim()).find(value => value.startsWith('ws_session='));
   return raw?.slice('ws_session='.length) ?? '';
 }
-function setCookie(reply: FastifyReply, token: string, age: number) {
+function setCookie(reply: ApiReply, token: string, age: number) {
   reply.header('set-cookie', `ws_session=${token}; HttpOnly; SameSite=Lax; Path=/; Max-Age=${age}${origin.startsWith('https:') ? '; Secure' : ''}`);
 }
-export async function identity(request: FastifyRequest): Promise<Identity | null> {
+export async function identity(request: ApiRequest): Promise<Identity | null> {
   if (!authEnabled) return null;
   const { rows } = await pool.query('SELECT user_id, csrf FROM auth_sessions WHERE id=$1 AND expires_at>now()', [digest(cookie(request))]);
   const session = rows[0];
   return session?.user_id ? { sub: session.user_id, csrf: session.csrf, admin: (localEnabled && session.user_id === `local:${localId}`) || (await admins()).includes(session.user_id) } : null;
 }
-export async function requireUser(request: FastifyRequest, reply: FastifyReply) {
+export async function requireUser(request: ApiRequest, reply: ApiReply) {
   const user = await identity(request);
   if (!user) { reply.code(401).send({ message: '로그인이 필요합니다.' }); return null; }
   if (request.headers.origin !== origin || request.headers['x-csrf-token'] !== user.csrf) {
@@ -48,7 +48,7 @@ export async function requireUser(request: FastifyRequest, reply: FastifyReply) 
   }
   return user;
 }
-export async function requireAdmin(request: FastifyRequest, reply: FastifyReply) {
+export async function requireAdmin(request: ApiRequest, reply: ApiReply) {
   const user = await requireUser(request, reply);
   if (user && !user.admin) { reply.code(403).send({ message: '등록된 관리자만 사용할 수 있습니다.' }); return null; }
   return user;
@@ -75,11 +75,7 @@ export async function verifyGoogleToken(token: string, nonce: string) {
   return claims.sub as string;
 }
 const attempts = new Map<string, { count: number; until: number }>();
-export function registerAuth(app: FastifyInstance) {
-  app.addHook('onSend', async (request, reply, payload) => {
-    if (request.url.startsWith(route('/api/'))) reply.header('cache-control', 'no-store');
-    return payload;
-  });
+export function registerAuth(app: ApiRouter) {
   app.get(route('/api/auth/session'), async request => ({ enabled: authEnabled, user: await identity(request) }));
   app.post<{ Body: { username: string; password: string } }>(route('/api/auth/login'), {
     schema: { body: { type: 'object', required: ['username', 'password'], additionalProperties: false,

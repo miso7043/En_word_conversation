@@ -14,16 +14,14 @@ services:
       timeout: 3s
       retries: 30
     restart: always
-  api:
-    container_name: wordstudy-api
+  app:
+    container_name: wordStudy_
     build:
       context: .
       dockerfile: Containerfile
-      target: api
       args:
         APP_BASE_PATH: ${APP_BASE_PATH:-}
     environment:
-      PORT: 43870
       DATABASE_URL: postgresql://wordstudy:${WORDSTUDY_DB_PASSWORD:?Run ./start.sh first}@db:5432/wordstudy
       ENABLE_IMPORT: ${ENABLE_IMPORT:-0}
       ADMIN_USERNAME: ${ADMIN_USERNAME:-}
@@ -39,19 +37,8 @@ services:
       db:
         condition: service_healthy
     restart: always
-  app:
-    container_name: wordStudy_
-    build:
-      context: .
-      dockerfile: Containerfile
-      target: web
-      args:
-        APP_BASE_PATH: ${APP_BASE_PATH:-}
-    depends_on:
-      - api
     ports:
       - "${WORDSTUDY_PORT:-43871}:43871"
-    restart: always
 volumes:
   data:
     name: wordstudy-data

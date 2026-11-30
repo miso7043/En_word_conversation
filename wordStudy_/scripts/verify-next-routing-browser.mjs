@@ -22,6 +22,11 @@ try {
   assert.equal(response.status(), 200);
   assert.deepEqual(await response.json(), { ok: true });
   assert.match(response.headers()['cache-control'], /no-store/);
+  if (new URL(base).pathname !== '/') {
+    const root = new URL(base).origin;
+    assert.equal((await page.request.get(`${root}/api/health`)).status(), 404);
+    assert.match(await (await page.request.get(`${root}/`)).text(), /태환 블로그/);
+  }
   assert.deepEqual(errors, []);
   console.log('PASS: 직접 진입·쿼리·새로고침·브라우저 입력 보존·실제 health API·클라이언트 오류 없음');
 } finally { await browser.close(); }

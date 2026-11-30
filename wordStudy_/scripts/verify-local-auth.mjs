@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { scryptSync } from 'node:crypto';
-import Fastify from 'fastify';
+import { ApiRouter } from '../server/http.ts';
 process.env.ADMIN_USERNAME = 'test-admin';
 process.env.SESSION_SECRET = 's'.repeat(64);
 process.env.ADMIN_PASSWORD_HASH = `salt:${scryptSync('test-password', 'salt', 64).toString('hex')}`;
@@ -16,7 +16,13 @@ pool.query = async (sql, args) => {
   if (sql.startsWith('INSERT')) session = { user_id: args[1], csrf: args[2] };
   return { rows: sql.startsWith('SELECT') && session ? [session] : [] };
 };
-const app = Fastify();
+const app = new ApiRouter();
+app.inject = async ({ method = 'GET', url, headers = {}, payload }) => {
+  const response = await app.handle(new Request(`http://localhost:43871${url}`, { method,
+    headers: { ...headers, ...(payload ? { 'content-type': 'application/json' } : {}) }, body: payload ? JSON.stringify(payload) : undefined }));
+  const value = await response.text();
+  return { statusCode: response.status, headers: Object.fromEntries(response.headers), json: () => JSON.parse(value) };
+};
 registerAuth(app);
 app.post('/protected', async (req, reply) => await requireAdmin(req, reply));
 try {
@@ -36,4 +42,4 @@ try {
   for (let i = 0; i < 5; i++) assert.equal((await login('wrong')).statusCode, 401);
   assert.equal((await login('test-password')).statusCode, 429);
   console.log('PASS: scrypt·로그인 성공/실패·미인증 차단·Origin/CSRF·관리자 권한·시도 제한');
-} finally { pool.query = original; await app.close(); await pool.end(); }
+} finally { pool.query = original; await pool.end(); }

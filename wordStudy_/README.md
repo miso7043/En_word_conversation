@@ -1,6 +1,6 @@
 # Next.js 서버 버전 운영 안내
 
-1차 이전: Node 24·Next.js 16.4.6·React·Fastify API·PostgreSQL 17 버전입니다. 서버 없이 쓰는 `../htmlVersion/`과 실행 방식이 다릅니다. 학습 UI와 JSON 형식은 [루트 README](../README.md)를 참조하세요.
+Node 24·Next.js 16.4.6·React·PostgreSQL 17 버전입니다. 화면과 API가 하나의 Next.js 앱에서 실행됩니다. 서버 없이 쓰는 `../htmlVersion/`과 실행 방식이 다릅니다. 학습 UI와 JSON 형식은 [루트 README](../README.md)를 참조하세요.
 
 라즈베리파이 설치·방화벽·부팅 자동 실행은 [배포 안내](docs/raspberry-pi.md)를 참조하세요.
 
@@ -35,9 +35,13 @@ npm run build
 npm run verify
 ```
 
-1차는 Next.js 화면과 Fastify API를 별도 프로세스로 실행합니다. PostgreSQL용 `DATABASE_URL`을 설정한 터미널에서 `PORT=43870 npm run start:api`를 실행하고, 다른 터미널에서 `npm run dev`를 실행합니다. 화면 주소는 `http://localhost:43871`이며 `PUBLIC_ORIGIN`도 같은 출처로 지정합니다. 프로덕션 화면은 `npm run build` 후 `npm start`입니다.
+`DATABASE_URL`과 `PUBLIC_ORIGIN`을 설정한 뒤 `npm run dev`로 개발 서버를 실행합니다. 기본 포트는 43871이며 `PORT`로 바꿀 수 있습니다. 프로덕션은 `npm run build` 후 `npm start`입니다. 두 실행 방식 모두 기동 전에 마이그레이션과 미등록 seed 가져오기를 한 번 실행합니다. 요청에서 DB 초기화를 실행하지 않습니다.
 
-Next.js는 동일 출처 `/api/*`를 `API_INTERNAL_ORIGIN`(기본 `http://127.0.0.1:43870`)으로 전달합니다. 하위 경로는 두 프로세스에 같은 `APP_BASE_PATH`를 지정하고 그 값으로 다시 빌드합니다. Compose는 외부에 Next.js만 공개하며 기존 DB 볼륨을 유지합니다. 브라우저 검증은 Next.js 실행 주소를 `BASE_URL`로 지정합니다. 자료 백업과 단계별 완료 조건은 [이전 계획](../docs/nextjs-migration-plan.md)을 참조하세요.
+화면과 API는 같은 Next.js 프로세스에 있습니다. `server/index.ts`가 Next.js를 기동하고, 실제 연결 주소를 덮어쓸 수 없는 내부 헤더로 전달하여 로그인 시도 제한에 사용합니다. 프록시 뒤에서는 프록시의 연결 주소를 기준으로 제한하므로 한 프록시를 공유하는 로그인 실패 횟수도 합산됩니다. 직접 `next start`를 실행하면 초기화와 이 헤더 처리를 건너뛰므로 반드시 `npm start`를 사용하세요.
+
+`APP_BASE_PATH=/enWordStudy`를 사용할 때는 빌드와 실행에 같은 값을 지정합니다. `PUBLIC_ORIGIN`에는 경로 없는 출처만 지정합니다. 모든 API 응답은 `no-store`이며 DB·인증 비밀값은 서버에서만 사용합니다. Compose는 앱과 PostgreSQL만 실행하고 기존 `wordstudy-data` 볼륨을 유지합니다. 브라우저 검증은 Next.js 실행 주소를 `BASE_URL`로 지정합니다.
+
+Python `browser-preview.py`는 정적 HTML 검증용 보조 서버입니다. `http://127.0.0.1:43879/conversation.html`로 접속합니다. Next.js 화면은 이 서버에서 제공하지 않으며 Next.js 실행 주소에서 검증합니다. 자료 백업, 1차 독립 실행 이력과 롤백 조건은 [이전 계획](../docs/nextjs-migration-plan.md)을 참조하세요.
 
 ### 제공하는 API
 
@@ -54,7 +58,7 @@ Next.js는 동일 출처 `/api/*`를 `API_INTERNAL_ORIGIN`(기본 `http://127.0.
 
 | 위치 | 역할 |
 | --- | --- |
-| `app/layout.tsx`, `app/client.tsx`, `src/StudyApp.tsx` | 스타일과 ToastProvider를 연결하고 앱을 실행하는 진입점 |
+| `app/layout.tsx`, `app/client.tsx`, `src/StudyApp.tsx` | 스타일과 클라이언트 전용 앱·ToastProvider를 연결하는 진입점 |
 | `src/App.tsx` | 대화연습·문장읽기·관리자 화면과 목록/선택 팝업을 조립 |
 | `src/components/` | 재생 바, 대화 카드, 자료 목록/항목, 선택 팝업, 상단 메뉴, 문장읽기, 관리자 화면/가져오기 결과 등 작은 화면 컴포넌트 |
 | `src/hooks/useStudyApp.ts` | 로그인 상태, 자료 조회, 선택·연속 재생, 진도·관리자 학습 기록 |
@@ -102,7 +106,7 @@ Next.js는 동일 출처 `/api/*`를 `API_INTERNAL_ORIGIN`(기본 `http://127.0.
 
 일반 숙어는 핵심 단어의 순서를 유지하면서 내용어 앞에 삽입된 관사·정도 표현·내장 목록의 수식어를 최대 6단어까지 허용합니다. `put pressure on`은 `put a lot of pressure on`, `put so much pressure on`, `put extra pressure on`을, `a punch in the gut`은 `a total/real/huge/tough punch in the gut`을 강조합니다. 삽입된 수식어까지 함께 강조하며 문장부호나 별도 절을 건너뛰지는 않습니다. 모든 임의의 삽입을 허용하는 것은 아니며, 목록에 없는 수식어는 `keyPhrase`로 지정해 보완할 수 있습니다.
 
-`npm run build`는 TypeScript의 미사용 선언·매개변수 검사도 실행합니다. 현재 직접 의존성은 React·Fastify·PostgreSQL 접근과 프런트 빌드에 필요한 패키지로 구성됩니다.
+`npm run build`는 TypeScript의 미사용 선언·매개변수 검사도 실행합니다. 현재 직접 의존성은 React·Next.js·PostgreSQL 접근과 프런트 빌드에 필요한 패키지로 구성됩니다.
 
 적용된 `drizzle/` 마이그레이션 이력은 수정하지 않습니다. 과거 DB에 남은 추가 메타데이터 열은 보존하지만 현재 ORM 스키마·API·가져오기에서는 읽거나 갱신하지 않습니다. 기존 학습 JSON과 진도 데이터는 그대로 유지합니다.
 

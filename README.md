@@ -1,13 +1,13 @@
 # 영어 대화 연습 · English Conversation Practice
 
-영어 대화를 읽고 듣고 내 역할을 연습하는 한국어 학습 도구입니다. 재생은 브라우저의 음성 합성(`speechSynthesis`)을 사용합니다. React 서버 버전은 로그인 없이 공개 자료를 재생하고, 등록한 Google 관리자만 자료를 가져오거나 갱신합니다. HTML 버전은 기기에서 JSON 자료를 직접 엽니다.
+영어 대화를 읽고 듣고 내 역할을 연습하는 한국어 학습 도구입니다. 재생은 브라우저의 음성 합성(`speechSynthesis`)을 사용합니다. Next.js 서버 버전은 로그인 없이 공개 자료를 재생하고, 등록한 Google 관리자만 자료를 가져오거나 갱신합니다. HTML 버전은 기기에서 JSON 자료를 직접 엽니다.
 
 ![React 버전 학습 화면](docs/images/react-desktop.png)
 
-| 구분 | HTML 버전 | React 서버 버전 |
+| 구분 | HTML 버전 | Next.js 서버 버전 |
 | --- | --- | --- |
 | 위치 | [`htmlVersion/`](htmlVersion/) | [`wordStudy_/`](wordStudy_/) |
-| 실행 | HTML 직접 열기 또는 정적 서버 | Node 24·Next.js·Fastify API·PostgreSQL 17, Podman Compose |
+| 실행 | HTML 직접 열기 또는 정적 서버 | Node 24·Next.js·PostgreSQL 17, Podman Compose |
 | 자료 | JSON 폴더·내장 자료·정적 목록 | DB·관리자 JSON 가져오기 |
 | 진도 | 브라우저별 저장 | 익명은 브라우저별, Google 로그인은 계정별 DB |
 | 관리 | 기기에서 선택한 파일 읽기 | `/administration`에서 인증·권한 검사 |
@@ -15,7 +15,7 @@
 
 ## 영어뉴스 통합
 
-React 서버 앱은 **대화연습 / 문장읽기 / 영어뉴스** 세 탭으로 구성합니다. 최종 도메인은 `https://english-study.thyoon7043.com/`입니다. 데이터 이관·기사 등록·도메인 전환과 이전 서비스 종료 절차는 [통합 운영 안내](wordStudy_/docs/news-integration.md)를 따릅니다. 새 도메인 검증 전에는 기존 운영 주소를 유지합니다.
+Next.js 서버 앱은 **대화연습 / 문장읽기 / 영어뉴스** 세 탭으로 구성합니다. 최종 도메인은 `https://english-study.thyoon7043.com/`입니다. 데이터 이관·기사 등록·도메인 전환과 이전 서비스 종료 절차는 [통합 운영 안내](wordStudy_/docs/news-integration.md)를 따릅니다. 새 도메인 검증 전에는 기존 운영 주소를 유지합니다.
 
 ## Next.js 이전 계획
 
@@ -36,7 +36,7 @@ python3 -m http.server 8765 --bind 127.0.0.1
 
 정적 서버는 `lessons.json`을 우선 사용하고 목록이 없으면 디렉터리 목록을 탐색합니다. 새 자료를 Git에 추가한 뒤 저장소 루트에서 `python3 scripts/update-html-manifest.py`로 목록을 갱신하세요. 이 명령은 Git이 추적하는 JSON만 포함합니다. HTML 자료와 React의 seed·DB는 자동 동기화하지 않습니다.
 
-### React 서버 버전
+### Next.js 서버 버전
 
 Podman, Compose 제공자, OpenSSL이 필요합니다. 처음 설치·빌드할 때는 인터넷이 필요합니다.
 
