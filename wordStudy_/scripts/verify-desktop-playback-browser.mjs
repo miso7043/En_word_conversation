@@ -21,7 +21,7 @@ try {
   await page.route('**/api/lessons',route=>route.fulfill({json:[lesson]}));
   for(const width of [768,1024,1440]) {
     await page.setViewportSize({width,height:844});
-    await page.goto(base);
+    await page.goto(base); await page.waitForLoadState('networkidle');
     await page.locator('#lesson-title').waitFor();
     const bar=page.getByRole('region',{name:'음성 제어',exact:true});
     const initial=await bar.boundingBox();
@@ -38,7 +38,7 @@ try {
     assert.equal(await page.getByRole('navigation',{name:'대화 목록',exact:true}).count(),0);
     assert.ok((await page.locator('.desktop-lessons').boundingBox()).width<=65);
     assert.ok((await page.locator('.lesson-content').boundingBox()).width-contentBefore.width>=250);
-    await page.reload();
+    await page.reload(); await page.waitForLoadState('networkidle');
     await page.getByRole('button',{name:'목록 펼치기',exact:true}).waitFor();
     await page.getByRole('button',{name:'목록 펼치기',exact:true}).click();
     await page.getByRole('navigation',{name:'대화 목록',exact:true}).waitFor();
@@ -69,7 +69,7 @@ try {
   await settings.getByLabel('한국어 설명 읽기',{exact:true}).uncheck();
   await settings.getByRole('status').filter({hasText:'한국어 설명 읽기 끔'}).waitFor();
   await page.keyboard.press('Escape');
-  await page.reload();
+  await page.reload(); await page.waitForLoadState('networkidle');
   await bar.getByRole('button',{name:'재생',exact:true}).click();
   await page.waitForFunction(()=>window.spoken.length===1);
   assert.equal(await page.evaluate(()=>window.spoken[0].lang),'en-US','설정 해제 저장');
@@ -81,7 +81,7 @@ try {
   await page.getByRole('button',{name:'목록 접기',exact:true}).click();
   await page.screenshot({path:'/tmp/wordstudy-desktop-collapsed.png'});
   await page.unroute('**/api/lessons');
-  await page.goto(base);
+  await page.goto(base); await page.waitForLoadState('networkidle');
   await page.locator('[id^="line-"]').last().waitFor();
   await page.evaluate(()=>window.scrollTo(0,document.documentElement.scrollHeight));
   const actualLast=await page.locator('[id^="line-"]').last().boundingBox();

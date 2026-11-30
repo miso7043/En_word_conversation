@@ -24,7 +24,7 @@ try {
   }
   for (const width of [1440,390]) {
     await page.setViewportSize({width,height:844});
-    await page.goto(process.env.BASE_URL ?? 'http://127.0.0.1:43879');
+    await page.goto(process.env.BASE_URL ?? 'http://127.0.0.1:43879'); await page.waitForLoadState('networkidle');
     const card = page.locator('.conversation-card').first();
     const repeat = card.getByRole('button',{name:'1번째 대화 반복',exact:true});
     await repeat.waitFor();

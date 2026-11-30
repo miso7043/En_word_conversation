@@ -82,7 +82,7 @@ try {
  const errors=[];page.on('pageerror',error=>errors.push(error.message));
  await page.route('**/api/lessons',route=>route.fulfill({json:fixtures.map(({marks,...lesson})=>lesson)}));
  await page.route('**/api/auth/session',route=>route.fulfill({json:{enabled:false,user:null}}));
- await page.goto(process.env.BASE_URL ?? 'http://127.0.0.1:43879');
+ await page.goto(process.env.BASE_URL ?? 'http://127.0.0.1:43879'); await page.waitForLoadState('networkidle');
  for(const fixture of fixtures) {
   await page.locator('.desktop-lessons').getByRole('button',{name:fixture.title,exact:true}).click();
   for(let i=0;i<fixture.marks.length;i++) {

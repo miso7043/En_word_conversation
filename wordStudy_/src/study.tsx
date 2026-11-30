@@ -6,15 +6,18 @@ export type Settings = { rate: number; repeat: number; hideEnglish: boolean; hid
   role: string; wake: boolean; readDescription: boolean };
 const defaults: Settings = { rate: .95, repeat: 1, hideEnglish: false, hideMeaning: false, role: '', wake: true, readDescription: true };
 export function useSettings() {
-  const [settings, setSettings] = useState<Settings>(() => {
+  function loadSettings(): Settings {
     const raw = readStored<Partial<Settings>>('study-settings-v1', {});
     return { ...defaults, rate: clamp(raw?.rate, .5, 1.5, .95), repeat: Math.round(clamp(raw?.repeat, 1, 10, 1)),
       readDescription: raw.readDescription !== false,
       hideEnglish: raw.hideEnglish === true, hideMeaning: raw.hideMeaning === true, wake: raw.wake !== false };
-  });
+  }
+  const [settings, setSettings] = useState<Settings>(defaults);
+  const [ready, setReady] = useState(false);
+  useEffect(() => { setSettings(loadSettings()); setReady(true); }, []);
   useEffect(() => {
-    writeStored('study-settings-v1', { ...settings, role: '' });
-  }, [settings]);
+    if (ready) writeStored('study-settings-v1', { ...settings, role: '' });
+  }, [settings, ready]);
   return [settings, setSettings] as const;
 }
 function clamp(value: unknown, min: number, max: number, fallback: number) { return typeof value === 'number' && Number.isFinite(value) ? Math.min(max, Math.max(min, value)) : fallback; }

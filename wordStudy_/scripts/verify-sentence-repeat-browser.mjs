@@ -23,7 +23,7 @@ try {
     } });
   });
   await page.route('**/api/lessons', route => route.fulfill({ json: [] }));
-  await page.goto(process.env.BASE_URL ?? 'http://127.0.0.1:43879');
+  await page.goto(process.env.BASE_URL ?? 'http://127.0.0.1:43879'); await page.waitForLoadState('networkidle');
   await page.getByRole('button', { name: '문장읽기', exact: true }).click();
   const input = page.getByLabel('영어 문장', { exact: true });
   const option = page.getByRole('checkbox', { name: '한 문장씩 반복', exact: true });

@@ -14,7 +14,7 @@ try {
   const lessons=['First','Second'].map(title=>({id:title+'.json',title,position:0,date:null,description:[],conversations:[{title:'대화',description:[],lines:[{speaker:'A',text:title+' line.'}]}]}));
   await page.route('**/api/lessons',route=>route.fulfill({json:lessons}));
   await page.route('**/api/study-completions',route=>{completions.push(route.request().postDataJSON());return route.fulfill({json:{studyCount:1}});});
-  await page.goto(process.env.BASE_URL ?? 'http://127.0.0.1:43879');
+  await page.goto(process.env.BASE_URL ?? 'http://127.0.0.1:43879'); await page.waitForLoadState('networkidle');
   const bar=page.getByRole('region',{name:'음성 제어',exact:true});
   const play=bar.getByRole('button',{name:'재생',exact:true});
   await play.waitFor();assert.equal(await play.isEnabled(),true);

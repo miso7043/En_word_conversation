@@ -18,7 +18,7 @@ try {
   await page.route('**/api/memorized',route=>{changes.push(route.request().postDataJSON());return route.fulfill({json:{memorized:false}});});
   for(const identity of [null,{sub:'member',admin:false,csrf:'fixture'},{sub:'admin',admin:true,csrf:'fixture'}]) {
     user=identity;events=[];changes=[];
-    await page.goto(process.env.BASE_URL ?? 'http://127.0.0.1:43879');
+    await page.goto(process.env.BASE_URL ?? 'http://127.0.0.1:43879'); await page.waitForLoadState('networkidle');
     const bar=page.getByRole('region',{name:'음성 제어',exact:true});
     await bar.getByRole('button',{name:'재생',exact:true}).waitFor();
     const admin=!!identity?.admin;

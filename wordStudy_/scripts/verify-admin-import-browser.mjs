@@ -30,13 +30,13 @@ try {
     lessons.push({ ...payload.data, id: payload.name, position: 0 });
     return route.fulfill({ json: { id: payload.name, status: 'added' } });
   });
-  await page.goto(`${base}/administration`);
+  await page.goto(`${base}/administration`); await page.waitForLoadState('networkidle');
   await page.getByLabel('아이디', { exact: true }).fill('fixture-admin');
   await page.getByLabel('비밀번호', { exact: true }).fill('fixture-password');
   await page.getByRole('button', { name: '로그인', exact: true }).click();
   await page.getByText('로그인 검증 실패', { exact: true }).waitFor();
   admin = true;
-  await page.goto(`${base}/administration`);
+  await page.goto(`${base}/administration`); await page.waitForLoadState('networkidle');
   await page.getByText('등록된 리스트 (1)', { exact: true }).waitFor();
   const data = { title: '새 자료', description: ['검증 설명'], conversations: [] };
   await page.getByLabel('파일 등록', { exact: true }).setInputFiles({ name: 'new.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(data)) });
@@ -74,7 +74,7 @@ try {
   const beforeInvalid=imports.length;
   await page.getByLabel('파일 등록',{exact:true}).setInputFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from('{"title":"bad",}')});
   await report.getByText('가져오지 못한 파일 (1개)',{exact:true}).waitFor();assert.equal(imports.length,beforeInvalid);await closeReport();
-  await page.goto(base);
+  await page.goto(base); await page.waitForLoadState('networkidle');
   await page.locator('#lesson-title').waitFor();
   assert.equal(await page.locator('input[type=file]').count(), 0);
   assert.deepEqual(errors, []);

@@ -43,6 +43,14 @@ npm run verify
 
 Python `browser-preview.py`는 정적 HTML 검증용 보조 서버입니다. `http://127.0.0.1:43879/conversation.html`로 접속합니다. Next.js 화면은 이 서버에서 제공하지 않으며 Next.js 실행 주소에서 검증합니다. 자료 백업, 1차 독립 실행 이력과 롤백 조건은 [이전 계획](../docs/nextjs-migration-plan.md)을 참조하세요.
 
+### 대화연습·영어뉴스 서버 렌더링
+
+초기 요청에서 서버가 공개 DB 자료를 조회하여 제목·영문·한국어 해석을 HTML로 제공합니다. `?tab=news&article=기사ID`로 기사를, `?lesson=자료ID`로 대화를 직접 열 수 있습니다. JavaScript가 꺼져 있어도 본문과 대체 이동 링크를 읽을 수 있습니다. 문장읽기의 개인 입력문·진도·설정은 브라우저에 남기고 hydration 후 복원합니다.
+
+서버 스냅샷에는 관리자 학습 횟수·암기 상태·계정 진도·인증 정보를 포함하지 않습니다. 로그인 후 API를 통해 권한에 맞는 데이터를 불러옵니다. 페이지는 요청마다 렌더링하며 DB 변경을 다음 요청에 반영합니다. 음성·반복·키보드·화면 유지는 브라우저에서 동작합니다.
+
+`DATABASE_URL`을 일회용 PostgreSQL로 지정하고 `npm run verify:ssr`를 실행하면 임시 DB를 생성하여 초기 HTML·선택 URL·관리 정보 비노출·이스케이프·DB 갱신 반영을 검사합니다. `PLAYWRIGHT_MODULE`을 지정하면 JavaScript 비활성·hydration·기존 저장값 보존도 검사합니다. 운영 DB 접속 정보를 검증 명령에 사용하지 않습니다.
+
 ### 제공하는 API
 
 - `POST /api/auth/login` (아이디·비밀번호), `GET /api/auth/session`, `GET /api/auth/login`, `GET /api/auth/callback`, `POST /api/auth/logout`

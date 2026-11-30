@@ -18,7 +18,7 @@ try {
   });
   for (const width of [320, 390, 768, 1440]) {
     await page.setViewportSize({ width, height: 844 });
-    await page.goto(base);
+    await page.goto(base); await page.waitForLoadState('networkidle');
     const bar = page.getByRole('region', { name: '음성 제어', exact: true });
     await bar.getByRole('button', { name: '재생', exact: true }).waitFor();
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, `가로 넘침 ${width}`);
@@ -39,7 +39,7 @@ try {
     }
   }
   await page.setViewportSize({ width:390, height:844 });
-  await page.goto(base);
+  await page.goto(base); await page.waitForLoadState('networkidle');
   const bar = page.getByRole('region', { name:'음성 제어', exact:true });
   await bar.getByLabel('반복 재생', { exact:true }).check();
   await page.getByRole('status').filter({ hasText:'반복 재생 켬' }).waitFor();
@@ -47,7 +47,7 @@ try {
   await page.getByRole('status').filter({ hasText:'반복 재생 끔' }).waitFor();
   await bar.getByRole('button', { name:/연속 재생 방향/ }).click();
   const direction = await bar.getByRole('button', { name:/연속 재생 방향/ }).getAttribute('aria-label');
-  await page.reload();
+  await page.reload(); await page.waitForLoadState('networkidle');
   await bar.getByRole('button', { name:direction, exact:true }).waitFor();
   assert.equal(await page.getByRole('button', { name:'밝게', exact:true }).count(), 0);
   assert.equal(await page.getByRole('button', { name:'어둡게', exact:true }).count(), 0);

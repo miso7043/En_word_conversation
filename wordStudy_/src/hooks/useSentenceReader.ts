@@ -6,7 +6,8 @@ const sentenceSegmenter = new Intl.Segmenter('en', { granularity: 'sentence' });
 export function useSentenceReader(settings: Settings) {
   const [paused, setPaused] = useState(false);
   const config = useRef(settings); config.current = settings;
-  const [text, setText] = useState(() => { try { return localStorage.getItem('sentence-reader-text') ?? ''; } catch { return ''; } });
+  const [text, setText] = useState('');
+  useEffect(() => { try { setText(localStorage.getItem('sentence-reader-text') ?? ''); } catch { /* 저장소 접근 실패 시 빈 입력 유지 */ } }, []);
   const sentences = useMemo(() => text.split(/\r?\n/).flatMap(line =>
     Array.from(sentenceSegmenter.segment(line), part => part.segment.trim()).filter(Boolean)
   ), [text]);
@@ -15,13 +16,14 @@ export function useSentenceReader(settings: Settings) {
   const [sentenceIndex, setSentenceIndex] = useState(0);
   const currentSentence = useRef(0);
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
+  const [voicesReady, setVoicesReady] = useState(false);
   const [playing, setPlaying] = useState(false);
   const [message, setMessage] = useState('');
   const [repeat, setRepeat] = useState(false);
   const repeating = useRef(false);
   const active = useRef<SpeechSynthesisUtterance | null>(null);
   const previousVoice = useRef('');
-  const synth = window.speechSynthesis;
+  const synth = typeof window === 'undefined' ? undefined : window.speechSynthesis;
   const voiceKey = (voice: SpeechSynthesisVoice) => voice.voiceURI || `${voice.name}:${voice.lang}`;
 
   useEffect(() => {
@@ -31,6 +33,7 @@ export function useSentenceReader(settings: Settings) {
         if (/^en(?:[-_]|$)/i.test(voice.lang)) found.set(voiceKey(voice), voice);
       }
       setVoices([...found.values()]);
+      setVoicesReady(true);
     }
     function cancel() {
       if (active.current) {
@@ -94,12 +97,12 @@ export function useSentenceReader(settings: Settings) {
       setPaused(false);
       setMessage('음성 재생 중 오류가 발생했습니다.');
     };
-    if (synth.paused) synth.resume();
-    synth.speak(utterance);
+    if (synth?.paused) synth?.resume();
+    synth?.speak(utterance);
   }
 
   const wakeStatus = useWakeLock(settings.wake);
-  const status = paused ? '일시정지됨' : message || (!synth ? '이 브라우저는 음성 재생을 지원하지 않습니다.'
+  const status = paused ? '일시정지됨' : message || (!voicesReady ? '' : !synth ? '이 브라우저는 음성 재생을 지원하지 않습니다.'
     : voices.length ? `사용 가능한 영어 목소리 ${voices.length}개 · 재생할 때 무작위로 선택합니다.`
       : '사용 가능한 영어 목소리가 아직 없습니다.');
 
@@ -109,7 +112,7 @@ export function useSentenceReader(settings: Settings) {
       return;
     }
     if (playing) {
-      if (paused) synth.resume(); else synth.pause();
+      if (paused) synth?.resume(); else synth?.pause();
       setPaused(!paused);
     } else {
       if (singleRepeating.current) playSentence(currentSentence.current);

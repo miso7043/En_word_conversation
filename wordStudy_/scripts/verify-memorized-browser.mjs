@@ -17,7 +17,7 @@ try {
     lessons.find(item => item.id === id).memorized = memorized;
     await route.fulfill({ json: { memorized } });
   });
-  await page.goto(process.env.TEST_URL ?? 'http://127.0.0.1:43871');
+  await page.goto(process.env.TEST_URL ?? 'http://127.0.0.1:43871'); await page.waitForLoadState('networkidle');
   await page.getByRole('button', { name: '자료 선택', exact: true }).click();
   const nav = page.getByRole('navigation', { name: '대화 목록', exact: true });
   const titles = () => nav.locator('button').evaluateAll(items => items.map(item => item.firstChild.textContent.trim()));
@@ -27,7 +27,7 @@ try {
   await nav.getByLabel('New Memorized', { exact: true }).click();
   await page.waitForFunction(() => document.querySelector('nav[aria-label="대화 목록"] button')?.textContent.trim().startsWith('Old'));
   assert.deepEqual(await titles(), ['Old', 'New', 'Middle']);
-  await page.reload();
+  await page.reload(); await page.waitForLoadState('networkidle');
   await page.getByRole('button', { name: '자료 선택', exact: true }).click();
   await nav.getByLabel('New Memorized', { exact: true }).waitFor();
   assert.equal(await nav.getByLabel('New Memorized', { exact: true }).isChecked(), true);

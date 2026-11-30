@@ -22,7 +22,7 @@ try {
     } } });
   });
   await page.route('**/api/lessons', route => route.fulfill({ json: [] }));
-  await page.goto(process.env.BASE_URL ?? 'http://127.0.0.1:43879');
+  await page.goto(process.env.BASE_URL ?? 'http://127.0.0.1:43879'); await page.waitForLoadState('networkidle');
   await page.getByRole('button', { name: '문장읽기', exact: true }).click();
   await page.waitForFunction(() => window.wakeTest.locks.some(lock => !lock.released));
   const activeCount = () => page.evaluate(() => window.wakeTest.locks.filter(lock => !lock.released).length);
@@ -52,7 +52,7 @@ try {
   await dialog.getByRole('checkbox', { name: '화면 유지', exact: true }).uncheck();
   assert.equal(await activeCount(), 0, '옵션 해제 시 반환');
   await dialog.getByRole('button', { name: '닫기', exact: true }).click();
-  await page.reload();
+  await page.reload(); await page.waitForLoadState('networkidle');
   await page.getByRole('button', { name: '문장읽기', exact: true }).click();
   assert.equal(await activeCount(), 0, '저장한 끄기 설정 유지');
   dialog = await settings();

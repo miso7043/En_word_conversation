@@ -1,7 +1,6 @@
-import { appBaseUrl } from '../basePath';
 import { useEffect, useRef, useState } from 'react';
 import type { Lesson } from '../../shared/lesson';
-import type { User, StudyPage, PlaybackOrder, SelectionModifiers } from '../types';
+import type { User, StudyPage, PlaybackOrder, SelectionModifiers, InitialStudyData } from '../types';
 import { api, setCsrfToken } from '../api';
 import { useToast } from '../ui';
 import { useSettings } from '../study';
@@ -14,20 +13,26 @@ function pageFromAddress(): StudyPage {
   return tab === 'news' || tab === 'sentences' ? tab : 'dialogues';
 }
 
-export function useStudyApp() {
+export function useStudyApp(initial: InitialStudyData = {}) {
   const notify = useToast();
-  const administration = location.pathname === `${appBaseUrl}administration`;
+  const administration = initial.administration === true;
   const [user, setUser] = useState<User | null>(null);
   const [authReady, setAuthReady] = useState(false);
   const [authEnabled, setAuthEnabled] = useState(false);
   const [settings, changeSettings] = useSettings();
-  const [sidebarCollapsed, setSidebarCollapsed] = useState(() => readStored<boolean>('sidebar-collapsed-v1', false) === true);
-  useEffect(() => { writeStored('sidebar-collapsed-v1', sidebarCollapsed); }, [sidebarCollapsed]);
-  const [order, setOrder] = useState<PlaybackOrder>(() => readStored<string>('playlist-order-v1', 'reverse') === 'forward' ? 'forward' : 'reverse');
-  const scope = user?.sub ?? 'anonymous';
-  const [page, setPage] = useState<StudyPage>(() => pageFromAddress());
+  const [preferencesReady, setPreferencesReady] = useState(false);
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
   useEffect(() => {
-    const changed = () => { setAutoPlay(false); setPage(pageFromAddress()); };
+    setSidebarCollapsed(readStored<boolean>('sidebar-collapsed-v1', false) === true);
+    setOrder(readStored<string>('playlist-order-v1', 'reverse') === 'forward' ? 'forward' : 'reverse');
+    setPreferencesReady(true);
+  }, []);
+  useEffect(() => { if (preferencesReady) writeStored('sidebar-collapsed-v1', sidebarCollapsed); }, [sidebarCollapsed, preferencesReady]);
+  const [order, setOrder] = useState<PlaybackOrder>('reverse');
+  const scope = user?.sub ?? 'anonymous';
+  const [page, setPage] = useState<StudyPage>(initial.page ?? 'dialogues');
+  useEffect(() => {
+    const changed = () => { setAutoPlay(false); setPage(pageFromAddress()); setSelectedId(new URL(location.href).searchParams.get('lesson') ?? ''); };
     window.addEventListener('popstate', changed);
     return () => window.removeEventListener('popstate', changed);
   }, []);
@@ -37,20 +42,21 @@ export function useStudyApp() {
     if (value === 'dialogues') url.searchParams.delete('tab');
     else url.searchParams.set('tab', value);
     url.searchParams.delete('article');
+    url.searchParams.delete('lesson');
     history.pushState(null, '', url);
     setAutoPlay(false);
     setPage(value);
   }
-  const [lessons, setLessons] = useState<Lesson[]>([]);
+  const [lessons, setLessons] = useState<Lesson[]>(initial.lessons ?? []);
   const orderedLessons = user?.admin ? [...lessons].sort((a, b) => Number(!!a.memorized) - Number(!!b.memorized)) : lessons;
   const [memorizedPending, setMemorizedPending] = useState<Set<string>>(new Set());
-  const [selectedId, setSelectedId] = useState('');
+  const [selectedId, setSelectedId] = useState(initial.lessonId ?? '');
   const [session, setSession] = useState(0);
   const [autoPlay, setAutoPlay] = useState(false);
   const [repeat, setRepeat] = useState(false);
   const [checkedIds, setCheckedIds] = useState<Set<string>>(() => new Set());
   const selectionAnchor = useRef<string | null>(null);
-  const [status, setStatus] = useState('대화 목록을 불러오는 중입니다.');
+  const [status, setStatus] = useState(initial.administration ? '' : initial.lessons ? (initial.lessons.length ? '' : '등록된 대화가 없습니다.') : '대화 목록을 불러오는 중입니다.');
   const [progressError, setProgressError] = useState('');
   const [canImport, setCanImport] = useState(false);
   const pending = useRef<Promise<unknown>>(Promise.resolve());
@@ -60,7 +66,7 @@ export function useStudyApp() {
   const playlist = selectedPlaylist(orderedLessons, checkedIds, order);
   const allChecked = lessons.length > 0 && playlist.length === lessons.length;
   useEffect(() => { if (authReady) writeStored(`selection-v1:${scope}`, [...checkedIds]); }, [checkedIds]);
-  useEffect(() => { writeStored('playlist-order-v1', order); }, [order]);
+  useEffect(() => { if (preferencesReady) writeStored('playlist-order-v1', order); }, [order, preferencesReady]);
 
   function checkLesson(id: string, event: SelectionModifiers) {
     const anchor = selectionAnchor.current;
@@ -74,6 +80,9 @@ export function useStudyApp() {
   function selectLesson(id: string) {
     setAutoPlay(false);
     setSelectedId(id); changeSettings({ ...settings, role: '' });
+    const url = new URL(location.href);
+    url.searchParams.set('lesson', id);
+    history.pushState(null, '', url);
   }
 
   function startSelected() {

@@ -29,6 +29,8 @@ export function Icon({ name }: { name: IconName }) {
 const ToastContext = createContext<(message: string) => void>(() => {});
 export const useToast = () => useContext(ToastContext);
 export function ToastProvider({ children }: { children: ReactNode }) {
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
   const [toast, setToast] = useState<{ message: string; sequence: number; target: Element } | null>(null);
   const notify = useCallback((message: string) => setToast(previous => ({ message, sequence: (previous?.sequence ?? 0) + 1, target: document.querySelector('dialog[open]') ?? document.body })), []);
   useEffect(() => {
@@ -36,5 +38,5 @@ export function ToastProvider({ children }: { children: ReactNode }) {
     const timer = setTimeout(() => setToast(null), 2600);
     return () => clearTimeout(timer);
   }, [toast]);
-  return <ToastContext.Provider value={notify}>{children}{createPortal(<div className="setting-toast" role="status" aria-live="polite" aria-atomic="true">{toast && <span key={toast.sequence}>{toast.message}</span>}</div>, toast?.target ?? document.body)}</ToastContext.Provider>;
+  return <ToastContext.Provider value={notify}>{children}{mounted && createPortal(<div className="setting-toast" role="status" aria-live="polite" aria-atomic="true">{toast && <span key={toast.sequence}>{toast.message}</span>}</div>, toast?.target ?? document.body)}</ToastContext.Provider>;
 }

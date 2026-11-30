@@ -14,11 +14,12 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   const coverage = useRef<number | null>(null);
   const studied = useRef(options.onStudied);
   studied.current = options.onStudied;
-  const synth = window.speechSynthesis;
+  const synth = typeof window === 'undefined' ? undefined : window.speechSynthesis;
   const flat = useMemo(() => lesson.conversations.flatMap((dialogue, group) =>
     dialogue.lines.map(line => ({ ...line, group })),
   ), [lesson]);
   const [voices, setVoices] = useState<SpeechSynthesisVoice[]>([]);
+  const [voicesReady, setVoicesReady] = useState(false);
   const [mode, setMode] = useState<Mode>('idle');
   const [loopLine, setLoopLine] = useState<number | null>(null);
   const loopTarget = useRef<number | null>(null);
@@ -76,6 +77,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
         lastReport = signature;
       }
       setVoices(eligible);
+      setVoicesReady(true);
     }
     function cancel() { clearConversationRepeat(); clearLineRepeat(); clearIntroduction(); changeMode('idle'); cancelSpeech(); }
     refresh();
@@ -127,7 +129,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     cancelTurn(preserveTurn, updateUI);
     active.current = null;
     synth?.cancel();
-    if (synth?.paused) synth.resume();
+    if (synth?.paused) synth?.resume();
   }
 
   function finishLine(index: number, assignments: typeof cast) {
@@ -222,9 +224,9 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     pending.current = setTimeout(() => {
       pending.current = null;
       if (active.current !== utterance || state.current !== 'playing') return;
-      if (synth.paused) synth.resume();
+      if (synth?.paused) synth?.resume();
       if (clock) startTurn(clock);
-      synth.speak(utterance);
+      synth?.speak(utterance);
     }, 120);
   }
 
@@ -347,7 +349,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     toggleConversationRepeat(group);
   }
 
-  const voiceStatus = !synth ? '이 브라우저는 음성 재생을 지원하지 않습니다.'
+  const voiceStatus = !voicesReady ? '' : !synth ? '이 브라우저는 음성 재생을 지원하지 않습니다.'
     : !voices.length ? '사용 가능한 미국·캐나다·영국·호주·인도 영어 음성이 없습니다.'
     : lesson.conversations.some(group => new Set(group.lines.map(line => line.speaker)).size > voices.length)
       ? '일부 화자가 같은 목소리를 사용합니다.' : '';

@@ -16,7 +16,7 @@ try {
   ]};
   await page.route('**/api/lessons',route=>route.fulfill({json:[lesson]}));
   await page.route('**/api/auth/session',route=>route.fulfill({json:{enabled:false,user:null}}));
-  await page.goto(process.env.BASE_URL ?? 'http://127.0.0.1:43879');
+  await page.goto(process.env.BASE_URL ?? 'http://127.0.0.1:43879'); await page.waitForLoadState('networkidle');
   const first=page.locator('#line-0'), second=page.locator('#line-1'), third=page.locator('#line-2');
   const buttons=page.getByRole('button',{name:/번째 대사 한 문장 반복$/});
   await buttons.first().waitFor();

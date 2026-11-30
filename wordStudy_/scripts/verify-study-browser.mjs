@@ -25,7 +25,7 @@ try {
     events.push(route.request().postDataJSON());
     return route.fulfill({ json: { studyCount: ++count } });
   });
-  await page.goto(process.env.BASE_URL ?? 'http://127.0.0.1:43879');
+  await page.goto(process.env.BASE_URL ?? 'http://127.0.0.1:43879'); await page.waitForLoadState('networkidle');
   await page.getByText('학습 1회', { exact: true }).waitFor();
   const bar = page.locator('section[aria-label="음성 제어"]');
   async function finishSpeech(expectedLength) {
@@ -45,7 +45,7 @@ try {
   assert.equal(events.length, 2);
   assert.notEqual(events[0].eventId, events[1].eventId);
   assert.equal(events[0].id, lesson.id);
-  await page.reload();
+  await page.reload(); await page.waitForLoadState('networkidle');
   await page.getByText('학습 3회', { exact: true }).waitFor();
   const title = await page.locator('#lesson-title').boundingBox();
   const counter = await page.getByText('학습 3회', { exact: true }).boundingBox();

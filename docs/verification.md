@@ -184,3 +184,10 @@ React의 화면 유지 옵션은 학습 화면이 보이는 동안 재생·일�
 확정된 검증 결과와 완료 커밋은 [이전 계획](nextjs-migration-plan.md)의 진행 기록에 남긴다.
 
 현재 작업 환경에는 Git에서 제외되는 htmlVersion/json/ 사본이 없어 기존 verify-html.mjs의 자료 존재 검사가 실패한다. HTML·JS·목록은 이전 전 백업과 동일하다. 위 Next.js 검증 통과와 HTML/CI 전체 통과를 구분한다. HTML 자료 목록을 빈 값으로 바꿔 검사를 우회하지 않는다.
+
+
+## 대화·뉴스 SSR 검증 (2026-11-30)
+
+`npm run verify:ssr`는 합성 대화·뉴스를 일회용 DB에 만들고 실제 Next.js 응답에서 script를 제외한 HTML의 제목·본문·해석·선택 URL을 검사한다. 관리자 필드/계정 식별자가 공개 스냅샷에 없고 태그가 실행되지 않으며 DB 변경이 즉시 반영되는지도 확인한다.
+
+PLAYWRIGHT_MODULE이 있으면 JavaScript 비활성 상태의 본문·대체 링크와 활성 상태의 hydration 오류 없음·설정/진도/입력문 보존을 추가 검증한다. 루트 빌드와 APP_BASE_PATH=/enWordStudy 빌드에서 각각 실행한다. 기존 브라우저 fixture 검사는 SSR 표시 직후에 상호작용하지 않고 hydration/API 응답 준비를 기다린다.

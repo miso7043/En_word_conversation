@@ -1,4 +1,5 @@
 "use client";
-import dynamic from 'next/dynamic';
-const StudyApp = dynamic(() => import('../src/StudyApp'), { ssr: false });
-export default function Client() { return <StudyApp />; }
+import StudyApp from '../src/StudyApp';
+import type { InitialStudyData } from '../src/types';
+// Client Component도 초기 요청에서는 서버 HTML을 생성하고 브라우저에서 hydrate한다.
+export default function Client({ initial = {} }: { initial?: InitialStudyData }) { return <StudyApp initial={initial} />; }

@@ -4,7 +4,7 @@ import type { Mode, IntroPhase, IntroductionRun, VoiceAssignments } from './type
 
 // 영어 제목 → 한국어 설명 → 대사 순서를 관리한다.
 export function useIntroduction({ synth, settings, active, pending, state, speak }: {
-  synth: SpeechSynthesis;
+  synth: SpeechSynthesis | undefined;
   settings: RefObject<Settings | undefined>;
   active: RefObject<SpeechSynthesisUtterance | null>;
   pending: RefObject<ReturnType<typeof setTimeout> | null>;
@@ -18,7 +18,7 @@ export function useIntroduction({ synth, settings, active, pending, state, speak
   function speakIntroduction(run: IntroductionRun) {
     const isTitle = run.phase === 'title';
     const utterance = new SpeechSynthesisUtterance(isTitle ? run.title : run.text);
-    const voice = isTitle ? run.voice : synth.getVoices().find(voice => /^ko(?:[-_]|$)/i.test(voice.lang));
+    const voice = isTitle ? run.voice : synth?.getVoices().find(voice => /^ko(?:[-_]|$)/i.test(voice.lang));
     if (voice) utterance.voice = voice;
     utterance.lang = isTitle ? run.voice.lang : 'ko-KR';
     utterance.rate = settings.current?.rate ?? 0.95;
@@ -45,8 +45,8 @@ export function useIntroduction({ synth, settings, active, pending, state, speak
     pending.current = setTimeout(() => {
       pending.current = null;
       if (active.current !== utterance || state.current !== 'playing') return;
-      if (synth.paused) synth.resume();
-      synth.speak(utterance);
+      if (synth?.paused) synth?.resume();
+      synth?.speak(utterance);
     }, 120);
   }
 

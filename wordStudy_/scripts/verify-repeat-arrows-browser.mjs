@@ -20,7 +20,7 @@ try {
     { title: 'Test', description: [], lines: [{ speaker: 'A', text: 'First sentence.' }, { speaker: 'B', text: 'Second sentence.' }, { speaker: 'A', text: 'Third sentence.' }] },
   ] };
   await page.route('**/api/lessons', route => route.fulfill({ json: [lesson] }));
-  await page.goto(process.env.BASE_URL ?? 'http://127.0.0.1:43879');
+  await page.goto(process.env.BASE_URL ?? 'http://127.0.0.1:43879'); await page.waitForLoadState('networkidle');
   await page.getByRole('button', { name: 'A · 1번째 대사 한 문장 반복', exact: true }).click();
   const waitText = text => page.waitForFunction(text => window.spoken.at(-1)?.text === text, text);
   const repeated = () => page.locator('[data-repeating="true"]').getAttribute('id');
@@ -55,7 +55,7 @@ try {
   await waitText('First sentence.');
   assert.equal(await repeated(), 'line-0');
   lesson.conversations.push({title:'Next conversation',description:[],lines:[{speaker:'A',text:'Next dialogue first.'},{speaker:'B',text:'Next dialogue last.'}]});
-  await page.reload();
+  await page.reload(); await page.waitForLoadState('networkidle');
   await page.getByRole('button',{name:'1번째 대화 반복',exact:true}).click();
   await waitText('First sentence.');
   const activeConversation = () => page.locator('[data-conversation-repeat=true]').locator('button[aria-pressed=true]').getAttribute('aria-label');

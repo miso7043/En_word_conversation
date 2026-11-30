@@ -15,7 +15,8 @@
     "verify:news": "node scripts/verify-news-player.mjs && node --experimental-transform-types scripts/verify-news.mjs",
     "verify:news:api": "node --experimental-transform-types scripts/verify-news-api.mjs",
     "typecheck": "next typegen && tsc --noEmit",
-    "verify:next": "node scripts/verify-next-auth-news.mjs"
+    "verify:next": "node scripts/verify-next-auth-news.mjs",
+    "verify:ssr": "node --experimental-transform-types scripts/verify-ssr.mjs"
   },
   "dependencies": {
     "drizzle-orm": "0.45.4",

@@ -6,9 +6,9 @@ import { Player } from '../news/player.mjs';
 import { useWakeLock, type Settings } from '../study';
 import { Icon } from '../ui';
 
-export function NewsReader({ settings }: { settings: Settings }) {
-  const [articles, setArticles] = useState<NewsArticle[]>([]);
-  const [selectedId, setSelectedId] = useState('');
+export function NewsReader({ settings, initialArticles = [], initialArticleId = '' }: { settings: Settings; initialArticles?: NewsArticle[]; initialArticleId?: string }) {
+  const [articles, setArticles] = useState<NewsArticle[]>(initialArticles);
+  const [selectedId, setSelectedId] = useState(initialArticles.find(item => item.id === initialArticleId)?.id ?? initialArticles[0]?.id ?? '');
   const [notice, setNotice] = useState('');
   const [error, setError] = useState('');
   const [status, setStatus] = useState('기사를 불러오는 중입니다.');

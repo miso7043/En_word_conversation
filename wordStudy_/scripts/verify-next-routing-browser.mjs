@@ -8,15 +8,15 @@ try {
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
   for (const path of ['/', '/administration', '/?tab=sentences', '/?tab=news&article=missing']) {
-    const response = await page.goto(`${base}${path}`);
+    const response = await page.goto(`${base}${path}`); await page.waitForLoadState('networkidle');
     assert.equal(response.status(), 200);
     await page.getByRole('button', { name: '관리자', exact: true }).count();
     assert.equal(await page.locator('html').getAttribute('lang'), 'ko');
   }
-  await page.goto(`${base}/?tab=sentences`);
+  await page.goto(`${base}/?tab=sentences`); await page.waitForLoadState('networkidle');
   const input = page.getByLabel('영어 문장', { exact: true });
   await input.fill('My saved migration sentence.');
-  await page.reload();
+  await page.reload(); await page.waitForLoadState('networkidle');
   assert.equal(await input.inputValue(), 'My saved migration sentence.');
   const response = await page.request.get(`${base}/api/health`);
   assert.equal(response.status(), 200);
