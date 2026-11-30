@@ -114,4 +114,11 @@ html { scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
 .news-controls p { font-size:.8rem; margin-top:.4rem; }
 .news-rate { display:flex; align-items:center; gap:.4rem; white-space:nowrap; }
 .news-rate input { width:90px; accent-color:var(--color-accent); }
-@media (max-width:767px) { .study-header .menu-button { min-width:40px; width:40px; } .news-english { font-size:31.5px; } .news-rate { font-size:.85rem; } }
+@media (max-width:767px) { .study-header .menu-button { min-width:36px; width:36px; } .news-english { font-size:31.5px; } .news-rate { font-size:.85rem; } }
+
+/* 상단 메뉴를 모바일 한 줄에 배치한다. */
+.study-header svg { width:20px; height:20px; }
+.study-header .menu-button { height:40px; }
+.study-header .mobile-picker-trigger { width:40px; height:40px; }
+.study-header .theme-button { width:32px; height:40px; flex-shrink:0; }
+@media (min-width:768px) { .study-header .menu-button { min-width:40px; } }
