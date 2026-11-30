@@ -17,6 +17,10 @@
 
 React 서버 앱은 **대화연습 / 문장읽기 / 영어뉴스** 세 탭으로 구성합니다. 최종 도메인은 `https://english-study.thyoon7043.com/`입니다. 데이터 이관·기사 등록·도메인 전환과 이전 서비스 종료 절차는 [통합 운영 안내](wordStudy_/docs/news-integration.md)를 따릅니다. 새 도메인 검증 전에는 기존 운영 주소를 유지합니다.
 
+## Next.js 이전 계획
+
+백업·복원 검증, 1차 화면 이전, 2차 백엔드 통합은 [단계별 이전 계획](docs/nextjs-migration-plan.md)을 따릅니다. 현재 실행 방식은 아래와 같습니다.
+
 ## 실행
 
 운영 서버의 접속 정보와 재배포 절차는 Git에서 제외한 로컬 전용 문서 `docs/deployment.md`에서 관리합니다. 기본 서버 운영 방법은 [서버 운영 안내](wordStudy_/README.md)를 참조하세요.
