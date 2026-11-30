@@ -102,11 +102,11 @@ html { scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
 .news-reader { padding:1rem 1rem calc(var(--news-player-height, 190px) + 40px); }
 .news-picker { display:flex; flex-direction:column; gap:.5rem; }
 .news-picker select { width:100%; min-width:0; }
-.news-reader h1 { font-size:clamp(1.5rem,4vw,2.2rem); line-height:1.4; margin:1.5rem 0 1rem; font-weight:700; }
+.news-reader h1 { font-size:clamp(1.25rem,3vw,2rem); line-height:1.4; margin:1.5rem 0 1rem; font-weight:700; }
 .news-sentence { display:flex; gap:1rem; padding:1rem .75rem; margin:.5rem 0; border:1px solid var(--color-edge); border-radius:.7rem; scroll-margin:80px 0 calc(var(--news-player-height, 190px) + 20px); }
 .news-number { opacity:.6; font-size:.8rem; padding-top:.4rem; }
-.news-english { display:block; text-align:left; font-family:Georgia,'Times New Roman',serif; font-size:34.5px; line-height:1.65; overflow-wrap:anywhere; width:100%; }
-.news-translation { font-size:28px; overflow-wrap:anywhere; opacity:.8; line-height:1.8; margin-top:.5rem; }
+.news-english { display:block; text-align:left; font-family:Georgia,'Times New Roman',serif; font-size:1.875rem; line-height:1.65; overflow-wrap:anywhere; width:100%; }
+.news-translation { font-size:1.5rem; overflow-wrap:anywhere; opacity:.8; line-height:1.8; margin-top:.5rem; }
 .news-current { background:var(--color-panel); outline:2px solid var(--color-accent); outline-offset:2px; }
 .news-controls { position:fixed; z-index:20; bottom:0; left:0; right:0; max-width:72rem; margin:auto; padding:.6rem 1rem max(.6rem,env(safe-area-inset-bottom)); border-top:1px solid var(--color-edge); background:var(--color-panel); }
 .news-control-row { display:flex; flex-wrap:wrap; gap:.4rem; align-items:center; }
@@ -114,7 +114,7 @@ html { scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
 .news-controls p { font-size:.8rem; margin-top:.4rem; }
 .news-rate { display:flex; align-items:center; gap:.4rem; white-space:nowrap; }
 .news-rate input { width:90px; accent-color:var(--color-accent); }
-@media (max-width:767px) { .study-header .menu-button { min-width:36px; width:36px; } .news-english { font-size:31.5px; } .news-rate { font-size:.85rem; } }
+@media (max-width:767px) { .study-header .menu-button { min-width:36px; width:36px; } .news-reader h1 { font-size:1.25rem; } .news-english { font-size:1rem; } .news-translation { font-size:.875rem; } .news-rate { font-size:.85rem; } }
 
 /* 상단 메뉴를 모바일 한 줄에 배치한다. */
 .study-header svg { width:20px; height:20px; }
