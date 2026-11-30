@@ -74,7 +74,7 @@ try {
   await page.waitForFunction(()=>window.spoken.length===1);
   assert.equal(await page.evaluate(()=>window.spoken[0].lang),'en-US','설정 해제 저장');
   await bar.getByRole('button',{name:'정지',exact:true}).click();
-  await page.locator('#line-39 > button').click();
+  await page.locator('#line-39').getByRole('button', { name: /여기부터 재생$/ }).click();
   await page.waitForFunction(()=>window.spoken.at(-1).text.startsWith('Sentence 40:'));
   await page.waitForFunction(()=>{ const last=document.getElementById('line-39').getBoundingClientRect();const bar=document.querySelector('.playback-panel').getBoundingClientRect();return last.top>=0&&last.bottom<bar.top; });
   await page.screenshot({path:'/tmp/wordstudy-desktop-fixed-last-line.png'});

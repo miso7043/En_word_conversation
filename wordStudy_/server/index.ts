@@ -2,11 +2,10 @@ import { parseNews } from '../shared/news.ts';
 import { importNews, listNews, updateNews, NewsEditConflictError, NewsEditValidationError } from './news.ts';
 import type { ImportConfirmation } from '../shared/import.ts';
 import { readdir, readFile, stat } from 'node:fs/promises';
-import { join, resolve } from 'node:path';
+import { join } from 'node:path';
 import Fastify from 'fastify';
-import fastifyStatic from '@fastify/static';
 import { migrate } from 'drizzle-orm/node-postgres/migrator';
-import { basePath, route } from './paths.ts';
+import { route } from './paths.ts';
 import { parseLesson } from '../shared/lesson.ts';
 import { identity, registerAuth, requireUser, requireAdmin } from './auth.ts';
 import { db, listLessons, pool, saveProgress, importLesson, ImportConflictError, recordStudy, saveMemorized } from './store.ts';
@@ -129,16 +128,6 @@ try {
     } catch (error) {
       throw new Error(`${entry.name} 가져오기 실패`, { cause: error });
     }
-  }
-  if (process.env.SERVE_WEB !== '0') {
-    await app.register(fastifyStatic, { root: resolve('dist'), prefix: route('/') });
-    if (basePath) {
-      app.get(basePath, async (_request, reply) => reply.redirect(route('/'), 308));
-      app.get('/', async (_request, reply) => reply.type('text/html; charset=utf-8').send(`<!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>태환 블로그</title></head>
-<body><main><h1>태환 블로그</h1></main></body></html>`));
-    }
-    app.get(route('/administration'), async (_request, reply) => reply.sendFile('index.html'));
   }
   app.addHook('onClose', async () => { await pool.end(); });
   await app.listen({ host: '0.0.0.0', port: Number(process.env.PORT ?? 43871) });

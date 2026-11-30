@@ -18,3 +18,7 @@ commitList.md
 
 # Next.js 이전 전체 백업 (설정·개인 데이터 포함)
 /backup/
+
+.next/
+*.tsbuildinfo
+next-env.d.ts

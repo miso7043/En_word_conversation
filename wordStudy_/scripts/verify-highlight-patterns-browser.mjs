@@ -88,15 +88,13 @@ try {
   for(let i=0;i<fixture.marks.length;i++) {
    const mark=page.locator(`#line-${i} mark`);
    await mark.waitFor();assert.equal(await mark.textContent(),fixture.marks[i]);
-   assert.equal(await mark.evaluate(el=>getComputedStyle(el).color),'rgb(251, 191, 36)');
+   assert.equal(await mark.evaluate(el=>getComputedStyle(el).color),'rgb(138, 90, 36)');
   }
-  await page.getByRole('combobox',{name:'테마',exact:true}).selectOption('light');
-  assert.equal(await page.locator('#line-0 mark').evaluate(el=>getComputedStyle(el).color),'rgb(146, 64, 14)');
-  await page.getByRole('combobox',{name:'테마',exact:true}).selectOption('dark');
+  assert.equal(await page.getByRole('combobox',{name:'테마',exact:true}).count(),0);
  }
  await page.setViewportSize({width:390,height:844});
  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
  if(process.env.SCREENSHOT_PATH) await page.screenshot({path:process.env.SCREENSHOT_PATH,fullPage:true});
  assert.deepEqual(errors,[]);
- console.log('PASS: 두 자료 제목 fallback·someone/A/B·수동태·실제 mark 범위·밝은/어두운 색·모바일');
+ console.log('PASS: 두 자료 제목 fallback·someone/A/B·수동태·실제 mark 범위·고정 밝은 테마 강조색·모바일');
 } finally {await browser.close();}

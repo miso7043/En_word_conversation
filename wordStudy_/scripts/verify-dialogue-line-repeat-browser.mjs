@@ -37,7 +37,7 @@ try {
   await page.waitForFunction(()=>window.spoken.length===1);
   assert.equal((await texts()).at(-1),'First sentence.');
   assert.equal(await buttons.first().getAttribute('aria-pressed'),'true');
-  assert.equal(await first.locator('p').first().evaluate(el=>getComputedStyle(el).color),'rgb(251, 191, 36)');
+  assert.equal(await first.locator('p').first().evaluate(el=>getComputedStyle(el).color),'rgb(138, 90, 36)');
   for(const line of [second,third]) {
     assert.equal(await line.evaluate(el=>getComputedStyle(el).opacity),'0.35');
     assert.equal(await line.evaluate(el=>getComputedStyle(el).filter),'grayscale(1)');
@@ -64,10 +64,10 @@ try {
   await page.getByRole('button',{name:'대화연습',exact:true}).click();
   assert.equal((await texts()).length,beforeUnmount);
   assert.equal(await buttons.nth(1).getAttribute('aria-pressed'),'false');
-  await page.getByRole('button',{name:'밝게',exact:true}).click();
+  assert.equal(await page.getByRole('combobox',{name:'테마',exact:true}).count(),0);
   const lightColor=await first.locator('p').first().evaluate(el=>getComputedStyle(el).color);
   await buttons.first().click();
-  assert.equal(await first.locator('p').first().evaluate(el=>getComputedStyle(el).color),'rgb(146, 64, 14)');
+  assert.equal(await first.locator('p').first().evaluate(el=>getComputedStyle(el).color),'rgb(138, 90, 36)');
   await buttons.first().click();
   assert.equal(await first.locator('p').first().evaluate(el=>getComputedStyle(el).color),lightColor);
   await page.setViewportSize({width:1440,height:900});

@@ -7,7 +7,7 @@
 | 구분 | HTML 버전 | React 서버 버전 |
 | --- | --- | --- |
 | 위치 | [`htmlVersion/`](htmlVersion/) | [`wordStudy_/`](wordStudy_/) |
-| 실행 | HTML 직접 열기 또는 정적 서버 | Node 24·Fastify·PostgreSQL 17, Podman Compose |
+| 실행 | HTML 직접 열기 또는 정적 서버 | Node 24·Next.js·Fastify API·PostgreSQL 17, Podman Compose |
 | 자료 | JSON 폴더·내장 자료·정적 목록 | DB·관리자 JSON 가져오기 |
 | 진도 | 브라우저별 저장 | 익명은 브라우저별, Google 로그인은 계정별 DB |
 | 관리 | 기기에서 선택한 파일 읽기 | `/administration`에서 인증·권한 검사 |

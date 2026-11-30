@@ -1,3 +1,4 @@
+import { appBaseUrl } from '../basePath';
 import { useEffect, useState } from 'react';
 import { parseNews, type NewsArticle } from '../../shared/news';
 import { api } from '../api';
@@ -50,7 +51,7 @@ export function NewsEditor({ article, canEdit, onSaved, onBack, onDirtyChange }:
       <div className="flex flex-wrap items-center gap-2">
         <button type="button" className="control border border-edge" disabled={saving} onClick={back}>목록으로</button>
         <button type="submit" className="control bg-accent text-slate-950" disabled={!canEdit || !dirty || saving}>{saving ? '저장 중…' : '저장'}</button>
-        <a className="control text-accent underline" href={`${import.meta.env.BASE_URL}?tab=news&article=${encodeURIComponent(article.id)}`} target="_blank" rel="noopener noreferrer">학습 화면 보기</a>
+        <a className="control text-accent underline" href={`${appBaseUrl}?tab=news&article=${encodeURIComponent(article.id)}`} target="_blank" rel="noopener noreferrer">학습 화면 보기</a>
       </div>
       {message && <p role="status">{message}</p>}
       {error && <p role="alert">{error}</p>}

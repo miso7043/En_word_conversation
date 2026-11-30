@@ -1,29 +1,20 @@
 FROM docker.io/library/node:24-bookworm-slim AS build
 WORKDIR /app
 ARG APP_BASE_PATH=
-ENV APP_BASE_PATH=$APP_BASE_PATH
+ENV APP_BASE_PATH=$APP_BASE_PATH API_INTERNAL_ORIGIN=http://api:43870 NEXT_TELEMETRY_DISABLED=1
 COPY package.json package-lock.json ./
 RUN npm ci --no-audit --no-fund
-COPY tsconfig.json vite.config.ts index.html ./
-COPY src ./src
-COPY server ./server
-COPY shared ./shared
+COPY . .
 RUN npm run build && npm prune --omit=dev --no-audit --no-fund
 
-FROM docker.io/library/node:24-bookworm-slim
+FROM docker.io/library/node:24-bookworm-slim AS api
 WORKDIR /app
-ENV NODE_ENV=production PORT=43871
-COPY --from=build /app/node_modules ./node_modules
-COPY --from=build /app/dist ./dist
-COPY package.json ./
-COPY server ./server
-COPY shared ./shared
-COPY drizzle ./drizzle
-COPY seed ./seed
-COPY scripts/import-news.mjs ./scripts/import-news.mjs
-COPY news ./news
-# 배포 환경의 umask와 관계없이 실행 사용자가 공개 소스를 읽을 수 있게 한다.
-RUN chmod -R a+rX server shared drizzle seed news scripts
+ENV NODE_ENV=production PORT=43870
+COPY --from=build --chown=node:node /app /app
 USER node
-EXPOSE 43871
 CMD ["node", "--experimental-transform-types", "server/index.ts"]
+
+FROM api AS web
+ENV PORT=43871
+EXPOSE 43871
+CMD ["node", "node_modules/next/dist/bin/next", "start", "--hostname", "0.0.0.0", "--port", "43871"]

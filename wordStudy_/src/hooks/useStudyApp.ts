@@ -1,3 +1,4 @@
+import { appBaseUrl } from '../basePath';
 import { useEffect, useRef, useState } from 'react';
 import type { Lesson } from '../../shared/lesson';
 import type { User, StudyPage, PlaybackOrder, SelectionModifiers } from '../types';
@@ -15,7 +16,7 @@ function pageFromAddress(): StudyPage {
 
 export function useStudyApp() {
   const notify = useToast();
-  const administration = location.pathname === `${import.meta.env.BASE_URL}administration`;
+  const administration = location.pathname === `${appBaseUrl}administration`;
   const [user, setUser] = useState<User | null>(null);
   const [authReady, setAuthReady] = useState(false);
   const [authEnabled, setAuthEnabled] = useState(false);

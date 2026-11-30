@@ -1,6 +1,6 @@
-# React 서버 버전 운영 안내
+# Next.js 서버 버전 운영 안내
 
-Node 24·React·Fastify·PostgreSQL 17 버전입니다. 서버 없이 쓰는 `../htmlVersion/`과 실행 방식이 다릅니다. 학습 UI와 JSON 형식은 [루트 README](../README.md)를 참조하세요.
+1차 이전: Node 24·Next.js 16.4.6·React·Fastify API·PostgreSQL 17 버전입니다. 서버 없이 쓰는 `../htmlVersion/`과 실행 방식이 다릅니다. 학습 UI와 JSON 형식은 [루트 README](../README.md)를 참조하세요.
 
 라즈베리파이 설치·방화벽·부팅 자동 실행은 [배포 안내](docs/raspberry-pi.md)를 참조하세요.
 
@@ -35,7 +35,9 @@ npm run build
 npm run verify
 ```
 
-Vite 개발 서버는 `/api`를 43871 백엔드로 프록시합니다. 관리자 인증·CSRF·쿠키를 함께 확인하려면 빌드 결과를 백엔드에서 제공하는 같은 origin으로 접속하세요. 백엔드 직접 실행 시 `DATABASE_URL`을 설정하고 `npm start`를 사용합니다. DB 없이 프런트 화면만 확인하려면 저장소 루트에서 `python3 wordStudy_/scripts/browser-preview.py`를 실행합니다. 이 서버는 seed fixture와 인증 꺼짐 응답만 제공하며 운영 서버가 아닙니다.
+1차는 Next.js 화면과 Fastify API를 별도 프로세스로 실행합니다. PostgreSQL용 `DATABASE_URL`을 설정한 터미널에서 `PORT=43870 npm run start:api`를 실행하고, 다른 터미널에서 `npm run dev`를 실행합니다. 화면 주소는 `http://localhost:43871`이며 `PUBLIC_ORIGIN`도 같은 출처로 지정합니다. 프로덕션 화면은 `npm run build` 후 `npm start`입니다.
+
+Next.js는 동일 출처 `/api/*`를 `API_INTERNAL_ORIGIN`(기본 `http://127.0.0.1:43870`)으로 전달합니다. 하위 경로는 두 프로세스에 같은 `APP_BASE_PATH`를 지정하고 그 값으로 다시 빌드합니다. Compose는 외부에 Next.js만 공개하며 기존 DB 볼륨을 유지합니다. 브라우저 검증은 Next.js 실행 주소를 `BASE_URL`로 지정합니다. 자료 백업과 단계별 완료 조건은 [이전 계획](../docs/nextjs-migration-plan.md)을 참조하세요.
 
 ### 제공하는 API
 
@@ -52,7 +54,7 @@ Vite 개발 서버는 `/api`를 43871 백엔드로 프록시합니다. 관리자
 
 | 위치 | 역할 |
 | --- | --- |
-| `src/main.tsx` | 스타일과 ToastProvider를 연결하고 앱을 실행하는 진입점 |
+| `app/layout.tsx`, `app/client.tsx`, `src/StudyApp.tsx` | 스타일과 ToastProvider를 연결하고 앱을 실행하는 진입점 |
 | `src/App.tsx` | 대화연습·문장읽기·관리자 화면과 목록/선택 팝업을 조립 |
 | `src/components/` | 재생 바, 대화 카드, 자료 목록/항목, 선택 팝업, 상단 메뉴, 문장읽기, 관리자 화면/가져오기 결과 등 작은 화면 컴포넌트 |
 | `src/hooks/useStudyApp.ts` | 로그인 상태, 자료 조회, 선택·연속 재생, 진도·관리자 학습 기록 |
