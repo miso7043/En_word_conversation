@@ -1,6 +1,6 @@
 # 영어 학습 통합 운영
 
-React 서버 앱은 **대화연습 / 문장읽기 / 영어뉴스** 세 탭을 제공합니다. HTML 버전은 별도로 유지합니다. 최종 주소는 `https://english-study.thyoon7043.com/`, 뉴스 공유 주소는 `/?tab=news&article=기사ID`입니다. 기사 읽기는 공개이며 별도 뉴스 서버나 SQLite가 런타임에 필요하지 않습니다.
+React 서버 앱은 **대화연습 / 문장읽기 / 영어뉴스** 세 탭을 제공합니다. HTML 버전은 별도로 유지합니다. 현재 운영 주소는 `https://rp-yoon.duckdns.org/enWordStudy/`, 뉴스 공유 주소는 `/enWordStudy/?tab=news&article=기사ID`입니다. `https://english-study.thyoon7043.com/`은 아래 도메인 전환 절차의 목표 주소이며 아직 운영 주소가 아닙니다. 기사 읽기는 공개이며 별도 뉴스 서버나 SQLite가 런타임에 필요하지 않습니다.
 
 ## 디자인·기사 선택 순서
 
@@ -78,6 +78,18 @@ node --experimental-transform-types scripts/import-news.mjs verify /안전한/�
 podman exec wordStudy_ node --experimental-transform-types scripts/import-news.mjs import /tmp/news-migration.json
 podman exec wordStudy_ node --experimental-transform-types scripts/import-news.mjs verify /tmp/news-migration.json
 ```
+
+## 운영 배포 전 경로 확인
+
+배포 전 실행 중인 앱의 `APP_BASE_PATH`·`PUBLIC_ORIGIN`을 확인하고 동일한 경로로 빌드합니다. 목표 도메인과 현재 운영 주소를 혼동하지 않습니다. 환경 파일과 실행 중인 컨테이너의 값이 다를 수 있으므로 전체 환경을 출력하지 말고 필요한 공개 설정만 확인합니다.
+
+```bash
+podman exec wordStudy_ node -e 'console.log(JSON.stringify({base_path:process.env.APP_BASE_PATH,public_origin:process.env.PUBLIC_ORIGIN}))'
+# 새 이미지의 빌드 경로가 위 base_path와 같은지 앱 교체 전에 확인합니다.
+podman run --rm --network none --entrypoint node 새이미지 -e 'console.log(JSON.parse(require("fs").readFileSync(".next/required-server-files.json")).config.basePath)'
+```
+
+기존 빌드 이미지를 재사용하면 상속된 `ENV`가 같은 이름의 `ARG`보다 우선할 수 있습니다. 실제 빌드 결과를 확인한 뒤 앱을 교체하고, 같은 경로의 초기 HTML·정적 자산·API를 함께 검증합니다. DB 열을 삭제하는 이번 이관을 되돌릴 때는 앱을 중지하고 백업의 기사 메타데이터만 역이관한 뒤 이전 이미지를 실행합니다.
 
 ## 도메인 전환 순서
 
