@@ -33,8 +33,8 @@ try {
   await pool.query('UPDATE lessons SET study_count=9,memorized=true');
   await pool.query("INSERT INTO progress(user_id,lesson_id,position) VALUES ('private-user','ssr-b.json',1)");
   await (await import('../server/news.ts')).importNews(['a', 'b'].map(id => ({
-    id: `ssr-news-${id}`, title: `SSR news ${id}`, heading: `SSR heading ${id}`,
-    subtitle: '서버 기사 부제', sentences: [
+    id: `ssr-news-${id}`, title: `SSR news ${id}`,
+    kr_title: '서버 기사 제목 해석', sentences: [
       { en: `SSR ${id} news sentence one.`, ko: '서버 기사 첫 해석.' },
       { en: '<script>window.ssrAttack=1</script>', ko: '태그는 텍스트로 표시한다.' },
     ],
@@ -64,8 +64,9 @@ try {
   const news = await html('/?tab=news&article=ssr-news-b');
   assert(stripScripts(news).includes('SSR b news sentence one.'));
   assert(stripScripts(news).includes('서버 기사 첫 해석.'));
+  assert(stripScripts(news).includes('서버 기사 제목 해석'));
   assert.equal((news.match(/class="news-sentence /g) ?? []).length, 2);
-  assert(news.includes('<title>SSR heading b · 영어 학습</title>'));
+  assert(news.includes('<title>SSR news b · 영어 학습</title>'));
   assert(stripScripts(news).includes('&lt;script&gt;window.ssrAttack=1&lt;/script&gt;'));
   await pool.query("UPDATE news_sentences SET en='SSR fresh database sentence.' WHERE article_id='ssr-news-b' AND position=0");
   assert(stripScripts(await html('/?tab=news&article=ssr-news-b')).includes('SSR fresh database sentence.'));
@@ -82,7 +83,7 @@ try {
     await reader.getByRole('navigation', { name: 'JavaScript 없이 학습 이동' }).getByRole('link', { name: 'SSR dialogue a', exact: true }).click();
     assert.equal(await reader.locator('#lesson-title').textContent(), 'SSR dialogue a');
     await reader.goto(base + '/?tab=news&article=ssr-news-b');
-    assert.equal(await reader.locator('#news-title').textContent(), 'SSR heading b');
+    assert.equal(await reader.locator('#news-title').textContent(), 'SSR news b');
     assert.equal(await reader.locator('.news-sentence').count(), 2);
     await noJS.close();
     const context = await browser.newContext({ viewport: { width: 1440, height: 900 } });

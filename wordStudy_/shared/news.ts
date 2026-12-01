@@ -1,5 +1,5 @@
 export type NewsArticle = {
-  id: string; title: string; heading: string; subtitle: string;
+  id: string; title: string; kr_title: string;
   publisher: string; published_date: string; source_url: string; source_label: string;
   sentences: { en: string; ko: string }[];
 };
@@ -20,7 +20,7 @@ export function parseNews(value: unknown): NewsArticle[] {
     ids.add(id);
     if (!Array.isArray(article.sentences) || !article.sentences.length) throw new Error('기사 문장이 필요합니다.');
     return {
-      id, title: string('title', true), heading: string('heading'), subtitle: string('subtitle'),
+      id, title: string('title', true), kr_title: string('kr_title'),
       publisher: string('publisher'), published_date: string('published_date'),
       source_url: string('source_url'), source_label: string('source_label'),
       sentences: article.sentences.map(sentence => {

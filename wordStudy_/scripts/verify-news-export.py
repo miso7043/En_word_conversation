@@ -19,7 +19,8 @@ with tempfile.TemporaryDirectory() as temporary:
     assert result.returncode == 0, result.stderr
     articles = json.loads(output.read_text())
     assert articles[0]['title'] == '수정된 제목'
-    assert articles[0]['heading'] == 'Read title'
+    assert articles[0]['kr_title'] == '설명'
+    assert 'heading' not in articles[0] and 'subtitle' not in articles[0]
     assert articles[0]['sentences'] == [{'en':'Edited first.','ko':'수정된 첫 번째'},{'en':'Second.','ko':'두 번째'}]
     assert subprocess.run([sys.executable,str(script),str(database),str(backup),str(output)], capture_output=True).returncode != 0
     with sqlite3.connect(database) as db:

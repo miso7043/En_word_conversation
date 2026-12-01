@@ -86,9 +86,9 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
 
   useEffect(() => {
     if (!article) return;
-    player.current?.load([{ en: article.heading || article.title }, ...article.sentences]);
+    player.current?.load([{ en: article.title }, ...article.sentences]);
     const previousTitle = document.title;
-    document.title = `${article.heading || article.title} · 영어 학습`;
+    document.title = `${article.title} · 영어 학습`;
     return () => { document.title = previousTitle; };
   }, [article]);
 
@@ -115,8 +115,8 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
     </select></label>
     {error && <p role="alert">{error}</p>}
     {notice && <p role="status">{notice}</p>}
-    <h1 id="news-title" ref={node => { if (playback.index === 0) current.current = node; }} className={playback.index === 0 && playback.state !== 'stopped' ? 'news-current' : ''} lang="en"><button type="button" className="news-title-play" title="제목부터 재생" disabled={!article} onClick={() => player.current?.click(0)}>{article?.heading || article?.title || '영어뉴스'}</button></h1>
-    {visible && article?.subtitle && article.subtitle !== (article.heading || article.title) && <p>{article.subtitle}</p>}
+    <h1 id="news-title" ref={node => { if (playback.index === 0) current.current = node; }} className={playback.index === 0 && playback.state !== 'stopped' ? 'news-current' : ''} lang="en"><button type="button" className="news-title-play" title="제목부터 재생" disabled={!article} onClick={() => player.current?.click(0)}>{article?.title || '영어뉴스'}</button></h1>
+    {visible && article?.kr_title && <p lang="ko" className="news-title-translation">{article.kr_title}</p>}
     {source && <a className="text-accent underline" href={source} target="_blank" rel="noopener noreferrer">{article?.source_label || '출처 보기'}</a>}
     {article?.sentences.map((sentence, index) => <section key={`${article.id}:${index}`} ref={node => { if (playback.index === index + 1) current.current = node; }} className={`news-sentence ${playback.index === index + 1 ? 'news-current' : ''}`}>
       <span aria-hidden="true" className="news-number">{String(index + 1).padStart(2, '0')}</span>

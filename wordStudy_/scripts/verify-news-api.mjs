@@ -12,7 +12,35 @@ try {
   process.env.DATABASE_URL = connection.href;
   const store = await import('../server/store.ts'); pool = store.pool;
   const { migrate } = await import('drizzle-orm/node-postgres/migrator');
-  await migrate(store.db, { migrationsFolder: 'drizzle' });
+  const { mkdtemp, mkdir, writeFile, copyFile, rm } = await import('node:fs/promises');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  const oldMigrations = await mkdtemp(join(tmpdir(), 'news-old-'));
+  try {
+    await mkdir(join(oldMigrations, 'meta'));
+    const journal = JSON.parse(await readFile('drizzle/meta/_journal.json', 'utf8'));
+    journal.entries = journal.entries.filter(entry => entry.idx < 5);
+    await writeFile(join(oldMigrations, 'meta/_journal.json'), JSON.stringify(journal));
+    for (const entry of journal.entries) await copyFile(`drizzle/${entry.tag}.sql`, join(oldMigrations, `${entry.tag}.sql`));
+    await migrate(store.db, { migrationsFolder: oldMigrations });
+    await pool.query(`INSERT INTO news_articles(id,ordinal,title,heading,subtitle) VALUES
+      ('upgrade-test',0,'The AI Resource Drain','Different reading heading','English subtitle'),
+      ('upgrade-custom',1,'Custom title','Custom heading','사용자 부제')`);
+    await pool.query("INSERT INTO news_sentences(article_id,position,en,ko) VALUES ('upgrade-test',0,'Keep this sentence.','본문 유지')");
+    await migrate(store.db, { migrationsFolder: 'drizzle' });
+    const upgraded = (await pool.query('SELECT id,title,kr_title,ordinal FROM news_articles ORDER BY ordinal')).rows;
+    assert.deepEqual(upgraded, [
+      {id:'upgrade-test',title:'The AI Resource Drain',kr_title:'AI 자원 고갈',ordinal:0},
+      {id:'upgrade-custom',title:'Custom title',kr_title:'사용자 부제',ordinal:1},
+    ]);
+    assert.equal((await pool.query('SELECT en FROM news_sentences')).rows[0].en, 'Keep this sentence.');
+    const columns = (await pool.query("SELECT column_name FROM information_schema.columns WHERE table_name='news_articles'")).rows.map(row=>row.column_name);
+    assert(columns.includes('kr_title') && !columns.includes('heading') && !columns.includes('subtitle'));
+    await migrate(store.db, { migrationsFolder: 'drizzle' });
+    assert.deepEqual((await pool.query('SELECT id,title,kr_title,ordinal FROM news_articles ORDER BY ordinal')).rows, upgraded);
+    await pool.query('DELETE FROM news_articles');
+    console.log('PASS: 기존 DB 이관·제목/본문/순서 보존·제목 해석 보완·기존 열 삭제·재시작 이관 중복 없음');
+  } finally { await rm(oldMigrations, {recursive:true,force:true}); }
   const { importNews, listNews, updateNews, newsRevision, NewsEditConflictError } = await import('../server/news.ts');
   const { parseNews } = await import('../shared/news.ts');
   const raw = JSON.parse(await readFile('news/source/articles.json', 'utf8'));

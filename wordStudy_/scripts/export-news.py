@@ -2,6 +2,7 @@
 import argparse
 import json
 import sqlite3
+import re
 from pathlib import Path
 
 parser = argparse.ArgumentParser()
@@ -21,6 +22,9 @@ with sqlite3.connect(args.backup) as db:
     db.row_factory = sqlite3.Row
     articles = [dict(row) for row in db.execute('SELECT id,title,heading,subtitle,publisher,published_date,source_url,source_label FROM articles ORDER BY rowid')]
     for article in articles:
+        article.pop('heading')
+        subtitle = article.pop('subtitle') or ''
+        article['kr_title'] = subtitle if re.search('[가-힣]', subtitle) else ''
         article['sentences'] = [dict(row) for row in db.execute('SELECT en,ko FROM sentences WHERE article_id=? ORDER BY position', (article['id'],))]
 with args.output.open('x', encoding='utf8') as output:
     json.dump(articles, output, ensure_ascii=False, indent=2)

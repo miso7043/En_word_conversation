@@ -58,12 +58,11 @@ export function NewsEditor({ article, canEdit, onSaved, onBack, onDirtyChange }:
     </div>
     <p className="break-all text-sm text-slate-300">기사 ID: {article.id}</p>
     {!canEdit && <p role="status">관리자 저장 기능이 비활성화되어 있습니다.</p>}
-    <p className="text-sm text-slate-300">제목을 바꿀 때는 목록 제목과 본문 제목을 함께 확인하세요.</p>
+    <p className="text-sm text-slate-300">영문 제목은 목록 표시와 제목 읽기에 함께 사용합니다.</p>
     <fieldset disabled={saving || !canEdit} className="grid min-w-0 gap-4">
-      <label className="block">목록 제목<input className="mt-1 block w-full" required value={draft.title} onChange={event => change('title', event.target.value)} /></label>
-      <label className="block">본문 제목 · 제목 읽기<input className="mt-1 block w-full" placeholder="비워 두면 목록 제목을 사용합니다" value={draft.heading} onChange={event => change('heading', event.target.value)} /></label>
-      <label className="block">부제 · 제목 아래 설명<textarea className="mt-1 block w-full rounded-lg border border-edge bg-panel p-2" rows={3} value={draft.subtitle} onChange={event => change('subtitle', event.target.value)} /></label>
-      <p className="text-sm text-slate-300">부제를 비우면 제목 아래 설명을 숨깁니다. 부제와 본문 문장의 해석은 별도로 저장됩니다.</p>
+      <label className="block">영문 제목<input className="mt-1 block w-full" required value={draft.title} onChange={event => change('title', event.target.value)} /></label>
+      <label className="block">제목 한국어 해석<textarea className="mt-1 block w-full rounded-lg border border-edge bg-panel p-2" rows={3} value={draft.kr_title} onChange={event => change('kr_title', event.target.value)} /></label>
+      <p className="text-sm text-slate-300">제목 해석은 학습 화면의 해석 표시를 켜면 나타납니다. 비우면 숨깁니다.</p>
       <div className="grid gap-4 sm:grid-cols-2">
         <label className="block">매체명<input className="mt-1 block w-full" value={draft.publisher} onChange={event => change('publisher', event.target.value)} /></label>
         <label className="block">발행일<input className="mt-1 block w-full" placeholder="YYYY-MM-DD" value={draft.published_date} onChange={event => change('published_date', event.target.value)} /></label>

@@ -15,8 +15,8 @@ export async function generateMetadata({ searchParams }: Props) {
   const article = initial.articles?.find(item => item.id === initial.articleId) ?? initial.articles?.[0];
   const lesson = initial.lessons?.find(item => item.id === initial.lessonId) ?? initial.lessons?.[0];
   return {
-    title: `${article?.heading || article?.title || lesson?.title || '영어 학습'} · 영어 학습`,
-    description: (article?.subtitle || article?.sentences[0]?.en || lesson?.description.join(' ') || '영어 대화·문장·뉴스 학습').slice(0, 160),
+    title: `${article?.title || lesson?.title || '영어 학습'} · 영어 학습`,
+    description: (article?.kr_title || article?.sentences[0]?.en || lesson?.description.join(' ') || '영어 대화·문장·뉴스 학습').slice(0, 160),
   };
 }
 export default async function Page({ searchParams }: Props) {

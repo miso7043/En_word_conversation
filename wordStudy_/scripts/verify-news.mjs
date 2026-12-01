@@ -12,3 +12,10 @@ assert.throws(() => parseNews([{ ...raw[0], sentences: [{en:'Hello',ko:''}] }]),
 assert.throws(() => parseNews([{ ...raw[0], sentences: [] }]), /문장/);
 assert.equal(parseNews([{id:'minimal',title:'Title',sentences:[{en:'Hi',ko:'안녕'}]}])[0].source_url, '');
 console.log('PASS: 기사 원본, 메타데이터 정규화, 중복 ID·빈 문장·누락 해석 거부');
+
+assert(articles.every(article => article.kr_title.trim()));
+assert(articles.every(article => !('heading' in article) && !('subtitle' in article)));
+assert.throws(() => parseNews([{ ...raw[0], kr_title: 123 }]), /kr_title/);
+const minimal = parseNews([{id:'minimal', title:'Title', sentences:[{en:'Hi',ko:'안녕'}]}])[0];
+assert.equal(minimal.kr_title, '');
+console.log('PASS: 한국어 제목 필드·타입 검사, 삭제된 제목 필드 제외');

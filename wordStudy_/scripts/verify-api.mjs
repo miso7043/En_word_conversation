@@ -73,7 +73,7 @@ try {
   who='admin-token';csrf='wrong';await request('import','POST',payload(),403);csrf='test-csrf';
   await request('import','POST',payload(),403,{origin:'https://evil.example'});
   assert.deepEqual(await request('config'),{canImport:true});
-  const news = [{id:'news-api-test',title:'News API test',heading:'News heading',subtitle:'설명',publisher:'CBC News',published_date:'2026-11-29',source_url:'https://example.com/news',source_label:'Source',sentences:[{en:'First sentence.',ko:'첫 문장입니다.'},{en:'Second sentence.',ko:'두 번째 문장입니다.'}]}];
+  const news = [{id:'news-api-test',title:'News API test',kr_title:'뉴스 API 검증',publisher:'CBC News',published_date:'2026-11-29',source_url:'https://example.com/news',source_label:'Source',sentences:[{en:'First sentence.',ko:'첫 문장입니다.'},{en:'Second sentence.',ko:'두 번째 문장입니다.'}]}];
   for (const [token, code] of [['',401],['member-token',403],['expired-token',401]]) {
     who=token; await request('news/import','POST',news,code);
   }
@@ -92,7 +92,7 @@ try {
   assert.deepEqual(await request('news/articles'),news);
   const editPath='news/articles/'+encodeURIComponent(news[0].id);
   const changedNews=structuredClone(news[0]);
-  changedNews.title="Canada's edited title"; changedNews.heading='본문 제목 수정'; changedNews.subtitle='';
+  changedNews.title="Canada's edited title"; changedNews.kr_title='수정된 제목 해석';
   changedNews.source_label='수정한 출처'; changedNews.sentences[0]={en:"I haven't changed the order.",ko:'수정한 해석'};
   const hashNews=article=>createHash('sha256').update(JSON.stringify(article)).digest('hex');
   const editBody={expectedRevision:hashNews(news[0]),article:changedNews};
@@ -123,7 +123,7 @@ try {
   assert.deepEqual(concurrentEdits.sort(),[200,409]);
   const editedStored=(await request('news/articles'))[0];
   assert.ok(['Concurrent A','Concurrent B'].includes(editedStored.title));
-  console.log('PASS: 뉴스 수정 API 인증·권한·CSRF·Origin·검증·없는 기사·빈 부제·인용문·문장 수정·등록 순서 유지·오래된/동시 편집 차단·재업로드 보존');
+  console.log('PASS: 뉴스 수정 API 인증·권한·CSRF·Origin·검증·없는 기사·한국어 제목·인용문·문장 수정·등록 순서 유지·오래된/동시 편집 차단·재업로드 보존');
   const parallelNews=[{...news[0],id:'parallel-news'}];
   const newsResults=await Promise.all([request('news/import','POST',parallelNews),request('news/import','POST',parallelNews)]);
   assert.equal(newsResults.reduce((sum,result)=>sum+result.added,0),1);

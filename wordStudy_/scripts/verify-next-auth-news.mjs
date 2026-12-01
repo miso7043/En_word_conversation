@@ -55,8 +55,8 @@ try {
   ])) });
   await page.getByRole('status').filter({ hasText: '1개 등록' }).waitFor();
   await page.getByRole('button', { name: 'Next news test 수정', exact: true }).click();
-  await page.getByLabel('목록 제목', { exact: true }).fill('Updated Next news');
-  await page.getByLabel('본문 제목 · 제목 읽기', { exact: true }).fill('Updated Next heading');
+  await page.getByLabel('영문 제목', { exact: true }).fill('Updated Next news');
+  await page.getByLabel('제목 한국어 해석', { exact: true }).fill('수정한 뉴스 제목 해석');
   await page.getByLabel('1번 영문', { exact: true }).fill('Saved through the Next API.');
   await page.getByRole('button', { name: '저장', exact: true }).click();
   await page.getByRole('status').filter({ hasText: '저장했습니다.' }).waitFor();
@@ -65,7 +65,14 @@ try {
   const article = (await (await page.request.get(`${base}/api/news/articles`)).json())[0];
   assert.equal(article.sentences[0].en, 'Saved through the Next API.');
   await page.goto(`${base}/?tab=news&article=next-news-test`);
-  await page.getByRole('heading', { level: 1, name: 'Updated Next heading' }).waitFor();
+  await page.getByRole('heading', { level: 1, name: 'Updated Next news' }).waitFor();
+  await page.locator('.news-title-translation').filter({ hasText: '수정한 뉴스 제목 해석' }).waitFor();
+  await page.getByRole('button', { name: '한국어 해석 표시', exact: true }).click();
+  assert.equal(await page.locator('.news-title-translation').count(), 0);
+  await page.getByRole('button', { name: '한국어 해석 표시', exact: true }).click();
+  await page.locator('.news-title-translation').waitFor();
+  assert.equal(article.kr_title, '수정한 뉴스 제목 해석');
+  assert(!('heading' in article) && !('subtitle' in article));
   await page.goto(`${base}/administration`);
   await page.getByRole('button', { name: '로그아웃', exact: true }).click();
   await page.getByRole('button', { name: '로그인', exact: true }).waitFor();
