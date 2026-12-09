@@ -1,6 +1,6 @@
 # 영어 학습 통합 운영
 
-React 서버 앱은 **대화연습 / 문장읽기 / 영어뉴스** 세 탭을 제공합니다. HTML 버전은 별도로 유지합니다. 현재 운영 주소는 `https://rp-yoon.duckdns.org/enWordStudy/`, 뉴스 공유 주소는 `/enWordStudy/?tab=news&article=기사ID`입니다. `https://english-study.thyoon7043.com/`은 아래 도메인 전환 절차의 목표 주소이며 아직 운영 주소가 아닙니다. 기사 읽기는 공개이며 별도 뉴스 서버나 SQLite가 런타임에 필요하지 않습니다.
+React 서버 앱은 **대화연습 / 문장읽기 / 영어뉴스** 세 탭을 제공합니다. HTML 버전은 별도로 유지합니다. 현재 운영 주소는 `https://rp-yoon.duckdns.org/enWordStudy/`, 뉴스 공유 주소는 `/enWordStudy/?tab=news&article=기사ID`입니다. `https://enstudy.thyoon7043.com/`은 아래 도메인 전환 절차의 목표 주소이며 아직 운영 주소가 아닙니다. 기사 읽기는 공개이며 별도 뉴스 서버나 SQLite가 런타임에 필요하지 않습니다.
 
 ## 디자인·기사 선택 순서
 
@@ -106,15 +106,15 @@ sudo nginx -t && sudo systemctl reload nginx
 sudo certbot certonly --webroot -w /var/www/wordstudy-acme -d english-study.thyoon7043.com
 ```
 
-3. Google 인증을 사용하면 승인된 리디렉션 URI에 `https://english-study.thyoon7043.com/api/auth/callback`을 먼저 등록합니다. 현재 운영 앱은 로컬 관리자 인증을 사용하므로 Google 설정 변경이 필요하지 않습니다.
-4. 기존 `.env`의 다른 값은 유지하고 `PUBLIC_ORIGIN=https://english-study.thyoon7043.com`, `APP_BASE_PATH=`로 변경합니다. 환경 파일은 셸에서 source하지 않습니다. `sh ./start.sh`로 루트 경로 앱을 다시 빌드합니다. 이 단계부터 기존 경로 접속에 잠시 중단이 발생합니다.
+3. Google 인증을 사용하면 승인된 리디렉션 URI에 `https://enstudy.thyoon7043.com/api/auth/callback`을 먼저 등록합니다. 현재 운영 앱은 로컬 관리자 인증을 사용하므로 Google 설정 변경이 필요하지 않습니다.
+4. 기존 `.env`의 다른 값은 유지하고 `PUBLIC_ORIGIN=https://enstudy.thyoon7043.com`, `APP_BASE_PATH=`로 변경합니다. 환경 파일은 셸에서 source하지 않습니다. `sh ./start.sh`로 루트 경로 앱을 다시 빌드합니다. 이 단계부터 기존 경로 접속에 잠시 중단이 발생합니다.
 5. 내부 `/api/health`, `/api/news/articles`, `/administration`을 확인하고 HTTPS 사이트를 설치합니다.
 
 ```bash
 curl -fsS http://127.0.0.1:43871/api/health
 sudo install -m 644 deploy/english-study.conf /etc/nginx/sites-available/english-study.conf
 sudo nginx -t && sudo systemctl reload nginx
-curl -fsS https://english-study.thyoon7043.com/api/health
+curl -fsS https://enstudy.thyoon7043.com/api/health
 ```
 
 6. 새 주소에서 기사 3개·64개 문장, 기존 대화 자료·기록, 관리자 로그인, 모바일 화면과 실제 음성을 확인합니다. 도메인 변경 후 다시 로그인해야 합니다. 예전 브라우저 설정·익명 진도·붙여넣은 원문은 자동 이전되지 않습니다.
@@ -147,3 +147,5 @@ npm run verify:news:api
 ```
 
 `verify:api`와 `verify:news:api`는 별도 임시 DB를 생성하고 제거합니다. 운영 자료를 테스트용으로 변경하지 않습니다. 실제 음성·기기 화면 유지·Google 외부 인증은 해당 기기·설정에서 별도로 확인합니다.
+
+2026-12-09: 목표 주소를 `https://enstudy.thyoon7043.com/`으로 확정했습니다. 후보 준비와 최종 sudo 적용 절차는 [전용 안내](enstudy-domain.md)를 따릅니다.
