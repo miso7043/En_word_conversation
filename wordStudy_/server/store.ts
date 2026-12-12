@@ -14,13 +14,14 @@ function contentHash(lesson: Lesson) {
   return createHash('sha256').update(JSON.stringify({ ...content, sourceDate: sourceDate ?? null })).digest('hex');
 }
 export class ImportConflictError extends Error {}
-export async function importLesson(lesson: Lesson, policy: 'skip' | 'update', confirmation?: ImportConfirmation): Promise<ImportResponse> {
+export async function importLesson(lesson: Lesson, policy: 'skip' | 'update', confirmation?: ImportConfirmation, editing = false): Promise<ImportResponse & { revision?: string }> {
   const { title, description } = lesson;
   const revision = contentHash(lesson);
   return db.transaction(async tx => {
     // 파일명이 다른 동일 자료의 동시 등록도 직렬화한다.
     await tx.execute(sql`SELECT pg_advisory_xact_lock(hashtext('wordstudy-import'))`);
     const [sameFile] = await tx.select().from(lessons).where(eq(lessons.id, lesson.id)).for('update');
+    if (editing && (!sameFile || confirmation?.revision !== sameFile.revision)) throw new ImportConflictError('자료가 변경되었거나 삭제되었습니다. 목록을 새로고침한 뒤 다시 수정해 주세요.');
     const duplicate = await tx.execute<{ id: string }>(sql`
       SELECT l.id FROM lessons l WHERE l.title = ${title}
       AND COALESCE((SELECT jsonb_agg(c.title ORDER BY c.ordinal)
@@ -31,7 +32,7 @@ export async function importLesson(lesson: Lesson, policy: 'skip' | 'update', co
     const [existing] = targetId ? await tx.select().from(lessons).where(eq(lessons.id, targetId)).for('update') : [];
     const id = existing?.id ?? lesson.id;
     if (existing && policy === 'skip') return { id, status: 'skipped' };
-    if (existing?.revision === revision) return { id, status: 'unchanged' };
+    if (existing?.revision === revision) return { id, status: 'unchanged', ...(editing ? { revision } : {}) };
     if (confirmation && (!existing || confirmation.id !== id || confirmation.revision !== existing.revision)) {
       throw new ImportConflictError('확인하는 동안 기존 자료가 변경되었습니다. 파일을 다시 등록해 최신 내용을 확인하세요.');
     }
@@ -42,7 +43,7 @@ export async function importLesson(lesson: Lesson, policy: 'skip' | 'update', co
       .orderBy(asc(lines.conversationOrdinal), asc(lines.ordinal)) : [];
     const oldProgress = existing ? await tx.select().from(progress).where(eq(progress.lessonId, id)) : [];
     await tx.execute(sql`DELETE FROM deleted_lessons WHERE id = ${id}`);
-    const values = { id, title, description, date: lesson.date ? new Date(lesson.date) : null, revision };
+    const values = { id, title, description, date: lesson.date ? new Date(lesson.date) : editing ? existing?.date ?? null : null, revision };
     await tx.insert(lessons).values(values).onConflictDoUpdate({ target: lessons.id, set: values });
     if (existing) await tx.delete(conversations).where(eq(conversations.lessonId, id));
     for (const [ordinal, dialogue] of lesson.conversations.entries()) {
@@ -55,7 +56,7 @@ export async function importLesson(lesson: Lesson, policy: 'skip' | 'update', co
     for (const item of oldProgress) await tx.update(progress).set({
       position: remapPosition(oldLines, newLines, item.position),
     }).where(and(eq(progress.userId, item.userId), eq(progress.lessonId, id)));
-    return { id, status: existing ? 'updated' : 'added' };
+    return { id, status: existing ? 'updated' : 'added', ...(editing ? { revision } : {}) };
   });
 }
 

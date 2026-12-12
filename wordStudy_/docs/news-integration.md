@@ -175,3 +175,11 @@ Vocabulary는 등록 시 기존 학습 자료를 찾아 재사용하고 없는 �
 관리자 `DELETE /api/lessons/:id`는 인증·권한·Origin·CSRF와 원본 revision을 검사하고 대화·진도·뉴스 연결을 트랜잭션으로 정리한다. 삭제 ID 기록으로 seed 재등록도 막고, 관리자가 직접 다시 등록하면 삭제 기록을 해제한다. 운영 seed는 사용자 요청에 따라 비워 두었다.
 
 추가 검증: `scripts/verify-news-vocabulary-db.mjs`는 별도 임시 DB를 생성하여 기존 데이터 이관·재사용·동시 등록·삭제·롤백과 API 권한을 확인한 뒤 DB를 삭제한다. `scripts/verify-vocabulary-admin-browser.mjs`는 임시 DB 앱의 로컬 터널 주소를 `VOCABULARY_TEST_URL`로 지정해 실제 관리자 등록·삭제 UI를 검증한다. 운영 주소에서 실행하지 않는다.
+
+## 대화·단어 자료 JSON 전체 수정
+
+관리자 페이지의 **대화 자료 → 해당 항목의 JSON 수정**에서 현재 자료의 전체 JSON을 확인하고 붙여넣어 수정한다. `title`은 필수이며 `description`, `conversations`, `date`를 지원한다. 대화가 없는 뉴스 단어 자료에도 설명과 대화를 추가할 수 있다. 저장 시 문법 오류와 형식 오류를 표시하며 입력한 내용은 지우지 않는다. 정상 JSON은 추가 확인창 없이 기존 ID에 저장한다. 수정하지 않고 이동할 때는 저장하지 않은 내용의 폐기를 확인한다.
+
+`PUT /api/lessons/:id`는 관리자·Origin·CSRF·원본 revision을 검사하고 3MB 이하 JSON 텍스트만 받는다. ID·뉴스 단어 연결·학습 횟수·암기 상태를 유지하며 기존 진도 보정 로직을 재사용한다. 날짜가 생략되면 기존 날짜를 유지한다. 다른 곳에서 수정했거나 삭제된 자료는 덮어쓰거나 다시 생성하지 않고 충돌을 표시한다. 정상 저장 응답은 해당 트랜잭션에서 저장한 revision을 돌려줘 연속 편집에도 사용한다. `htmlVersion/`은 별도 정적 실행 방식이므로 이 관리자 편집 기능의 대상이 아니다.
+
+검증: `scripts/verify-lesson-json.mjs`, 별도 임시 DB 전용 `scripts/verify-lesson-json-db.mjs`, 임시 앱의 로컬 주소를 `LESSON_JSON_TEST_URL`로 지정하는 `scripts/verify-lesson-json-browser.mjs`를 사용한다. 브라우저 검증은 관리자 저장을 실행하므로 임시 DB 앱에서만 실행한다.

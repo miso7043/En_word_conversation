@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {parseLessonEdit,lessonEditData} from '../shared/lesson-edit.ts';
+const id='observatory.json';
+const parsed=parseLessonEdit(id,JSON.stringify({title:'observatory',description:['관측소'],conversations:[{title:'At the observatory',lines:[{speaker:'A',text:'The observatory is open.',meaning:'관측소가 열려 있어요.',keyPhrase:['observatory']}]}]}));
+assert.equal(parsed.id,id);assert.equal(parsed.conversations[0].lines[0].text,'The observatory is open.');
+assert.equal(parseLessonEdit(id,JSON.stringify(lessonEditData(parsed))).title,'observatory');
+assert.deepEqual(parseLessonEdit(id,'{"title":"dormant"}').conversations,[]);
+assert.throws(()=>parseLessonEdit(id,'{"title":'),/JSON 문법 오류/);
+assert.throws(()=>parseLessonEdit(id,'[]'),/JSON 형식 오류/);
+assert.throws(()=>parseLessonEdit(id,'{"title":""}'),/title/);
+assert.throws(()=>parseLessonEdit(id,'{"title":"observatory","conversations":{}}'),/conversations/);
+assert.throws(()=>parseLessonEdit(id,'{"title":"observatory","conversations":[{"lines":[{"speaker":"A","text":""}]}]}'),/text/);
+assert.throws(()=>parseLessonEdit(id,'{"id":"other.json","title":"observatory"}'),/ID/);
+console.log('PASS: JSON 전체 편집 정규화·설명/대화 추가·단어 전용·문법/형식/필수 항목·ID 변경 차단');

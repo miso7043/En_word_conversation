@@ -1,0 +1,51 @@
+// 임시 DB 앱의 로컬 터널에서만 실행한다.
+import assert from 'node:assert/strict';
+const {chromium}=await import(process.env.PLAYWRIGHT_MODULE??'playwright');
+const base=process.env.LESSON_JSON_TEST_URL;
+if(!base||!/^http:\/\/(127\.0\.0\.1|localhost):/.test(base)) throw Error('임시 DB 앱의 로컬 주소가 필요합니다.');
+const browser=await chromium.launch({executablePath:process.env.CHROME_EXECUTABLE||undefined,headless:true,args:['--no-sandbox']});
+try {
+ const page=await browser.newPage({viewport:{width:390,height:844}});
+ const errors=[];const dialogs=[];
+ page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>{dialogs.push(d.message());void d.dismiss();});
+ await page.goto(`${base}/administration`);
+ await page.getByLabel('아이디',{exact:true}).fill('ui-test');await page.getByLabel('비밀번호',{exact:true}).fill('ui-test-password');
+ await page.getByRole('button',{name:'로그인',exact:true}).click();await page.getByRole('button',{name:'로그아웃',exact:true}).waitFor();
+ const tab=name=>page.getByRole('navigation',{name:'자료 관리 메뉴'}).getByRole('button',{name,exact:true}).click();
+ await tab('영어뉴스');
+ await page.getByLabel('뉴스 JSON 업로드',{exact:true}).setInputFiles({name:'ui-news.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({title:'Editor test',article:[{sentence:'The observatory.',translation:'관측소.'}],vocabulary:[{word:'observatory'}]}))});
+ await page.getByRole('status').filter({hasText:'1개 등록'}).waitFor();await tab('대화 자료');
+ await page.getByRole('button',{name:'observatory JSON 수정',exact:true}).click();
+ const field=page.getByRole('textbox',{name:'학습 자료 JSON',exact:true});
+ const original=await field.inputValue();
+ await field.fill('{');await page.getByRole('button',{name:'저장',exact:true}).click();
+ await page.getByRole('alert').filter({hasText:'JSON 문법 오류'}).waitFor();assert.equal(await field.inputValue(),'{');
+ let lessons=await page.request.get(`${base}/api/lessons`).then(r=>r.json());const id=lessons[0].id;
+ assert.equal(lessons[0].conversations.length,0);
+ await field.fill('{"title":"observatory","conversations":{}}');await page.getByRole('button',{name:'저장',exact:true}).click();
+ await page.getByRole('alert').filter({hasText:'JSON 형식 오류'}).waitFor();
+ const data={title:'observatory',description:['관측소에 대한 설명'],conversations:[{title:'A visit',lines:[{speaker:'A',text:'We visited the observatory.',meaning:'우리는 관측소를 방문했어요.'}]}]};
+ await field.fill(JSON.stringify(data,null,2));await page.getByRole('button',{name:'저장',exact:true}).click();
+ await page.getByRole('status').filter({hasText:'저장했습니다.'}).waitFor();assert.deepEqual(dialogs,[]);
+ lessons=await page.request.get(`${base}/api/lessons`).then(r=>r.json());assert.equal(lessons.length,1);assert.equal(lessons[0].id,id);assert.equal(lessons[0].conversations[0].lines[0].text,data.conversations[0].lines[0].text);
+ data.description.push('두 번째 설명');await field.fill(JSON.stringify(data));await page.getByRole('button',{name:'저장',exact:true}).click();
+ await page.getByRole('status').filter({hasText:'저장했습니다.'}).waitFor();
+ await page.getByRole('button',{name:'목록으로',exact:true}).click();await page.reload();await page.getByRole('button',{name:'observatory JSON 수정',exact:true}).click();
+ assert.deepEqual(JSON.parse(await field.inputValue()).description,data.description);
+ const reader=await browser.newPage({viewport:{width:390,height:844}});reader.on('pageerror',e=>errors.push(e.message));
+ await reader.goto(`${base}/?tab=news`);const popupPromise=reader.waitForEvent('popup');await reader.locator('.news-vocabulary a').click();const popup=await popupPromise;popup.on('pageerror',e=>errors.push(e.message));
+ await popup.getByText('We visited the observatory.',{exact:true}).waitFor();
+ assert(new URL(popup.url()).searchParams.get('lesson')===id);
+ // 다른 편집이 저장되면 현재 붙여넣기 내용은 남기고 충돌을 표시한다.
+ const current=(await page.request.get(`${base}/api/lessons`).then(r=>r.json()))[0];
+ const session=await page.request.get(`${base}/api/auth/session`).then(r=>r.json());
+ const changed={...data,description:['다른 곳에서 저장한 설명']};
+ const response=await page.request.put(`${base}/api/lessons/${encodeURIComponent(id)}`,{headers:{origin:base,'x-csrf-token':session.user.csrf},data:{text:JSON.stringify(changed),expectedRevision:current.revision}});assert.equal(response.status(),200);
+ const unsaved=JSON.stringify({...data,description:['덮어쓰면 안 되는 설명']});await field.fill(unsaved);await page.getByRole('button',{name:'저장',exact:true}).click();
+ await page.getByRole('alert').filter({hasText:'자료가 변경'}).waitFor();assert.equal(await field.inputValue(),unsaved);
+ await tab('영어뉴스');assert.equal(dialogs.length,1);assert.equal(await field.inputValue(),unsaved);
+ assert.equal((await page.request.get(`${base}/api/lessons`).then(r=>r.json()))[0].description[0],'다른 곳에서 저장한 설명');
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ assert.deepEqual(errors,[]);
+ console.log('PASS: 관리자 JSON 붙여넣기·문법/형식 오류 표시·오류 입력 보존·확인창 없는 정상 저장·연속 저장·새로고침 보존·뉴스 ID 새 탭 대화·원본 충돌·이동 취소·모바일 오류 없음');
+} finally {await browser.close();}

@@ -1,3 +1,4 @@
+import { parseLessonEdit } from '../shared/lesson-edit.ts';
 import { ApiRouter } from './http.ts';
 import { parseNews } from '../shared/news.ts';
 import { importNews, listNews, updateNews, deleteNews, NewsEditConflictError, NewsEditValidationError } from './news.ts';
@@ -63,6 +64,23 @@ app.put<{ Body: { id: string; memorized: boolean } }>(route('/api/memorized'), {
 
 app.get(route('/api/config'), async request => ({ canImport: process.env.ENABLE_IMPORT === '1' && !!(await identity(request))?.admin }));
 if (process.env.ENABLE_IMPORT === '1') {
+  app.put<{ Params: { id: string }; Body: { text?: unknown; expectedRevision?: unknown } }>(route('/api/lessons/:id'), { bodyLimit: 4 * 1024 * 1024 }, async (request, reply) => {
+    if (!await requireAdmin(request, reply)) return;
+    const { text, expectedRevision } = request.body ?? {};
+    let lesson;
+    try {
+      if (typeof text !== 'string' || new TextEncoder().encode(text).length > 3 * 1024 * 1024) throw new Error('3MB 이하의 JSON 텍스트를 입력하세요.');
+      if (typeof expectedRevision !== 'string' || !/^(?:[a-f0-9]{64})?$/.test(expectedRevision)) throw new Error('수정 원본 정보가 없습니다. 목록을 새로고침해 주세요.');
+      lesson = parseLessonEdit(request.params.id, text);
+    } catch (error) { return reply.code(400).send({ message: (error as Error).message }); }
+    try {
+      const saved = await importLesson(lesson, 'update', { id: request.params.id, revision: expectedRevision as string }, true);
+      return { revision: saved.revision };
+    } catch (error) {
+      if (error instanceof ImportConflictError) return reply.code(409).send({ message: error.message });
+      throw error;
+    }
+  });
   app.delete<{ Params: { id: string }; Body: { expectedRevision?: unknown } }>(route('/api/lessons/:id'), async (request, reply) => {
     if (!await requireAdmin(request, reply)) return;
     const revision = request.body?.expectedRevision;
