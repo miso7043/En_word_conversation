@@ -11,6 +11,7 @@ export class Player {
   cancel(): void;
   click(index: number): void;
   toggle(): void;
+  move(direction: number, first?: number): void;
   moveRepeated(direction: number, first?: number): void;
   setMode(mode: 'all' | 'one'): void;
 }

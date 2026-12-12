@@ -47,7 +47,7 @@ for (const mode of ['all', 'one', 'none']) {
 }
 console.log('PASS: 문장 클릭 시 전체 반복·한 문장 반복·반복 꺼짐 유지 및 종료 후 동작');
 
-const { handleNewsArrow } = await import('../src/news/keyboard.mjs');
+const { handleNewsArrow, handleNewsKeyboard } = await import('../src/news/keyboard.mjs');
 synth.getVoices = () => voices;
 const arrowPlayer = new Player(synth, text => ({text}), () => {});
 arrowPlayer.load([{en:'Title'},{en:'First body.'},{en:'Last body.'}]);
@@ -64,7 +64,7 @@ handleNewsArrow(key('ArrowLeft'),arrowPlayer); assert.equal(arrowPlayer.index,2)
 for (const extra of [{repeat:true},{ctrlKey:true},{altKey:true},{metaKey:true},{shiftKey:true},{isComposing:true},{defaultPrevented:true},{target:{isContentEditable:true}},{target:{closest:()=>({tagName:'SELECT'})}},{target:{closest:()=>({tagName:'INPUT'})}}]) {
   handleNewsArrow(key('ArrowRight',extra),arrowPlayer); assert.equal(arrowPlayer.index,2);
 }
-arrowPlayer.setMode('all'); assert.equal(handleNewsArrow(key('ArrowRight'),arrowPlayer),false); assert.equal(arrowPlayer.index,2);
+arrowPlayer.setMode('all'); assert.equal(handleNewsArrow(key('ArrowRight'),arrowPlayer),true); assert.equal(arrowPlayer.index,1);
 arrowPlayer.load([{en:'Title'},{en:'Only body.'}]); arrowPlayer.setMode('one'); handleNewsArrow(key('ArrowRight'),arrowPlayer); assert.equal(arrowPlayer.index,1);
 handleNewsArrow(key('ArrowLeft'),arrowPlayer); assert.equal(arrowPlayer.index,1);
 console.log('PASS: 뉴스 한 문장 반복 좌/우 이동·본문 순환·버튼 초점·일시정지 중 재생·늦은 이벤트·선택/입력/단축키 보호');
@@ -96,3 +96,28 @@ boundaryPlayer.click(1); assert(boundaryPlayer.run > previousRun);
 previousUtterance.onboundary({charIndex:99}); assert.equal(boundaryPlayer.charIndex,0);
 boundaryPlayer.stop(); assert.equal(boundaryPlayer.charIndex,-1);
 console.log('PASS: 음성 읽기 위치, 재생별 라벨 재시작, 이전 문장 이벤트 무시, 정지 초기화');
+
+for (const mode of ['all','one','none']) {
+ const keyboardPlayer=new Player(synth,text=>({text}),()=>{});
+ keyboardPlayer.load([{en:'Title'},{en:'First.'},{en:'Second.'},{en:'Third.'}]);
+ if(mode==='one')keyboardPlayer.setMode('one');
+ if(mode==='none')keyboardPlayer.setMode('all');
+ handleNewsKeyboard(key('ArrowDown'),keyboardPlayer);assert.equal(keyboardPlayer.index,1);
+ handleNewsKeyboard(key('ArrowRight'),keyboardPlayer);assert.equal(keyboardPlayer.index,2);
+ const sameUtterance=spoken;
+ handleNewsKeyboard(key('Space'),keyboardPlayer);assert.equal(keyboardPlayer.state,'paused');assert.equal(spoken,sameUtterance);
+ handleNewsKeyboard(key('Space',{repeat:true}),keyboardPlayer);assert.equal(keyboardPlayer.state,'paused');
+ handleNewsKeyboard(key('Space'),keyboardPlayer);assert.equal(keyboardPlayer.state,'playing');assert.equal(spoken,sameUtterance);
+ handleNewsKeyboard(key('ArrowUp'),keyboardPlayer);assert.equal(keyboardPlayer.index,1);
+ handleNewsKeyboard(key('ArrowLeft'),keyboardPlayer);assert.equal(keyboardPlayer.index,3);
+ assert.equal(keyboardPlayer.mode,mode);
+ const stale=spoken;
+ handleNewsKeyboard(key('Escape'),keyboardPlayer);assert.equal(keyboardPlayer.state,'stopped');assert.equal(keyboardPlayer.index,0);
+ stale.onend();assert.equal(keyboardPlayer.state,'stopped');
+ const editable={closest:selector=>selector.includes('input')?{}:null};
+ assert.equal(handleNewsKeyboard(key('Space',{target:editable}),keyboardPlayer),false);
+ assert.equal(handleNewsKeyboard(key('ArrowDown',{target:editable}),keyboardPlayer),false);
+ handleNewsKeyboard(key('Space'),keyboardPlayer);assert.equal(keyboardPlayer.state,'playing');
+ assert.equal(handleNewsKeyboard(key('Escape',{target:editable}),keyboardPlayer),true);assert.equal(keyboardPlayer.state,'stopped');
+}
+console.log('PASS: 모든 반복 모드의 상하좌우 이전/다음·본문 순환, Space 일시정지/재개·중복 키다운 무시, Esc 정지·늦은 음성 무시·입력 보호');

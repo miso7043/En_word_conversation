@@ -142,8 +142,8 @@ html { scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
 .news-connected { font-size:1.15rem; line-height:2.1; margin:1.5rem 0; }
 .news-sentence.news-inline { display:inline; padding:0; border:0; border-radius:3px; }
 .news-inline .news-english { display:inline; width:auto; cursor:pointer; font:inherit; text-align:left; padding:0; }
-.news-summary-hit { position:relative; color:#8b3e05; background:#ffe6a7; border-radius:3px; box-decoration-break:clone; }
-.news-summary-label { position:absolute; left:0; top:-.8em; z-index:2; white-space:nowrap; font-size:2.4rem; line-height:1; font-weight:800; color:#92400e; -webkit-text-stroke:1.5px #fffaf0; paint-order:stroke fill; pointer-events:none; animation:news-summary-rise 1.8s ease-out both; }
+.news-summary-hit { position:relative; color:var(--summary-ink, #8b3e05); background:var(--summary-bg, #ffe6a7); border-radius:3px; box-decoration-break:clone; }
+.news-summary-label { position:absolute; left:0; top:-.8em; z-index:2; white-space:nowrap; font-size:2.4rem; line-height:1; font-weight:800; color:var(--summary-ink, #92400e); -webkit-text-stroke:1.5px #fffaf0; paint-order:stroke fill; pointer-events:none; animation:news-summary-rise 1.8s ease-out both; }
 @keyframes news-summary-rise { from { transform:translateY(0); opacity:1; } to { transform:translateY(-2.4rem); opacity:0; } }
 .news-translations { margin:1rem 0; }
 .news-vocabulary { margin:2rem 0; }
@@ -164,3 +164,19 @@ html { scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
   .news-bilingual .news-inline-translation { display:block; min-width:0; margin:0; font-size:1.05rem; line-height:2.1; }
   .news-reader .news-translations { display:none; }
 }
+
+[data-summary="Who"] { --summary-ink:#1e40af; --summary-bg:#dbeafe; }
+[data-summary="When"] { --summary-ink:#6b21a8; --summary-bg:#f3e8ff; }
+[data-summary="Where"] { --summary-ink:#166534; --summary-bg:#dcfce7; }
+[data-summary="What"] { --summary-ink:#9a3412; --summary-bg:#ffedd5; }
+[data-summary="Why"] { --summary-ink:#9f1239; --summary-bg:#ffe4e6; }
+[data-summary="How"] { --summary-ink:#155e75; --summary-bg:#cffafe; }
+[data-summary-context="Who"] { --summary-context-ink:#1e40af; }
+[data-summary-context="When"] { --summary-context-ink:#6b21a8; }
+[data-summary-context="Where"] { --summary-context-ink:#166534; }
+[data-summary-context="What"] { --summary-context-ink:#9a3412; }
+[data-summary-context="Why"] { --summary-context-ink:#9f1239; }
+[data-summary-context="How"] { --summary-context-ink:#155e75; }
+.news-summary-hit[data-summary-context] { box-shadow:inset 0 -.16em 0 var(--summary-context-ink); }
+.news-summary-legend { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:1rem; }
+.news-summary-legend span { padding:.2rem .55rem; border:1px solid currentColor; border-radius:6px; font-size:.875rem; font-weight:700; color:var(--summary-ink); background:var(--summary-bg); }

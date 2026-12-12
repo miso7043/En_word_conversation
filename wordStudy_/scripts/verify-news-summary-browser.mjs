@@ -5,7 +5,7 @@ try {
  const page = await browser.newPage({viewport:{width:390,height:844}});
  const errors=[]; page.on('pageerror',e=>errors.push(e.message));
  await page.addInitScript(() => {
-  const synth={getVoices:()=>[{lang:'en-US',name:'Test',voiceURI:'test'}],cancel(){},pause(){},resume(){},speak(u){window.testUtterance=u;u.onstart?.();},addEventListener(){},removeEventListener(){}};
+  const synth={getVoices:()=>[{lang:'en-US',name:'Test',voiceURI:'test'}],cancel(){},pause(){},resume(){},speak(u){window.testSpeakCount=(window.testSpeakCount||0)+1;window.testUtterance=u;u.onstart?.();},addEventListener(){},removeEventListener(){}};
   Object.defineProperty(window,'speechSynthesis',{value:synth});
   window.SpeechSynthesisUtterance=class {constructor(text){this.text=text;}};
  });
@@ -18,12 +18,26 @@ try {
  await page.locator('.news-english').first().focus();
  await page.keyboard.press('Enter');
  await page.getByText('Who',{exact:true}).waitFor();
+ const firstSpeechCount=await page.evaluate(()=>window.testSpeakCount);
+ await page.keyboard.press('Space');await page.getByRole('button',{name:'이어 듣기',exact:true}).waitFor();
+ await page.keyboard.press('Space');await page.getByRole('button',{name:'일시정지',exact:true}).waitFor();
+ assert.equal(await page.evaluate(()=>window.testSpeakCount),firstSpeechCount);
+ assert.equal(await page.getByRole('button',{name:'전체 반복',exact:true}).getAttribute('aria-pressed'),'true');
+ assert.equal(await page.locator('.news-summary-legend span').count(),6);
+ const categoryColors=await page.locator('.news-summary-legend span').evaluateAll(items=>items.map(e=>getComputedStyle(e).color));
+ assert.equal(new Set(categoryColors).size,6);
  assert.equal(await page.locator('.news-summary-label').first().evaluate(e=>getComputedStyle(e).fontWeight),'800');
  const labelStyle = await page.locator('.news-summary-label').first().evaluate(e => ({size:parseFloat(getComputedStyle(e).fontSize), root:parseFloat(getComputedStyle(document.documentElement).fontSize), stroke:getComputedStyle(e).webkitTextStrokeWidth, paint:getComputedStyle(e).paintOrder}));
  assert(Math.abs(labelStyle.size / labelStyle.root - 2.4) < .01);
  assert.equal(labelStyle.stroke, '1.5px'); assert(labelStyle.paint.startsWith('stroke'));
  await page.evaluate(()=>window.testUtterance.onboundary({charIndex:110}));
  assert(await page.locator('.news-summary-label').count()>=3);
+ const wherePart=page.locator('.news-summary-hit[data-summary="Where"][data-summary-context="What"]');
+ assert.equal(await wherePart.evaluate(e=>Array.from(e.childNodes).filter(n=>n.nodeType===Node.TEXT_NODE).map(n=>n.textContent).join('')),'the Milky Way');
+ const wherePaint=await wherePart.evaluate(e=>({background:getComputedStyle(e).backgroundColor,underline:getComputedStyle(e).boxShadow}));
+ const whatPaint=await page.locator('.news-summary-hit[data-summary="What"]').first().evaluate(e=>getComputedStyle(e).backgroundColor);
+ assert.notEqual(wherePaint.background,whatPaint);assert.notEqual(wherePaint.underline,'none');
+ assert.notEqual(await page.getByText('Where',{exact:true}).evaluate(e=>getComputedStyle(e).color),await page.getByText('What',{exact:true}).evaluate(e=>getComputedStyle(e).color));
  const whatStyle = await page.getByText('What',{exact:true}).evaluate(e => ({whiteSpace:getComputedStyle(e).whiteSpace, height:e.getBoundingClientRect().height, size:parseFloat(getComputedStyle(e).fontSize)}));
  assert.equal(whatStyle.whiteSpace, 'nowrap'); assert(whatStyle.height <= whatStyle.size * 1.1);
  assert(await page.locator('.news-summary-label').evaluateAll(items=>items.every(e=>{const r=e.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth;})));
@@ -33,7 +47,19 @@ try {
  assert.equal(await page.getByText('Who',{exact:true}).evaluate(e=>Number(getComputedStyle(e).opacity)),0);
  await page.getByRole('button',{name:'일시정지',exact:true}).click();
  await page.getByRole('button',{name:'이어 듣기',exact:true}).waitFor();
- await page.getByRole('button',{name:'정지',exact:true}).click();
+ await page.keyboard.press('ArrowRight');assert((await page.evaluate(()=>window.testUtterance.text)).startsWith('The data was collected'));
+ await page.keyboard.press('ArrowDown');assert((await page.evaluate(()=>window.testUtterance.text)).startsWith('Researchers have already'));
+ await page.keyboard.press('ArrowUp');assert((await page.evaluate(()=>window.testUtterance.text)).startsWith('The data was collected'));
+ await page.keyboard.press('ArrowLeft');assert((await page.evaluate(()=>window.testUtterance.text)).startsWith('European scientists'));
+ assert.equal(await page.getByRole('button',{name:'전체 반복',exact:true}).getAttribute('aria-pressed'),'true');
+ await page.getByRole('button',{name:'전체 반복',exact:true}).focus();
+ await page.keyboard.press('Space');await page.getByRole('button',{name:'이어 듣기',exact:true}).waitFor();
+ await page.keyboard.press('Space');await page.getByRole('button',{name:'일시정지',exact:true}).waitFor();
+ assert.equal(await page.getByRole('button',{name:'전체 반복',exact:true}).getAttribute('aria-pressed'),'true');
+ await page.keyboard.press('Escape');await page.getByRole('button',{name:'재생',exact:true}).waitFor();
+ const stoppedCount=await page.evaluate(()=>window.testSpeakCount);
+ await page.getByRole('slider',{name:'뉴스 재생 속도'}).focus();await page.keyboard.press('ArrowRight');
+ assert.equal(await page.evaluate(()=>window.testSpeakCount),stoppedCount);
  assert.equal(await page.locator('.news-summary-label').count(),0);
  assert.equal(await page.locator('.news-summary-hit').count(),0);
  await page.getByRole('button',{name:'한국어 해석 표시'}).click();
@@ -56,5 +82,5 @@ try {
  if (process.env.NEWS_DESKTOP_SCREENSHOT) await page.screenshot({path:process.env.NEWS_DESKTOP_SCREENSHOT,fullPage:true});
  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  assert.deepEqual(errors,[]);
- console.log('PASS: 모바일/데스크톱 연결 본문, 음성 위치 강조, 라벨 3배·외곽선·한 줄·통합 투명화, 데스크톱 영문/해석 2열, 일시정지·정지·해석 토글, 가로 넘침·콘솔 오류 없음');
+ console.log('PASS: 모바일/데스크톱 연결 본문, 음성 위치 강조, 라벨 3배·외곽선·한 줄·통합 투명화, 데스크톱 영문/해석 2열, 6색 범례·What/Where 겹침 구분, Space/상하좌우/Esc·설정 입력 보호·해석 토글, 가로 넘침·콘솔 오류 없음');
 } finally {await browser.close();}

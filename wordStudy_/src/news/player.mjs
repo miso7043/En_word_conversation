@@ -10,7 +10,10 @@ export class Player {
   stop() { this.cancel(); this.changeVoice(); this.index = 0; this.state = 'stopped'; this.emit('정지 · 첫 문장으로 돌아왔습니다.'); }
   click(index) { if (!this.sentences[index]) return; this.cancel(); this.index = index; this.changeVoice(); this.speak(); }
   moveRepeated(direction, first = 0) {
-    if (this.mode !== 'one' || this.sentences.length <= first) return;
+    if (this.mode === 'one') this.move(direction, first);
+  }
+  move(direction, first = 0) {
+    if (this.sentences.length <= first) return;
     const count = this.sentences.length - first;
     const next = this.index < first ? (direction > 0 ? first : this.sentences.length - 1)
       : first + ((this.index - first + direction) % count + count) % count;

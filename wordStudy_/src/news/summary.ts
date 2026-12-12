@@ -19,3 +19,14 @@ export function summaryParts(text: string, summary: Record<string, string> = {})
     labels: matches.filter(m => m.start === start).map(m => m.label),
   }));
 }
+
+export const summaryCategories = [
+  { label: 'Who', meaning: '누가' }, { label: 'When', meaning: '언제' },
+  { label: 'Where', meaning: '어디서' }, { label: 'What', meaning: '무엇을' },
+  { label: 'Why', meaning: '왜' }, { label: 'How', meaning: '어떻게' },
+];
+// 겹친 부분은 더 짧고 구체적인 표현을 주색으로, 넓은 구간은 밑줄로 표시한다.
+export function summaryRoles(matches: { start: number; end: number; label: string }[], charIndex: number) {
+  return matches.filter(match => charIndex >= match.start)
+    .sort((a, b) => (a.end - a.start) - (b.end - b.start)).map(match => match.label);
+}

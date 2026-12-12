@@ -1,6 +1,6 @@
 import { appBaseUrl } from '../basePath';
-import { summaryParts } from '../news/summary';
-import { handleNewsArrow } from '../news/keyboard.mjs';
+import { summaryParts, summaryRoles, summaryCategories } from '../news/summary';
+import { handleNewsKeyboard } from '../news/keyboard.mjs';
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { NewsArticle } from '../../shared/news';
 import { api } from '../api';
@@ -21,7 +21,7 @@ function SummaryLabel({ label, offset, paused }: { label: string; offset: number
     fit(); window.addEventListener('resize', fit);
     return () => window.removeEventListener('resize', fit);
   }, []);
-  return <strong ref={element} className="news-summary-label" style={{ marginTop: `${-offset * 1.3}em`, animationPlayState: paused ? 'paused' : 'running' }}>{label}</strong>;
+  return <strong ref={element} data-summary={label} className="news-summary-label" style={{ marginTop: `${-offset * 1.3}em`, animationPlayState: paused ? 'paused' : 'running' }}>{label}</strong>;
 }
 
 export function NewsReader({ settings, initialArticles = [], initialArticleId = '' }: { settings: Settings; initialArticles?: NewsArticle[]; initialArticleId?: string }) {
@@ -58,12 +58,7 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
     });
     player.current = instance;
     const stop = () => instance.stop();
-    const keyboard = (event: KeyboardEvent) => {
-      if (handleNewsArrow(event, instance)) return;
-      if (event.code === 'Space' && event.target === document.body && !event.repeat) {
-        event.preventDefault(); instance.toggle();
-      }
-    };
+    const keyboard = (event: KeyboardEvent) => { handleNewsKeyboard(event, instance); };
     window.addEventListener('pagehide', stop);
     document.addEventListener('keydown', keyboard);
     return () => {
@@ -137,13 +132,14 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
     <h1 id="news-title" ref={node => { if (playback.index === 0) current.current = node; }} className={playback.index === 0 && playback.state !== 'stopped' ? 'news-current' : ''} lang="en"><button type="button" className="news-title-play" title="제목부터 재생" disabled={!article} onClick={() => player.current?.click(0)}>{article?.title || '영어뉴스'}</button></h1>
     {visible && article?.kr_title && <p lang="ko" className="news-title-translation">{article.kr_title}</p>}
     {source && <a className="text-accent underline" href={source} target="_blank" rel="noopener noreferrer">{article?.source_label || '출처 보기'}</a>}
+    {article?.summary && <div className="news-summary-legend" aria-label="6하원칙 색상">{summaryCategories.map(item => <span key={item.label} data-summary={item.label}>{item.label} · {item.meaning}</span>)}</div>}
     <div className={`news-connected ${visible ? 'news-bilingual' : ''}`} lang="en">
     {article?.sentences.map((sentence, index) => <span key={`${article.id}:${index}`} ref={node => { if (playback.index === index + 1) current.current = node; }} className={`news-sentence news-inline ${playback.index === index + 1 && playback.state !== 'stopped' ? 'news-current' : ''}`}>
-      <span role="button" tabIndex={0} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); player.current?.click(index + 1); } }} className="news-english" lang="en" aria-current={playback.index === index + 1 ? 'true' : undefined} onClick={() => player.current?.click(index + 1)}>
+      <span role="button" tabIndex={0} onKeyDown={event => { if (event.key === 'Enter') { event.preventDefault(); player.current?.click(index + 1); } }} className="news-english" lang="en" aria-current={playback.index === index + 1 ? 'true' : undefined} onClick={() => player.current?.click(index + 1)}>
         {summaryParts(sentence.en, article.summary).map(part => {
           const active = playback.index === index + 1 && playback.state !== 'stopped';
-          const reached = active && part.matches.some(match => playback.charIndex >= match.start);
-          return <span key={part.start} className={reached ? 'news-summary-hit' : undefined}>
+          const roles = active ? summaryRoles(part.matches, playback.charIndex) : [];
+          return <span key={part.start} data-summary={roles[0]} data-summary-context={roles[1]} className={roles.length ? 'news-summary-hit' : undefined}>
             {active && part.labels.filter(label => part.matches.some(match => match.label === label && playback.charIndex >= match.start)).map((label, i) => <SummaryLabel key={`${playback.run}:${label}`} label={label} offset={i} paused={playback.state === 'paused'} />)}
             {part.text}
           </span>;
@@ -157,15 +153,16 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
 
       return <div key={index}><dt>{item.lesson_id ? <a href={`${appBaseUrl}?lesson=${encodeURIComponent(item.lesson_id)}`} target="_blank" rel="noopener noreferrer">{item.word}</a> : item.word}</dt><dd>{item.description}</dd></div>;
     })}</dl></section>}
-    <footer ref={controls} className="news-controls" aria-label="뉴스 재생">
+    <footer ref={controls} className="news-controls" aria-label="뉴스 재생" aria-keyshortcuts="Space Escape ArrowUp ArrowDown ArrowLeft ArrowRight">
       <div className="news-control-row">
         <button className="icon-button border border-edge" disabled={!article} aria-label={playback.state === 'playing' ? '일시정지' : playback.state === 'paused' ? '이어 듣기' : '재생'} onClick={() => player.current?.toggle()}><Icon name={playback.state === 'playing' ? 'pause' : 'play'} /></button>
         <button className="icon-button border border-edge" disabled={!article} aria-label="정지" onClick={() => player.current?.stop()}><Icon name="stop" /></button>
         <button className="control border border-edge" aria-label="전체 반복" aria-pressed={playback.mode === 'all'} onClick={() => player.current?.setMode('all')}>All</button>
-        <button className="control border border-edge" aria-label="한 문장 반복" title="한 문장 반복 · ← 이전 문장 / → 다음 문장" aria-keyshortcuts={playback.mode === 'one' ? 'ArrowLeft ArrowRight' : undefined} aria-pressed={playback.mode === 'one'} onClick={() => player.current?.setMode('one')}>1</button>
+        <button className="control border border-edge" aria-label="한 문장 반복" title="한 문장 반복" aria-pressed={playback.mode === 'one'} onClick={() => player.current?.setMode('one')}>1</button>
         <button className="control border border-edge" aria-label="한국어 해석 표시" aria-pressed={visible} onClick={() => setVisible(value => !value)}>A가</button>
         <label className="news-rate">속도 <input type="range" aria-label="뉴스 재생 속도" min="0.5" max="1.5" step="0.1" value={rate} onChange={event => setRate(Number(event.target.value))} />{rate.toFixed(1)}×</label>
       </div>
+      <p className="news-shortcut-help">Space 재생/일시정지 · ↑/← 이전 · ↓/→ 다음 · Esc 정지</p>
       <p role="status">{status}</p>
     </footer>
   </main>;
