@@ -40,6 +40,10 @@ sudo python3 RELEASE/enstudy-domain.py activate RELEASE
 
 ## 수동 복구
 
+영어뉴스는 단어 학습과 같은 PostgreSQL DB의 `news_articles`·`news_sentences`에 저장합니다. 런타임에 로컬 `json/en_news/` 파일을 직접 읽지 않습니다. 새 기사는 관리자 뉴스 JSON 업로드로 등록합니다.
+
+앱 교체 후에는 `/api/health`뿐 아니라 `/api/news/articles`의 JSON 배열 응답과 `/?tab=news`의 본문도 확인합니다. `column a.heading does not exist` 오류가 발생하면 DB 열을 다시 추가하기 전에 실행 중인 `.next` 빌드와 소스가 일치하는지 확인합니다. 현재 조회는 `kr_title`을 사용하므로 이전 빌드가 남아 있으면 현재 소스로 다시 빌드해야 합니다. 소스 파일만 교체해도 Next.js 서버 번들은 갱신되지 않습니다. 이 안내는 `wordStudy_/` 서버 방식에 해당하며 `htmlVersion/`의 정적 실행 방식과는 별개입니다.
+
 적용이 완료된 뒤 전체 경로와 앱을 이전 상태로 되돌리려면 실행합니다.
 
 ```bash
