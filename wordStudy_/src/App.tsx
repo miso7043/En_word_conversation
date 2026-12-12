@@ -29,7 +29,7 @@ export function App({ initial = {} }: { initial?: InitialStudyData }) {
     importResult={app.importResult} onCloseImport={() => app.setImportResult(null)} onImportFiles={app.importFiles} onDeleteLesson={app.deleteLesson} onReloadLessons={app.reload} /><ImportUpdateDialog prompt={app.updatePrompt} resolve={app.resolveUpdate} /></>;
 
   return (
-    <div className="mx-auto max-w-6xl">
+    <div className={`mx-auto max-w-6xl ${page === 'news' ? 'news-layout' : ''}`}>
       <StudyHeader page={page}
         onOpenPicker={() => picker.current?.showModal()} onChangePage={value => {
           app.setAutoPlay(false); app.setPage(value); window.scrollTo(0, 0);

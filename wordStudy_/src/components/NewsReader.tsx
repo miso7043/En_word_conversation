@@ -1,12 +1,28 @@
 import { appBaseUrl } from '../basePath';
 import { summaryParts } from '../news/summary';
 import { handleNewsArrow } from '../news/keyboard.mjs';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { NewsArticle } from '../../shared/news';
 import { api } from '../api';
 import { Player } from '../news/player.mjs';
 import { useWakeLock, type Settings } from '../study';
 import { Icon } from '../ui';
+
+function SummaryLabel({ label, offset, paused }: { label: string; offset: number; paused: boolean }) {
+  const element = useRef<HTMLElement>(null);
+  useLayoutEffect(() => {
+    const fit = () => {
+      const node = element.current;
+      if (!node) return;
+      node.style.left = '0px';
+      const bounds = node.getBoundingClientRect();
+      node.style.left = `${Math.max(12 - bounds.left, Math.min(0, window.innerWidth - 12 - bounds.right))}px`;
+    };
+    fit(); window.addEventListener('resize', fit);
+    return () => window.removeEventListener('resize', fit);
+  }, []);
+  return <strong ref={element} className="news-summary-label" style={{ marginTop: `${-offset * 1.3}em`, animationPlayState: paused ? 'paused' : 'running' }}>{label}</strong>;
+}
 
 export function NewsReader({ settings, initialArticles = [], initialArticleId = '' }: { settings: Settings; initialArticles?: NewsArticle[]; initialArticleId?: string }) {
   const [articles, setArticles] = useState<NewsArticle[]>(initialArticles);
@@ -121,18 +137,19 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
     <h1 id="news-title" ref={node => { if (playback.index === 0) current.current = node; }} className={playback.index === 0 && playback.state !== 'stopped' ? 'news-current' : ''} lang="en"><button type="button" className="news-title-play" title="제목부터 재생" disabled={!article} onClick={() => player.current?.click(0)}>{article?.title || '영어뉴스'}</button></h1>
     {visible && article?.kr_title && <p lang="ko" className="news-title-translation">{article.kr_title}</p>}
     {source && <a className="text-accent underline" href={source} target="_blank" rel="noopener noreferrer">{article?.source_label || '출처 보기'}</a>}
-    <div className="news-connected" lang="en">
+    <div className={`news-connected ${visible ? 'news-bilingual' : ''}`} lang="en">
     {article?.sentences.map((sentence, index) => <span key={`${article.id}:${index}`} ref={node => { if (playback.index === index + 1) current.current = node; }} className={`news-sentence news-inline ${playback.index === index + 1 && playback.state !== 'stopped' ? 'news-current' : ''}`}>
       <span role="button" tabIndex={0} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); player.current?.click(index + 1); } }} className="news-english" lang="en" aria-current={playback.index === index + 1 ? 'true' : undefined} onClick={() => player.current?.click(index + 1)}>
         {summaryParts(sentence.en, article.summary).map(part => {
           const active = playback.index === index + 1 && playback.state !== 'stopped';
           const reached = active && part.matches.some(match => playback.charIndex >= match.start);
           return <span key={part.start} className={reached ? 'news-summary-hit' : undefined}>
-            {active && part.labels.filter(label => part.matches.some(match => match.label === label && playback.charIndex >= match.start)).map((label, i) => <strong key={`${playback.run}:${label}`} className="news-summary-label" style={{ marginTop: `${-i * 1.3}em`, animationPlayState: playback.state === 'paused' ? 'paused' : 'running' }}>{label}</strong>)}
+            {active && part.labels.filter(label => part.matches.some(match => match.label === label && playback.charIndex >= match.start)).map((label, i) => <SummaryLabel key={`${playback.run}:${label}`} label={label} offset={i} paused={playback.state === 'paused'} />)}
             {part.text}
           </span>;
         })}
       </span>{' '}
+      {visible && <span lang="ko" className="news-inline-translation news-translation">{sentence.ko}</span>}
     </span>)}
     </div>
     {visible && article && <div className="news-translations" lang="ko">{article.sentences.map((sentence, index) => <p key={index} className={`news-translation ${playback.index === index + 1 && playback.state !== 'stopped' ? 'news-current' : ''}`}>{sentence.ko}</p>)}</div>}

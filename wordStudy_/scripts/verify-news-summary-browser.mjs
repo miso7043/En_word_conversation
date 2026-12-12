@@ -19,8 +19,16 @@ try {
  await page.keyboard.press('Enter');
  await page.getByText('Who',{exact:true}).waitFor();
  assert.equal(await page.locator('.news-summary-label').first().evaluate(e=>getComputedStyle(e).fontWeight),'800');
+ const labelStyle = await page.locator('.news-summary-label').first().evaluate(e => ({size:parseFloat(getComputedStyle(e).fontSize), root:parseFloat(getComputedStyle(document.documentElement).fontSize), stroke:getComputedStyle(e).webkitTextStrokeWidth, paint:getComputedStyle(e).paintOrder}));
+ assert(Math.abs(labelStyle.size / labelStyle.root - 2.4) < .01);
+ assert.equal(labelStyle.stroke, '1.5px'); assert(labelStyle.paint.startsWith('stroke'));
  await page.evaluate(()=>window.testUtterance.onboundary({charIndex:110}));
  assert(await page.locator('.news-summary-label').count()>=3);
+ const whatStyle = await page.getByText('What',{exact:true}).evaluate(e => ({whiteSpace:getComputedStyle(e).whiteSpace, height:e.getBoundingClientRect().height, size:parseFloat(getComputedStyle(e).fontSize)}));
+ assert.equal(whatStyle.whiteSpace, 'nowrap'); assert(whatStyle.height <= whatStyle.size * 1.1);
+ assert(await page.locator('.news-summary-label').evaluateAll(items=>items.every(e=>{const r=e.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth;})));
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ if (process.env.NEWS_LABEL_SCREENSHOT) await page.screenshot({path:process.env.NEWS_LABEL_SCREENSHOT});
  await page.waitForTimeout(1900);
  assert.equal(await page.getByText('Who',{exact:true}).evaluate(e=>Number(getComputedStyle(e).opacity)),0);
  await page.getByRole('button',{name:'일시정지',exact:true}).click();
@@ -37,8 +45,16 @@ try {
  assert((await link.first().getAttribute('href')).includes('lesson='));
  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await page.screenshot({path:process.env.NEWS_SCREENSHOT || '/tmp/news-mobile.png',fullPage:true});
- await page.setViewportSize({width:1280,height:900});
+ await page.setViewportSize({width:1440,height:1000});
+ await page.getByRole('button',{name:'한국어 해석 표시'}).click();
+ assert(await page.locator('.news-reader').evaluate(e=>e.getBoundingClientRect().width>1000));
+ const english=await page.locator('.news-english').first().boundingBox();
+ const translation=await page.locator('.news-inline-translation').first().boundingBox();
+ assert(translation && english && translation.x > english.x + english.width);
+ assert.equal(await page.locator('.news-translations').isVisible(),false);
+ await page.locator('.news-english').first().hover();assert.equal(await page.getByRole('tooltip').count(),0);
+ if (process.env.NEWS_DESKTOP_SCREENSHOT) await page.screenshot({path:process.env.NEWS_DESKTOP_SCREENSHOT,fullPage:true});
  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  assert.deepEqual(errors,[]);
- console.log('PASS: 모바일/데스크톱 연결 본문, 음성 위치 강조, Who 굵기·상승/사라짐, 일시정지·정지·해석 토글, 가로 넘침·콘솔 오류 없음');
+ console.log('PASS: 모바일/데스크톱 연결 본문, 음성 위치 강조, 라벨 3배·외곽선·한 줄·통합 투명화, 데스크톱 영문/해석 2열, 일시정지·정지·해석 토글, 가로 넘침·콘솔 오류 없음');
 } finally {await browser.close();}
