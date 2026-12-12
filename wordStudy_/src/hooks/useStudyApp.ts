@@ -134,6 +134,16 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     }
   }
 
+  async function deleteLesson(lesson: Lesson) {
+    await api(`lessons/${encodeURIComponent(lesson.id)}`, 'DELETE', { expectedRevision: lesson.revision ?? '' });
+    positions.current.delete(lesson.id);
+    setLessons(items => items.filter(item => item.id !== lesson.id));
+    setCheckedIds(items => { const next = new Set(items); next.delete(lesson.id); return next; });
+    setSelectedId(id => id === lesson.id ? '' : id);
+    setAutoPlay(false);
+    setSession(value => value + 1);
+  }
+
   async function reload() {
     await pending.current;
     const data = await api<Lesson[]>('lessons');
@@ -188,6 +198,6 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     lessons, orderedLessons, memorizedPending, selected, session, autoPlay, setAutoPlay,
     repeat, setRepeat, checkedIds, playlist, allChecked, status, setStatus, progressError, canImport,
     positions, checkLesson, checkAll, selectLesson, startSelected, playPreviousLesson,
-    recordCompletion, toggleMemorized, save, ...imports,
+    recordCompletion, toggleMemorized, deleteLesson, reload, save, ...imports,
   };
 }

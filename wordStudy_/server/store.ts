@@ -41,6 +41,7 @@ export async function importLesson(lesson: Lesson, policy: 'skip' | 'update', co
     const oldLines = existing ? await tx.select().from(lines).where(eq(lines.lessonId, id))
       .orderBy(asc(lines.conversationOrdinal), asc(lines.ordinal)) : [];
     const oldProgress = existing ? await tx.select().from(progress).where(eq(progress.lessonId, id)) : [];
+    await tx.execute(sql`DELETE FROM deleted_lessons WHERE id = ${id}`);
     const values = { id, title, description, date: lesson.date ? new Date(lesson.date) : null, revision };
     await tx.insert(lessons).values(values).onConflictDoUpdate({ target: lessons.id, set: values });
     if (existing) await tx.delete(conversations).where(eq(conversations.lessonId, id));
@@ -128,4 +129,25 @@ export async function recordStudy(id: string, eventId: string) {
 export async function saveMemorized(id: string, memorized: boolean) {
   const rows = await db.update(lessons).set({ memorized }).where(eq(lessons.id, id)).returning({ id: lessons.id });
   return rows.length > 0;
+}
+
+export class LessonDeleteConflictError extends Error {}
+export async function deleteLesson(id: string, expectedRevision: string): Promise<boolean> {
+  const client = await pool.connect();
+  try {
+    await client.query('BEGIN');
+    await client.query("SET LOCAL lock_timeout = '5s'");
+    await client.query("SELECT pg_advisory_xact_lock(hashtext('wordstudy-import'))");
+    const { rows } = await client.query('SELECT revision FROM lessons WHERE id=$1 FOR UPDATE', [id]);
+    if (!rows.length) { await client.query('ROLLBACK'); return false; }
+    if (rows[0].revision !== expectedRevision) throw new LessonDeleteConflictError('자료가 변경되었습니다. 목록을 새로고침한 뒤 다시 삭제해 주세요.');
+    await client.query('INSERT INTO deleted_lessons(id) VALUES($1) ON CONFLICT DO NOTHING', [id]);
+    await client.query('DELETE FROM lessons WHERE id=$1', [id]);
+    await client.query('COMMIT');
+    return true;
+  } catch (error) {
+    await client.query('ROLLBACK');
+    if (typeof error === 'object' && error !== null && 'code' in error && error.code === '55P03') throw new LessonDeleteConflictError('자료를 수정 중입니다. 잠시 후 다시 삭제해 주세요.');
+    throw error;
+  } finally { client.release(); }
 }

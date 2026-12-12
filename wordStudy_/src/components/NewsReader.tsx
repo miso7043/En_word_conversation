@@ -1,5 +1,5 @@
 import { appBaseUrl } from '../basePath';
-import { summaryParts, vocabularyLesson } from '../news/summary';
+import { summaryParts } from '../news/summary';
 import { handleNewsArrow } from '../news/keyboard.mjs';
 import { useEffect, useRef, useState } from 'react';
 import type { NewsArticle } from '../../shared/news';
@@ -17,12 +17,12 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
   const [visible, setVisible] = useState(true);
   const [rate, setRate] = useState(1);
   const [playback, setPlayback] = useState({ index: 0, state: 'stopped', mode: 'all', charIndex: -1, run: 0 });
-  const [lessons, setLessons] = useState<{ id: string; title: string }[]>([]);
   const player = useRef<Player | null>(null);
   const current = useRef<HTMLElement | null>(null);
   const container = useRef<HTMLElement | null>(null);
   const controls = useRef<HTMLElement | null>(null);
   const article = articles.find(item => item.id === selectedId);
+  const articleContent = JSON.stringify(article && [article.id, article.title, article.sentences]);
   useWakeLock(settings.wake);
 
   useEffect(() => {
@@ -60,7 +60,6 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
 
   useEffect(() => {
     const controller = new AbortController();
-    void api<{ id: string; title: string }[]>('lessons').then(items => { if (!controller.signal.aborted) setLessons(items); }).catch(() => {});
     void api<NewsArticle[]>('news/articles').then(items => {
       if (controller.signal.aborted) return;
       setArticles(items);
@@ -94,7 +93,7 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
     const previousTitle = document.title;
     document.title = `${article.title} · 영어 학습`;
     return () => { document.title = previousTitle; };
-  }, [article]);
+  }, [articleContent]);
 
   useEffect(() => { if (player.current) player.current.rate = rate; }, [rate]);
   useEffect(() => {
@@ -138,8 +137,8 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
     </div>
     {visible && article && <div className="news-translations" lang="ko">{article.sentences.map((sentence, index) => <p key={index} className={`news-translation ${playback.index === index + 1 && playback.state !== 'stopped' ? 'news-current' : ''}`}>{sentence.ko}</p>)}</div>}
     {!!article?.vocabulary?.length && <section className="news-vocabulary" aria-label="뉴스 단어"><h2>Vocabulary</h2><dl>{article.vocabulary.map((item, index) => {
-      const lesson = vocabularyLesson(item.word, lessons);
-      return <div key={index}><dt>{lesson ? <a href={`${appBaseUrl}?lesson=${encodeURIComponent(lesson.id)}`} target="_blank" rel="noopener noreferrer">{item.word}</a> : item.word}</dt><dd>{item.meaning_in_context}</dd></div>;
+
+      return <div key={index}><dt>{item.lesson_id ? <a href={`${appBaseUrl}?lesson=${encodeURIComponent(item.lesson_id)}`} target="_blank" rel="noopener noreferrer">{item.word}</a> : item.word}</dt><dd>{item.description}</dd></div>;
     })}</dl></section>}
     <footer ref={controls} className="news-controls" aria-label="뉴스 재생">
       <div className="news-control-row">

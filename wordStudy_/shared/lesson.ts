@@ -35,7 +35,7 @@ function paragraphs(value: unknown): string[] {
 export function parseLesson(id: string, value: unknown, modified: number): Lesson {
   if (!/^[^/\\\u0000-\u001f]{1,220}\.json$/iu.test(id)) throw new Error('JSON 파일 이름을 확인하세요.');
   const data = record(value);
-  if (!Array.isArray(data.conversations)) throw new Error('conversations 배열이 필요합니다.');
+  if (data.conversations != null && !Array.isArray(data.conversations)) throw new Error('conversations 배열이 필요합니다.');
   const declaredDate = typeof data.date === 'string' ? Date.parse(data.date) : NaN;
   const date = Number.isFinite(declaredDate) ? declaredDate : modified;
   return {
@@ -45,7 +45,7 @@ export function parseLesson(id: string, value: unknown, modified: number): Lesso
     description: paragraphs(data.description),
     position: 0,
     sourceDate: Number.isFinite(declaredDate) ? new Date(declaredDate).toISOString() : null,
-    conversations: data.conversations.map((value, index) => {
+    conversations: ((data.conversations ?? []) as unknown[]).map((value, index) => {
       const dialogue = record(value);
       if (!Array.isArray(dialogue.lines)) throw new Error('lines 배열이 필요합니다.');
       return {

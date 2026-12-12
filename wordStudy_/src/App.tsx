@@ -26,7 +26,7 @@ export function App({ initial = {} }: { initial?: InitialStudyData }) {
   if (app.administration) return <><AdministrationPage user={app.user} authReady={app.authReady}
     authEnabled={app.authEnabled} lessons={app.lessons} canImport={app.canImport}
     busy={app.busy} setBusy={app.setBusy} status={app.status} setStatus={app.setStatus}
-    importResult={app.importResult} onCloseImport={() => app.setImportResult(null)} onImportFiles={app.importFiles} /><ImportUpdateDialog prompt={app.updatePrompt} resolve={app.resolveUpdate} /></>;
+    importResult={app.importResult} onCloseImport={() => app.setImportResult(null)} onImportFiles={app.importFiles} onDeleteLesson={app.deleteLesson} onReloadLessons={app.reload} /><ImportUpdateDialog prompt={app.updatePrompt} resolve={app.resolveUpdate} /></>;
 
   return (
     <div className="mx-auto max-w-6xl">
@@ -43,14 +43,14 @@ export function App({ initial = {} }: { initial?: InitialStudyData }) {
           {app.importResult && <ImportSummary result={app.importResult} close={() => app.setImportResult(null)} />}
           {page === 'news' && <NewsReader settings={settings} initialArticles={initial.articles} initialArticleId={initial.articleId} />}
           {page === 'sentences' && <SentenceReader settings={settings} changeSettings={changeSettings} />}
-          {page === 'dialogues' && selected && !app.busy && <LessonView key={`${selected.id}-${app.session}`}
+          {page === 'dialogues' && selected && !app.busy && (selected.conversations.some(group => group.lines.length) ? <LessonView key={`${selected.id}-${app.session}`}
             lesson={{ ...selected, position: app.positions.current.get(selected.id) ?? selected.position }}
             startSelected={app.startSelected} repeat={app.repeat} changeRepeat={app.setRepeat}
             selectionCount={app.playlist.length} order={app.order} changeOrder={app.setOrder}
             settings={settings} changeSettings={changeSettings} autoPlay={app.autoPlay}
             onComplete={app.playPreviousLesson} showStudyCount={!!app.user?.admin}
             onStudied={app.user?.admin ? () => app.recordCompletion(selected.id) : undefined}
-            save={position => app.save(selected.id, position)} />}
+            save={position => app.save(selected.id, position)} /> : <main className="lesson-content min-w-0 px-4 py-6 sm:px-8"><h2 id="lesson-title" className="text-3xl font-bold">{selected.title}</h2></main>)}
         </div>
       </div>
     </div>

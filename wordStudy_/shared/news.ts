@@ -2,7 +2,7 @@ export type NewsArticle = {
   id: string; title: string; kr_title: string;
   publisher: string; published_date: string; source_url: string; source_label: string;
   summary?: Record<string, string>;
-  vocabulary?: { word: string; meaning_in_context: string; link: string }[];
+  vocabulary?: { word: string; description: string; lesson_id: string | null }[];
   sentences: { en: string; ko: string }[];
 };
 
@@ -29,8 +29,11 @@ export function parseNews(value: unknown): NewsArticle[] {
     }
     if (article.vocabulary != null && !Array.isArray(article.vocabulary)) throw new Error('잘못된 vocabulary');
     const vocabulary = ((article.vocabulary ?? []) as Record<string, unknown>[]).map(word => {
-      if (!word || typeof word.word !== 'string' || !word.word.trim() || typeof word.meaning_in_context !== 'string') throw new Error('잘못된 vocabulary 단어');
-      return { word: word.word, meaning_in_context: word.meaning_in_context, link: typeof word.link === 'string' ? word.link : '' };
+      if (!word || typeof word.word !== 'string' || !word.word.trim()) throw new Error('잘못된 vocabulary 단어');
+      const description = word.description ?? word.meaning_in_context ?? '';
+      if (typeof description !== 'string') throw new Error('잘못된 vocabulary 설명');
+      if (word.lesson_id != null && typeof word.lesson_id !== 'string') throw new Error('잘못된 vocabulary 자료 ID');
+      return { word: word.word.trim(), description, lesson_id: typeof word.lesson_id === 'string' ? word.lesson_id : null };
     });
     const string = (key: string, required = false) => {
       const field = article[key] ?? '';

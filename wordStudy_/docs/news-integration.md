@@ -158,10 +158,20 @@ npm run verify:news:api
 
 ## 연결된 본문·6하원칙·단어 (2026-12-12)
 
-`wordStudy_/`은 기존 기사 배열과 함께 단일 객체 `{title, title_ko, link, article:[{sentence, translation}], summary:{Who,When,Where,What,Why,How}, vocabulary:[{word,meaning_in_context,link}]}`를 등록할 수 있다. ID가 없으면 제목에서 안정적인 ID를 만든다. 같은 ID의 재등록은 기존처럼 건너뛴다.
+`wordStudy_/`은 기존 기사 배열과 함께 단일 객체 `{title, title_ko, link, article:[{sentence, translation}], summary:{Who,When,Where,What,Why,How}, vocabulary:[{word,description}]}`를 등록할 수 있다. ID가 없으면 제목에서 안정적인 ID를 만든다. 같은 ID의 재등록은 기존처럼 건너뛴다.
 
 영문은 연결된 본문으로 표시하고 각 문장을 눌러 기존 전체/한 문장 반복으로 읽는다. 한국어 해석은 본문 아래에서 표시 버튼으로 켜고 끈다. summary의 빈 값은 무시하고, 본문의 동일 표현을 대소문자 구분 없이 단어 경계로 찾는다. 겹치는 요약도 보존한다. 읽는 위치에 도달하면 해당 표현의 색을 바꾸고 굵은 항목명이 위로 올라가며 사라진다. 반복 재생 시 다시 표시한다. 음성의 boundary 이벤트가 있으면 실제 위치를 사용하며, 제공하지 않는 기기에서는 속도에 따른 예상 위치를 사용하므로 타이밍에 차이가 있을 수 있다. 동작 줄이기 설정에서는 이동 없이 사라진다.
 
-Vocabulary는 등록된 학습 자료 제목과 단어가 일치할 때만 해당 자료를 새 탭으로 연다(대소문자·주변 공백·구분 기호 정규화). 없는 단어는 일반 텍스트로 남긴다. JSON의 임의 외부 링크는 사용하지 않는다. summary와 vocabulary는 DB에 저장하며 기존 텍스트 수정 시에도 보존한다. `htmlVersion/`은 독립 정적 실행 방식으로 이 뉴스 화면 변경 대상이 아니다.
+Vocabulary는 등록 시 기존 학습 자료를 찾아 재사용하고 없는 단어는 새 자료로 등록한 후 해당 ID를 새 탭으로 연다. 연결 자료가 삭제된 단어는 일반 텍스트로 남긴다. JSON의 임의 외부 링크는 사용하지 않는다. summary와 vocabulary 연결은 DB에 저장하며 기존 텍스트 수정 시에도 보존한다. `htmlVersion/`은 독립 정적 실행 방식으로 이 뉴스 화면 변경 대상이 아니다.
 
-검증 명령: `npm run verify:news`, `node --experimental-transform-types scripts/verify-news-summary.mjs`. `scripts/verify-news-summary-browser.mjs`는 새 은하수 기사가 등록된 후보 서버에서 실행한다. `NEWS_TEST_URL`로 후보 주소를 지정하고 필요한 경우 `PLAYWRIGHT_MODULE`, `CHROME_EXECUTABLE`을 지정한다. 브라우저 검증은 음성 위치와 단어 목록 응답을 모의하여 라벨·단어 링크를 재현하며 실제 기기 음질·음성 타이밍 확인은 별도다.
+검증 명령: `npm run verify:news`, `node --experimental-transform-types scripts/verify-news-summary.mjs`. `scripts/verify-news-summary-browser.mjs`는 새 은하수 기사가 등록된 후보 서버에서 실행한다. `NEWS_TEST_URL`로 후보 주소를 지정하고 필요한 경우 `PLAYWRIGHT_MODULE`, `CHROME_EXECUTABLE`을 지정한다. 브라우저 검증은 음성 위치 이벤트를 모의하여 라벨·단어 링크를 재현하며 실제 기기 음질·음성 타이밍 확인은 별도다.
+
+## Vocabulary의 학습 자료 ID 연결
+
+새 vocabulary 형식은 `{word, description}`이며 `meaning_in_context`는 필요 없다. 기존 필드는 이전 JSON을 읽을 때만 description의 대체값으로 허용한다. 서버는 단어를 등록할 때 학습 자료의 정규화된 제목(NFKC·대소문자·공백·구분 기호)을 DB에서 검색하고 기존 ID를 재사용한다. 기존 설명·대화·진도는 덮어쓰지 않는다. 없는 단어만 대화 없는 학습 자료로 추가한다. 동시 등록도 일반 학습 자료 등록과 같은 잠금으로 직렬화한다.
+
+뉴스는 `news_vocabulary`의 `lesson_id` 외래 키로 자료를 참조하며 화면에서 제목을 다시 검색하지 않는다. 기존 JSONB vocabulary는 마이그레이션 시 단어·설명과 순서를 보존하여 연결한다. 단어 자료 삭제 시 `ON DELETE SET NULL`로 링크를 해제하고 단어는 일반 텍스트로 남긴다. 기사 삭제는 독립 학습 자료를 삭제하지 않는다. 대화 없는 자료를 열면 제목만 표시하며 재생기는 만들지 않는다. 등록된 단어 자료의 삭제는 관리자 자료 목록에서 처리한다.
+
+관리자 `DELETE /api/lessons/:id`는 인증·권한·Origin·CSRF와 원본 revision을 검사하고 대화·진도·뉴스 연결을 트랜잭션으로 정리한다. 삭제 ID 기록으로 seed 재등록도 막고, 관리자가 직접 다시 등록하면 삭제 기록을 해제한다. 운영 seed는 사용자 요청에 따라 비워 두었다.
+
+추가 검증: `scripts/verify-news-vocabulary-db.mjs`는 별도 임시 DB를 생성하여 기존 데이터 이관·재사용·동시 등록·삭제·롤백과 API 권한을 확인한 뒤 DB를 삭제한다. `scripts/verify-vocabulary-admin-browser.mjs`는 임시 DB 앱의 로컬 터널 주소를 `VOCABULARY_TEST_URL`로 지정해 실제 관리자 등록·삭제 UI를 검증한다. 운영 주소에서 실행하지 않는다.

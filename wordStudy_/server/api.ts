@@ -5,7 +5,7 @@ import type { ImportConfirmation } from '../shared/import.ts';
 import { route } from './paths.ts';
 import { parseLesson } from '../shared/lesson.ts';
 import { identity, registerAuth, requireUser, requireAdmin } from './auth.ts';
-import { listLessons, pool, saveProgress, importLesson, ImportConflictError, recordStudy, saveMemorized } from './store.ts';
+import { listLessons, pool, saveProgress, importLesson, ImportConflictError, recordStudy, saveMemorized, deleteLesson, LessonDeleteConflictError } from './store.ts';
 
 export const apiRouter = new ApiRouter();
 const app = apiRouter;
@@ -63,6 +63,18 @@ app.put<{ Body: { id: string; memorized: boolean } }>(route('/api/memorized'), {
 
 app.get(route('/api/config'), async request => ({ canImport: process.env.ENABLE_IMPORT === '1' && !!(await identity(request))?.admin }));
 if (process.env.ENABLE_IMPORT === '1') {
+  app.delete<{ Params: { id: string }; Body: { expectedRevision?: unknown } }>(route('/api/lessons/:id'), async (request, reply) => {
+    if (!await requireAdmin(request, reply)) return;
+    const revision = request.body?.expectedRevision;
+    if (typeof revision !== 'string' || !/^(?:[a-f0-9]{64})?$/.test(revision)) return reply.code(400).send({ message: '삭제 원본 정보가 없습니다. 목록을 새로고침해 주세요.' });
+    try {
+      if (!await deleteLesson(request.params.id, revision)) return reply.code(404).send({ message: '자료를 찾을 수 없습니다.' });
+      return { deleted: true };
+    } catch (error) {
+      if (error instanceof LessonDeleteConflictError) return reply.code(409).send({ message: error.message });
+      throw error;
+    }
+  });
   app.delete<{ Params: { id: string }; Body: { expectedRevision?: unknown } }>(route('/api/news/articles/:id'), async (request, reply) => {
     if (!await requireAdmin(request, reply)) return;
     const revision = request.body?.expectedRevision;

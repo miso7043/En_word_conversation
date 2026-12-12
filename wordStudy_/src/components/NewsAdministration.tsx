@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 import { parseNews, type NewsArticle } from '../../shared/news';
 import { api } from '../api';
 
-export function NewsAdministration({ canImport, onDirtyChange }: { canImport: boolean; onDirtyChange: (dirty: boolean) => void }) {
+export function NewsAdministration({ canImport, onDirtyChange, onImported }: { onImported?: () => Promise<unknown>; canImport: boolean; onDirtyChange: (dirty: boolean) => void }) {
   const [selectedId, setSelectedId] = useState('');
   const [articles, setArticles] = useState<NewsArticle[]>([]);
   const [busy, setBusy] = useState(false);
@@ -28,7 +28,7 @@ export function NewsAdministration({ canImport, onDirtyChange }: { canImport: bo
       const parsedArticles = parseNews(raw);
       const result = await api<{ added: number; skipped: number }>('news/import', 'POST', parsedArticles);
       setMessage(`${file.name}: ${result.added}개 등록 · ${result.skipped}개 건너뛰기`);
-      try { setArticles(await api<NewsArticle[]>('news/articles')); }
+      try { setArticles(await api<NewsArticle[]>('news/articles')); await onImported?.(); }
       catch { setError('저장은 완료했지만 목록을 갱신하지 못했습니다. 새로고침해 주세요.'); }
     } catch (failure) { setError(failure instanceof Error ? failure.message : '뉴스를 저장하지 못했습니다.'); }
     finally { setBusy(false); }

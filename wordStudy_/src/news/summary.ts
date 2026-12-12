@@ -19,7 +19,3 @@ export function summaryParts(text: string, summary: Record<string, string> = {})
     labels: matches.filter(m => m.start === start).map(m => m.label),
   }));
 }
-export function vocabularyLesson(word: string, lessons: { id: string; title: string }[]) {
-  const normalize = (text: string) => text.trim().normalize('NFKC').toLowerCase().replace(/[\s_-]+/g, ' ');
-  return lessons.find(lesson => normalize(lesson.title) === normalize(word));
-}

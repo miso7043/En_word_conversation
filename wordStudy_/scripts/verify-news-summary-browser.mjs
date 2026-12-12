@@ -9,7 +9,7 @@ try {
   Object.defineProperty(window,'speechSynthesis',{value:synth});
   window.SpeechSynthesisUtterance=class {constructor(text){this.text=text;}};
  });
- await page.route('**/api/lessons', route=>route.fulfill({json:[{id:'celestial-test',title:'celestial'}]}));
+ await page.route('**/api/news/articles', async route => { const response = await route.fetch(); await new Promise(resolve => setTimeout(resolve, 1500)); await route.fulfill({ response }); });
  await page.goto(process.env.NEWS_TEST_URL || 'http://127.0.0.1:43879/?tab=news');
  await page.locator('.news-inline').first().waitFor();
  assert.equal(await page.locator('.news-inline').count(),5);
@@ -32,10 +32,9 @@ try {
  assert.equal(await page.locator('.news-translations').count(),0);
  assert(await page.locator('.news-vocabulary dt').count()>0);
  const link=page.locator('.news-vocabulary a');
- await link.waitFor(); assert.equal(await link.count(),1);
- assert.equal(await link.getAttribute('target'),'_blank');
- assert((await link.getAttribute('href')).includes('lesson=celestial-test'));
- assert.equal(await page.locator('.news-vocabulary dt').filter({hasText:'dormant'}).locator('a').count(),0);
+ await link.first().waitFor(); assert.equal(await link.count(),3);
+ assert.equal(await link.first().getAttribute('target'),'_blank');
+ assert((await link.first().getAttribute('href')).includes('lesson='));
  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  await page.screenshot({path:process.env.NEWS_SCREENSHOT || '/tmp/news-mobile.png',fullPage:true});
  await page.setViewportSize({width:1280,height:900});
