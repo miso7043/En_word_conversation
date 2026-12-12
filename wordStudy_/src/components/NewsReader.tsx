@@ -1,3 +1,5 @@
+import { appBaseUrl } from '../basePath';
+import { summaryParts, vocabularyLesson } from '../news/summary';
 import { handleNewsArrow } from '../news/keyboard.mjs';
 import { useEffect, useRef, useState } from 'react';
 import type { NewsArticle } from '../../shared/news';
@@ -14,7 +16,8 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
   const [status, setStatus] = useState('기사를 불러오는 중입니다.');
   const [visible, setVisible] = useState(true);
   const [rate, setRate] = useState(1);
-  const [playback, setPlayback] = useState({ index: 0, state: 'stopped', mode: 'all' });
+  const [playback, setPlayback] = useState({ index: 0, state: 'stopped', mode: 'all', charIndex: -1, run: 0 });
+  const [lessons, setLessons] = useState<{ id: string; title: string }[]>([]);
   const player = useRef<Player | null>(null);
   const current = useRef<HTMLElement | null>(null);
   const container = useRef<HTMLElement | null>(null);
@@ -34,7 +37,7 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
 
   useEffect(() => {
     const instance = new Player(window.speechSynthesis, text => new SpeechSynthesisUtterance(text), (value, message) => {
-      setPlayback({ index: value.index, state: value.state, mode: value.mode });
+      setPlayback({ index: value.index, state: value.state, mode: value.mode, charIndex: value.charIndex, run: value.run });
       setStatus(message);
     });
     player.current = instance;
@@ -57,6 +60,7 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
 
   useEffect(() => {
     const controller = new AbortController();
+    void api<{ id: string; title: string }[]>('lessons').then(items => { if (!controller.signal.aborted) setLessons(items); }).catch(() => {});
     void api<NewsArticle[]>('news/articles').then(items => {
       if (controller.signal.aborted) return;
       setArticles(items);
@@ -118,11 +122,25 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
     <h1 id="news-title" ref={node => { if (playback.index === 0) current.current = node; }} className={playback.index === 0 && playback.state !== 'stopped' ? 'news-current' : ''} lang="en"><button type="button" className="news-title-play" title="제목부터 재생" disabled={!article} onClick={() => player.current?.click(0)}>{article?.title || '영어뉴스'}</button></h1>
     {visible && article?.kr_title && <p lang="ko" className="news-title-translation">{article.kr_title}</p>}
     {source && <a className="text-accent underline" href={source} target="_blank" rel="noopener noreferrer">{article?.source_label || '출처 보기'}</a>}
-    {article?.sentences.map((sentence, index) => <section key={`${article.id}:${index}`} ref={node => { if (playback.index === index + 1) current.current = node; }} className={`news-sentence ${playback.index === index + 1 ? 'news-current' : ''}`}>
-      <span aria-hidden="true" className="news-number">{String(index + 1).padStart(2, '0')}</span>
-      <div><button className="news-english" lang="en" aria-current={playback.index === index + 1 ? 'true' : undefined} onClick={() => player.current?.click(index + 1)}>{sentence.en}</button>
-        {visible && <p lang="ko" className="news-translation">{sentence.ko}</p>}</div>
-    </section>)}
+    <div className="news-connected" lang="en">
+    {article?.sentences.map((sentence, index) => <span key={`${article.id}:${index}`} ref={node => { if (playback.index === index + 1) current.current = node; }} className={`news-sentence news-inline ${playback.index === index + 1 && playback.state !== 'stopped' ? 'news-current' : ''}`}>
+      <span role="button" tabIndex={0} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); player.current?.click(index + 1); } }} className="news-english" lang="en" aria-current={playback.index === index + 1 ? 'true' : undefined} onClick={() => player.current?.click(index + 1)}>
+        {summaryParts(sentence.en, article.summary).map(part => {
+          const active = playback.index === index + 1 && playback.state !== 'stopped';
+          const reached = active && part.matches.some(match => playback.charIndex >= match.start);
+          return <span key={part.start} className={reached ? 'news-summary-hit' : undefined}>
+            {active && part.labels.filter(label => part.matches.some(match => match.label === label && playback.charIndex >= match.start)).map((label, i) => <strong key={`${playback.run}:${label}`} className="news-summary-label" style={{ marginTop: `${-i * 1.3}em`, animationPlayState: playback.state === 'paused' ? 'paused' : 'running' }}>{label}</strong>)}
+            {part.text}
+          </span>;
+        })}
+      </span>{' '}
+    </span>)}
+    </div>
+    {visible && article && <div className="news-translations" lang="ko">{article.sentences.map((sentence, index) => <p key={index} className={`news-translation ${playback.index === index + 1 && playback.state !== 'stopped' ? 'news-current' : ''}`}>{sentence.ko}</p>)}</div>}
+    {!!article?.vocabulary?.length && <section className="news-vocabulary" aria-label="뉴스 단어"><h2>Vocabulary</h2><dl>{article.vocabulary.map((item, index) => {
+      const lesson = vocabularyLesson(item.word, lessons);
+      return <div key={index}><dt>{lesson ? <a href={`${appBaseUrl}?lesson=${encodeURIComponent(lesson.id)}`} target="_blank" rel="noopener noreferrer">{item.word}</a> : item.word}</dt><dd>{item.meaning_in_context}</dd></div>;
+    })}</dl></section>}
     <footer ref={controls} className="news-controls" aria-label="뉴스 재생">
       <div className="news-control-row">
         <button className="icon-button border border-edge" disabled={!article} aria-label={playback.state === 'playing' ? '일시정지' : playback.state === 'paused' ? '이어 듣기' : '재생'} onClick={() => player.current?.toggle()}><Icon name={playback.state === 'playing' ? 'pause' : 'play'} /></button>

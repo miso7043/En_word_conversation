@@ -138,3 +138,18 @@ html { scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
 }
 
 .news-title-play { display:block; width:100%; text-align:left; font:inherit; color:inherit; border-radius:6px; }
+
+.news-connected { font-size:1.15rem; line-height:2.1; margin:1.5rem 0; }
+.news-sentence.news-inline { display:inline; padding:0; border:0; border-radius:3px; }
+.news-inline .news-english { display:inline; width:auto; cursor:pointer; font:inherit; text-align:left; padding:0; }
+.news-summary-hit { position:relative; color:#8b3e05; background:#ffe6a7; border-radius:3px; box-decoration-break:clone; }
+.news-summary-label { position:absolute; left:0; top:-.8em; font-size:.8rem; line-height:1; font-weight:800; color:#92400e; pointer-events:none; animation:news-summary-rise 1.8s ease-out both; }
+@keyframes news-summary-rise { from { transform:translateY(0); opacity:1; } to { transform:translateY(-2.4rem); opacity:0; } }
+.news-translations { margin:1rem 0; }
+.news-vocabulary { margin:2rem 0; }
+.news-vocabulary h2 { font-size:1.2rem; font-weight:700; }
+.news-vocabulary dl > div { display:flex; gap:1rem; padding:.5rem 0; flex-wrap:wrap; }
+.news-vocabulary dt { font-weight:700; }
+.news-vocabulary a { color:var(--color-accent); text-decoration:underline; }
+@media (prefers-reduced-motion:reduce) { .news-summary-label { animation-name:news-summary-fade; } }
+@keyframes news-summary-fade { from { opacity:1; } to { opacity:0; } }

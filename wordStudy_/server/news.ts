@@ -4,11 +4,11 @@ import { parseNews } from '../shared/news.ts';
 import { pool } from './store.ts';
 
 export async function listNews(): Promise<NewsArticle[]> {
-  const { rows } = await pool.query(`SELECT a.id,a.title,a.kr_title,a.publisher,a.published_date,a.source_url,a.source_label,
+  const { rows } = await pool.query(`SELECT a.id,a.title,a.kr_title,a.publisher,a.published_date,a.source_url,a.source_label,a.summary,a.vocabulary,
     COALESCE((SELECT json_agg(json_build_object('en',s.en,'ko',s.ko) ORDER BY s.position)
     FROM news_sentences s WHERE s.article_id=a.id),'[]'::json) AS sentences
     FROM news_articles a ORDER BY a.ordinal DESC,a.id`);
-  return rows;
+  return rows.length ? parseNews(rows) : [];
 }
 
 export async function importNews(value: unknown) {
@@ -22,9 +22,9 @@ export async function importNews(value: unknown) {
     let ordinal = rows[0].next;
     for (const article of articles) {
       const result = await client.query(`INSERT INTO news_articles
-        (id,ordinal,title,kr_title,publisher,published_date,source_url,source_label)
-        VALUES ($1,$2,$3,$4,$5,$6,$7,$8) ON CONFLICT (id) DO NOTHING RETURNING id`,
-        [article.id, ordinal, article.title, article.kr_title, article.publisher, article.published_date, article.source_url, article.source_label]);
+        (id,ordinal,title,kr_title,publisher,published_date,source_url,source_label,summary,vocabulary)
+        VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) ON CONFLICT (id) DO NOTHING RETURNING id`,
+        [article.id, ordinal, article.title, article.kr_title, article.publisher, article.published_date, article.source_url, article.source_label, JSON.stringify(article.summary ?? {}), JSON.stringify(article.vocabulary ?? [])]);
       if (!result.rowCount) continue;
       ordinal++; added++;
       for (const [position, sentence] of article.sentences.entries()) {
@@ -50,7 +50,7 @@ export async function deleteNews(id: string, expectedRevision: string): Promise<
   try {
     await client.query('BEGIN');
     await client.query("SET LOCAL lock_timeout = '5s'");
-    const { rows } = await client.query(`SELECT id,title,kr_title,publisher,published_date,source_url,source_label
+    const { rows } = await client.query(`SELECT id,title,kr_title,publisher,published_date,source_url,source_label,summary,vocabulary
       FROM news_articles WHERE id=$1 FOR UPDATE`, [id]);
     if (!rows.length) { await client.query('ROLLBACK'); return false; }
     const sentences = await client.query('SELECT en,ko FROM news_sentences WHERE article_id=$1 ORDER BY position FOR UPDATE', [id]);
@@ -77,7 +77,7 @@ export async function updateNews(id: string, expectedRevision: string, article: 
   try {
     await client.query('BEGIN');
     await client.query("SET LOCAL lock_timeout = '5s'");
-    const { rows } = await client.query(`SELECT id,title,kr_title,publisher,published_date,source_url,source_label
+    const { rows } = await client.query(`SELECT id,title,kr_title,publisher,published_date,source_url,source_label,summary,vocabulary
       FROM news_articles WHERE id=$1 FOR UPDATE`, [id]);
     if (!rows.length) { await client.query('ROLLBACK'); return null; }
     const sentences = await client.query('SELECT position,en,ko FROM news_sentences WHERE article_id=$1 ORDER BY position FOR UPDATE', [id]);
@@ -88,8 +88,8 @@ export async function updateNews(id: string, expectedRevision: string, article: 
     if (article.id !== id || article.sentences.length !== current.sentences.length) {
       throw new NewsEditValidationError('기사 ID와 학습 구간 수는 수정할 수 없습니다. 텍스트만 수정해 주세요.');
     }
-    await client.query(`UPDATE news_articles SET title=$2,kr_title=$3,publisher=$4,published_date=$5,source_url=$6,source_label=$7 WHERE id=$1`,
-      [article.id, article.title, article.kr_title, article.publisher, article.published_date, article.source_url, article.source_label]);
+    await client.query(`UPDATE news_articles SET title=$2,kr_title=$3,publisher=$4,published_date=$5,source_url=$6,source_label=$7,summary=$8,vocabulary=$9 WHERE id=$1`,
+      [article.id, article.title, article.kr_title, article.publisher, article.published_date, article.source_url, article.source_label, JSON.stringify(article.summary ?? {}), JSON.stringify(article.vocabulary ?? [])]);
     for (const [index, sentence] of article.sentences.entries()) {
       await client.query('UPDATE news_sentences SET en=$3,ko=$4 WHERE article_id=$1 AND position=$2',
         [article.id, sentences.rows[index].position, sentence.en, sentence.ko]);

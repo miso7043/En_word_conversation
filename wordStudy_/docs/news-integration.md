@@ -155,3 +155,13 @@ npm run verify:news:api
 `verify:api`와 `verify:news:api`는 별도 임시 DB를 생성하고 제거합니다. 운영 자료를 테스트용으로 변경하지 않습니다. 실제 음성·기기 화면 유지·Google 외부 인증은 해당 기기·설정에서 별도로 확인합니다.
 
 2026-12-09: 목표 주소를 `https://enstudy.thyoon7043.com/`으로 확정했습니다. 후보 준비와 최종 sudo 적용 절차는 [전용 안내](enstudy-domain.md)를 따릅니다.
+
+## 연결된 본문·6하원칙·단어 (2026-12-12)
+
+`wordStudy_/`은 기존 기사 배열과 함께 단일 객체 `{title, title_ko, link, article:[{sentence, translation}], summary:{Who,When,Where,What,Why,How}, vocabulary:[{word,meaning_in_context,link}]}`를 등록할 수 있다. ID가 없으면 제목에서 안정적인 ID를 만든다. 같은 ID의 재등록은 기존처럼 건너뛴다.
+
+영문은 연결된 본문으로 표시하고 각 문장을 눌러 기존 전체/한 문장 반복으로 읽는다. 한국어 해석은 본문 아래에서 표시 버튼으로 켜고 끈다. summary의 빈 값은 무시하고, 본문의 동일 표현을 대소문자 구분 없이 단어 경계로 찾는다. 겹치는 요약도 보존한다. 읽는 위치에 도달하면 해당 표현의 색을 바꾸고 굵은 항목명이 위로 올라가며 사라진다. 반복 재생 시 다시 표시한다. 음성의 boundary 이벤트가 있으면 실제 위치를 사용하며, 제공하지 않는 기기에서는 속도에 따른 예상 위치를 사용하므로 타이밍에 차이가 있을 수 있다. 동작 줄이기 설정에서는 이동 없이 사라진다.
+
+Vocabulary는 등록된 학습 자료 제목과 단어가 일치할 때만 해당 자료를 새 탭으로 연다(대소문자·주변 공백·구분 기호 정규화). 없는 단어는 일반 텍스트로 남긴다. JSON의 임의 외부 링크는 사용하지 않는다. summary와 vocabulary는 DB에 저장하며 기존 텍스트 수정 시에도 보존한다. `htmlVersion/`은 독립 정적 실행 방식으로 이 뉴스 화면 변경 대상이 아니다.
+
+검증 명령: `npm run verify:news`, `node --experimental-transform-types scripts/verify-news-summary.mjs`. `scripts/verify-news-summary-browser.mjs`는 새 은하수 기사가 등록된 후보 서버에서 실행한다. `NEWS_TEST_URL`로 후보 주소를 지정하고 필요한 경우 `PLAYWRIGHT_MODULE`, `CHROME_EXECUTABLE`을 지정한다. 브라우저 검증은 음성 위치와 단어 목록 응답을 모의하여 라벨·단어 링크를 재현하며 실제 기기 음질·음성 타이밍 확인은 별도다.

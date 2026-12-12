@@ -1,0 +1,45 @@
+import assert from 'node:assert/strict';
+const { chromium } = await import(process.env.PLAYWRIGHT_MODULE ?? 'playwright');
+const browser = await chromium.launch({ executablePath:process.env.CHROME_EXECUTABLE || undefined,headless:true,args:['--no-sandbox'] });
+try {
+ const page = await browser.newPage({viewport:{width:390,height:844}});
+ const errors=[]; page.on('pageerror',e=>errors.push(e.message));
+ await page.addInitScript(() => {
+  const synth={getVoices:()=>[{lang:'en-US',name:'Test',voiceURI:'test'}],cancel(){},pause(){},resume(){},speak(u){window.testUtterance=u;u.onstart?.();},addEventListener(){},removeEventListener(){}};
+  Object.defineProperty(window,'speechSynthesis',{value:synth});
+  window.SpeechSynthesisUtterance=class {constructor(text){this.text=text;}};
+ });
+ await page.route('**/api/lessons', route=>route.fulfill({json:[{id:'celestial-test',title:'celestial'}]}));
+ await page.goto(process.env.NEWS_TEST_URL || 'http://127.0.0.1:43879/?tab=news');
+ await page.locator('.news-inline').first().waitFor();
+ assert.equal(await page.locator('.news-inline').count(),5);
+ assert.equal(await page.locator('.news-english').first().evaluate(e=>e.tagName),'SPAN');
+ assert.equal(await page.locator('.news-summary-label').count(),0);
+ await page.locator('.news-english').first().focus();
+ await page.keyboard.press('Enter');
+ await page.getByText('Who',{exact:true}).waitFor();
+ assert.equal(await page.locator('.news-summary-label').first().evaluate(e=>getComputedStyle(e).fontWeight),'800');
+ await page.evaluate(()=>window.testUtterance.onboundary({charIndex:110}));
+ assert(await page.locator('.news-summary-label').count()>=3);
+ await page.waitForTimeout(1900);
+ assert.equal(await page.getByText('Who',{exact:true}).evaluate(e=>Number(getComputedStyle(e).opacity)),0);
+ await page.getByRole('button',{name:'일시정지',exact:true}).click();
+ await page.getByRole('button',{name:'이어 듣기',exact:true}).waitFor();
+ await page.getByRole('button',{name:'정지',exact:true}).click();
+ assert.equal(await page.locator('.news-summary-label').count(),0);
+ assert.equal(await page.locator('.news-summary-hit').count(),0);
+ await page.getByRole('button',{name:'한국어 해석 표시'}).click();
+ assert.equal(await page.locator('.news-translations').count(),0);
+ assert(await page.locator('.news-vocabulary dt').count()>0);
+ const link=page.locator('.news-vocabulary a');
+ await link.waitFor(); assert.equal(await link.count(),1);
+ assert.equal(await link.getAttribute('target'),'_blank');
+ assert((await link.getAttribute('href')).includes('lesson=celestial-test'));
+ assert.equal(await page.locator('.news-vocabulary dt').filter({hasText:'dormant'}).locator('a').count(),0);
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ await page.screenshot({path:process.env.NEWS_SCREENSHOT || '/tmp/news-mobile.png',fullPage:true});
+ await page.setViewportSize({width:1280,height:900});
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ assert.deepEqual(errors,[]);
+ console.log('PASS: 모바일/데스크톱 연결 본문, 음성 위치 강조, Who 굵기·상승/사라짐, 일시정지·정지·해석 토글, 가로 넘침·콘솔 오류 없음');
+} finally {await browser.close();}

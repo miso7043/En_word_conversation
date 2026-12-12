@@ -85,3 +85,14 @@ for (const mode of ['all','one','none']) {
   assert.equal(spoken.text,mode==='one'?'Article heading':'Article body.');
 }
 console.log('PASS: 제목 클릭 재생·일시정지에서 제목 재시작·반복 모드 유지·이전 본문 종료 무시·제목 후 본문 진행');
+
+const boundaryPlayer = new Player(synth, text => ({ text }), () => {});
+boundaryPlayer.load([{ en:'European scientists released a map.' }, {en:'Next.'}]);
+boundaryPlayer.toggle();
+const previousUtterance = spoken;
+spoken.onboundary({charIndex:20}); assert.equal(boundaryPlayer.charIndex,20);
+const previousRun = boundaryPlayer.run;
+boundaryPlayer.click(1); assert(boundaryPlayer.run > previousRun);
+previousUtterance.onboundary({charIndex:99}); assert.equal(boundaryPlayer.charIndex,0);
+boundaryPlayer.stop(); assert.equal(boundaryPlayer.charIndex,-1);
+console.log('PASS: 음성 읽기 위치, 재생별 라벨 재시작, 이전 문장 이벤트 무시, 정지 초기화');
