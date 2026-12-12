@@ -7,6 +7,15 @@ function highlighted(text, phrase) {
   return parts.filter(part => part.highlighted).map(part => part.text);
 }
 for (const [text, phrase, expected] of [
+  ["I guess it's the fear of missing out. I hate feeling left behind.", 'miss out (on)', ['missing out']],
+  ['She is missing out on the fun.', 'miss out (on)', ['missing out on']],
+  ['He missed out, and she misses out on the fun.', 'miss out (on)', ['missed out', 'misses out on']],
+  ['She missed the bus.', 'miss out (on)', []],
+  ['He missed. Out on the fun.', 'miss out (on)', []],
+  ['She is missing out.', 'miss out （on）', ['missing out']],
+  ['They take care of it and take good care of it.', 'take (good) care of', ['take care of', 'take good care of']],
+  ['They take care of it.', '(please) take (good) care of', ['take care of']],
+  ['Nothing should match.', '(on)', []],
   ['Did you take train fares and museum tickets into account?', 'take something into account', ['take train fares and museum tickets into account']],
   ['We took the fares or the tickets into account.', 'take something into account', ['took the fares or the tickets into account']],
   ['We take costs into account.', 'take something into account', ['take costs into account']],

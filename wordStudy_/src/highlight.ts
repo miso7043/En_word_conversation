@@ -97,9 +97,21 @@ function tokens(text: string, expandContractions = false): Token[] {
   }) : result;
 }
 
+// 괄호 안의 표현은 선택 사항이다. 포함한 형태를 먼저 찾아 전체 표현을 강조한다.
+function optionalPhrases(phrase: string): string[] {
+  const group = /\(([^()]*)\)|（([^（）]*)）/.exec(phrase);
+  if (!group) return [phrase];
+  const before = phrase.slice(0, group.index);
+  const after = phrase.slice(group.index + group[0].length);
+  return [...new Set([
+    ...optionalPhrases(before + ' ' + (group[1] ?? group[2]) + ' ' + after),
+    ...optionalPhrases(before + ' ' + after),
+  ])];
+}
+
 function patternTargets(phrase: string): Token[][] {
   const patterns: Token[][] = [];
-  for (let alternative of phrase.split(/[/／]/)) {
+  for (let alternative of optionalPhrases(phrase).flatMap(value => value.split(/[/／]/))) {
     alternative = alternative.replace(/\bp\s*\.\s*p\s*\.?/gi, 'PP')
       .replace(/[~～〜]+/g, ' slotgap ');
     // A/B는 문형의 인자 자리다. 문두의 관사 A와 plan B 같은 고정 표기는 보존한다.
