@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { spawnSync } from 'node:child_process';
 import pg from 'pg';
+import { createHash } from 'node:crypto';
 const admin = new pg.Pool({ connectionString: process.env.DATABASE_URL });
 const database = `news_verify_${Date.now()}`;
 const connection = new URL(process.env.DATABASE_URL); connection.pathname = `/${database}`;
@@ -41,7 +42,7 @@ try {
     await pool.query('DELETE FROM news_articles');
     console.log('PASS: 기존 DB 이관·제목/본문/순서 보존·제목 해석 보완·기존 열 삭제·재시작 이관 중복 없음');
   } finally { await rm(oldMigrations, {recursive:true,force:true}); }
-  const { importNews, listNews, updateNews, newsRevision, NewsEditConflictError } = await import('../server/news.ts');
+  const { importNews, listNews, updateNews, deleteNews, newsRevision, NewsEditConflictError } = await import('../server/news.ts');
   const { parseNews } = await import('../shared/news.ts');
   const raw = JSON.parse(await readFile('news/source/articles.json', 'utf8'));
   const articles = parseNews(raw);
@@ -80,6 +81,39 @@ try {
   const verification = spawnSync(process.execPath, ['--experimental-transform-types','scripts/import-news.mjs','verify','news/source/articles.json'], { encoding:'utf8', env:process.env });
   assert.equal(verification.status, 0, verification.stderr);
   console.log('PASS: 기사·문장·메타데이터·문장 순서 일치, 최근 등록 우선·재업로드 순서 보존, 재이관 중복 없음, 기존 수정 보존, 실패 시 전체 롤백, CLI 검증');
+  await assert.rejects(deleteNews(newest.id, '0'.repeat(64)), NewsEditConflictError);
+  assert.deepEqual(await listNews(), newestFirst);
+  await pool.query('CREATE TRIGGER reject_news_delete BEFORE DELETE ON news_sentences FOR EACH ROW EXECUTE FUNCTION reject_news_test()');
+  await assert.rejects(deleteNews(newest.id, newsRevision(newest)), /rollback test/);
+  assert.deepEqual(await listNews(), newestFirst);
+  await pool.query('DROP TRIGGER reject_news_delete ON news_sentences');
+  process.env.ENABLE_IMPORT = '1';
+  process.env.ADMIN_USERNAME = 'news-delete-test';
+  process.env.ADMIN_PASSWORD_HASH = 'test-only';
+  process.env.SESSION_SECRET = 'news-delete-test-secret-at-least-32-characters';
+  process.env.PUBLIC_ORIGIN = 'http://localhost:43871';
+  process.env.APP_BASE_PATH = '';
+  const { apiRouter } = await import('../server/api.ts');
+  for (const [token, user] of [['admin-test', 'local:news-delete-test'], ['user-test', 'ordinary-user']]) {
+    const hash = createHash('sha256').update(process.env.SESSION_SECRET).update(token).digest('hex');
+    await pool.query("INSERT INTO auth_sessions(id,user_id,csrf,expires_at) VALUES ($1,$2,'test-csrf',now()+interval '1 hour')", [hash, user]);
+  }
+  const requestDelete = (token, revision = newsRevision(newest), extra = {}) => apiRouter.handle(new Request(`http://localhost:43871/api/news/articles/${newest.id}`, {
+    method: 'DELETE', headers: { 'content-type': 'application/json', origin: 'http://localhost:43871',
+      cookie: `ws_session=${token}`, 'x-csrf-token': 'test-csrf', ...extra }, body: JSON.stringify({ expectedRevision: revision }),
+  }));
+  assert.equal((await requestDelete('')).status, 401);
+  assert.equal((await requestDelete('user-test')).status, 403);
+  assert.equal((await requestDelete('admin-test', undefined, { 'x-csrf-token': 'wrong' })).status, 403);
+  assert.equal((await requestDelete('admin-test', undefined, { origin: 'https://other.example' })).status, 403);
+  assert.equal((await requestDelete('admin-test', 'invalid')).status, 400);
+  assert.equal((await requestDelete('admin-test', '0'.repeat(64))).status, 409);
+  assert.deepEqual(await listNews(), newestFirst);
+  assert.equal((await requestDelete('admin-test')).status, 200);
+  assert.equal((await pool.query('SELECT count(*) FROM news_sentences WHERE article_id=$1', [newest.id])).rows[0].count, '0');
+  assert.deepEqual(await listNews(), newestFirst.slice(1));
+  assert.equal((await requestDelete('admin-test')).status, 404);
+  console.log('PASS: 뉴스 삭제 관리자·CSRF·Origin 검사, 원본 충돌, 본문 동시 삭제·다른 기사 보존, 삭제 실패 전체 롤백, 없는 기사 404');
 } finally {
   await pool?.end();
   await admin.query(`DROP DATABASE ${database} WITH (FORCE)`);

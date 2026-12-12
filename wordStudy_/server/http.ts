@@ -40,6 +40,7 @@ export class ApiRouter {
   get<T extends RouteTypes = RouteTypes>(path: string, options: Options | Handler<T>, handler?: Handler<T>) { this.register('GET', path, options, handler); }
   post<T extends RouteTypes = RouteTypes>(path: string, options: Options | Handler<T>, handler?: Handler<T>) { this.register('POST', path, options, handler); }
   put<T extends RouteTypes = RouteTypes>(path: string, options: Options | Handler<T>, handler?: Handler<T>) { this.register('PUT', path, options, handler); }
+  delete<T extends RouteTypes = RouteTypes>(path: string, options: Options | Handler<T>, handler?: Handler<T>) { this.register('DELETE', path, options, handler); }
   async handle(request: Request): Promise<Response> {
     const reply = new ApiReply();
     try {

@@ -35,6 +35,18 @@ export function NewsAdministration({ canImport, onDirtyChange }: { canImport: bo
   }
 
   const selected = articles.find(article => article.id === selectedId);
+  async function remove(article: NewsArticle) {
+    if (busy || !canImport || !window.confirm(`“${article.title}” 기사를 삭제할까요? 본문과 한국어 해석도 함께 삭제됩니다.`)) return;
+    setBusy(true); setMessage(''); setError('');
+    try {
+      const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(JSON.stringify(parseNews([article])[0])));
+      const expectedRevision = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('');
+      await api(`news/articles/${encodeURIComponent(article.id)}`, 'DELETE', { expectedRevision });
+      setArticles(items => items.filter(item => item.id !== article.id));
+      setMessage('기사를 삭제했습니다.');
+    } catch (failure) { setError(failure instanceof Error ? failure.message : '기사를 삭제하지 못했습니다.'); }
+    finally { setBusy(false); }
+  }
   if (selected) return <NewsEditor key={selected.id} article={selected} canEdit={canImport} onDirtyChange={onDirtyChange}
     onBack={() => { setSelectedId(''); setMessage(''); setError(''); }}
     onSaved={saved => setArticles(items => items.map(article => article.id === saved.id ? saved : article))} />;
@@ -57,6 +69,10 @@ export function NewsAdministration({ canImport, onDirtyChange }: { canImport: bo
       <ul className="space-y-2">{articles.map(article => <li className="rounded border border-edge p-3" key={article.id}>
         <button type="button" className="w-full text-left text-accent underline" disabled={busy} onClick={() => setSelectedId(article.id)} aria-label={`${article.title} 수정`}>{article.title}</button>
         <p className="break-all text-sm text-slate-300">{article.id} · {article.sentences.length}개 학습 구간</p>
+        <div className="mt-2 flex gap-2">
+          <button type="button" className="control border border-edge" disabled={busy} onClick={() => setSelectedId(article.id)} aria-label={`${article.title} 수정하기`}>수정</button>
+          {canImport && <button type="button" className="control border border-edge" disabled={busy} onClick={() => void remove(article)} aria-label={`${article.title} 삭제`}>삭제</button>}
+        </div>
       </li>)}</ul>
     </>}
   </section>;

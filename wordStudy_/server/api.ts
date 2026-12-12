@@ -1,6 +1,6 @@
 import { ApiRouter } from './http.ts';
 import { parseNews } from '../shared/news.ts';
-import { importNews, listNews, updateNews, NewsEditConflictError, NewsEditValidationError } from './news.ts';
+import { importNews, listNews, updateNews, deleteNews, NewsEditConflictError, NewsEditValidationError } from './news.ts';
 import type { ImportConfirmation } from '../shared/import.ts';
 import { route } from './paths.ts';
 import { parseLesson } from '../shared/lesson.ts';
@@ -63,6 +63,20 @@ app.put<{ Body: { id: string; memorized: boolean } }>(route('/api/memorized'), {
 
 app.get(route('/api/config'), async request => ({ canImport: process.env.ENABLE_IMPORT === '1' && !!(await identity(request))?.admin }));
 if (process.env.ENABLE_IMPORT === '1') {
+  app.delete<{ Params: { id: string }; Body: { expectedRevision?: unknown } }>(route('/api/news/articles/:id'), async (request, reply) => {
+    if (!await requireAdmin(request, reply)) return;
+    const revision = request.body?.expectedRevision;
+    if (typeof revision !== 'string' || !/^[a-f0-9]{64}$/.test(revision)) {
+      return reply.code(400).send({ message: '삭제 원본 정보가 없습니다. 목록을 새로고침해 주세요.' });
+    }
+    try {
+      if (!await deleteNews(request.params.id, revision)) return reply.code(404).send({ message: '기사를 찾을 수 없습니다.' });
+      return { deleted: true };
+    } catch (error) {
+      if (error instanceof NewsEditConflictError) return reply.code(409).send({ message: error.message });
+      throw error;
+    }
+  });
   app.put<{ Params: { id: string }; Body: { expectedRevision?: unknown; article?: unknown } }>(route('/api/news/articles/:id'), { bodyLimit: 4 * 1024 * 1024 }, async (request, reply) => {
     if (!await requireAdmin(request, reply)) return;
     let article: ReturnType<typeof parseNews>[number];

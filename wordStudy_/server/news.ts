@@ -45,6 +45,31 @@ export function newsRevision(article: NewsArticle) {
   return createHash('sha256').update(JSON.stringify(parseNews([article])[0])).digest('hex');
 }
 
+export async function deleteNews(id: string, expectedRevision: string): Promise<boolean> {
+  const client = await pool.connect();
+  try {
+    await client.query('BEGIN');
+    await client.query("SET LOCAL lock_timeout = '5s'");
+    const { rows } = await client.query(`SELECT id,title,kr_title,publisher,published_date,source_url,source_label
+      FROM news_articles WHERE id=$1 FOR UPDATE`, [id]);
+    if (!rows.length) { await client.query('ROLLBACK'); return false; }
+    const sentences = await client.query('SELECT en,ko FROM news_sentences WHERE article_id=$1 ORDER BY position FOR UPDATE', [id]);
+    if (newsRevision({ ...rows[0], sentences: sentences.rows }) !== expectedRevision) {
+      throw new NewsEditConflictError('다른 수정이 반영되어 삭제하지 못했습니다. 목록을 새로고침한 뒤 다시 확인해 주세요.');
+    }
+    // 외래 키의 ON DELETE CASCADE로 해당 기사의 본문만 함께 삭제한다.
+    await client.query('DELETE FROM news_articles WHERE id=$1', [id]);
+    await client.query('COMMIT');
+    return true;
+  } catch (error) {
+    await client.query('ROLLBACK');
+    if (typeof error === 'object' && error !== null && 'code' in error && error.code === '55P03') {
+      throw new NewsEditConflictError('다른 작업에서 기사를 수정 중입니다. 잠시 후 다시 삭제해 주세요.');
+    }
+    throw error;
+  } finally { client.release(); }
+}
+
 // 기사 행과 문장을 함께 잠그고 원본을 비교해 동시 편집의 덮어쓰기를 막는다.
 export async function updateNews(id: string, expectedRevision: string, article: NewsArticle): Promise<NewsArticle | null> {
   article = parseNews([article])[0];

@@ -73,7 +73,17 @@ try {
   await page.locator('.news-title-translation').waitFor();
   assert.equal(article.kr_title, '수정한 뉴스 제목 해석');
   assert(!('heading' in article) && !('subtitle' in article));
+  await stop(); await start();
   await page.goto(`${base}/administration`);
+  await newsTab().click();
+  await page.getByRole('button', { name: 'Updated Next news 수정하기', exact: true }).waitFor();
+  page.once('dialog', dialog => dialog.dismiss());
+  await page.getByRole('button', { name: 'Updated Next news 삭제', exact: true }).click();
+  await page.getByRole('button', { name: 'Updated Next news 삭제', exact: true }).waitFor();
+  page.once('dialog', dialog => dialog.accept());
+  await page.getByRole('button', { name: 'Updated Next news 삭제', exact: true }).click();
+  await page.getByRole('status').filter({ hasText: '기사를 삭제했습니다.' }).waitFor();
+  assert.deepEqual(await (await page.request.get(`${base}/api/news/articles`)).json(), []);
   await page.getByRole('button', { name: '로그아웃', exact: true }).click();
   await page.getByRole('button', { name: '로그인', exact: true }).waitFor();
   assert.deepEqual(errors, []);
@@ -84,8 +94,8 @@ try {
     assert.equal(response.status, i === 5 ? 429 : 401, '전달 헤더 위조로 실제 IP 제한을 우회하지 못한다');
   }
   await stop(); await start();
-  assert.equal((await (await fetch(`${base}/api/news/articles`)).json())[0].title, 'Updated Next news');
-  console.log('PASS: 실제 Next HTTP 로그인·쿠키·CSRF·뉴스 업로드/편집/공개/재시작 보존·로그아웃·OAuth PKCE/state·IP 헤더 위조 차단');
+  assert.deepEqual(await (await fetch(`${base}/api/news/articles`)).json(), []);
+  console.log('PASS: 실제 Next HTTP 로그인·쿠키·CSRF·뉴스 업로드/편집/공개/재시작 보존·삭제 취소/승인/재시작 유지·로그아웃·OAuth PKCE/state·IP 헤더 위조 차단');
 } finally {
   await browser?.close(); await stop();
   await admin.query(`DROP DATABASE ${database} WITH (FORCE)`); await admin.end();
