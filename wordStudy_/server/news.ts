@@ -1,3 +1,4 @@
+import { nounForms } from '../shared/word-forms.ts';
 import { createHash } from 'node:crypto';
 import type { PoolClient } from 'pg';
 import type { NewsArticle } from '../shared/news.ts';
@@ -13,8 +14,8 @@ async function saveVocabulary(client: PoolClient, article: NewsArticle) {
   await client.query('DELETE FROM news_vocabulary WHERE article_id=$1', [article.id]);
   for (const [position, item] of (article.vocabulary ?? []).entries()) {
     const existing = await client.query(`SELECT l.id FROM lessons l
-      WHERE wordstudy_word_key(l.title)=wordstudy_word_key($1)
-      ORDER BY EXISTS(SELECT 1 FROM lines WHERE lesson_id=l.id) DESC,l.id LIMIT 1`, [item.word]);
+      WHERE wordstudy_word_key(l.title)=ANY($1::text[])
+      ORDER BY EXISTS(SELECT 1 FROM lines WHERE lesson_id=l.id) DESC,(wordstudy_word_key(l.title)=wordstudy_word_key($2)) DESC,l.id LIMIT 1`, [nounForms(item.word), item.word]);
     let id = existing.rows[0]?.id;
     for (let attempt = 0; !id; attempt++) {
       const key = (await client.query('SELECT wordstudy_word_key($1) AS key', [item.word])).rows[0].key;

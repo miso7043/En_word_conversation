@@ -44,6 +44,30 @@ try {
   } finally { await rm(oldMigrations, {recursive:true,force:true}); }
   const { importNews, listNews, updateNews, deleteNews, newsRevision, NewsEditConflictError } = await import('../server/news.ts');
   const { parseNews } = await import('../shared/news.ts');
+  // 뉴스 복수형을 단수형 대화로 업데이트: 단어별 확인, 확인 전 보존, 연결·학습 상태 보존.
+  for (const [title, plural] of [['fluctuation', 'fluctuations'], ['valuation', 'valuations'], ['company', 'companies'], ['box', 'boxes']]) {
+    const article = { id: `noun-${title}`, title: '명사 연결 검증', sentences: [{ en: 'Test.', ko: '검증' }], vocabulary: [{ word: plural }] };
+    await importNews([article]);
+    const before = (await listNews()).find(item => item.id === article.id);
+    const id = before.vocabulary[0].lesson_id;
+    await pool.query('UPDATE lessons SET study_count=7,memorized=true WHERE id=$1', [id]);
+    const lesson = { id: `${title}.json`, title, description: ['설명'], conversations: [{ title: '새 대화', description: [], lines: [{speaker:'A',text:'Test.'}] }] };
+    const prompt = await store.importLesson(lesson, 'update');
+    assert.equal(prompt.status, 'confirmation_required');
+    assert.equal(prompt.id, id);
+    assert.equal((await listNews()).find(item => item.id === article.id).vocabulary[0].word, plural);
+    assert.equal((await pool.query('SELECT count(*) FROM lines WHERE lesson_id=$1',[id])).rows[0].count,'0');
+    const updated = await store.importLesson(lesson, 'update', {id, revision:prompt.existing.revision});
+    assert.equal(updated.status, 'updated');
+    assert.deepEqual((await pool.query('SELECT study_count,memorized FROM lessons WHERE id=$1',[id])).rows[0], {study_count:7,memorized:true});
+    const after = (await listNews()).find(item => item.id === article.id);
+    assert.equal(after.vocabulary[0].word, title);
+    assert.equal(after.vocabulary[0].lesson_id, id);
+    assert.equal((await store.importLesson(lesson, 'update')).status, 'unchanged');
+    await pool.query('DELETE FROM news_articles WHERE id=$1', [article.id]);
+    await pool.query('DELETE FROM lessons WHERE id=$1', [id]);
+  }
+  console.log('PASS: 단수·복수 뉴스 단어별 업데이트 확인, 확인 전 보존, 뉴스 연결·학습 상태 유지');
   const raw = JSON.parse(await readFile('news/source/articles.json', 'utf8'));
   const articles = parseNews(raw);
   const newestFirst = [...articles].reverse();

@@ -1,3 +1,4 @@
+import { nounForms } from '../shared/word-forms.ts';
 import type { ImportConfirmation, ImportResponse } from '../shared/import.ts';
 import { and, asc, eq, sql } from 'drizzle-orm';
 import { drizzle } from 'drizzle-orm/node-postgres';
@@ -28,7 +29,15 @@ export async function importLesson(lesson: Lesson, policy: 'skip' | 'update', co
         FROM conversations c WHERE c.lesson_id = l.id), '[]'::jsonb)
         = ${JSON.stringify(lesson.conversations.map(dialogue => dialogue.title ?? null))}::jsonb
       ORDER BY l.id LIMIT 1`);
-    const targetId = sameFile?.id ?? duplicate.rows[0]?.id;
+    // 뉴스에서 만든 단어는 대화가 없으므로 대화 제목 비교로 찾을 수 없다.
+    const forms = nounForms(title);
+    const newsMatch = editing ? { rows: [] } : await tx.execute<{ id: string }>(sql`
+      SELECT l.id FROM lessons l
+      WHERE wordstudy_word_key(l.title) = ANY(ARRAY[${sql.join(forms.map(form => sql`${form}`), sql`, `)}]::text[])
+        AND EXISTS (SELECT 1 FROM news_vocabulary v WHERE v.lesson_id=l.id)
+      ORDER BY (wordstudy_word_key(l.title)=wordstudy_word_key(${title})) DESC,
+        EXISTS(SELECT 1 FROM lines WHERE lesson_id=l.id) DESC,l.id LIMIT 1`);
+    const targetId = sameFile?.id ?? duplicate.rows[0]?.id ?? newsMatch.rows[0]?.id;
     const [existing] = targetId ? await tx.select().from(lessons).where(eq(lessons.id, targetId)).for('update') : [];
     const id = existing?.id ?? lesson.id;
     if (existing && policy === 'skip') return { id, status: 'skipped' };
@@ -52,6 +61,9 @@ export async function importLesson(lesson: Lesson, policy: 'skip' | 'update', co
         ...line, keyPhrase: line.keyPhrase ?? [], lessonId: id, conversationOrdinal: ordinal, ordinal: index,
       })));
     }
+    // 같은 파일이 먼저 등록된 경우에도 뉴스의 복수형 연결을 새 표제어로 맞춘다.
+    await tx.execute(sql`UPDATE news_vocabulary SET lesson_id=${id}, word=${title}
+      WHERE wordstudy_word_key(word) = ANY(ARRAY[${sql.join(forms.map(form => sql`${form}`), sql`, `)}]::text[])`);
     const newLines = lesson.conversations.flatMap(group => group.lines);
     for (const item of oldProgress) await tx.update(progress).set({
       position: remapPosition(oldLines, newLines, item.position),
