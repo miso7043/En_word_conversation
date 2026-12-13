@@ -18,7 +18,7 @@ export function App({ initial = {} }: { initial?: InitialStudyData }) {
   const picker = useRef<HTMLDialogElement>(null);
   const { page, selected, settings, changeSettings } = app;
   const listProps: LessonListProps = {
-    lessons: app.orderedLessons, checkedIds: app.checkedIds, selectedId: selected?.id,
+    lessons: app.visibleLessons, search: app.lessonSearch, onSearch: app.setLessonSearch, totalCount: app.lessons.length, checkedIds: app.checkedIds, selectedId: selected?.id,
     selectionCount: app.playlist.length, allChecked: app.allChecked, canManage: !!app.user?.admin,
     memorizedPending: app.memorizedPending, onCheck: app.checkLesson, onCheckAll: app.checkAll,
     onSelect: id => { app.selectLesson(id); picker.current?.close(); },

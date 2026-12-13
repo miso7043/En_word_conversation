@@ -50,6 +50,9 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   }
   const [lessons, setLessons] = useState<Lesson[]>(initial.lessons ?? []);
   const orderedLessons = user?.admin ? [...lessons].sort((a, b) => Number(!!a.memorized) - Number(!!b.memorized)) : lessons;
+  const [lessonSearch, setLessonSearch] = useState('');
+  const searchTerm = lessonSearch.trim().toLocaleLowerCase();
+  const visibleLessons = orderedLessons.filter(lesson => lesson.title.toLocaleLowerCase().includes(searchTerm));
   const [memorizedPending, setMemorizedPending] = useState<Set<string>>(new Set());
   const [selectedId, setSelectedId] = useState(initial.lessonId ?? '');
   const [session, setSession] = useState(0);
@@ -65,13 +68,13 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   const currentScope = useRef(scope); currentScope.current = scope;
   const selected = lessons.find(lesson => lesson.id === selectedId) ?? lessons[0];
   const playlist = selectedPlaylist(orderedLessons, checkedIds, order);
-  const allChecked = lessons.length > 0 && playlist.length === lessons.length;
+  const allChecked = visibleLessons.length > 0 && visibleLessons.every(lesson => checkedIds.has(lesson.id));
   useEffect(() => { if (authReady) writeStored(`selection-v1:${scope}`, [...checkedIds]); }, [checkedIds]);
   useEffect(() => { if (preferencesReady) writeStored('playlist-order-v1', order); }, [order, preferencesReady]);
 
   function checkLesson(id: string, event: SelectionModifiers) {
     const anchor = selectionAnchor.current;
-    const next = updateSelection(orderedLessons.map(lesson => lesson.id), checkedIds,
+    const next = updateSelection(visibleLessons.map(lesson => lesson.id), checkedIds,
       id, anchor, event.shiftKey, event.ctrlKey || event.metaKey);
     setCheckedIds(next);
     notify(`재생할 자료 ${next.size}개 선택`);
@@ -189,13 +192,20 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   const imports = useLessonImport({ reload, pending, setStatus });
   function checkAll(checked: boolean) {
     selectionAnchor.current = null;
-    setCheckedIds(new Set(checked ? lessons.map(lesson => lesson.id) : []));
-    notify(checked ? '전체 자료 선택' : '전체 선택 해제');
+    setCheckedIds(items => {
+      const next = new Set(items);
+      for (const lesson of visibleLessons) {
+        if (checked) next.add(lesson.id);
+        else next.delete(lesson.id);
+      }
+      return next;
+    });
+    notify(checked ? '표시된 자료 선택' : '표시된 자료 선택 해제');
   }
   return {
     administration, user, authReady, authEnabled, settings, changeSettings,
     sidebarCollapsed, setSidebarCollapsed, order, setOrder, page, setPage: changePage,
-    lessons, orderedLessons, memorizedPending, selected, session, autoPlay, setAutoPlay,
+    lessons, orderedLessons, visibleLessons, lessonSearch, setLessonSearch, memorizedPending, selected, session, autoPlay, setAutoPlay,
     repeat, setRepeat, checkedIds, playlist, allChecked, status, setStatus, progressError, ...config,
     positions, checkLesson, checkAll, selectLesson, startSelected, playPreviousLesson,
     recordCompletion, toggleMemorized, deleteLesson, reload, save, ...imports,
