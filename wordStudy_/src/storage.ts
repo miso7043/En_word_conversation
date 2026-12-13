@@ -23,3 +23,18 @@ export function restore(lesson: Lesson, saved?: Bookmark) {
   }
   return Math.max(0, Math.min(saved.position, lines.length - 1));
 }
+
+const selectionLifetime = 30 * 60 * 1000;
+export function readSelection(scope: string): string[] {
+  const key = `selection-v1:${scope}`;
+  const saved = readStored<{ ids?: unknown; expiresAt?: unknown } | null>(key, null);
+  if (!saved || !Array.isArray(saved.ids) || typeof saved.expiresAt !== 'number'
+    || !Number.isFinite(saved.expiresAt) || saved.expiresAt <= Date.now()) {
+    try { localStorage.removeItem(key); } catch { /* 저장소 사용 불가 시 빈 선택 */ }
+    return [];
+  }
+  return saved.ids.filter((id): id is string => typeof id === 'string');
+}
+export function writeSelection(scope: string, ids: Set<string>) {
+  return writeStored(`selection-v1:${scope}`, { ids: [...ids], expiresAt: Date.now() + selectionLifetime });
+}

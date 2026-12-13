@@ -6,7 +6,7 @@ import { api, setCsrfToken } from '../api';
 import { useToast } from '../ui';
 import { useSettings } from '../study';
 import { nextPlaylistLesson, selectedPlaylist, updateSelection } from '../playlist';
-import { readStored, writeStored, bookmark, restore, type Bookmark } from '../storage';
+import { readStored, writeStored, readSelection, writeSelection, bookmark, restore, type Bookmark } from '../storage';
 import { useLessonImport } from './useLessonImport';
 
 function pageFromAddress(): StudyPage {
@@ -69,7 +69,6 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   const selected = lessons.find(lesson => lesson.id === selectedId) ?? lessons[0];
   const playlist = selectedPlaylist(orderedLessons, checkedIds, order);
   const allChecked = visibleLessons.length > 0 && visibleLessons.every(lesson => checkedIds.has(lesson.id));
-  useEffect(() => { if (authReady) writeStored(`selection-v1:${scope}`, [...checkedIds]); }, [checkedIds]);
   useEffect(() => { if (preferencesReady) writeStored('playlist-order-v1', order); }, [order, preferencesReady]);
 
   function checkLesson(id: string, event: SelectionModifiers) {
@@ -77,6 +76,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     const next = updateSelection(visibleLessons.map(lesson => lesson.id), checkedIds,
       id, anchor, event.shiftKey, event.ctrlKey || event.metaKey);
     setCheckedIds(next);
+    writeSelection(scope, next);
     notify(`재생할 자료 ${next.size}개 선택`);
     if (!event.shiftKey || anchor === null) selectionAnchor.current = id;
   }
@@ -158,8 +158,8 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     }
     positions.current.clear();
     setLessons(data);
-    const stored = readStored<unknown>(`selection-v1:${scope}`, []);
-    setCheckedIds(new Set(Array.isArray(stored) ? stored.filter((id): id is string => typeof id === 'string' && data.some(item => item.id === id)) : []));
+    const stored = readSelection(scope);
+    setCheckedIds(new Set(stored.filter(id => data.some(item => item.id === id))));
     setSession(value => value + 1);
     return data.length;
   }
@@ -192,14 +192,13 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   const imports = useLessonImport({ reload, pending, setStatus });
   function checkAll(checked: boolean) {
     selectionAnchor.current = null;
-    setCheckedIds(items => {
-      const next = new Set(items);
-      for (const lesson of visibleLessons) {
-        if (checked) next.add(lesson.id);
-        else next.delete(lesson.id);
-      }
-      return next;
-    });
+    const next = new Set(checkedIds);
+    for (const lesson of visibleLessons) {
+      if (checked) next.add(lesson.id);
+      else next.delete(lesson.id);
+    }
+    setCheckedIds(next);
+    writeSelection(scope, next);
     notify(checked ? '표시된 자료 선택' : '표시된 자료 선택 해제');
   }
   return {
