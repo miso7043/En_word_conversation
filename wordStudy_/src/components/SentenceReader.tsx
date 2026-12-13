@@ -1,10 +1,10 @@
+import { RepeatControl } from './RepeatControl';
 import { useEffect, useRef } from 'react';
-import { Icon, useToast } from '../ui';
+import { Icon } from '../ui';
 import { StudyControls, type Settings } from '../study';
 import { useSentenceReader } from '../hooks/useSentenceReader';
 
 export function SentenceReader({ settings, changeSettings }: { settings: Settings; changeSettings: (settings: Settings) => void }) {
-  const notify = useToast();
   const reader = useSentenceReader(settings);
   const { text, sentences, singleRepeat, sentenceIndex, playing, paused, repeat, wakeStatus, status } = reader;
   const passage = useRef<HTMLDivElement>(null);
@@ -67,7 +67,7 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
       </div>
       {singleRepeat ? (
         <>
-          <p id="sentence-repeat-help" className="mb-2 min-w-0 truncate text-sm text-slate-300" title="문장 클릭·스페이스바·좌우 방향키로 반복할 문장을 바꿉니다. 처음과 마지막 문장은 서로 이어집니다.">문장 클릭·스페이스바·좌우 방향키로 반복할 문장을 바꿉니다. 처음과 마지막 문장은 서로 이어집니다.</p>
+          <p id="sentence-repeat-help" className="sr-only" title="문장 클릭·스페이스바·좌우 방향키로 반복할 문장을 바꿉니다. 처음과 마지막 문장은 서로 이어집니다.">문장 클릭·스페이스바·좌우 방향키로 반복할 문장을 바꿉니다. 처음과 마지막 문장은 서로 이어집니다.</p>
           <div ref={passage} tabIndex={-1} lang="en" className="sentence-passage" role="region" aria-label="문장별 반복 읽기" aria-describedby="sentence-repeat-help">
             {lines}{text.slice(cursor)}
           </div>
@@ -84,11 +84,8 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
             reader.toggle();
           }}><Icon name={playing && !paused ? 'pause' : 'play'} /></button>
           <button className="icon-button border border-edge" aria-label="정지" title="정지" disabled={!playing && !singleRepeat} onClick={stopForEditing}><Icon name="stop" /></button>
-          <label className="icon-button repeat-toggle" title="전체 문장 반복"><input type="checkbox" aria-label="반복 재생" disabled={singleRepeat} checked={!singleRepeat && repeat} onChange={event => {
-            reader.changeRepeat(event.target.checked);
-            notify(`반복 재생 ${event.target.checked ? '켬' : '끔'}`);
-          }} /></label>
-          {singleRepeat && <button className="icon-button border border-edge" aria-label="다음 문장" title="다음 문장 (스페이스바)" onClick={reader.nextSentence}><Icon name="next" /></button>}
+          <RepeatControl disabled={singleRepeat} checked={!singleRepeat && repeat} onChange={reader.changeRepeat} />
+          {singleRepeat && <button className="icon-button border border-edge" aria-label="다음 문장" title="다음 문장" onClick={reader.nextSentence}><Icon name="next" /></button>}
           <StudyControls settings={settings} change={changeSettings} />
         </div>
       </section>

@@ -1,3 +1,4 @@
+import { RepeatControl } from './RepeatControl';
 import { appBaseUrl } from '../basePath';
 import { summaryParts, summaryRoles, summaryCategories } from '../news/summary';
 import { handleNewsKeyboard } from '../news/keyboard.mjs';
@@ -157,12 +158,11 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
       <div className="news-control-row">
         <button className="icon-button border border-edge" disabled={!article} aria-label={playback.state === 'playing' ? '일시정지' : playback.state === 'paused' ? '이어 듣기' : '재생'} onClick={() => player.current?.toggle()}><Icon name={playback.state === 'playing' ? 'pause' : 'play'} /></button>
         <button className="icon-button border border-edge" disabled={!article} aria-label="정지" onClick={() => player.current?.stop()}><Icon name="stop" /></button>
-        <button className="control border border-edge" aria-label="전체 반복" aria-pressed={playback.mode === 'all'} onClick={() => player.current?.setMode('all')}>All</button>
+        <RepeatControl disabled={!article} checked={playback.mode === 'all'} onChange={() => player.current?.setMode('all')} />
         <button className="control border border-edge" aria-label="한 문장 반복" title="한 문장 반복" aria-pressed={playback.mode === 'one'} onClick={() => player.current?.setMode('one')}>1</button>
         <button className="control border border-edge" aria-label="한국어 해석 표시" aria-pressed={visible} onClick={() => setVisible(value => !value)}>A가</button>
         <label className="news-rate">속도 <input type="range" aria-label="뉴스 재생 속도" min="0.5" max="1.5" step="0.1" value={rate} onChange={event => setRate(Number(event.target.value))} />{rate.toFixed(1)}×</label>
       </div>
-      <p className="news-shortcut-help">Space 재생/일시정지 · ↑/← 이전 · ↓/→ 다음 · Esc 정지</p>
       <p role="status">{status}</p>
     </footer>
   </main>;

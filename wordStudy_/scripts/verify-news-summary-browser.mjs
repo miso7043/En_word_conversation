@@ -22,7 +22,7 @@ try {
  await page.keyboard.press('Space');await page.getByRole('button',{name:'이어 듣기',exact:true}).waitFor();
  await page.keyboard.press('Space');await page.getByRole('button',{name:'일시정지',exact:true}).waitFor();
  assert.equal(await page.evaluate(()=>window.testSpeakCount),firstSpeechCount);
- assert.equal(await page.getByRole('button',{name:'전체 반복',exact:true}).getAttribute('aria-pressed'),'true');
+ assert.equal(await page.getByRole('checkbox',{name:'반복 재생',exact:true}).isChecked(),true);
  assert.equal(await page.locator('.news-summary-legend span').count(),6);
  const categoryColors=await page.locator('.news-summary-legend span').evaluateAll(items=>items.map(e=>getComputedStyle(e).color));
  assert.equal(new Set(categoryColors).size,6);
@@ -51,11 +51,11 @@ try {
  await page.keyboard.press('ArrowDown');assert((await page.evaluate(()=>window.testUtterance.text)).startsWith('Researchers have already'));
  await page.keyboard.press('ArrowUp');assert((await page.evaluate(()=>window.testUtterance.text)).startsWith('The data was collected'));
  await page.keyboard.press('ArrowLeft');assert((await page.evaluate(()=>window.testUtterance.text)).startsWith('European scientists'));
- assert.equal(await page.getByRole('button',{name:'전체 반복',exact:true}).getAttribute('aria-pressed'),'true');
- await page.getByRole('button',{name:'전체 반복',exact:true}).focus();
+ assert.equal(await page.getByRole('checkbox',{name:'반복 재생',exact:true}).isChecked(),true);
+ await page.getByRole('button',{name:'일시정지',exact:true}).focus();
  await page.keyboard.press('Space');await page.getByRole('button',{name:'이어 듣기',exact:true}).waitFor();
  await page.keyboard.press('Space');await page.getByRole('button',{name:'일시정지',exact:true}).waitFor();
- assert.equal(await page.getByRole('button',{name:'전체 반복',exact:true}).getAttribute('aria-pressed'),'true');
+ assert.equal(await page.getByRole('checkbox',{name:'반복 재생',exact:true}).isChecked(),true);
  await page.keyboard.press('Escape');await page.getByRole('button',{name:'재생',exact:true}).waitFor();
  const stoppedCount=await page.evaluate(()=>window.testSpeakCount);
  await page.getByRole('slider',{name:'뉴스 재생 속도'}).focus();await page.keyboard.press('ArrowRight');

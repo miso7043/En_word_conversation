@@ -1,3 +1,4 @@
+import { RepeatControl } from './RepeatControl';
 import type { Settings } from '../study';
 import { StudyControls } from '../study';
 import type { usePlayback } from '../usePlayback';
@@ -32,10 +33,7 @@ export function LessonPlaybackBar({ player, playLabel, count, speakers, selectio
           changeOrder(next);
           notify(`재생 방향: ${next === 'reverse' ? '아래에서 위' : '위에서 아래'}`);
         }}><Icon name={order === 'reverse' ? 'up' : 'down'} /></button>
-        <label className="icon-button repeat-toggle" title="반복 재생"><input type="checkbox" aria-label="반복 재생" checked={repeat} onChange={event => {
-          changeRepeat(event.target.checked);
-          notify(`반복 재생 ${event.target.checked ? '켬' : '끔'}`);
-        }} /></label>
+        <RepeatControl checked={repeat} onChange={changeRepeat} />
         <StudyControls settings={settings} change={changeSettings} speakers={speakers} count={count} />
       </div>
       <p className="sr-only" role="status">{player.status}</p>

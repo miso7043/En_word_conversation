@@ -22,14 +22,14 @@ try {
     const bar = page.getByRole('region', { name: '음성 제어', exact: true });
     await bar.getByRole('button', { name: '재생', exact: true }).waitFor();
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth), false, `가로 넘침 ${width}`);
-    const controls = bar.locator('.playback-row > button, .repeat-toggle, .study-settings-trigger > button');
+    const controls = bar.locator('.playback-row > button:visible, .repeat-toggle:visible, .study-settings-trigger > button:visible');
     assert.equal(await controls.count(), 6);
     const boxes = await controls.evaluateAll(items => items.map(item => { const b = item.getBoundingClientRect(); return { x:b.x, y:b.y, right:b.right, width:b.width }; }));
     assert.equal(new Set(boxes.map(b => Math.round(b.y))).size, 1, `한 줄 배치 ${width}`);
     assert.ok(boxes.every(b => b.width >= 44 && b.x >= 0 && b.right <= width), `터치 영역 ${width}`);
     assert.ok((await bar.boundingBox()).height <= 64, `패널 높이 ${width}`);
     assert.equal((await bar.innerText()).includes('선택'), false);
-    assert.equal(await bar.locator('.playback-row > button, .study-settings-trigger > button').evaluateAll(items => items.every(item => !item.textContent.trim() && item.getAttribute('aria-label'))), true);
+    assert.equal(await bar.locator('.playback-row > button:visible:not(.repeat-desktop), .study-settings-trigger > button').evaluateAll(items => items.every(item => !item.textContent.trim() && item.getAttribute('aria-label'))), true);
     if (width < 768) {
       assert.equal(await page.getByRole('navigation', { name: '대화 목록', exact: true }).count(), 0);
       assert.ok((await page.locator('#lesson-title').boundingBox()).y < 125);
