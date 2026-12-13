@@ -8,8 +8,6 @@ const raw = {
  vocabulary:[{word:'map',description:'지도',link:''}],
 };
 const [article] = parseNews(raw);
-const paraphrase = { Who: 'Investors in Asian share markets', When: 'Monday (article dated Dec 7, 2026)', Where: 'Asia (Japan, South Korea, broader Asia-Pacific)', What: 'Asian markets fell', Why: 'Uncertainty about AI financing', How: 'Through cautious trading' };
-assert.deepEqual(parseNews({ ...raw, summary: paraphrase })[0].summary, paraphrase);
 assert.equal(article.sentences.length, raw.article.length);
 assert.equal(article.kr_title, raw.title_ko);
 assert.deepEqual(parseNews([article])[0], article);

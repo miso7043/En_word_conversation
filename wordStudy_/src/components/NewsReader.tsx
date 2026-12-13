@@ -134,15 +134,6 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
     {visible && article?.kr_title && <p lang="ko" className="news-title-translation">{article.kr_title}</p>}
     {source && <a className="text-accent underline" href={source} target="_blank" rel="noopener noreferrer">{article?.source_label || '출처 보기'}</a>}
     {article?.summary && <div className="news-summary-legend" aria-label="6하원칙 색상">{summaryCategories.map(item => <span key={item.label} data-summary={item.label}>{item.label} · {item.meaning}</span>)}</div>}
-    {article?.summary && summaryCategories.some(item => article.summary?.[item.label]?.trim()) && <section className="news-summary" aria-label="6하원칙 요약">
-      <h2>Summary · 6하원칙 요약</h2>
-      <dl>{summaryCategories.map(item => {
-        const text = article.summary?.[item.label]?.trim();
-        return text ? <div key={item.label} data-summary={item.label}>
-          <dt>{item.label} · {item.meaning}</dt><dd lang="en">{text}</dd>
-        </div> : null;
-      })}</dl>
-    </section>}
     <div className={`news-connected ${visible ? 'news-bilingual' : ''}`} lang="en">
     {article?.sentences.map((sentence, index) => <span key={`${article.id}:${index}`} ref={node => { if (playback.index === index + 1) current.current = node; }} className={`news-sentence news-inline ${playback.index === index + 1 && playback.state !== 'stopped' ? 'news-current' : ''}`}>
       <span role="button" tabIndex={0} onKeyDown={event => { if (event.key === 'Enter') { event.preventDefault(); player.current?.click(index + 1); } }} className="news-english" lang="en" aria-current={playback.index === index + 1 ? 'true' : undefined} onClick={() => player.current?.click(index + 1)}>
