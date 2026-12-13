@@ -1,3 +1,4 @@
+import { repeatStep, sequentialStep, type ConversationTarget } from './playback/repeat-policy';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Settings } from './study';
 import type { Lesson } from '../shared/lesson';
@@ -24,7 +25,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   const [loopLine, setLoopLine] = useState<number | null>(null);
   const loopTarget = useRef<number | null>(null);
   const [loopConversation, setLoopConversation] = useState<number | null>(null);
-  const conversationTarget = useRef<{ group: number; start: number; end: number } | null>(null);
+  const conversationTarget = useRef<ConversationTarget | null>(null);
   const [message, setMessage] = useState('');
   const [position, setPosition] = useState(lesson.position < flat.length ? lesson.position : 0);
   const [cast, setCast] = useState<ReturnType<typeof assignVoices>>([]);
@@ -133,47 +134,30 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   }
 
   function finishLine(index: number, assignments: typeof cast) {
-    const conversation = conversationTarget.current;
-    if (conversation) {
-      if (state.current === 'playing') {
-        const pool = availableVoices(synth);
-        if (!pool.length) { stop('재생할 목소리가 없습니다.'); return; }
-        if (index + 1 < conversation.end) {
-          speak(index + 1, assignments);
-        } else {
-          const nextAssignments = changeConversationVoices(assignments, conversation.group, pool);
-          setCast(nextAssignments);
-          const firstVoice = nextAssignments[conversation.group].values().next().value;
-          previous.current[conversation.group] = firstVoice ? voiceKey(firstVoice) : '';
-          speak(conversation.start, nextAssignments);
-        }
-      }
-      return;
-    }
-    if (loopTarget.current === index) {
-      if (state.current === 'playing') {
-        const pool = availableVoices(synth);
-        if (!pool.length) { stop('재생할 목소리가 없습니다.'); return; }
+    const step = repeatStep(index, loopTarget.current, conversationTarget.current);
+    if (step) {
+      if (state.current !== 'playing') return;
+      const pool = availableVoices(synth);
+      if (!pool.length) { stop('재생할 목소리가 없습니다.'); return; }
+      let nextAssignments = assignments;
+      if (step.voice === 'conversation') {
+        const group = conversationTarget.current!.group;
+        nextAssignments = changeConversationVoices(assignments, group, pool);
+        const firstVoice = nextAssignments[group].values().next().value;
+        previous.current[group] = firstVoice ? voiceKey(firstVoice) : '';
+      } else if (step.voice === 'line') {
         const line = flat[index];
-        const nextAssignments = changeLineVoice(assignments, line.group, line.speaker, pool);
-        setCast(nextAssignments);
-        speak(index, nextAssignments);
+        nextAssignments = changeLineVoice(assignments, line.group, line.speaker, pool);
       }
+      if (nextAssignments !== assignments) setCast(nextAssignments);
+      speak(step.index, nextAssignments);
       return;
     }
-    repeats.current++;
-    let next = index + 1;
-    if (repeats.current < (settings.current?.repeat ?? 1)) next = index;
-    else {
-      repeats.current = 0;
-      if (coverage.current === index) {
-        coverage.current = index + 1;
-        if (coverage.current === flat.length) {
-          coverage.current = null;
-          studied.current?.();
-        }
-      }
-    }
+    const nextStep = sequentialStep(index, repeats.current, settings.current?.repeat ?? 1, coverage.current, flat.length);
+    repeats.current = nextStep.repeats;
+    coverage.current = nextStep.coverage;
+    if (nextStep.studied) studied.current?.();
+    const next = nextStep.index;
     if (next >= flat.length) finishLesson();
     else if (state.current === 'playing') speak(next, assignments);
     else move(next);

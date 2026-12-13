@@ -1,3 +1,4 @@
+import { useAdminConfig } from './useAdminConfig';
 import { useEffect, useRef, useState } from 'react';
 import type { Lesson } from '../../shared/lesson';
 import type { User, StudyPage, PlaybackOrder, SelectionModifiers, InitialStudyData } from '../types';
@@ -58,7 +59,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   const selectionAnchor = useRef<string | null>(null);
   const [status, setStatus] = useState(initial.administration ? '' : initial.lessons ? (initial.lessons.length ? '' : '등록된 대화가 없습니다.') : '대화 목록을 불러오는 중입니다.');
   const [progressError, setProgressError] = useState('');
-  const [canImport, setCanImport] = useState(false);
+  const config = useAdminConfig(user, authReady);
   const pending = useRef<Promise<unknown>>(Promise.resolve());
   const positions = useRef(new Map<string, number>());
   const currentScope = useRef(scope); currentScope.current = scope;
@@ -169,7 +170,6 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     if (!authReady || (administration && !user?.admin)) return;
     void reload().then(count => setStatus(count ? '' : '등록된 대화가 없습니다.'))
       .catch(() => setStatus('대화 목록을 불러올 수 없습니다. 서버 상태를 확인하세요.'));
-    void api<{ canImport: boolean }>('config').then(config => setCanImport(config.canImport)).catch(() => { });
   }, [authReady, scope]);
 
   function save(id: string, position: number) {
@@ -196,7 +196,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     administration, user, authReady, authEnabled, settings, changeSettings,
     sidebarCollapsed, setSidebarCollapsed, order, setOrder, page, setPage: changePage,
     lessons, orderedLessons, memorizedPending, selected, session, autoPlay, setAutoPlay,
-    repeat, setRepeat, checkedIds, playlist, allChecked, status, setStatus, progressError, canImport,
+    repeat, setRepeat, checkedIds, playlist, allChecked, status, setStatus, progressError, ...config,
     positions, checkLesson, checkAll, selectLesson, startSelected, playPreviousLesson,
     recordCompletion, toggleMemorized, deleteLesson, reload, save, ...imports,
   };

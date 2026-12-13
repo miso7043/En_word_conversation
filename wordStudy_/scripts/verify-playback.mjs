@@ -49,7 +49,7 @@ const context = vm.createContext({
     slots[index] = deps;
   },
 });
-for (const file of ['playback/voices.ts', 'playback/useRoleTurn.ts', 'playback/useIntroduction.ts', 'usePlayback.ts']) {
+for (const file of ['playback/repeat-policy.ts', 'playback/voices.ts', 'playback/useRoleTurn.ts', 'playback/useIntroduction.ts', 'usePlayback.ts']) {
   const source = readFileSync(new URL(`../src/${file}`, import.meta.url), 'utf8')
     .replace(/^import .*;\n/gm, '').replace(/^export /gm, '');
   vm.runInContext(stripTypeScriptTypes(source), context, { filename: file });

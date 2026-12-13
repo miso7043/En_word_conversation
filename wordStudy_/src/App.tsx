@@ -1,3 +1,4 @@
+import { AdminConfigNotice } from './components/AdminConfigNotice';
 import type { InitialStudyData } from './types';
 import { NewsReader } from './components/NewsReader';
 import { ImportUpdateDialog } from './components/ImportUpdateDialog';
@@ -23,13 +24,15 @@ export function App({ initial = {} }: { initial?: InitialStudyData }) {
     onSelect: id => { app.selectLesson(id); picker.current?.close(); },
     onMemorized: app.toggleMemorized, status: app.status, progressError: app.progressError,
   };
-  if (app.administration) return <><AdministrationPage user={app.user} authReady={app.authReady}
+  const configNotice = <AdminConfigNotice error={app.configError} loading={app.configLoading} retry={app.retryConfig} />;
+  if (app.administration) return <>{configNotice}<AdministrationPage user={app.user} authReady={app.authReady}
     authEnabled={app.authEnabled} lessons={app.lessons} canImport={app.canImport}
     busy={app.busy} setBusy={app.setBusy} status={app.status} setStatus={app.setStatus}
     importResult={app.importResult} onCloseImport={() => app.setImportResult(null)} onImportFiles={app.importFiles} onDeleteLesson={app.deleteLesson} onReloadLessons={app.reload} /><ImportUpdateDialog prompt={app.updatePrompt} resolve={app.resolveUpdate} /></>;
 
   return (
     <div className={`mx-auto max-w-6xl ${page === 'news' ? 'news-layout' : ''}`}>
+      {configNotice}
       <StudyHeader page={page}
         onOpenPicker={() => picker.current?.showModal()} onChangePage={value => {
           app.setAutoPlay(false); app.setPage(value); window.scrollTo(0, 0);
