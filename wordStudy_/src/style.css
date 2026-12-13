@@ -179,6 +179,11 @@ html { scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
 [data-summary-context="How"] { --summary-context-ink:#155e75; }
 .news-summary-hit[data-summary-context] { box-shadow:inset 0 -.16em 0 var(--summary-context-ink); }
 .news-summary-legend { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:1rem; }
+.news-summary { margin:1rem 0; }
+.news-summary dl { display:grid; gap:.5rem; }
+.news-summary dl > div { padding:.65rem .8rem; border-left:3px solid var(--summary-ink); background:var(--summary-bg); border-radius:4px; }
+.news-summary dt { font-weight:700; color:var(--summary-ink); }
+.news-summary dd { margin:.25rem 0 0; overflow-wrap:anywhere; }
 .news-summary-legend span { padding:.2rem .55rem; border:1px solid currentColor; border-radius:6px; font-size:.875rem; font-weight:700; color:var(--summary-ink); background:var(--summary-bg); }
 
 /* 전체 반복 재생은 모바일 체크박스, 데스크톱 버튼으로 통일한다. */
