@@ -32,7 +32,7 @@ cd htmlVersion
 python3 -m http.server 8765 --bind 127.0.0.1
 ```
 
-[http://localhost:8765/conversation.html](http://localhost:8765/conversation.html)을 엽니다. 파일을 직접 열 때는 같은 폴더의 `study.js`도 함께 보관하고 내장 자료 또는 **JSON 폴더 열기**를 사용합니다.
+[http://localhost:8765/conversation.html](http://localhost:8765/conversation.html)을 엽니다. 파일을 직접 열 때는 같은 폴더의 `conversation.css`, `study.js`, `default-lessons.js`, `dialogue.js`, `sentence-reader.js`도 함께 보관하고 내장 자료 또는 **JSON 폴더 열기**를 사용합니다.
 
 정적 서버는 `lessons.json`을 우선 사용하고 목록이 없으면 디렉터리 목록을 탐색합니다. 새 자료를 Git에 추가한 뒤 저장소 루트에서 `python3 scripts/update-html-manifest.py`로 목록을 갱신하세요. 이 명령은 Git이 추적하는 JSON만 포함합니다. HTML 자료와 React의 seed·DB는 자동 동기화하지 않습니다.
 
