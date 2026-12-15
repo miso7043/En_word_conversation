@@ -69,7 +69,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   useEffect(() => {
     let lastReport: string | undefined;
     function refresh() {
-      const eligible = availableVoices(synth);
+      const eligible = availableVoices(synth, settings.current?.excludedVoiceKeys);
       const report = eligible.map(({ name, lang }) => ({ name, lang }));
       const signature = JSON.stringify(report);
       if (signature !== lastReport) {
@@ -94,6 +94,15 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     };
   }, [synth]);
 
+  const excludedVoiceSignature = JSON.stringify(options.settings?.excludedVoiceKeys ?? []);
+  const previousExcludedVoices = useRef(excludedVoiceSignature);
+  useEffect(() => {
+    if (previousExcludedVoices.current === excludedVoiceSignature) return;
+    previousExcludedVoices.current = excludedVoiceSignature;
+    if (state.current !== 'idle') stop('목소리 선택이 변경되었습니다. 다시 재생해 주세요.', true);
+    setVoices(availableVoices(synth, settings.current?.excludedVoiceKeys));
+  }, [excludedVoiceSignature, synth]);
+
   useEffect(() => {
     if (mode !== 'playing') return;
     document.getElementById(introPhase ? 'lesson-title' : `line-${position}`)?.scrollIntoView({
@@ -113,14 +122,14 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     save(next);
   }
 
-  function stop(label = '재생을 정지했습니다.') {
+  function stop(label = '재생을 정지했습니다.', preservePosition = false) {
     clearConversationRepeat();
     clearLineRepeat();
     clearIntroduction();
     coverage.current = null;
     changeMode('idle');
     cancelSpeech();
-    move(0);
+    if (!preservePosition) move(0);
     setMessage(label);
   }
 
@@ -137,7 +146,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     const step = repeatStep(index, loopTarget.current, conversationTarget.current);
     if (step) {
       if (state.current !== 'playing') return;
-      const pool = availableVoices(synth);
+      const pool = availableVoices(synth, settings.current?.excludedVoiceKeys);
       if (!pool.length) { stop('재생할 목소리가 없습니다.'); return; }
       let nextAssignments = assignments;
       if (step.voice === 'conversation') {
@@ -215,14 +224,14 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   }
 
   function checkVoices() {
-    if (availableVoices(synth).length) return true;
+    if (availableVoices(synth, settings.current?.excludedVoiceKeys).length) return true;
     window.alert('재생할 목소리가 없습니다.');
     return false;
   }
 
   function start(index: number, withDescription = false) {
     if (!flat[index] || !checkVoices()) return;
-    const currentVoices = availableVoices(synth);
+    const currentVoices = availableVoices(synth, settings.current?.excludedVoiceKeys);
     setVoices(currentVoices);
     cancelSpeech();
     clearIntroduction();
@@ -334,7 +343,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   }
 
   const voiceStatus = !voicesReady ? '' : !synth ? '이 브라우저는 음성 재생을 지원하지 않습니다.'
-    : !voices.length ? '사용 가능한 미국·캐나다·영국·호주·인도 영어 음성이 없습니다.'
+    : !voices.length ? '재생할 영어 목소리가 없습니다. 학습 설정에서 목소리를 선택해 주세요.'
     : lesson.conversations.some(group => new Set(group.lines.map(line => line.speaker)).size > voices.length)
       ? '일부 화자가 같은 목소리를 사용합니다.' : '';
 

@@ -8,6 +8,7 @@ import { api } from '../api';
 import { Player } from '../news/player.mjs';
 import { useWakeLock, type Settings } from '../study';
 import { Icon } from '../ui';
+import { isVoiceSelected } from '../playback/voices';
 
 function SummaryLabel({ label, offset, paused }: { label: string; offset: number; paused: boolean }) {
   const element = useRef<HTMLElement>(null);
@@ -108,6 +109,12 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
   }, [articleContent]);
 
   useEffect(() => { if (player.current) player.current.rate = rate; }, [rate]);
+  useEffect(() => {
+    const instance = player.current;
+    if (!instance) return;
+    instance.voiceAllowed = (voice: SpeechSynthesisVoice) => isVoiceSelected(voice, settings.excludedVoiceKeys);
+    if (instance.state !== 'stopped') instance.stop();
+  }, [settings.excludedVoiceKeys]);
   useEffect(() => {
     if (playback.state === 'playing') current.current?.scrollIntoView({ block: 'nearest' });
   }, [playback.index, playback.state]);

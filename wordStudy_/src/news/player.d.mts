@@ -6,6 +6,7 @@ export class Player {
   mode: 'all' | 'one' | 'none';
   state: 'playing' | 'paused' | 'stopped';
   rate: number;
+  voiceAllowed: (voice: SpeechSynthesisVoice) => boolean;
   load(sentences: {en: string}[]): void;
   stop(): void;
   cancel(): void;

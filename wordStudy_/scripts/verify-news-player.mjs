@@ -121,3 +121,11 @@ for (const mode of ['all','one','none']) {
  assert.equal(handleNewsKeyboard(key('Escape',{target:editable}),keyboardPlayer),true);assert.equal(keyboardPlayer.state,'stopped');
 }
 console.log('PASS: 모든 반복 모드의 상하좌우 이전/다음·본문 순환, Space 일시정지/재개·중복 키다운 무시, Esc 정지·늦은 음성 무시·입력 보호');
+
+const filtered = new Player(synth,text=>({text}),()=>{});
+synth.getVoices=()=>voices;
+filtered.voiceAllowed=voice=>voice.voiceURI==='b';
+filtered.load([{en:'Allowed voice only.'}]);filtered.toggle();assert.equal(spoken.voice,voices[1]);
+spoken.onend();assert.equal(spoken.voice,voices[1]);
+filtered.stop();filtered.voiceAllowed=()=>false;filtered.toggle();assert.equal(filtered.state,'stopped');
+console.log('PASS: 뉴스 선택한 목소리만 재생·반복 적용·전부 해제 시 차단');

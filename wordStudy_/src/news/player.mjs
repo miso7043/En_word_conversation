@@ -1,7 +1,7 @@
 export class Player {
   constructor(synth, createUtterance, changed) {
     this.synth = synth; this.createUtterance = createUtterance; this.changed = changed;
-    this.sentences = []; this.index = 0; this.mode = 'all'; this.state = 'stopped'; this.rate = 1; this.token = 0; this.voice = null;
+    this.sentences = []; this.index = 0; this.mode = 'all'; this.state = 'stopped'; this.rate = 1; this.token = 0; this.voice = null; this.voiceAllowed = () => true;
   }
   emit(message) { this.changed(this, message); }
   cancel() { this.run = (this.run || 0) + 1; this.charIndex = -1; this.token++; clearInterval(this.boundaryTimer); this.synth?.cancel(); }
@@ -25,7 +25,7 @@ export class Player {
     else this.speak();
   }
   changeVoice() {
-    const voices = this.synth?.getVoices().filter(v => /^en(?:[-_]|$)/i.test(v.lang)) ?? [];
+    const voices = this.synth?.getVoices().filter(v => /^en(?:[-_]|$)/i.test(v.lang) && this.voiceAllowed(v)) ?? [];
     const key = v => v.voiceURI || `${v.name}:${v.lang}`;
     const alternatives = voices.filter(v => !this.voice || key(v) !== key(this.voice));
     const pool = alternatives.length ? alternatives : voices;
@@ -33,8 +33,8 @@ export class Player {
   }
   speak() {
     if (!this.sentences.length) return;
-    const voices = this.synth?.getVoices().filter(v => /^en(?:[-_]|$)/i.test(v.lang)) ?? [];
-    if (!voices.length) { this.state = 'stopped'; this.emit('영어 음성이 없습니다. 기기의 영어 음성을 설치한 뒤 다시 시도하세요.'); return; }
+    const voices = this.synth?.getVoices().filter(v => /^en(?:[-_]|$)/i.test(v.lang) && this.voiceAllowed(v)) ?? [];
+    if (!voices.length) { this.state = 'stopped'; this.emit('재생할 영어 목소리가 없습니다. 학습 설정에서 목소리를 선택하거나 기기의 영어 음성을 설치해 주세요.'); return; }
     const token = ++this.token;
     const u = this.createUtterance(this.sentences[this.index].en);
     if (!this.voice || !voices.some(v => (v.voiceURI || `${v.name}:${v.lang}`) === (this.voice.voiceURI || `${this.voice.name}:${this.voice.lang}`))) this.changeVoice();

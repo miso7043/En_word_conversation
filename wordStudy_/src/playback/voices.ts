@@ -7,10 +7,14 @@ const locale = (voice: SpeechSynthesisVoice) => voice.lang.replaceAll('_', '-').
 export const voiceKey = (voice: SpeechSynthesisVoice) => `${locale(voice)}:${voice.voiceURI || voice.name}`;
 const isEligibleVoice = (voice: SpeechSynthesisVoice) => locales.includes(locale(voice)) && !childVoice.test(voice.name);
 
-export function availableVoices(synth: SpeechSynthesis | undefined) {
+export function isVoiceSelected(voice: SpeechSynthesisVoice, excludedVoiceKeys: string[] = []) {
+  return !excludedVoiceKeys.includes(voiceKey(voice));
+}
+
+export function availableVoices(synth: SpeechSynthesis | undefined, excludedVoiceKeys: string[] = []) {
   const found = new Map<string, SpeechSynthesisVoice>();
   for (const voice of synth?.getVoices() ?? []) {
-    if (isEligibleVoice(voice) && !found.has(voiceKey(voice))) found.set(voiceKey(voice), voice);
+    if (isEligibleVoice(voice) && isVoiceSelected(voice, excludedVoiceKeys) && !found.has(voiceKey(voice))) found.set(voiceKey(voice), voice);
   }
   return [...found.values()];
 }

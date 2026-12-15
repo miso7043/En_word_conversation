@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useWakeLock, type Settings } from '../study';
+import { isVoiceSelected } from '../playback/voices';
 
 const sentenceSegmenter = new Intl.Segmenter('en', { granularity: 'sentence' });
 
@@ -51,6 +52,10 @@ export function useSentenceReader(settings: Settings) {
     };
   }, [synth]);
 
+  useEffect(() => {
+    if (active.current) stop();
+  }, [settings.excludedVoiceKeys]);
+
   function stop() {
     active.current = null;
     synth?.cancel();
@@ -60,7 +65,7 @@ export function useSentenceReader(settings: Settings) {
   }
 
   function speak(content: string) {
-    const available = (synth?.getVoices() ?? []).filter(voice => /^en(?:[-_]|$)/i.test(voice.lang));
+    const available = (synth?.getVoices() ?? []).filter(voice => /^en(?:[-_]|$)/i.test(voice.lang) && isVoiceSelected(voice, config.current.excludedVoiceKeys));
     const alternatives = available.filter(voice => voiceKey(voice) !== previousVoice.current);
     const pool = alternatives.length ? alternatives : available;
     const voice = pool[Math.floor(Math.random() * pool.length)];
@@ -102,12 +107,13 @@ export function useSentenceReader(settings: Settings) {
   }
 
   const wakeStatus = useWakeLock(settings.wake);
+  const selectedVoiceCount = voices.filter(voice => isVoiceSelected(voice, settings.excludedVoiceKeys)).length;
   const status = paused ? '일시정지됨' : message || (!voicesReady ? '' : !synth ? '이 브라우저는 음성 재생을 지원하지 않습니다.'
-    : voices.length ? `사용 가능한 영어 목소리 ${voices.length}개 · 재생할 때 무작위로 선택합니다.`
-      : '사용 가능한 영어 목소리가 아직 없습니다.');
+    : selectedVoiceCount ? `선택한 영어 목소리 ${selectedVoiceCount}개 · 재생할 때 무작위로 선택합니다.`
+      : '사용 가능한 영어 목소리가 없습니다. 학습 설정에서 목소리를 선택해 주세요.');
 
   function toggle() {
-    if ((!playing || paused) && !(synth?.getVoices() ?? []).some(voice => /^en(?:[-_]|$)/i.test(voice.lang))) {
+    if ((!playing || paused) && !(synth?.getVoices() ?? []).some(voice => /^en(?:[-_]|$)/i.test(voice.lang) && isVoiceSelected(voice, config.current.excludedVoiceKeys))) {
       window.alert('재생할 목소리가 없습니다.');
       return;
     }
@@ -134,7 +140,7 @@ export function useSentenceReader(settings: Settings) {
     synth?.cancel();
     currentSentence.current = index;
     setSentenceIndex(index);
-    if (!(synth?.getVoices() ?? []).some(voice => /^en(?:[-_]|$)/i.test(voice.lang))) {
+    if (!(synth?.getVoices() ?? []).some(voice => /^en(?:[-_]|$)/i.test(voice.lang) && isVoiceSelected(voice, config.current.excludedVoiceKeys))) {
       setPlaying(false);
       setPaused(false);
       setMessage('재생할 목소리가 없습니다.');

@@ -442,3 +442,28 @@ assert.equal(player.loopConversation,1);assert.equal(player.loopLine,null);asser
 const finalConversationCount=spoken.length;player.nextLine();render();flush();assert.equal(player.loopConversation,1);assert.equal(spoken.length,finalConversationCount,'마지막 대화에서는 무시');
 spoken.at(-1).onend();render();flush();spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).text,'Other conversation.');
 console.log('PASS: 다음 버튼 문장/대화 반복 유지·즉시 재생·문장 순환·마지막 대화 무시·이전 이벤트 무시');
+
+// 선택한 목소리만 배역/반복에 사용하고 변경 시 늦은 이벤트를 무효화한다.
+const selectedVoice = {name:'Selected',lang:'en-GB',voiceURI:'selected'};
+synth.getVoices=()=>[voice,selectedVoice];
+descriptionCase({settings:{readDescription:false,excludedVoiceKeys:['en-us:english']}});
+player.playLine(0);render();flush();assert.equal(spoken.at(-1).voice,selectedVoice);
+player.toggleLineRepeat(0);render();flush();spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).voice,selectedVoice);
+const beforeExclusion=spoken.at(-1);
+options={settings:{readDescription:false,excludedVoiceKeys:['en-us:english','en-gb:selected']}};render();render();
+assert.equal(player.mode,'idle');assert.equal(player.canPlay,false);
+const countAfterExclusion=spoken.length;beforeExclusion.onend();render();flush();assert.equal(spoken.length,countAfterExclusion);
+assert.equal(player.checkVoices(),false);
+options={settings:{readDescription:false,excludedVoiceKeys:[]}};render();render();
+assert.equal(player.canPlay,true);player.playLine(0);render();flush();assert.ok([voice,selectedVoice].includes(spoken.at(-1).voice));
+console.log('PASS: 목소리 선택 필터·반복 적용·전부 해제 시 차단·선택 변경 시 정지·늦은 이벤트 무시·전체 재선택');
+player.playLine(1);render();flush();assert.equal(player.position,1);
+options={settings:{readDescription:false,excludedVoiceKeys:['en-us:english']}};render();render();
+assert.equal(player.mode,'idle');assert.equal(player.position,1,'목소리 변경은 기존 학습 위치를 보존');
+console.log('PASS: 목소리 선택 변경 시 학습 위치 보존');
+// 설정 복원과 자동 재생이 같은 렌더에 도착해도 선택한 음성으로 시작한다.
+slots.length=0;spoken.length=0;timers.clear();effects=[];
+options={autoPlay:true,settings:{readDescription:false,excludedVoiceKeys:[]}};render();
+options={autoPlay:true,settings:{readDescription:false,excludedVoiceKeys:['en-us:english']}};render();render();advance(600);
+assert.equal(spoken.at(-1).voice,selectedVoice);assert.equal(player.mode,'playing');
+console.log('PASS: 저장된 목소리 설정 복원과 자동 재생 동시 처리');
