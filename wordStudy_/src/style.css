@@ -69,7 +69,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .setting-toast span { display:block; width:max-content; max-width:100%; border:1px solid var(--color-edge); border-radius:12px; padding:10px 16px; background:var(--color-panel); color:var(--color-accent); box-shadow:0 6px 24px #0004; }
 .study-layout { display:grid; }
 .desktop-lessons { display:none; }
-.sidebar-toggle-row { display:flex; justify-content:flex-end; margin-bottom:12px; }
+.sidebar-toggle { position:absolute; top:8px; right:-22px; z-index:10; background:var(--color-panel); box-shadow:0 2px 6px #203b351a; }
 .sidebar-list-content:not([hidden]) { display:flex; min-height:0; flex:1; flex-direction:column; }
 html { scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
 .lesson-picker { max-height:80dvh; }
