@@ -35,7 +35,6 @@ export function LessonList({ search, onSearch, totalCount, lessons, checkedIds, 
           </label>
           <span>전체 선택 {selectionCount}개</span>
         </div>
-        <p className="mb-2 text-xs text-slate-400">체크: 재생할 자료 선택</p>
         <nav aria-label="대화 목록" className="lesson-list min-h-0 flex-1 space-y-2 overflow-y-auto p-1">
           {lessons.map((lesson, index) => (
             <Fragment key={lesson.id}>
