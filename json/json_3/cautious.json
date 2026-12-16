@@ -1,0 +1,181 @@
+{
+  "title": "cautious",
+  "description": [
+    "\"조심스러운\", \"신중한\", \"경계하는\"이라는 뜻의 형용사입니다.",
+    "위험하거나 불확실한 상황에서 실수를 피하려고 조심스럽게 행동하거나 판단할 때 씁니다.",
+    "단순히 무서워한다는 뜻이 아니라, 위험을 미리 생각하고 신중하게 행동한다는 긍정적인 의미가 강합니다. be cautious about/with ~, be cautious of ~ 형태로 자주 쓰이며, 일상 대화와 직장에서도 두루 쓸 수 있는 중립적인 표현입니다.",
+    "예: \"Be cautious when you cross the street.\" (길을 건널 때는 조심하세요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "새로운 투자 이야기를 들었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My friend said this stock will double in a month. Should I put all my savings in?",
+          "meaning": "친구가 이 주식이 한 달 안에 두 배가 될 거라고 했어. 저축을 전부 넣어야 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’d be cautious. If it sounds too good to be true, it probably is.",
+          "meaning": "조심하는 게 좋아. 너무 좋아서 믿기지 않으면, 대개 사실이 아니야."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "비 오는 날 운전할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "It’s raining hard. Are you sure you want to drive to Seoul tonight?",
+          "meaning": "비가 엄청 오는데, 오늘 밤 서울까지 운전해도 괜찮겠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’ll be extra cautious on the wet road and drive slowly.",
+          "meaning": "젖은 길에서는 더 조심하고 천천히 운전할게."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "처음 만난 사람에게 개인 정보를 물었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "He asked for my home address after just one coffee. Isn’t that weird?",
+          "meaning": "커피 한 번 마셨을 뿐인데 집 주소를 물어보더라. 이상하지 않아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, be cautious about sharing personal information with strangers.",
+          "meaning": "응, 낯선 사람에게 개인정보를 알려주는 건 조심해야 해."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "회사에서 중요한 계약서에 서명하기 전에",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "They want me to sign the contract today. Should I just sign it?",
+          "meaning": "오늘 계약서에 서명하래. 그냥 서명해도 될까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Don’t rush. Read every clause and be cautious before you sign anything.",
+          "meaning": "서두르지 마. 모든 조항을 읽어보고, 서명하기 전에 신중하게 확인해."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "아이를 처음 자전거 타게 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My son wants to ride his bike down that steep hill.",
+          "meaning": "우리 아들이 저 가파른 언덕에서 자전거를 타고 싶어 해."
+        },
+        {
+          "speaker": "B",
+          "text": "Let him practice on flat ground first. Kids need to be cautious until they get used to it.",
+          "meaning": "먼저 평지에서 연습하게 해. 아이들은 익숙해질 때까지 조심해야 해."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "온라인에서 낯선 링크를 받았을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I got a text with a link saying I won a prize. Should I click it?",
+          "meaning": "당첨됐다는 링크가 든 문자가 왔어. 클릭해도 될까?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, be very cautious. That’s probably a scam.",
+          "meaning": "아니, 아주 조심해야 해. 아마 사기일 거야."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "여행 중 길거리 음식을 먹을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The street food here looks amazing. Let’s try everything!",
+          "meaning": "여기 길거리 음식이 정말 맛있어 보여. 다 먹어보자!"
+        },
+        {
+          "speaker": "B",
+          "text": "I’m a bit cautious about street food. Let’s pick a busy stall with fresh food.",
+          "meaning": "길거리 음식은 조금 조심스러워. 손님이 많고 신선한 음식을 파는 가게를 골라보자."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "새 직장에 적응할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I’m new here, so I don’t know who to trust yet.",
+          "meaning": "여기 새로 왔는데, 아직 누구를 믿어야 할지 모르겠어."
+        },
+        {
+          "speaker": "B",
+          "text": "It’s smart to be cautious with what you say until you know the team better.",
+          "meaning": "팀을 더 잘 알기 전까지는 말조심하는 게 현명해."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "시험 전 공부 계획을 세울 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I only have two days left, but I still have five chapters to study.",
+          "meaning": "이틀밖에 안 남았는데 공부할 챕터가 다섯 개나 남았어."
+        },
+        {
+          "speaker": "B",
+          "text": "You should be cautious with your time and focus on the most important parts first.",
+          "meaning": "시간을 신중하게 쓰고 가장 중요한 부분부터 공부해야 해."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "친구가 위험한 도전을 권할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My friends want me to try bungee jumping this weekend.",
+          "meaning": "친구들이 이번 주말에 번지점프를 해보자고 해."
+        },
+        {
+          "speaker": "B",
+          "text": "I’m too cautious for that. I’d rather watch from the ground!",
+          "meaning": "나는 그럴 만큼 용감하지 않아. 땅에서 구경하는 게 나아!"
+        }
+      ]
+    }
+  ]
+}

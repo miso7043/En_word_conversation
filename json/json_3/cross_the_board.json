@@ -1,0 +1,181 @@
+{
+  "title": "cross the board",
+  "description": [
+    "\"전반적으로\", \"모든 분야에서\", \"일률적으로\"라는 뜻의 관용 표현입니다.",
+    "가격 인상, 삭감, 개선 등이 특정 분야만이 아니라 모든 분야에 똑같이 적용될 때 씁니다.",
+    "정확한 형태는 across the board이며, cross-the-board는 형용사로 '전반적인'이라는 뜻으로 쓰입니다. 예외 없이 모두에게 적용된다는 뉘앙스가 있으며, 뉴스와 비즈니스에서 자주 쓰이는 중립적인 표현입니다.",
+    "예: \"Prices rose across the board.\" (가격이 전반적으로 올랐다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "물가가 전반적으로 올랐을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Everything seems more expensive these days.",
+          "meaning": "요즘 모든 게 더 비싸진 것 같아."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, prices have risen across the board, not just food.",
+          "meaning": "응, 음식뿐만 아니라 가격이 전반적으로 올랐어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "회사에서 전 직원 급여를 올릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did everyone get a pay rise this year?",
+          "meaning": "올해 모두 급여가 올랐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the company gave a pay rise across the board.",
+          "meaning": "응, 회사가 전 직원에게 일률적으로 급여를 올렸어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "예산 삭감이 모든 부서에 적용될 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Which departments are losing money this year?",
+          "meaning": "올해 어느 부서가 예산을 잃어?"
+        },
+        {
+          "speaker": "B",
+          "text": "All of them. There are cuts across the board.",
+          "meaning": "전부야. 모든 부서에 걸쳐 삭감이 있어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "성적이 모든 과목에서 올랐을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My grades improved a lot this semester.",
+          "meaning": "이번 학기에 성적이 많이 올랐어."
+        },
+        {
+          "speaker": "B",
+          "text": "That’s great! Did you improve across the board?",
+          "meaning": "대단해! 모든 과목에서 올랐어?"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "세금이 전반적으로 인상될 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The government is raising taxes again.",
+          "meaning": "정부가 또 세금을 올리고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the increases apply across the board to all income groups.",
+          "meaning": "응, 그 인상은 모든 소득 계층에 전반적으로 적용돼."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "서비스 품질이 전체적으로 좋아졌을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This hotel is much better than last time.",
+          "meaning": "이 호텔이 지난번보다 훨씬 좋아졌어."
+        },
+        {
+          "speaker": "B",
+          "text": "They’ve improved across the board, from the rooms to the food.",
+          "meaning": "객실부터 음식까지 전반적으로 개선됐어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "주가가 모든 업종에서 떨어졌을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did only tech stocks fall today?",
+          "meaning": "오늘은 기술주만 떨어졌어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, stocks fell across the board.",
+          "meaning": "아니, 주식이 전반적으로 떨어졌어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "전반적인 가격 인하를 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the shop having a sale on everything?",
+          "meaning": "그 가게에서 모든 물건을 세일해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, there are discounts across the board this weekend.",
+          "meaning": "응, 이번 주말에는 모든 품목에 할인이 있어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "규칙이 모두에게 똑같이 적용될 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do the new rules apply to managers too?",
+          "meaning": "새 규칙이 관리자들에게도 적용돼?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, they apply across the board, with no exceptions.",
+          "meaning": "응, 예외 없이 모두에게 적용돼."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "전반적인 삭감을 발표할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I heard the company is making cross-the-board cuts.",
+          "meaning": "회사가 전반적인 삭감을 한다는 얘기를 들었어."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the cuts will affect every department across the board.",
+          "meaning": "응, 그 삭감은 모든 부서에 전반적으로 영향을 미칠 거야."
+        }
+      ]
+    }
+  ]
+}

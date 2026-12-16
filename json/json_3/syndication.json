@@ -1,0 +1,181 @@
+{
+  "title": "syndication",
+  "description": [
+    "\"신디케이션\", \"공동 대출·투자\", \"동시 게재\"라는 뜻의 명사입니다.",
+    "여러 은행, 투자자, 매체가 함께 돈이나 콘텐츠를 나눠 제공하거나 배포할 때 씁니다.",
+    "주로 격식 있는 금융, 부동산, 미디어 맥락에서 쓰이며, loan syndication(공동 대출), real estate syndication(부동산 공동 투자), media syndication(콘텐츠 동시 게재)처럼 자주 함께 쓰입니다. 한 곳이 혼자 감당하기 큰 위험이나 비용을 여러 곳이 나눈다는 뉘앙스가 있습니다.",
+    "예: \"The bank led the syndication of the large loan.\" (그 은행이 대규모 대출의 신디케이션을 주도했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "대규모 대출을 여러 은행이 나눌 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How can one bank lend a billion dollars to a single company?",
+          "meaning": "한 은행이 한 회사에 10억 달러를 어떻게 빌려줄 수 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It doesn’t. The loan uses syndication, so several banks share the risk.",
+          "meaning": "한 은행이 다 빌려주는 게 아니야. 신디케이션이라서 여러 은행이 위험을 나눠."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "부동산에 함께 투자할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I want to invest in that apartment building, but it’s too expensive alone.",
+          "meaning": "저 아파트 건물에 투자하고 싶은데 혼자 하기엔 너무 비싸."
+        },
+        {
+          "speaker": "B",
+          "text": "You could join a real estate syndication and invest with other people.",
+          "meaning": "부동산 신디케이션에 참여해서 다른 사람들과 함께 투자할 수 있어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "신문 만화가 여러 신문에 실릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I see the same comic in newspapers all over the country.",
+          "meaning": "같은 만화가 전국 신문에 다 실리더라."
+        },
+        {
+          "speaker": "B",
+          "text": "That’s media syndication. One company sells the comic to many newspapers at once.",
+          "meaning": "그게 미디어 신디케이션이야. 한 회사가 그 만화를 여러 신문에 한꺼번에 파는 거지."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "TV 프로그램이 여러 채널에서 방영될 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "That old show is on three different channels this week.",
+          "meaning": "저 오래된 쇼가 이번 주에 세 채널에서 방영돼."
+        },
+        {
+          "speaker": "B",
+          "text": "It’s in syndication now, so local stations can buy the rights to air it.",
+          "meaning": "지금 신디케이션 중이라서 지역 방송국들이 방영권을 사서 틀 수 있어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "스타트업이 큰 투자를 유치할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did five investment firms join this funding round?",
+          "meaning": "왜 다섯 투자 회사가 이번 투자 라운드에 참여했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The syndication lets them share the cost and the risk of the investment.",
+          "meaning": "신디케이션 덕분에 투자 비용과 위험을 나눌 수 있거든."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "팟캐스트가 여러 플랫폼에 올라갈 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I found your podcast on Spotify, Apple, and YouTube.",
+          "meaning": "네 팟캐스트를 스포티파이, 애플, 유튜브에서 다 찾았어."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I use syndication to publish each episode on all platforms at the same time.",
+          "meaning": "응, 신디케이션을 써서 매회 여러 플랫폼에 동시에 올려."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "은행이 신디케이션 대출을 주도할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Which bank is in charge of this big loan?",
+          "meaning": "이 큰 대출은 어느 은행이 주관해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Our bank led the syndication and invited other banks to join.",
+          "meaning": "우리 은행이 신디케이션을 주도하고 다른 은행들을 초대했어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "작가가 칼럼을 여러 매체에 기고할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I read the same column in two different magazines.",
+          "meaning": "같은 칼럼을 두 잡지에서 읽었어."
+        },
+        {
+          "speaker": "B",
+          "text": "The writer uses syndication, so her articles appear in many places.",
+          "meaning": "그 작가는 신디케이션을 써서 글이 여러 곳에 실려."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "투자 신디케이션의 위험을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is it safe to invest through a syndication?",
+          "meaning": "신디케이션으로 투자하는 게 안전해?"
+        },
+        {
+          "speaker": "B",
+          "text": "It can lower your risk, but syndication doesn’t guarantee a profit.",
+          "meaning": "위험을 낮출 수는 있지만, 신디케이션이 수익을 보장하지는 않아."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "라디오 방송이 전국에 송출될 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How does a small radio show reach listeners in every state?",
+          "meaning": "작은 라디오 쇼가 어떻게 모든 주 청취자에게 닿아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Through syndication. Stations across the country buy and broadcast the same show.",
+          "meaning": "신디케이션 덕분이야. 전국 방송국들이 같은 쇼를 사서 방송해."
+        }
+      ]
+    }
+  ]
+}

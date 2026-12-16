@@ -1,0 +1,231 @@
+{
+  "title": "with time to spare",
+  "description": [
+    "한국어 뜻 및 품사 설명: '시간 여유를 두고', '제시간보다 일찍(여유 있게)', '시간이 남도록'이라는 뜻의 전치사구/관용 표현입니다. 강조형으로 'with extra time to spare'(훨씬 더 넉넉한 시간 여유를 두고)나 'with plenty of time to spare' 형태로도 자주 쓰입니다.",
+    "핵심 뉘앙스 및 사용 맥락: 마감이나 약속 시각에 간신히 턱걸이로 맞추는 것이 아니라, 도착하거나 일을 끝낸 뒤에도 여분의 시간(spare time)이 남을 만큼 여유롭고 계획적이라는 긍정적 뉘앙스를 담고 있습니다. 공항 도착, 프로젝트 제출, 시험 완료, 교통 이동 등 다양한 일상·비즈니스 상황에서 쓰입니다.",
+    "유사 표현과의 비교 및 문법적 특징: 'in time'(제시간에, 늦지 않게)이나 'ahead of schedule'(예정보다 일찍)과 비슷하지만, 'with time to spare'는 '목표 시점까지 도달한 후에도 쓸 수 있는 여분의 시간이 남아 있다'는 느낌을 생생하게 전달합니다. 반대 표현으로는 'at the last minute'(마지막 순간에, 아슬아슬하게) 또는 'with no time to spare'(시간 여유가 전혀 없이)가 있으며, 강조할 때는 'with extra time to spare', 'with minutes/hours to spare'처럼 구체적 단위를 넣을 수 있습니다.",
+    "대표 예문과 해석: We arrived at the airport with extra time to spare, so we grabbed coffee before boarding. (우리는 훨씬 넉넉한 시간 여유를 두고 공항에 도착해서 탑승 전에 커피를 마셨다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "공항에 여유 있게 도착하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we leave for the airport at five in the morning?",
+          "meaning": "아침 5시에 공항으로 출발할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, that way we'll get through security with extra time to spare.",
+          "meaning": "네, 그렇게 하면 훨씬 넉넉한 시간 여유를 두고 보안 검색을 통과할 수 있을 거예요."
+        },
+        {
+          "speaker": "A",
+          "text": "Good idea. I hate rushing to the boarding gate.",
+          "meaning": "좋은 생각이에요. 탑승구까지 허둥지둥 뛰어가는 건 딱 질색이거든요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "프로젝트 마감 전 조기 완료",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How is the quarterly presentation coming along?",
+          "meaning": "분기 발표 자료는 어떻게 진행되고 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We finished the final slides yesterday with time to spare before Friday's deadline.",
+          "meaning": "금요일 마감일 전에 시간 여유를 두고 어제 최종 슬라이드를 완성했어요."
+        },
+        {
+          "speaker": "A",
+          "text": "That gives us plenty of room to rehearse our delivery.",
+          "meaning": "덕분에 발표 연습을 할 여유가 충분히 생겼네요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "기차역 환승 시간 계산",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think we can catch the express train to Busan?",
+          "meaning": "부산행 고속열차를 제시간에 탈 수 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "If the subway isn't delayed, we'll reach the platform with ten minutes to spare.",
+          "meaning": "지하철이 연착되지 않으면 10분 정도 시간 여유를 두고 승강장에 도착할 거예요."
+        },
+        {
+          "speaker": "A",
+          "text": "Great, we'll even have time to buy snacks for the ride.",
+          "meaning": "잘됐네요, 기차 안에서 먹을 간식도 살 시간이 있겠어요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "자격증 시험 문제 풀이 완료",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did the certification exam go this morning?",
+          "meaning": "오늘 아침 자격증 시험은 어땠어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Surprisingly well! I answered every question with extra time to spare to double-check my work.",
+          "meaning": "놀라울 정도로 잘 봤어요! 넉넉한 시간 여유를 두고 모든 문제를 다 풀어서 답안을 다시 검토할 수 있었어요."
+        },
+        {
+          "speaker": "A",
+          "text": "All those practice tests really paid off.",
+          "meaning": "그동안 모의고사를 푼 보람이 확실히 있었네요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "중요한 클라이언트 미팅 준비",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you heading to the conference room thirty minutes early?",
+          "meaning": "회의실에 왜 30분이나 일찍 가세요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I want to test the projector and audio setup with time to spare.",
+          "meaning": "시간 여유를 두고 프로젝터와 음향 장비를 미리 점검하려고요."
+        },
+        {
+          "speaker": "A",
+          "text": "Smart move. Tech glitches always happen right before big pitches.",
+          "meaning": "현명한 선택이에요. 중요한 발표 직전에는 항상 기술적인 오류가 생기곤 하니까요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "비 오는 날 출근길 일찍 나서기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Traffic is going to be heavy because of the rain today.",
+          "meaning": "오늘 비 때문에 차가 많이 막힐 것 같아요."
+        },
+        {
+          "speaker": "B",
+          "text": "I left home early, so I still made it to the office with extra time to spare.",
+          "meaning": "집에서 일찍 나와서 그래도 한결 여유 있게 사무실에 도착했어요."
+        },
+        {
+          "speaker": "A",
+          "text": "Lucky you. I barely made it in before nine.",
+          "meaning": "부럽네요. 저는 9시 직전에 간신히 들어왔어요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "온라인 세금 신고 미리 끝내기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you filed your tax return yet?",
+          "meaning": "세금 신고는 벌써 하셨어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I submitted everything last week with time to spare so I wouldn't stress about it.",
+          "meaning": "네, 스트레스받지 않으려고 시간 여유를 두고 지난주에 전부 제출했어요."
+        },
+        {
+          "speaker": "A",
+          "text": "I should follow your example and stop putting it off.",
+          "meaning": "저도 본받아서 그만 미루고 얼른 해야겠어요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "뮤지컬 공연장 입장 전 식사",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we have time for dinner before the show starts at seven?",
+          "meaning": "7시에 공연이 시작하기 전에 저녁 먹을 시간이 될까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "If we eat at five, we'll finish with extra time to spare and walk over comfortably.",
+          "meaning": "5시에 먹으면 시간 여유를 훨씬 넉넉히 두고 식사를 마치고 편하게 걸어갈 수 있어요."
+        },
+        {
+          "speaker": "A",
+          "text": "Sounds like a plan. Let's reserve a table near the theater.",
+          "meaning": "좋은 계획이네요. 극장 근처 식당에 테이블을 예약합시다."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "소프트웨어 배포 전 QA 테스트",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are we on track for tomorrow's morning release?",
+          "meaning": "내일 오전 배포 일정대로 차질 없이 진행되고 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, QA signed off on the build this afternoon with time to spare.",
+          "meaning": "네, QA 팀이 오늘 오후에 시간 여유를 두고 빌드를 최종 승인했습니다."
+        },
+        {
+          "speaker": "A",
+          "text": "Awesome, everyone can get a good night's sleep tonight.",
+          "meaning": "훌륭하네요, 오늘 밤엔 다들 편히 푹 쉴 수 있겠어요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "장거리 운전 휴게소 정차 계획",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we skip the rest stop so we don't arrive late for check-in?",
+          "meaning": "체크인에 늦지 않게 휴게소는 그냥 지나칠까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No need—we're ahead of schedule and will get there with extra time to spare.",
+          "meaning": "그럴 필요 없어요. 예정보다 일찍 가고 있어서 훨씬 여유 있게 도착할 거예요."
+        },
+        {
+          "speaker": "A",
+          "text": "Then let's pull over for fifteen minutes and stretch our legs.",
+          "meaning": "그럼 15분 정도 차를 세우고 다리 좀 펴고 갑시다."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "The most detailed map of the Milky Way",
+  "title_ko": "은하수의 가장 상세한 지도",
+  "link": "https://www.nature.com/articles/d41586-026-03929-9?utm_source=chatgpt.com",
+  "article": [
+    {
+      "sentence": "European scientists have released an extraordinarily detailed map of the Milky Way, revealing billions of stars and other celestial objects.",
+      "translation": "유럽의 과학자들이 수십억 개의 별과 그 밖의 천체를 보여 주는, 매우 상세한 은하수 지도를 공개했습니다."
+    },
+    {
+      "sentence": "The data was collected by the Gaia space observatory, which spent years measuring the positions and movements of stars with remarkable precision.",
+      "translation": "이 데이터는 수년 동안 놀라울 정도로 정밀하게 별들의 위치와 움직임을 측정한 가이아 우주 관측 위성이 수집했습니다."
+    },
+    {
+      "sentence": "Researchers have already identified dozens of previously unknown dormant black holes, as well as thousands of potential planets orbiting distant stars.",
+      "translation": "연구진은 이미 이전에는 알려지지 않았던 수십 개의 비활성 블랙홀과 멀리 떨어진 별 주위를 도는 수천 개의 잠재적인 행성을 확인했습니다."
+    },
+    {
+      "sentence": "Unlike active black holes, dormant ones produce little detectable radiation, making them extremely difficult to find.",
+      "translation": "활동성 블랙홀과 달리 비활성 블랙홀은 감지할 수 있는 방사선을 거의 방출하지 않기 때문에 찾아내기가 매우 어렵습니다."
+    },
+    {
+      "sentence": "Scientists believe the new information will help them understand how our galaxy formed and evolved, while providing valuable clues about the existence of planets beyond our solar system.",
+      "translation": "과학자들은 이 새로운 정보가 우리 은하가 어떻게 형성되고 진화했는지 이해하는 데 도움이 되는 한편, 태양계 밖 행성의 존재에 관한 귀중한 단서도 제공할 것으로 보고 있습니다."
+    }
+  ],
+  "summary": {
+    "Who": "European scientists",
+    "When": "",
+    "Where": "the Milky Way",
+    "What": "released an extraordinarily detailed map of the Milky Way, revealing billions of stars and other celestial objects",
+    "Why": "Scientists believe the new information will help them understand how our galaxy formed and evolved, while providing valuable clues about the existence of planets beyond our solar system",
+    "How": "The data was collected by the Gaia space observatory, which spent years measuring the positions and movements of stars with remarkable precision"
+  },
+  "vocabulary": [
+    {
+      "word": "celestial"
+    },
+    {
+      "word": "observatory"
+    },
+    {
+      "word": "dormant"
+    }
+  ]
+}

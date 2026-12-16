@@ -1,0 +1,181 @@
+{
+  "title": "be due",
+  "description": [
+    "\"납부 기한이 되다\", \"도착·출산 예정이다\", \"~할 때가 되다\"라는 뜻의 동사구입니다.",
+    "주로 대출금, 청구서, 숙제, 기차나 비행기 도착, 아기 출산 예정일처럼 정해진 날짜나 시간이 되었을 때 씁니다.",
+    "be due + 명사, be due to + 동사원형, be due for + 명사의 형태로 자주 쓰입니다. be due to는 \"~때문에\"라는 뜻도 있어 문맥으로 구분해야 합니다.",
+    "예: \"The rent is due on the first of every month.\" (월세는 매달 1일에 내야 해.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "월세를 내야 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you pay the rent yet?",
+          "meaning": "월세는 냈어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet. It’s due tomorrow, so I’ll pay it tonight.",
+          "meaning": "아직. 내일이 납부일이라 오늘 밤에 낼 거야."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "대출 상환일이 다가올 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do you look so stressed today?",
+          "meaning": "오늘 왜 그렇게 스트레스 받아 보여?"
+        },
+        {
+          "speaker": "B",
+          "text": "My loan payment is due this week, and money’s really tight.",
+          "meaning": "이번 주에 대출 상환일이 돌아오는데, 돈이 정말 빠듯해."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "비행기 도착 시간을 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What time is your sister’s flight landing?",
+          "meaning": "네 동생 비행기는 몇 시에 도착해?"
+        },
+        {
+          "speaker": "B",
+          "text": "It’s due at 3:30, but it might be delayed.",
+          "meaning": "3시 30분 도착 예정인데, 지연될 수도 있어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "아기 출산 예정일을 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When is your sister having the baby?",
+          "meaning": "네 언니는 아기를 언제 낳아?"
+        },
+        {
+          "speaker": "B",
+          "text": "She’s due in early March, so we’re getting the room ready.",
+          "meaning": "3월 초가 출산 예정일이라 방을 미리 준비하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "과제 제출 기한을 넘겼을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you finished the history essay?",
+          "meaning": "역사 에세이 다 썼어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it was due yesterday, and I still have two pages left.",
+          "meaning": "아니, 어제가 제출 기한이었는데 아직 두 쪽이나 남았어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "승진할 때가 되었다고 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You’ve worked so hard this year.",
+          "meaning": "올해 정말 열심히 일했잖아."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks. I think I’m due for a promotion soon.",
+          "meaning": "고마워. 이제 승진할 때가 된 것 같아."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "기차 도착을 기다릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the train here yet?",
+          "meaning": "기차 아직 안 왔어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it’s due to arrive in ten minutes.",
+          "meaning": "아니, 10분 후에 도착할 예정이야."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "치과 검진을 받아야 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You haven’t been to the dentist in a while.",
+          "meaning": "너 치과 간 지 꽤 됐지?"
+        },
+        {
+          "speaker": "B",
+          "text": "I know. I’m due for a check-up, so I booked one for Friday.",
+          "meaning": "알아. 검진받을 때가 돼서 금요일로 예약했어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "도서관 책 반납일이 되었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you rushing to the library?",
+          "meaning": "왜 그렇게 급하게 도서관으로 가?"
+        },
+        {
+          "speaker": "B",
+          "text": "My books are due today, and I don’t want to pay a late fee.",
+          "meaning": "오늘 책 반납일이라 연체료를 내기 싫어서 그래."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "휴식이 필요할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You look exhausted. When was your last day off?",
+          "meaning": "너 완전 지쳐 보인다. 마지막으로 쉰 게 언제야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Two months ago. I’m definitely due for a break.",
+          "meaning": "두 달 전이야. 이제는 꼭 쉬어야 할 때야."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "title": "equity",
+  "description": [
+    "\"공정성(형평성)\", \"지분\", \"순자산(자기 자본)\"이라는 뜻의 명사입니다.",
+    "조직이나 정책에서 공정한 대우를 말할 때, 또는 회사 지분이나 집·기업의 재무 가치를 말할 때 씁니다.",
+    "equality는 모두에게 똑같이 주는 것이고, equity는 각자의 상황을 고려해 공정하게 맞춰 주는 것입니다. 금융에서는 자산에서 빚을 뺀 몫을 뜻합니다.",
+    "예: \"They offered me equity in the company.\" (그들은 나에게 회사 지분을 제안했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "스타트업 입사 제안을 받았을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The salary’s a bit low, isn’t it?",
+          "meaning": "연봉이 좀 낮지 않아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, but they’re offering me equity, too.",
+          "meaning": "응, 그런데 지분도 주겠대."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "동업자와 지분을 나눌 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How should we split the equity?",
+          "meaning": "지분은 어떻게 나눌까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Fifty-fifty sounds fair, since we’re both working full-time.",
+          "meaning": "둘 다 전업으로 일하니까 반반이 공평할 것 같아."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "주택 담보 대출을 알아볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How are you paying for the kitchen remodel?",
+          "meaning": "주방 리모델링 비용은 어떻게 마련해?"
+        },
+        {
+          "speaker": "B",
+          "text": "We’re borrowing against the equity in our house.",
+          "meaning": "집의 순자산 가치를 담보로 대출받으려고."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "회사의 급여 정책을 논의할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is HR reviewing everyone’s salary?",
+          "meaning": "인사팀은 왜 전 직원 급여를 검토하는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "They want to ensure pay equity across the company.",
+          "meaning": "회사 전체의 급여 형평성을 확보하려는 거야."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "형평성과 평등의 차이를 설명할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Isn’t equity just another word for equality?",
+          "meaning": "equity는 그냥 평등이랑 같은 말 아니야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not quite. Equity means giving people what they need to have a fair chance.",
+          "meaning": "꼭 그렇진 않아. 형평성은 공정한 기회를 가질 수 있도록 각자에게 필요한 걸 주는 거야."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "교육 격차에 대해 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are some schools getting more funding?",
+          "meaning": "왜 어떤 학교들은 지원금을 더 받는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "It’s about equity. Those students need more support.",
+          "meaning": "형평성 때문이야. 그 학생들에게는 지원이 더 필요하거든."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "투자 유치를 협상할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The investors want thirty percent of the company.",
+          "meaning": "투자자들이 회사 지분 30%를 원해."
+        },
+        {
+          "speaker": "B",
+          "text": "That’s too much equity to give up this early.",
+          "meaning": "이렇게 초기에 넘기기엔 지분이 너무 많아."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "투자 상품을 고를 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where are you putting your retirement savings?",
+          "meaning": "노후 자금은 어디에 넣고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Mostly in global equity funds.",
+          "meaning": "주로 글로벌 주식형 펀드에 넣고 있어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "회사의 재무 상태를 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the company in good financial shape?",
+          "meaning": "그 회사 재무 상태는 괜찮아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not really. Its debt is three times its equity.",
+          "meaning": "별로야. 부채가 자기 자본의 세 배거든."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "집안일 분담으로 대화할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we really have to split every chore exactly in half?",
+          "meaning": "집안일을 꼭 정확히 반씩 나눠야 해?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I care more about equity. You’ve been working late, so I’ll do more this week.",
+          "meaning": "아니, 난 형평성이 더 중요해. 너 요즘 야근했으니까 이번 주는 내가 더 할게."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "자산 배분을 상담할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much of my portfolio should be in stocks?",
+          "meaning": "제 포트폴리오에서 주식 비중은 얼마나 되어야 할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "At your age, I’d keep about sixty percent in equities.",
+          "meaning": "고객님 연령대라면 저는 60% 정도를 주식으로 가져가겠습니다."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "시장 뉴스를 보고 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you see the market news this morning?",
+          "meaning": "오늘 아침 증시 뉴스 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, global equities fell sharply after the rate announcement.",
+          "meaning": "응, 금리 발표 후에 세계 증시가 급락했더라."
+        }
+      ]
+    }
+  ]
+}

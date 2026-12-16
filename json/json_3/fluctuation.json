@@ -1,0 +1,181 @@
+{
+  "title": "fluctuation",
+  "description": [
+    "\"변동\", \"기복\", \"오르내림\"이라는 뜻의 명사입니다.",
+    "가격, 기온, 환율, 감정 등이 오르락내리락하며 일정하지 않을 때 씁니다.",
+    "주로 경제, 날씨, 건강 맥락에서 쓰이며, price fluctuations(가격 변동), temperature fluctuations(기온 변동)처럼 자주 함께 쓰입니다. 크고 갑작스러운 변화보다는 반복되는 오르내림을 말하는 중립적인 표현입니다.",
+    "예: \"Price fluctuations make it hard to plan a budget.\" (가격 변동 때문에 예산을 세우기가 어렵다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "주식 가격이 오르내릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My stocks went up yesterday and down today. Is that normal?",
+          "meaning": "내 주식이 어제는 오르고 오늘은 내렸어. 정상이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, small price fluctuations happen every day in the stock market.",
+          "meaning": "응, 주식 시장에서는 매일 작은 가격 변동이 일어나."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "날씨가 하루에도 몇 번 바뀔 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "It was warm this morning, but now it’s freezing.",
+          "meaning": "오늘 아침에는 따뜻했는데 지금은 엄청 추워."
+        },
+        {
+          "speaker": "B",
+          "text": "These temperature fluctuations are common in spring.",
+          "meaning": "이런 기온 변동은 봄에 흔해."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "환율이 계속 바뀔 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should I change my money now or wait?",
+          "meaning": "지금 환전해야 할까, 기다려야 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "The fluctuation in the exchange rate is hard to predict.",
+          "meaning": "환율 변동은 예측하기 어려워."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "기분이 오르내릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I feel happy in the morning and tired by the afternoon.",
+          "meaning": "아침에는 기분이 좋은데 오후가 되면 피곤해져."
+        },
+        {
+          "speaker": "B",
+          "text": "That kind of mood fluctuation is normal when you don’t sleep well.",
+          "meaning": "잠을 잘 못 자면 그런 기분 기복이 생기는 건 정상이야."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "기름값이 매주 달라질 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Gas prices were cheap last week. Now they’re high again.",
+          "meaning": "지난주에는 기름값이 쌌는데 지금은 또 비싸졌어."
+        },
+        {
+          "speaker": "B",
+          "text": "The fluctuation in fuel prices depends on oil prices around the world.",
+          "meaning": "기름값 변동은 전 세계 유가에 달려 있어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "체중이 조금씩 오르내릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My weight changes by a kilo almost every day.",
+          "meaning": "몸무게가 거의 매일 1kg씩 바뀌어."
+        },
+        {
+          "speaker": "B",
+          "text": "Don’t worry. Daily fluctuations are normal and don’t mean you gained fat.",
+          "meaning": "걱정 마. 매일의 변동은 정상이고 살이 쪘다는 뜻이 아니야."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "수요가 계절마다 달라질 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our shop is busy in summer but quiet in winter.",
+          "meaning": "우리 가게는 여름에는 바쁜데 겨울에는 한가해."
+        },
+        {
+          "speaker": "B",
+          "text": "Seasonal fluctuations in demand make it hard to plan staff schedules.",
+          "meaning": "수요의 계절 변동 때문에 직원 일정을 짜기가 어려워."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "혈압이 들쭉날쭉할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My blood pressure was high yesterday and normal today.",
+          "meaning": "혈압이 어제는 높았는데 오늘은 정상이야."
+        },
+        {
+          "speaker": "B",
+          "text": "Your doctor said small fluctuations are okay, but keep checking it.",
+          "meaning": "의사 선생님이 작은 변동은 괜찮다고 했지만 계속 확인하래."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "인터넷 속도가 불안정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My video keeps freezing during our call.",
+          "meaning": "통화 중에 영상이 계속 멈춰."
+        },
+        {
+          "speaker": "B",
+          "text": "It might be a fluctuation in your internet speed. Try moving closer to the router.",
+          "meaning": "인터넷 속도 변동 때문일 수 있어. 공유기 가까이 가봐."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "집값이 오르내릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "House prices here keep going up and down.",
+          "meaning": "여기 집값이 계속 오르락내리락해."
+        },
+        {
+          "speaker": "B",
+          "text": "That fluctuation makes it hard to decide when to buy.",
+          "meaning": "그런 변동 때문에 언제 사야 할지 결정하기 어려워."
+        }
+      ]
+    }
+  ]
+}

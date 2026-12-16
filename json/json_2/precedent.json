@@ -1,0 +1,181 @@
+{
+  "title": "precedent",
+  "description": [
+    "명사: '선례, 전례, 판례'",
+    "과거에 일어난 일이나 내려진 결정·판결 중, 나중에 비슷한 상황이 생겼을 때 기준이나 모범이 되는 사례를 가리킵니다.",
+    "법률 분야의 '판례'뿐만 아니라 회사 정책, 관행, 일상적 결정에서 '앞으로 기준이 될 만한 전례를 남기다(set a precedent)' 형태로 자주 쓰입니다. 가산명사로 쓰이며, 형용사 'precedent'는 '선행하는'이라는 뜻으로도 쓰입니다.",
+    "Approving a remote-work exception for one person could set a precedent for the entire team. (한 사람에게 재택근무 예외를 허용하면 팀 전체에 선례가 될 수 있어.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "예외적 휴가 승인 여부 논의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we approve her request to carry over unused vacation into next year?",
+          "meaning": "남은 휴가를 내년으로 이월하겠다는 그녀의 요청을 승인해 줄까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm hesitant because it would set a precedent that other staff might expect.",
+          "meaning": "다른 직원들도 같은 대우를 기대하게 만드는 선례가 될 수 있어서 망설여지네요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "법원 판례 검토하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we have a strong argument for dismissing this claim?",
+          "meaning": "이 청구를 기각시킬 만한 설득력 있는 논리가 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, there's a recent Supreme Court precedent directly in our favor.",
+          "meaning": "네, 우리에게 직접적으로 유리한 최근 대법원 판례가 있습니다."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "할인 혜택 제공 기준 결정",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The client missed the early-bird deadline by three days—should we still give them the discount?",
+          "meaning": "고객이 얼리버드 마감일을 사흘 넘겼는데 그래도 할인을 해줄까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let's be careful; bending the rule once creates a precedent.",
+          "meaning": "신중합시다. 규칙을 한 번 풀어주면 그게 전례가 되거든요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "국제 협약의 역사적 의미",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are historians calling this agreement a turning point?",
+          "meaning": "역사가들이 왜 이 협정을 전환점이라고 부르는 걸까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because it established a precedent for cross-border data sharing.",
+          "meaning": "국경 간 데이터 공유에 대한 새로운 선례를 세웠기 때문이에요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "비용 환급 정책 문의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Has the company ever reimbursed home internet bills before?",
+          "meaning": "회사에서 전에 집 인터넷 요금을 지원해 준 적이 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "There's no precedent for that under our current policy.",
+          "meaning": "현재 우리 규정상 그런 전례는 없습니다."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "공개 발표 방식 변경 제안",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We usually release quarterly results after market close—what if we announce them in the morning?",
+          "meaning": "보통 장 마감 후에 분기 실적을 발표하는데, 아침에 발표하면 어떨까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "That breaks with precedent, so investor relations should weigh in first.",
+          "meaning": "기존 관례를 깨는 일이라 IR 팀 의견을 먼저 들어보는 게 좋겠어요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "학칙 위반 징계 수위 판단",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How should the committee handle this first-time plagiarism case?",
+          "meaning": "위원회에서 이번 초범 표절 건을 어떻게 처리해야 할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We should check past disciplinary precedents to keep things fair and consistent.",
+          "meaning": "공정성과 일관성을 유지하려면 과거 징계 선례들을 확인해 봐야 해요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "예산 초과 지출 승인 고민",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we cover the extra event costs from next month's budget?",
+          "meaning": "추가 행사 비용을 다음 달 예산에서 끌어다 쓸 수 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "If we allow borrowing from future budgets, it sets an unhealthy precedent.",
+          "meaning": "미래 예산을 당겨 쓰는 걸 허용하면 좋지 않은 선례가 남아요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "새로운 근무 형태 도입 논의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think leadership will agree to a four-day workweek pilot?",
+          "meaning": "경영진이 주 4일제 시범 운영에 동의할 것 같나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Maybe if we show a successful precedent from a similar company.",
+          "meaning": "유사한 기업의 성공적인 선례를 보여준다면 가능할지도 몰라요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "조용한 전례의 영향",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Nobody complained when he left early yesterday.",
+          "meaning": "어제 그가 일찍 퇴근했을 때 아무도 불평하지 않았어."
+        },
+        {
+          "speaker": "B",
+          "text": "Still, letting it slide without comment can quietly become a precedent.",
+          "meaning": "그래도 아무 말 없이 넘어가면 조용히 하나의 전례가 될 수 있어."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "title": "face a fate / negotiate prices with / it is what it is",
+  "description": [
+    "face a fate는 \"~한 운명에 처하다\"라는 뜻입니다. face a similar fate, face the same fate처럼 fate 앞에 꾸미는 말을 자주 넣습니다.",
+    "negotiate prices with는 \"~와 가격을 협상하다\"라는 뜻입니다. with 뒤에는 협상 상대를 씁니다.",
+    "it is what it is는 \"어쩔 수 없지\", \"원래 그런 거야\"라는 뜻입니다. 바꿀 수 없는 상황을 받아들일 때 쓰는 구어 표현입니다.",
+    "예: \"We couldn’t negotiate a lower price, but it is what it is.\" (가격을 더 낮추지는 못했지만 어쩔 수 없지.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "face a fate: 오래된 가게의 앞날을 걱정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I heard the old bookstore might close.",
+          "meaning": "그 오래된 서점이 문 닫을지도 모른대."
+        },
+        {
+          "speaker": "B",
+          "text": "That’s sad. Many small shops face a similar fate.",
+          "meaning": "안타깝다. 많은 작은 가게들이 비슷한 운명에 처해 있어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "face a fate: 동물 보호를 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are people trying to save these turtles?",
+          "meaning": "사람들은 왜 이 거북이들을 구하려는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Without help, they could face the same fate as many extinct animals.",
+          "meaning": "도움이 없으면 많은 멸종 동물과 같은 운명을 맞을 수 있거든."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "face a fate: 프로젝트 중단을 우려할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think our project will be canceled too?",
+          "meaning": "우리 프로젝트도 취소될까?"
+        },
+        {
+          "speaker": "B",
+          "text": "I hope not. I don’t want it to face that fate.",
+          "meaning": "아니길 바라. 그런 운명을 맞지 않았으면 해."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "negotiate prices with: 납품 업체를 상대할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are you working on this week?",
+          "meaning": "이번 주에는 무슨 일 해?"
+        },
+        {
+          "speaker": "B",
+          "text": "I have to negotiate prices with our suppliers.",
+          "meaning": "납품 업체들과 가격 협상을 해야 해."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "negotiate prices with: 비용을 낮추려 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you cut the costs so much?",
+          "meaning": "비용을 어떻게 그렇게 많이 줄였어?"
+        },
+        {
+          "speaker": "B",
+          "text": "We negotiated better prices with the factory.",
+          "meaning": "공장과 협상해서 더 좋은 가격을 받았어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "negotiate prices with: 시장에서 흥정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we negotiate prices with the sellers here?",
+          "meaning": "여기서는 상인들과 가격 흥정을 해도 돼?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, it’s common at this market.",
+          "meaning": "그럼, 이 시장에서는 흔한 일이야."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "it is what it is: 비 때문에 계획이 취소됐을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The picnic is canceled because of the rain.",
+          "meaning": "비 때문에 소풍이 취소됐어."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh well, it is what it is. Let’s watch a movie instead.",
+          "meaning": "어쩔 수 없지 뭐. 대신 영화 보자."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "it is what it is: 시험 결과를 받아들일 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you okay with your score?",
+          "meaning": "점수 괜찮아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not really, but it is what it is. I’ll do better next time.",
+          "meaning": "썩 괜찮진 않지만 어쩔 수 없지. 다음에 더 잘할 거야."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "it is what it is: 비행기가 지연됐을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our flight is delayed by three hours.",
+          "meaning": "우리 비행기가 세 시간 지연됐대."
+        },
+        {
+          "speaker": "B",
+          "text": "It is what it is. Let’s get something to eat.",
+          "meaning": "할 수 없지. 뭐 좀 먹으러 가자."
+        }
+      ]
+    }
+  ]
+}

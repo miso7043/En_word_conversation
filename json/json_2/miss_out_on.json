@@ -1,0 +1,181 @@
+{
+  "title": "miss out (on)",
+  "description": [
+    "\"(좋은 기회나 즐거움을) 놓치다, 누리지 못하다\"라는 뜻의 표현이며, 형태는 세 가지로 구분합니다.",
+    "① 명사가 따라오면 반드시 miss out on + 명사(on 뒤에는 동명사도 가능), ② 목적어 없이 쓰면 miss out, ③ out 없이 명사를 바로 쓰면 miss + 명사입니다. \"miss out this opportunity\"처럼 out 뒤에 명사를 바로 붙이는 형태는 틀립니다.",
+    "자주 쓰는 연어로 miss out on a great opportunity / the fun / a deal / a promotion / quality time / sales / benefits와 fear of missing out(FOMO)이 있습니다.",
+    "예: \"I don't want to miss out on this opportunity.\" / \"Hurry up, or you'll miss out.\" / \"I don't want to miss this opportunity.\" (모두 올바른 문장입니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "좋은 기회를 고민할 때 (miss out on a great opportunity)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you really going to turn down the job offer?",
+          "meaning": "정말 그 입사 제안을 거절할 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm worried I'll miss out on a great opportunity if I say no.",
+          "meaning": "거절하면 좋은 기회를 놓칠까 봐 걱정돼."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "파티에 안 가겠다고 할 때 (miss out on the fun)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm too tired to go to the party tonight.",
+          "meaning": "오늘 밤 파티는 너무 피곤해서 못 가겠어."
+        },
+        {
+          "speaker": "B",
+          "text": "Come on, you'll miss out on all the fun!",
+          "meaning": "왜 그래, 재미있는 걸 다 놓치게 될 거야!"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "세일 마지막 날 (miss out on a deal)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The sale ends tonight at midnight.",
+          "meaning": "세일이 오늘 밤 자정에 끝나."
+        },
+        {
+          "speaker": "B",
+          "text": "Then let's hurry. I don't want to miss out on this deal.",
+          "meaning": "그럼 서두르자. 이 할인을 놓치고 싶지 않아."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "SNS를 계속 확인하는 친구에게 (fear of missing out)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do you check your phone every five minutes?",
+          "meaning": "왜 5분마다 휴대폰을 확인해?"
+        },
+        {
+          "speaker": "B",
+          "text": "I guess it's the fear of missing out. I hate feeling left behind.",
+          "meaning": "뒤처지는 게 두려워서인가 봐. 소외되는 기분이 싫어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "승진 이야기를 나눌 때 (miss out on a promotion)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did Tom look so upset today?",
+          "meaning": "Tom은 오늘 왜 그렇게 속상해 보였어?"
+        },
+        {
+          "speaker": "B",
+          "text": "He missed out on a promotion again because of a small mistake.",
+          "meaning": "작은 실수 때문에 또 승진을 놓쳤거든."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "아이와 시간을 보내지 못할 때 (miss out on quality time)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You've been working late all week.",
+          "meaning": "너 이번 주 내내 야근이네."
+        },
+        {
+          "speaker": "B",
+          "text": "I know. I feel like I'm missing out on quality time with my kids.",
+          "meaning": "알아. 아이들과 소중한 시간을 놓치고 있는 기분이야."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "신청 마감을 알릴 때 (Don't miss out!)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you signed up for the workshop yet?",
+          "meaning": "그 워크숍에 벌써 신청했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet. Thanks for reminding me. I don't want to miss out.",
+          "meaning": "아직. 알려줘서 고마워. 놓치고 싶지 않아."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "공부 때문에 모임에 못 갈 때 (miss out on a chance)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Aren't you coming to the alumni reunion?",
+          "meaning": "동문 모임에 안 와?"
+        },
+        {
+          "speaker": "B",
+          "text": "I have exams, but I hate that I'll miss out on a chance to see everyone.",
+          "meaning": "시험이 있어서 못 가는데, 다들 볼 기회를 놓치는 게 아쉬워."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "사업이 힘들어졌을 때 (miss out on sales)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the online store losing money?",
+          "meaning": "온라인 상점이 왜 적자야?"
+        },
+        {
+          "speaker": "B",
+          "text": "The website kept crashing, so we missed out on a lot of sales.",
+          "meaning": "웹사이트가 계속 다운돼서 매출을 많이 놓쳤어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "회사 복지를 안내받을 때 (miss out on benefits)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I never filled out the health benefits form.",
+          "meaning": "나는 건강 복지 신청서를 한 번도 안 썼어."
+        },
+        {
+          "speaker": "B",
+          "text": "You should do it today, or you'll miss out on those benefits.",
+          "meaning": "오늘 해. 안 그러면 그 혜택을 놓칠 거야."
+        }
+      ]
+    }
+  ]
+}

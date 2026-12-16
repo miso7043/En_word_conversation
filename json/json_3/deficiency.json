@@ -1,0 +1,181 @@
+{
+  "title": "deficiency",
+  "description": [
+    "\"결핍\", \"부족\", \"결함\"이라는 뜻의 명사입니다.",
+    "몸에 필요한 영양소가 모자라거나, 제도·시스템·능력에 부족한 점이 있을 때 씁니다.",
+    "다소 격식 있고 전문적인 느낌이며, 'vitamin/iron deficiency'처럼 의학 용어로 특히 자주 쓰고 'a deficiency in ~'은 '~의 부족'을 뜻합니다.",
+    "예: \"Vitamin D deficiency is common in winter.\" (비타민 D 결핍은 겨울에 흔하다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "영양 검사 결과를 들었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What did the doctor say about your test results?",
+          "meaning": "검사 결과에 대해 의사 선생님이 뭐라고 하셨어?"
+        },
+        {
+          "speaker": "B",
+          "text": "She said I have a vitamin D deficiency.",
+          "meaning": "비타민 D가 결핍됐대."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "채식 식단을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I’ve been vegan for about a year now.",
+          "meaning": "나 비건 식단 한 지 일 년쯤 됐어."
+        },
+        {
+          "speaker": "B",
+          "text": "Make sure you don’t develop a B12 deficiency.",
+          "meaning": "B12 결핍이 생기지 않게 조심해."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "보고서를 검토할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did the audit team reject our report?",
+          "meaning": "감사팀이 왜 우리 보고서를 반려했어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "They found several deficiencies in our safety records.",
+          "meaning": "안전 기록에서 미비점을 여러 개 발견했대요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "피로의 원인을 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I feel tired no matter how much I sleep.",
+          "meaning": "아무리 자도 피곤해."
+        },
+        {
+          "speaker": "B",
+          "text": "It could be an iron deficiency. You should get checked.",
+          "meaning": "철분 부족일 수도 있어. 검사 한번 받아 봐."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "면접 후 피드백을 나눌 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How do you think the interview went?",
+          "meaning": "면접 어땠던 것 같아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Okay, but my deficiency in English really showed.",
+          "meaning": "괜찮았는데, 영어가 부족한 게 확 티 났어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "식물 잎이 노랗게 변했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are the leaves on this plant turning yellow?",
+          "meaning": "이 식물 잎이 왜 노랗게 변하지?"
+        },
+        {
+          "speaker": "B",
+          "text": "That’s usually a sign of nitrogen deficiency.",
+          "meaning": "보통 질소가 부족하다는 신호야."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "시스템 결함을 논의할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we launch the new system next week?",
+          "meaning": "새 시스템 다음 주에 출시할 수 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not until we fix the deficiencies we found in testing.",
+          "meaning": "테스트에서 발견한 결함들을 고치기 전엔 안 돼요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "수면 부족을 걱정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I’ve only been sleeping four hours a night.",
+          "meaning": "요즘 하루에 네 시간밖에 못 자."
+        },
+        {
+          "speaker": "B",
+          "text": "A sleep deficiency like that can really hurt your focus.",
+          "meaning": "그렇게 잠이 부족하면 집중력이 크게 떨어질 수 있어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "학업 상담을 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My son is struggling in math this semester.",
+          "meaning": "저희 아들이 이번 학기에 수학을 힘들어해요."
+        },
+        {
+          "speaker": "B",
+          "text": "He has some deficiencies in the basics, but we can fix them.",
+          "meaning": "기초에 부족한 부분이 좀 있지만 보완할 수 있어요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "여행 중 건강을 챙길 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you taking all those supplements on vacation?",
+          "meaning": "휴가 와서까지 영양제를 그렇게 챙겨 먹어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I was diagnosed with a calcium deficiency last month.",
+          "meaning": "지난달에 칼슘 결핍 진단을 받았거든."
+        }
+      ]
+    }
+  ]
+}

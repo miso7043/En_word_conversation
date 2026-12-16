@@ -1,0 +1,165 @@
+{
+  "title": "be affiliated with / in an arrangement / price out and drive out",
+  "description": [
+    "be affiliated with는 \"~에 소속되다\", \"~와 제휴하다\"라는 뜻입니다. 기관, 단체, 회사와의 공식적인 관계를 말할 때 씁니다.",
+    "in an arrangement는 \"합의(약정)에 따라\"라는 뜻입니다. 보통 in an arrangement with 상대 형태로 씁니다.",
+    "price out은 \"가격을 올려 감당하지 못하게 하다\"라는 뜻이며 be priced out 형태로 자주 씁니다.",
+    "drive out은 \"몰아내다, 쫓아내다\"라는 뜻입니다. price out은 원인이 가격이고, drive out은 원인이 다양합니다.",
+    "예: \"Rising rents priced out locals and drove out small shops.\" (오르는 임대료가 주민들을 밀어내고 작은 가게들을 몰아냈다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "be affiliated with: 병원의 소속을 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is this clinic independent?",
+          "meaning": "이 병원은 독립 병원인가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it’s affiliated with a university hospital.",
+          "meaning": "아니요, 대학병원과 연계되어 있어요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "be affiliated with: 연구원의 소속을 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who is the speaker today?",
+          "meaning": "오늘 연사는 누구야?"
+        },
+        {
+          "speaker": "B",
+          "text": "A researcher who is affiliated with a local university.",
+          "meaning": "지역 대학에 소속된 연구원이야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "be affiliated with: 단체의 성격을 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is your group affiliated with any political party?",
+          "meaning": "그 단체는 어떤 정당과 연관이 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, we’re not affiliated with any party.",
+          "meaning": "아니요, 어느 정당과도 관련이 없어요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "in an arrangement: 사무실을 함께 쓸 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you pay rent for this office?",
+          "meaning": "이 사무실은 임대료를 내?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, we use it for free in an arrangement with another company.",
+          "meaning": "아니, 다른 회사와의 합의에 따라 무료로 써."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "in an arrangement: 근무 방식을 설명할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you work from home every day?",
+          "meaning": "매일 재택근무해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Only twice a week, in an arrangement I made with my manager.",
+          "meaning": "일주일에 두 번만. 팀장님과 그렇게 하기로 합의했어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "in an arrangement: 수익 배분을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How does the café make money from those paintings?",
+          "meaning": "카페는 그 그림들로 어떻게 돈을 벌어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It gets a share of each sale in an arrangement with the artists.",
+          "meaning": "화가들과의 약정에 따라 판매액의 일부를 받아."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "price out & drive out: 동네 임대료가 올랐을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did the bakery move?",
+          "meaning": "그 빵집은 왜 이사했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "High rents priced them out. Big chains are driving out small shops.",
+          "meaning": "높은 임대료를 감당할 수 없었대. 대형 체인들이 작은 가게들을 몰아내고 있어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "price out & drive out: 집값을 걱정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you still looking for a house downtown?",
+          "meaning": "아직도 시내에서 집 찾고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, we’ve been priced out. Rising costs are driving out many families.",
+          "meaning": "아니, 가격이 너무 올라 포기했어. 치솟는 비용 때문에 많은 가족이 밀려나고 있어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "price out & drive out: 시장 경쟁을 분석할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What happens if they keep cutting prices?",
+          "meaning": "그 회사가 계속 가격을 내리면 어떻게 될까?"
+        },
+        {
+          "speaker": "B",
+          "text": "They could drive out competitors, then raise prices and price out customers.",
+          "meaning": "경쟁사를 몰아낸 뒤 가격을 올려서 고객들이 못 사게 될 수도 있어."
+        }
+      ]
+    }
+  ]
+}

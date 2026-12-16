@@ -1,0 +1,165 @@
+{
+  "title": "fall under / fall within / fall into",
+  "description": [
+    "fall under는 \"~에 속하다\", \"~의 담당이다\", \"~의 적용을 받다\"라는 뜻의 구동사입니다. 상위 항목, 부서, 법규 아래에 놓일 때 씁니다.",
+    "fall within은 \"~의 범위 안에 있다\"라는 뜻의 구동사입니다. 예산, 기간, 수치, 권한처럼 경계가 있는 대상과 자주 씁니다.",
+    "fall into는 \"~로 분류되다\", \"~에 빠지다\"라는 뜻의 구동사입니다. 여러 유형 중 하나로 나뉘거나 어떤 상태, 습관, 함정에 들어갈 때 씁니다.",
+    "구분 팁: \"belongs to\"로 바꿔서 뜻이 통하면 fall under, \"is inside the limits of\"가 맞으면 fall within입니다.",
+    "예: \"This falls under marketing, falls within our budget, and falls into the urgent category.\" (이건 마케팅 담당이고, 예산 범위 안이며, 긴급 항목으로 분류돼.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "fall under: 담당 부서를 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who handles refund requests?",
+          "meaning": "환불 요청은 누가 처리해요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Those fall under the customer service team.",
+          "meaning": "그건 고객 서비스팀 담당이에요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "fall under: 규정 적용 여부를 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do freelancers have to follow this policy too?",
+          "meaning": "프리랜서도 이 방침을 따라야 하나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, they fall under the same rules.",
+          "meaning": "네, 같은 규정의 적용을 받아요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "fall under: 분류 항목을 정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where should I put this taxi receipt?",
+          "meaning": "이 택시 영수증은 어디에 넣을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "It falls under travel expenses.",
+          "meaning": "그건 출장비 항목에 들어가."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "fall within: 예산 범위를 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we afford this laptop?",
+          "meaning": "이 노트북 살 수 있을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, it falls within our budget.",
+          "meaning": "그럼, 우리 예산 범위 안이야."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "fall within: 보증 기간을 따질 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Will they fix my phone for free?",
+          "meaning": "내 휴대폰 무료로 고쳐 줄까?"
+        },
+        {
+          "speaker": "B",
+          "text": "They should, as long as it falls within the warranty period.",
+          "meaning": "보증 기간 안이기만 하면 그럴 거야."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "fall within: 검사 수치를 설명할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are the test results okay?",
+          "meaning": "검사 결과는 괜찮은가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, everything falls within the normal range.",
+          "meaning": "네, 모두 정상 범위 안에 있어요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "fall into: 유형을 나눌 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How would you describe your customers?",
+          "meaning": "고객층을 어떻게 설명하시겠어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Most of them fall into two groups: students and office workers.",
+          "meaning": "대부분 학생과 직장인, 두 부류로 나뉘어요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "fall into: 함정에 빠지지 말라고 조언할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I keep comparing myself to others online.",
+          "meaning": "온라인에서 자꾸 남들이랑 나를 비교하게 돼."
+        },
+        {
+          "speaker": "B",
+          "text": "Try not to fall into that trap.",
+          "meaning": "그런 함정에 빠지지 않도록 해 봐."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "fall into: 생활 습관이 생겼을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you still go to bed late?",
+          "meaning": "아직도 늦게 자?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I’ve fallen into a bad habit of watching videos at night.",
+          "meaning": "응, 밤에 영상 보는 나쁜 습관이 들었어."
+        }
+      ]
+    }
+  ]
+}

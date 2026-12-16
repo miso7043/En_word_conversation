@@ -1,0 +1,56 @@
+{
+  "title": "Asia shares edge down, with wary eye on Nvidia",
+  "title_ko": "엔비디아를 경계하며 하락한 아시아 증시",
+  "link": "https://au.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4816212",
+  "article": [
+    {
+      "sentence": "Asian share markets edged lower on Monday as investors kept a wary eye on Nvidia and its essential role in the circular financing of AI, while five central banks meet this week with at least three expected to hike interest rates.",
+      "translation": "월요일 아시아 주식 시장은 투자자들이 엔비디아와 AI 순환 자금 조달에서의 핵심적인 역할에 대해 경계하는 가운데 소폭 하락했으며, 이번 주 다섯 개 중앙은행이 회의를 열고 그중 최소 세 곳이 금리 인상을 할 것으로 예상됩니다."
+    },
+    {
+      "sentence": "The chip company has until Wednesday to file its 10-Q financial report, having delayed it due to \"material weaknesses\" in internal controls, while embattled CEO Jensen Huang testifies in a closed-door session before the full House Intelligence Committee on Thursday.",
+      "translation": "이 칩 회사는 내부 통제의 \"중요한 취약점\"으로 인해 10-Q 재무 보고서를 지연시킨 상태이며, 수요일까지 제출해야 하고, 곤경에 처한 CEO 젠슨 황은 목요일 하원 정보위원회 비공개 청문회에 출석합니다."
+    },
+    {
+      "sentence": "Already, Washington’s new chip export controls have led to more scrutiny of borrowers and delays to loan syndication plans as banks weigh the possibility that some AI infrastructure firms in Asia may not get the licences they need.",
+      "translation": "이미 워싱턴의 새로운 칩 수출 통제로 인해 차입자들에 대한 심사가 강화되고 대출 신디케이션 계획이 지연되고 있으며, 은행들은 아시아의 일부 AI 인프라 기업이 필요한 라이선스를 받지 못할 가능성을 저울질하고 있습니다."
+    },
+    {
+      "sentence": "Nvidia’s shares slumped more than 11% on Friday, vapourising $2.6 trillion in market value since its October peak.",
+      "translation": "엔비디아 주가는 금요일 11% 이상 급락하며 10월 고점 이후 시가총액 2.6조 달러가 증발했습니다."
+    },
+    {
+      "sentence": "In Asia, Japan’s Nikkei fell 0.3%, South Korea’s main index dropped 1.4%, and MSCI’s broadest index of Asia-Pacific shares outside Japan inched down 0.3%.",
+      "translation": "아시아에서는 일본 닛케이가 0.3% 하락했고, 한국 주요 지수는 1.4% 떨어졌으며, 일본을 제외한 아시아·태평양 주식의 MSCI 광범위 지수는 0.3% 소폭 하락했습니다."
+    },
+    {
+      "sentence": "The market faces a major test when the Federal Reserve meets on Wednesday and is widely expected to raise rates by 25 basis points despite the disappointing jobs data.",
+      "translation": "시장은 수요일 연방준비제도가 회의를 열고 실망스러운 고용 지표에도 불구하고 25bp 금리 인상을 할 것으로 널리 예상되는 가운데 중요한 시험대에 오릅니다."
+    }
+  ],
+  "summary": {
+    "Who": "investors kept a wary eye on Nvidia",
+    "When": "on Monday",
+    "Where": "Asian share markets",
+    "What": "Asian share markets edged lower",
+    "Why": "due to \"material weaknesses\" in internal controls",
+    "How": "while five central banks meet this week with at least three expected to hike interest rates"
+  },
+  "vocabulary": [
+    {
+      "word": "wary"
+    },
+    {
+      "word": "material weaknesses"
+    },
+    {
+      "word": "syndication"
+    },
+    {
+      "word": "vapourising"
+    },
+    {
+      "word": "hawkish"
+    }
+  ]
+}

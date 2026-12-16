@@ -1,0 +1,101 @@
+{
+  "title": "anticipate",
+  "description": [
+    "\"예상하다\", \"기대하다\", \"미리 대비하다\"라는 뜻의 동사입니다.",
+    "앞으로 일어날 일을 미리 짐작하거나, 그에 맞춰 먼저 준비하거나 행동할 때 씁니다.",
+    "단순히 \"예측하다(predict)\"보다 \"그 일에 대비해 미리 움직인다\"는 뉘앙스가 강하고, 기대감(anticipate with excitement)과 걱정(anticipate problems) 모두에 쓸 수 있습니다. 주로 anticipate + 명사 또는 anticipate + -ing 형태로 쓰며, 격식 있는 말투에 자주 등장합니다.",
+    "예: \"We anticipate a large crowd tomorrow.\" (내일 많은 인파가 올 것으로 예상합니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "콘서트 인파를 예상할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Should we leave early for the concert?", "meaning": "콘서트 가려면 일찍 출발해야 할까?" },
+        { "speaker": "B", "text": "Definitely. We anticipate heavy traffic near the stadium.", "meaning": "당연하지. 경기장 근처는 교통 체증이 심할 것으로 예상돼." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "회의에서 질문을 미리 준비할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Do you think the client will push back on the price?", "meaning": "고객이 가격에 반발할 것 같아?" },
+        { "speaker": "B", "text": "I anticipated that, so I prepared a detailed cost breakdown.", "meaning": "그럴 줄 알고 상세한 비용 내역을 미리 준비해 뒀어." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "여행을 앞두고 설렐 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You seem so happy today!", "meaning": "너 오늘 엄청 기분 좋아 보인다!" },
+        { "speaker": "B", "text": "I’ve been eagerly anticipating this trip for months.", "meaning": "몇 달 동안 이 여행을 손꼽아 기다려 왔거든." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "날씨에 대비할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did you bring an umbrella? It’s sunny.", "meaning": "우산은 왜 가져왔어? 날씨 맑은데." },
+        { "speaker": "B", "text": "The forecast anticipates rain by the evening.", "meaning": "일기예보에서 저녁쯤 비가 올 것으로 예상하더라고." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "스포츠 경기에서 상대 움직임을 읽을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How did the goalkeeper save that shot?", "meaning": "골키퍼가 저 슛을 어떻게 막았지?" },
+        { "speaker": "B", "text": "He anticipated where the ball was going and dived early.", "meaning": "공이 어디로 갈지 미리 읽고 일찍 몸을 던졌어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "프로젝트 위험 요소를 점검할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are there any risks we should worry about?", "meaning": "우리가 걱정해야 할 위험 요소가 있을까요?" },
+        { "speaker": "B", "text": "We don’t anticipate any major delays, but we’re staying alert.", "meaning": "큰 지연은 예상하지 않지만 계속 주시하고 있어요." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "기대에 못 미친 결과에 대해 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Was the sale as successful as you hoped?", "meaning": "세일이 기대했던 만큼 성공적이었어?" },
+        { "speaker": "B", "text": "It went better than we had anticipated. We sold out in two hours.", "meaning": "예상했던 것보다 훨씬 잘됐어. 두 시간 만에 다 팔렸거든." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "아이를 기다리는 부모 이야기를 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "When is your sister’s baby due?", "meaning": "네 여동생 아기 언제 나오는 거야?" },
+        { "speaker": "B", "text": "Next month. The whole family is anticipating the big day.", "meaning": "다음 달이야. 온 가족이 그날을 기다리고 있어." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "고객 요구를 앞서 파악할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why do customers love your service so much?", "meaning": "고객들이 왜 그렇게 이 서비스를 좋아하는 거죠?" },
+        { "speaker": "B", "text": "Because we anticipate their needs before they even ask.", "meaning": "고객이 묻기도 전에 필요한 걸 미리 파악하거든요." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "시험 문제를 미리 예상할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How should I study for the final exam?", "meaning": "기말고사 공부 어떻게 해야 할까?" },
+        { "speaker": "B", "text": "Try anticipating the questions the professor will ask, then practice answering them.", "meaning": "교수님이 낼 만한 문제를 예상해 보고, 그 답을 연습해 봐." }
+      ]
+    }
+  ]
+}

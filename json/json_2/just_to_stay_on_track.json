@@ -1,0 +1,181 @@
+{
+  "title": "just to stay on track",
+  "description": [
+    "숙어/관용 표현: '단지 계획대로/제대로 진행되도록 하기 위해', '흐름을 놓치지 않기 위해'",
+    "원래 의도나 목표, 일정에서 벗어나지 않고 꾸준히 잘 유지하려는 목적을 나타낼 때 사용합니다.",
+    "유사 표현인 'keep on track'은 '계속 순조롭게 진행하다'라는 의미이며, 앞에 'just to'를 붙여 가볍거나 실용적인 목적(확인, 점검, 기록 등)을 강조하는 뉘앙스를 줍니다.",
+    "I set a weekly reminder on my phone just to stay on track with my fitness goals. (운동 목표를 제대로 지켜나가기 위해 휴대폰에 주간 알림을 설정했어.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "주간 업무 회의 일정 잡기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we have a quick 15-minute check-in every Monday morning?",
+          "meaning": "매주 월요일 아침마다 15분 정도 짧게 진행 상황을 점검하는 시간을 가질까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "That sounds great, just to stay on track with the project deadline.",
+          "meaning": "좋아요, 프로젝트 마감일을 제대로 맞추기 위해서라도 딱 좋겠네요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "다이어트 식단 기록하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you taking a picture of your salad?",
+          "meaning": "왜 샐러드 사진을 찍고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm logging everything I eat just to stay on track with my diet.",
+          "meaning": "다이어트 계획을 제대로 지키려고 먹는 걸 전부 기록하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "시험 공부 계획표 확인",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You've been studying for hours. Don't you need a break?",
+          "meaning": "몇 시간째 공부하고 있잖아. 좀 쉬어야 하지 않아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let me finish this chapter first, just to stay on track with my study schedule.",
+          "meaning": "공부 일정에 뒤처지지 않으려면 일단 이 챕터부터 끝내야 해."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "가계부 지출 내역 점검",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are we really reviewing our receipts every Sunday night?",
+          "meaning": "우리 진짜 매주 일요일 밤마다 영수증을 확인하는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, just to stay on track with our monthly savings goal.",
+          "meaning": "응, 이번 달 저축 목표를 차질 없이 달성하려면 그래야지."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "출장 준비물 체크리스트 작성",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You already packed your bags, didn't you?",
+          "meaning": "짐은 벌써 다 쌌지, 그렇지?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I'm just double-checking my list to stay on track before leaving.",
+          "meaning": "응, 출발하기 전에 빠뜨린 게 없도록 리스트를 다시 한번 확인하는 중이야."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "운동 루틴 유지하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "It's raining outside. Are you still going to the gym?",
+          "meaning": "밖에 비 오는데, 그래도 헬스장 갈 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I have to. Even a light workout helps just to stay on track.",
+          "meaning": "가야지. 가볍게라도 운동해야 흐름을 놓치지 않거든."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "논문 작성 진행 상황 공유",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How is your thesis coming along?",
+          "meaning": "논문은 어떻게 되어가고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm writing at least 500 words a day just to stay on track.",
+          "meaning": "일정에 맞추려고 하루에 최소 500단어씩은 쓰고 있어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "팀원들과 중간 목표 점검",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you need me to send you the updated sales numbers?",
+          "meaning": "업데이트된 매출 수치를 보내드릴까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Please do, just to stay on track for our quarterly review.",
+          "meaning": "네, 부탁해요. 분기 실적 검토에 차질이 없도록 확인해 두려고요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "영어 단어 암기 습관",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are you reading on your phone during your commute?",
+          "meaning": "출퇴근길에 휴대폰으로 뭐 보고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Just reviewing ten flashcards a day to stay on track with my English.",
+          "meaning": "영어 공부 감을 잃지 않으려고 하루에 단어 카드 열 장씩 복습하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "결혼식 준비 일정 조율",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The wedding is still six months away. Isn't it too early to book the florist?",
+          "meaning": "결혼식까지 아직 6개월이나 남았는데, 플로리스트 예약하기엔 너무 이르지 않아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Better safe than sorry—I want to lock it in now just to stay on track.",
+          "meaning": "나중에 후회하는 것보다 미리 해두는 게 낫지. 일정대로 차근차근 진행하려고 지금 확정해 두려는 거야."
+        }
+      ]
+    }
+  ]
+}

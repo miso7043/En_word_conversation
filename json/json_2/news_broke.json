@@ -1,0 +1,41 @@
+{
+  "title": "news broke",
+  "description": [
+    "\"소식이 전해졌다\", \"뉴스가 터졌다\", \"사실이 알려졌다\"라는 뜻의 관용 표현입니다.",
+    "중요하거나 놀라운 소식이 처음으로 세상이나 사람들에게 알려진 순간을 말할 때 씁니다.",
+    "break의 과거형이 broke이며, \"when the news broke\"나 \"news broke that ~\" 형태로 자주 쓰고, 누군가에게 직접 소식을 전할 때는 \"break the news to someone\"을 씁니다.",
+    "예: \"Everyone was shocked when the news broke.\" (그 소식이 전해지자 모두가 충격을 받았다.)"
+  ],
+  "conversations": [
+    {"id": 1, "title": "회사 합병 소식을 이야기할 때", "description": "", "lines": [
+      {"speaker": "A", "text": "When did you find out about the merger?", "meaning": "합병 얘기는 언제 알았어?"},
+      {"speaker": "B", "text": "I was on my way to work when the news broke.", "meaning": "출근하는 길에 그 소식이 터졌어."}]},
+    {"id": 2, "title": "유명 밴드의 해체 소식", "description": "", "lines": [
+      {"speaker": "A", "text": "Did you hear the band is splitting up?", "meaning": "그 밴드 해체한다는 거 들었어?"},
+      {"speaker": "B", "text": "Yeah, fans went crazy as soon as the news broke.", "meaning": "응, 소식이 나오자마자 팬들이 난리 났잖아."}]},
+    {"id": 3, "title": "동료의 퇴사 소식에 놀랐을 때", "description": "", "lines": [
+      {"speaker": "A", "text": "News broke this morning that Sarah is leaving the company.", "meaning": "Sarah가 회사를 그만둔다는 소식이 오늘 아침에 알려졌어."},
+      {"speaker": "B", "text": "Seriously? I had no idea she was thinking about it.", "meaning": "진짜? 그런 생각을 하는 줄 전혀 몰랐어."}]},
+    {"id": 4, "title": "여행 중 항공편 파업 소식", "description": "", "lines": [
+      {"speaker": "A", "text": "Were you still at the hotel when you heard about the strike?", "meaning": "파업 소식 들었을 때 아직 호텔에 있었어?"},
+      {"speaker": "B", "text": "No, we were already at the airport when the news broke.", "meaning": "아니, 소식이 전해졌을 땐 이미 공항이었어."}]},
+    {"id": 5, "title": "주가 급락의 원인을 말할 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Why did the stock drop so suddenly?", "meaning": "주가가 왜 갑자기 떨어진 거야?"},
+      {"speaker": "B", "text": "It fell right after news broke of a major product recall.", "meaning": "대규모 제품 리콜 소식이 나온 직후에 떨어졌어."}]},
+    {"id": 6, "title": "시험 일정 변경을 알게 됐을 때", "description": "", "lines": [
+      {"speaker": "A", "text": "How did people react to the exam being moved up?", "meaning": "시험이 앞당겨진 것에 다들 어떻게 반응했어?"},
+      {"speaker": "B", "text": "The whole class groaned when the news broke.", "meaning": "소식이 알려지자 반 전체가 탄식했어."}]},
+    {"id": 7, "title": "친구의 깜짝 약혼 소식", "description": "", "lines": [
+      {"speaker": "A", "text": "Your phone must have been buzzing all night.", "meaning": "너 휴대폰 밤새 울렸겠다."},
+      {"speaker": "B", "text": "It was! Once the news broke that Jake got engaged, the group chat exploded.", "meaning": "그랬지! Jake가 약혼했다는 소식이 퍼지자 단톡방이 폭발했어."}]},
+    {"id": 8, "title": "기자가 취재 상황을 설명할 때", "description": "", "lines": [
+      {"speaker": "A", "text": "How long has your team been covering this story?", "meaning": "너희 팀은 이 사건을 얼마나 오래 취재했어?"},
+      {"speaker": "B", "text": "Nonstop since the news broke on Monday.", "meaning": "월요일에 뉴스가 터진 이후로 쉬지 않고 하고 있어."}]},
+    {"id": 9, "title": "슬픈 부고를 떠올릴 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Do you remember where you were when the news broke about his death?", "meaning": "그분이 돌아가셨다는 소식이 전해졌을 때 어디 있었는지 기억나?"},
+      {"speaker": "B", "text": "I do. I just sat in my car and couldn’t move for a while.", "meaning": "기억나. 차에 앉아서 한동안 꼼짝도 못 했어."}]},
+    {"id": 10, "title": "발표 전에 소식이 새어 나갈까 걱정할 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Should we tell the staff before Friday?", "meaning": "금요일 전에 직원들에게 말해야 할까?"},
+      {"speaker": "B", "text": "I think so. It’d be awkward if the news broke before we said anything.", "meaning": "그래야 할 것 같아. 우리가 말하기도 전에 소식이 알려지면 난처할 거야."}]}
+  ]
+}

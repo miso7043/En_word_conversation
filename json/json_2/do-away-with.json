@@ -1,0 +1,231 @@
+{
+  "title": "do away with",
+  "description": [
+    "숙어(구동사): ~을 없애다, 폐지하다, 철폐하다; (구어·완곡어법으로) ~을 죽이다/없애 버리다.",
+    "제도, 규칙, 관습, 불편한 절차 등을 의도적으로 없애고 간소화하거나 현대화할 때 자주 쓰이며, 구어에서는 불필요한 물건이나 습관을 정리할 때도 쓰입니다.",
+    "abolish, eliminate, get rid of와 비슷하지만, do away with는 주로 규칙·제도·관행·절차를 '없애 버리다'는 뉘앙스가 강하고, 타동사처럼 쓰이지만 항상 전치사 with가 붙는 분리 불가능한 구동사입니다.",
+    "The company decided to do away with outdated paper forms. (그 회사는 구식 종이 서류 양식을 없애기로 결정했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "사내 불필요한 보고 절차 폐지",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we really need to write a weekly status report every Friday?",
+          "meaning": "매주 금요일마다 주간 현황 보고서를 꼭 써야 할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Actually, management plans to do away with it starting next month.",
+          "meaning": "사실 경영진에서 다음 달부터 그걸 없앨 계획이에요."
+        },
+        {
+          "speaker": "A",
+          "text": "That will save us so much time on Fridays.",
+          "meaning": "그러면 금요일마다 시간을 정말 많이 아낄 수 있겠네요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "불필요한 짐과 물건 정리하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do you still keep all these old cables in the drawer?",
+          "meaning": "서랍에 이 오래된 케이블들을 왜 아직도 다 보관하고 있어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I haven't used any of them in years, so I should probably do away with them.",
+          "meaning": "몇 년째 하나도 안 썼으니까 아마 없애 버리는 게 낫겠어요."
+        },
+        {
+          "speaker": "A",
+          "text": "Let's recycle the broken ones and keep only what you need.",
+          "meaning": "고장 난 것들은 재활용하고 필요한 것만 남겨 둡시다."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "엄격한 복장 규정 완화 논의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hot weather makes wearing a suit every day pretty tough.",
+          "meaning": "더운 날씨에 매일 정장을 입는 게 꽤 힘드네요."
+        },
+        {
+          "speaker": "B",
+          "text": "Some teams are asking HR to do away with the strict dress code in summer.",
+          "meaning": "일부 팀에서 인사팀에 여름철 엄격한 복장 규정을 없애 달라고 요청하고 있어요."
+        },
+        {
+          "speaker": "A",
+          "text": "Business casual would be much more practical.",
+          "meaning": "비즈니스 캐주얼이 훨씬 실용적일 텐데요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "레거시 시스템 전환과 구식 기능 종료",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are we still supporting the old login portal after the launch?",
+          "meaning": "출시 후에도 구형 로그인 포털을 계속 지원하나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, we'll do away with the legacy portal once migration is complete.",
+          "meaning": "아니요, 마이그레이션이 완료되면 구형 포털은 없앨 예정입니다."
+        },
+        {
+          "speaker": "A",
+          "text": "Make sure users get plenty of notice before we shut it down.",
+          "meaning": "종료하기 전에 사용자들에게 충분히 공지되도록 해 주세요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "오래된 관행 개선에 대한 의견 교환",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do people always line up an hour before the doors open?",
+          "meaning": "사람들은 왜 항상 문 열기 한 시간 전부터 줄을 서나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The organizers decided to do away with first-come seating and use reservations.",
+          "meaning": "주최 측에서 선착순 좌석을 없애고 예약제를 쓰기로 했대요."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds way fairer and less chaotic.",
+          "meaning": "훨씬 공정하고 덜 혼란스러울 것 같네요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "종이 티켓 대신 모바일 패스 도입",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do I need to print out my boarding pass at the airport?",
+          "meaning": "공항에서 탑승권을 출력해야 하나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "They've mostly done away with paper tickets here—the QR code on your phone works.",
+          "meaning": "여기는 종이 티켓을 대부분 없앴어요. 휴대폰의 QR 코드로 가능해요."
+        },
+        {
+          "speaker": "A",
+          "text": "Great, I already saved it to my wallet app.",
+          "meaning": "좋아요, 이미 지갑 앱에 저장해 뒀어요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "불필요한 구독 서비스 해지",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I noticed you're paying for three different streaming apps.",
+          "meaning": "스트리밍 앱 세 개에 결제하고 계신 걸 봤어요."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm going to do away with the two I barely watch to cut expenses.",
+          "meaning": "지출을 줄이려고 거의 안 보는 두 개는 없애려고 해요."
+        },
+        {
+          "speaker": "A",
+          "text": "Good idea, you can always resubscribe later if needed.",
+          "meaning": "좋은 생각이에요, 필요하면 나중에 언제든 다시 구독할 수 있으니까요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "도시 정책 변화와 통행료 폐지",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the city finally remove the bridge toll on weekends?",
+          "meaning": "시에서 주말 다리 통행료를 마침내 없앴나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, they have done away with the toll completely to ease traffic congestion.",
+          "meaning": "네, 교통 체증을 완화하려고 통행료를 완전히 폐지했어요."
+        },
+        {
+          "speaker": "A",
+          "text": "Commuting across town is going to be much smoother now.",
+          "meaning": "이제 시내를 가로질러 출퇴근하기가 훨씬 수월해지겠네요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "메뉴 개편과 인기 없는 요리 제외",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I couldn't find the seafood pasta on the new menu.",
+          "meaning": "새 메뉴판에서 해산물 파스타를 찾을 수 없었어요."
+        },
+        {
+          "speaker": "B",
+          "text": "We did away with a few slow-moving dishes to focus on our bestsellers.",
+          "meaning": "가장 잘 팔리는 메뉴에 집중하려고 주문이 적은 요리 몇 가지를 없앴어요."
+        },
+        {
+          "speaker": "A",
+          "text": "No problem, I'll try your signature steak instead.",
+          "meaning": "괜찮아요, 대신 시그니처 스테이크를 먹어 볼게요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "번거로운 인증 절차 간소화",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Logging in used to take three separate verification steps.",
+          "meaning": "전에는 로그인하려면 인증 단계를 세 번이나 거쳐야 했어요."
+        },
+        {
+          "speaker": "B",
+          "text": "We did away with the extra prompts for trusted devices.",
+          "meaning": "신뢰할 수 있는 기기에 대해서는 추가 인증 안내를 없앴습니다."
+        },
+        {
+          "speaker": "A",
+          "text": "It feels much faster and more convenient now.",
+          "meaning": "이제 훨씬 빠르고 편리하게 느껴지네요."
+        }
+      ]
+    }
+  ]
+}

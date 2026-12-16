@@ -1,0 +1,181 @@
+{
+  "title": "weigh",
+  "description": [
+    "\"무게를 재다\", \"따져보다\", \"저울질하다\"라는 뜻의 동사입니다.",
+    "물건의 무게를 잴 때도 쓰지만, 결정하기 전에 가능성·위험·장단점을 신중히 고려할 때도 자주 쓰입니다.",
+    "weigh the pros and cons, weigh your options처럼 쓰며, weigh on someone은 마음을 무겁게 한다는 뜻입니다.",
+    "예: \"We need to weigh the risks before deciding.\" (결정하기 전에 위험을 따져봐야 한다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "공항에서 짐 무게를 잴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is my suitcase too heavy for this flight?",
+          "meaning": "내 여행 가방이 이 비행기에 싣기에는 너무 무거울까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let’s weigh it first and see.",
+          "meaning": "먼저 무게를 재 보고 확인하자."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "요리 재료를 잴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much flour do we need for the cake?",
+          "meaning": "케이크에 밀가루가 얼마나 필요해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Weigh out 200 grams and put it in the bowl.",
+          "meaning": "200그램을 재서 그릇에 넣어줘."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "이직 제안의 장단점을 따질 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you going to take the new job?",
+          "meaning": "새 직장을 받아들일 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’m still weighing the pros and cons.",
+          "meaning": "아직 장단점을 저울질하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "은행이 가능성을 따져볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why hasn’t the bank approved the loan yet?",
+          "meaning": "은행이 왜 아직 대출을 승인하지 않았어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It’s weighing the possibility that the firm may not get a licence.",
+          "meaning": "그 기업이 허가를 받지 못할 가능성을 따져보고 있어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "배심원이 증거를 검토할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How long will the jury take to decide?",
+          "meaning": "배심원이 결정하는 데 얼마나 걸릴까?"
+        },
+        {
+          "speaker": "B",
+          "text": "They need time to weigh all the evidence.",
+          "meaning": "모든 증거를 검토할 시간이 필요해."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "여러 선택지를 비교할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we buy this house or keep looking?",
+          "meaning": "이 집을 사야 할까, 아니면 계속 찾아봐야 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let’s weigh our options before we make an offer.",
+          "meaning": "제안을 하기 전에 선택지들을 따져보자."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "걱정이 마음을 무겁게 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You’ve been quiet all evening. What’s wrong?",
+          "meaning": "저녁 내내 말이 없네. 무슨 일이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "The decision I have to make is weighing on me.",
+          "meaning": "내려야 하는 결정 때문에 마음이 무거워."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "권투 선수가 체중을 잴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When is the match tomorrow?",
+          "meaning": "내일 경기는 언제야?"
+        },
+        {
+          "speaker": "B",
+          "text": "The boxers weigh in at nine in the morning.",
+          "meaning": "권투 선수들은 오전 9시에 체중을 재."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "아기의 몸무게를 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Your baby has grown so much!",
+          "meaning": "아기가 정말 많이 컸네!"
+        },
+        {
+          "speaker": "B",
+          "text": "She weighs eight kilograms now.",
+          "meaning": "지금은 몸무게가 8킬로그램이야."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "회의에서 의견을 낼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We haven’t heard your view on the plan yet.",
+          "meaning": "계획에 대한 네 의견을 아직 듣지 못했어."
+        },
+        {
+          "speaker": "B",
+          "text": "I’d like to weigh in and suggest a smaller budget.",
+          "meaning": "저도 의견을 내서 더 작은 예산을 제안하고 싶어요."
+        }
+      ]
+    }
+  ]
+}

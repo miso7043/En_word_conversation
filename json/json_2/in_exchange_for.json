@@ -1,0 +1,181 @@
+{
+  "title": "in exchange for",
+  "description": [
+    "\"~의 대가로\", \"~와 교환하여\", \"~를 받는 조건으로\"라는 뜻의 관용 표현(전치사구)입니다.",
+    "무언가를 주거나 해주는 대신 다른 것을 받을 때, 서로 주고받는 조건을 말할 때 씁니다.",
+    "\"A in exchange for B\"는 A와 B를 맞바꾼다는 느낌이며, for 뒤에는 명사나 -ing 형태가 옵니다. 문장 맨 앞에 쓰거나 뒤에 붙여도 되고, give, offer, trade, work 같은 동사와 자주 어울립니다.",
+    "예: \"She gave him her old phone in exchange for his help.\" (그녀는 그의 도움의 대가로 낡은 휴대폰을 주었습니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "이사를 도와주고 점심을 얻기로 했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did you spend your whole Saturday helping Tom move?",
+          "meaning": "왜 토요일 하루 종일 톰 이사를 도와준 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "He promised to buy me lunch in exchange for my help.",
+          "meaning": "도와주면 점심을 사주기로 했거든."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "거래처와 가격을 협상할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What did the vendor ask for?",
+          "meaning": "거래처에서 뭘 요구했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "They’ll lower the price in exchange for a longer contract.",
+          "meaning": "계약 기간을 늘려주면 가격을 낮춰주겠대."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "중고 물건을 물물교환했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much did you pay for that bike?",
+          "meaning": "그 자전거 얼마 주고 샀어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Nothing. I gave him my old laptop in exchange for it.",
+          "meaning": "돈은 안 줬어. 내 낡은 노트북을 주고 바꿨거든."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "여행 중 숙소를 무료로 해결했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How are you staying in Jeju for free?",
+          "meaning": "제주에서 어떻게 공짜로 지내고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I help out at the hostel in exchange for a bed and breakfast.",
+          "meaning": "게스트하우스 일을 도와주고 잠자리와 아침을 받아."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "친구와 과외를 서로 교환할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you tutor me in math this semester?",
+          "meaning": "이번 학기에 수학 좀 가르쳐줄 수 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. In exchange, you can help me practice my English.",
+          "meaning": "물론이지. 대신 내 영어 연습 좀 도와줘."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "증인이 증언하기로 한 이유를 설명할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did the witness finally agree to testify?",
+          "meaning": "증인이 왜 결국 증언하기로 했대?"
+        },
+        {
+          "speaker": "B",
+          "text": "He was offered protection in exchange for his testimony.",
+          "meaning": "증언해 주는 대가로 신변 보호를 약속받았대."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "집 청소를 열심히 하는 이유를 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you cleaning the whole house today?",
+          "meaning": "오늘은 왜 이렇게 집 전체를 청소해?"
+        },
+        {
+          "speaker": "B",
+          "text": "It’s in exchange for my sister watching my kids on Saturday.",
+          "meaning": "토요일에 언니가 우리 애들 봐주는 대신이야."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "앱이 이메일을 요구하는 이유를 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why does this app want my email address?",
+          "meaning": "이 앱은 왜 내 이메일 주소를 달라는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "They give you a free e-book in exchange for signing up.",
+          "meaning": "가입해 주면 대신 전자책을 무료로 줘."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "야간 근무를 부탁받았을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Would you take the night shift next week?",
+          "meaning": "다음 주에 야간 근무 맡아줄 수 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Only in exchange for an extra day off.",
+          "meaning": "휴무를 하루 더 주면 할게요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "가치관을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Would you ever give up your freedom for a bigger salary?",
+          "meaning": "연봉을 더 준다면 자유를 포기할 수 있겠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No way. I wouldn’t trade it in exchange for any amount of money.",
+          "meaning": "절대 안 해. 얼마를 준대도 그것과 맞바꾸지 않을 거야."
+        }
+      ]
+    }
+  ]
+}

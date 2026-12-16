@@ -1,0 +1,231 @@
+{
+  "title": "be underway",
+  "description": [
+    "한국어 뜻 및 품사 설명: '~이 진행 중이다', '~이 시작되어 진행되고 있다'라는 뜻의 술어 표현(동사구/전치사구 결합 표현)으로, 계획·공사·프로젝트·행사·조사 등이 이미 시작되어 현재 진행 중인 상태를 나타냅니다.",
+    "핵심 뉘앙스 및 사용 맥락: 단순한 '진행(doing)'보다 이미 궤도에 올라 움직이고 있다는 역동성과 객관적인 진행 상태를 강조합니다. 뉴스 보도, 비즈니스 회의, 프로젝트 현황 공유, 일상 대화 등에서 '일이 이미 착수되어 돌아가고 있다'고 전할 때 자연스럽게 쓰입니다.",
+    "유사 표현과의 비교 및 문법적 특징: 'in progress', 'going on', 'happening'과 비슷하지만, 'be underway'는 계획이나 과정이 '항해(way)에 오른' 이미지에서 유래해 체계적 절차나 사업·행사가 본격 추진 중이라는 뉘앙스가 강합니다. 문법적으로는 'underway'가 명사 앞에 오는 한정적 형용사(attributive adjective)로 쓰이기보다는 'be underway', 'get underway', 'remain underway'처럼 서술적(predicative)으로 쓰이는 경우가 많으며, 관사 없이 'underway' 한 단어로 붙여서 씁니다.",
+    "대표 예문과 해석: Preparations for the annual music festival are already underway. (연례 음악 축제를 위한 준비가 이미 진행 중이다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "신제품 출시 준비 현황 공유",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How are things looking for next month's product launch?",
+          "meaning": "다음 달 신제품 출시 준비 상황은 어떻게 돼 가고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Marketing campaigns and quality tests are already underway.",
+          "meaning": "마케팅 캠페인과 품질 테스트가 이미 진행 중이야."
+        },
+        {
+          "speaker": "A",
+          "text": "Great, let me know if any bottlenecks pop up.",
+          "meaning": "좋아, 병목 현상이 생기면 알려 줘."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "지하철 연장 공사 소식",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you hear about the new subway line near our neighborhood?",
+          "meaning": "우리 동네 근처 새 지하철 노선 얘기 들었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, construction has been underway since last spring.",
+          "meaning": "응, 지난봄부터 공사가 진행 중이야."
+        },
+        {
+          "speaker": "A",
+          "text": "That will make commuting so much easier in a few years.",
+          "meaning": "몇 년 뒤면 출퇴근이 훨씬 편해지겠다."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "연례 채용 전형 시작",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the graduate recruitment process open yet?",
+          "meaning": "신입 공채 전형이 아직 시작 전인가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Actually, application reviews are underway right now.",
+          "meaning": "사실 지금 서류 심사가 진행 중입니다."
+        },
+        {
+          "speaker": "A",
+          "text": "Oh, I should check the schedule for first-round interviews.",
+          "meaning": "아, 1차 면접 일정을 확인해 봐야겠네요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "자선 마라톤 행사 현장",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we still register at the starting line?",
+          "meaning": "출발선에서 아직 현장 접수가 가능할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm sorry, the race is already underway and the gates are closed.",
+          "meaning": "죄송하지만 경기가 이미 시작되어 진행 중이고 출입구가 닫혔어요."
+        },
+        {
+          "speaker": "A",
+          "text": "No worries, we'll cheer from the sidelines instead.",
+          "meaning": "괜찮아요, 대신 길가에서 응원할게요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "사무실 리모델링 진행 상황",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the third floor blocked off today?",
+          "meaning": "오늘 왜 3층이 막혀 있어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Renovations are underway to create more meeting rooms.",
+          "meaning": "회의실을 늘리기 위해 리모델링 공사가 진행 중이에요."
+        },
+        {
+          "speaker": "A",
+          "text": "That makes sense. I'll book a room on the second floor.",
+          "meaning": "그렇군요. 2층에 회의실을 잡아야겠어요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "안전 점검 및 조사 착수",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have officials started looking into the power outage?",
+          "meaning": "관계자들이 정전 원인을 조사하기 시작했나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, a full investigation is underway.",
+          "meaning": "네, 전면적인 조사가 진행 중입니다."
+        },
+        {
+          "speaker": "A",
+          "text": "Hopefully we get an update before evening.",
+          "meaning": "저녁 전에는 경과가 나오면 좋겠네요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "겨울철 도로 제설 작업",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "It's snowing pretty hard outside. Are the roads safe to drive?",
+          "meaning": "밖에 눈이 꽤 많이 오는데, 차로 이동해도 안전할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Snow removal is already underway on the main avenues.",
+          "meaning": "주요 큰길에는 이미 제설 작업이 진행 중이야."
+        },
+        {
+          "speaker": "A",
+          "text": "Good to know. I'll still leave a little early just in case.",
+          "meaning": "알려 줘서 고마워. 혹시 모르니 조금 일찍 출발할게."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "국제 컨퍼런스 개막 후",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did we miss the opening keynote speech?",
+          "meaning": "개막 기조연설을 놓친 걸까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The conference is underway, and the keynote just started five minutes ago.",
+          "meaning": "컨퍼런스가 진행 중이고, 기조연설은 딱 5분 전에 시작했어요."
+        },
+        {
+          "speaker": "A",
+          "text": "Let's hurry in quietly so we don't disturb anyone.",
+          "meaning": "방해되지 않게 조용히 빨리 들어가자."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "시스템 마이그레이션 작업",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why can't I save changes to the shared drive right now?",
+          "meaning": "지금 왜 공유 드라이브에 변경 사항이 저장이 안 되죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "The server migration is underway, so editing is temporarily paused.",
+          "meaning": "서버 이전 작업이 진행 중이라 편집이 일시 중단됐어요."
+        },
+        {
+          "speaker": "A",
+          "text": "Got it. I'll keep my edits in a local draft for now.",
+          "meaning": "알겠습니다. 당장은 내 컴퓨터 초안에 수정 내용을 남겨 둘게요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "지역 환경 정화 캠페인",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are volunteers already at the river park?",
+          "meaning": "자원봉사자들이 이미 강변 공원에 가 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the cleanup effort has been underway since eight o'clock.",
+          "meaning": "네, 8시부터 정화 활동이 진행 중이에요."
+        },
+        {
+          "speaker": "A",
+          "text": "Awesome, let's grab trash bags and join them.",
+          "meaning": "좋아요, 쓰레기봉투 챙겨서 합류합시다."
+        }
+      ]
+    }
+  ]
+}

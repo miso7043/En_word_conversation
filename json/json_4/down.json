@@ -1,0 +1,185 @@
+{
+  "title": "down + preposition",
+  "description": [
+  "\"down\"은 '아래쪽에', '저쪽에', '멀리 있는 쪽에'라는 공간적 느낌을 주는 표현입니다.",
+  "뒤에 오는 전치사(in, by, at, on, near, to 등)가 구체적인 위치 관계를 결정합니다.",
+  "물리적으로 아래에 있다는 뜻보다 '그쪽 지역에', '저 멀리 있는 곳에'라는 뉘앙스로 자주 쓰입니다.",
+  "영어 듣기에서는 down 자체보다 'down + 전치사 + 장소'를 하나의 덩어리로 익히는 것이 좋습니다.",
+  "특히 원어민이 자주 쓰는 표현은 통째로 암기해 두면 도움이 됩니다.",
+  "통째로 암기: down in town, down in the valley, down by the river, down by the lake, down at the beach, down at the office, down on the coast, down on Main Street, down near the station, down to the beach",
+  "예: \"The wind is picking up down in the valley.\" (계곡 아래쪽에서 바람이 강해지고 있어.)",
+  "주의: \"pick up down\"이 하나의 구동사가 아니라, \"pick up\"(강해지다) + \"down in the valley\"(계곡 아래쪽에서)로 끊어 읽어야 합니다."
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "down in",
+      "description": "지역이나 내부 공간을 나타낼 때",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where do your grandparents live?",
+          "meaning": "할머니, 할아버지는 어디 사셔?"
+        },
+        {
+          "speaker": "B",
+          "text": "They live down in Texas.",
+          "meaning": "텍사스 쪽에 사셔."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "down in the valley",
+      "description": "계곡이나 낮은 지형을 나타낼 때",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you checking the tent again?",
+          "meaning": "왜 텐트를 또 확인하고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The gusts might pick up down in the valley.",
+          "meaning": "계곡 쪽에서 돌풍이 강해질 수도 있거든."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "down by",
+      "description": "근처, 옆을 나타낼 때",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where did the kids go?",
+          "meaning": "아이들은 어디 갔어?"
+        },
+        {
+          "speaker": "B",
+          "text": "They're fishing down by the river.",
+          "meaning": "강가 쪽에서 낚시하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "down at",
+      "description": "특정 장소에 있음을 나타낼 때",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you seen Sarah?",
+          "meaning": "사라 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "She's down at the office.",
+          "meaning": "사무실에 있어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "down on",
+      "description": "거리나 해안 같은 위치를 나타낼 때",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do they still live near the beach?",
+          "meaning": "그 사람들 아직도 해변 근처에 살아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, they have a house down on the coast.",
+          "meaning": "응, 해안가 쪽에 집이 있어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "down near",
+      "description": "가까운 위치를 나타낼 때",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is there a gas station around here?",
+          "meaning": "근처에 주유소 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "There's one down near the bridge.",
+          "meaning": "다리 근처 쪽에 하나 있어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "down to",
+      "description": "어떤 장소를 향해 이동할 때",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What should we do this afternoon?",
+          "meaning": "오늘 오후에 뭐 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let's walk down to the beach.",
+          "meaning": "해변까지 걸어 내려가자."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "down toward",
+      "description": "어떤 방향을 향해 내려갈 때",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Which way is the village?",
+          "meaning": "마을은 어느 쪽이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Just keep going down toward the river.",
+          "meaning": "강 쪽으로 계속 내려가면 돼."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "down here",
+      "description": "현재 위치한 아래쪽 공간을 나타낼 때",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How's the campsite?",
+          "meaning": "캠핑장은 어때?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's pretty quiet down here.",
+          "meaning": "여기 아래쪽은 꽤 조용해."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "down south",
+      "description": "남부 지역을 나타낼 때",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do so many retirees move there?",
+          "meaning": "은퇴자들이 왜 그렇게 많이 그쪽으로 이사 가?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's much warmer down south.",
+          "meaning": "남쪽은 훨씬 따뜻하거든."
+        }
+      ]
+    }
+  ]
+}

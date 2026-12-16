@@ -1,0 +1,181 @@
+{
+  "title": "scale back",
+  "description": [
+    "\"규모를 줄이다\", \"축소하다\", \"줄이다\"라는 뜻의 구동사입니다.",
+    "계획, 사업, 지출, 활동 등의 양이나 범위를 전보다 줄일 때 씁니다.",
+    "완전히 그만두는 것이 아니라 일부를 줄인다는 뜻이며, scale back on spending처럼 on과 함께 쓰기도 합니다.",
+    "예: \"We had to scale back our plans.\" (우리는 계획을 축소해야 했어.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "회사가 사업 계획을 조정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are we still opening five new stores this year?",
+          "meaning": "올해 새 매장 다섯 곳을 여는 건 그대로인가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, we’ve decided to scale back and open just two.",
+          "meaning": "아니요, 규모를 줄여서 두 곳만 열기로 했어요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "결혼식 준비를 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How’s the wedding planning going?",
+          "meaning": "결혼 준비는 잘 돼 가?"
+        },
+        {
+          "speaker": "B",
+          "text": "We’re scaling back. It’ll be just family and close friends.",
+          "meaning": "규모를 줄이고 있어. 가족이랑 친한 친구들만 부를 거야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "운동 강도를 조절할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My knees have been sore since I started running every day.",
+          "meaning": "매일 달리기 시작한 뒤로 무릎이 아파."
+        },
+        {
+          "speaker": "B",
+          "text": "Maybe you should scale back to three days a week.",
+          "meaning": "일주일에 세 번으로 줄이는 게 좋겠어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "생활비를 아낄 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You haven’t ordered takeout in a while.",
+          "meaning": "요즘 배달 음식 안 시켜 먹네."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I’m trying to scale back on spending.",
+          "meaning": "응, 지출을 좀 줄이려고 해."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "프로젝트 범위를 조정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we finish all these features by March?",
+          "meaning": "3월까지 이 기능들을 다 끝낼 수 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not unless we scale back the project.",
+          "meaning": "프로젝트 범위를 줄이지 않으면 어려워요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "행사가 축소된 소식을 전할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I heard the summer festival is different this year.",
+          "meaning": "올해 여름 축제는 달라진다며?"
+        },
+        {
+          "speaker": "B",
+          "text": "It’s been scaled back because of budget cuts.",
+          "meaning": "예산이 깎여서 규모가 축소됐대."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "일을 줄이고 싶다고 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you going to keep working this many hours?",
+          "meaning": "앞으로도 이렇게 오래 일할 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I want to scale back and spend more time with my kids.",
+          "meaning": "아니, 일을 줄이고 아이들과 시간을 더 보내고 싶어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "여행 일정을 덜어낼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Six cities in one week sounds exhausting.",
+          "meaning": "일주일에 여섯 도시는 너무 힘들 것 같아."
+        },
+        {
+          "speaker": "B",
+          "text": "You’re right. Let’s scale back our plans a bit.",
+          "meaning": "맞아. 계획을 좀 줄이자."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "학기 중 활동을 줄일 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you still in all four clubs?",
+          "meaning": "아직도 동아리 네 개 다 하고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I scaled back to two so I could focus on my grades.",
+          "meaning": "성적에 집중하려고 두 개로 줄였어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "생산량을 조절할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the factory running only one shift now?",
+          "meaning": "공장이 왜 지금은 한 교대만 돌리죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "The company scaled back production when orders dropped.",
+          "meaning": "주문이 줄자 회사가 생산을 축소했어요."
+        }
+      ]
+    }
+  ]
+}

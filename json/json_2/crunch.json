@@ -1,0 +1,41 @@
+{
+  "title": "crunch",
+  "description": [
+    "\"바삭하게 씹는 소리\"라는 기본 뜻 외에, \"압박, 위기, 부족 상태\"를 나타내는 명사로 자주 쓰입니다.",
+    "cost of living crunch(물가 상승 생활비 압박), budget crunch(예산 압박), credit crunch(신용 경색), housing crunch(주택난), cash crunch(자금난), energy crunch(에너지난), time crunch(시간 부족), staffing crunch(인력난)처럼 \"무엇이 모자라 쪼들리는 상황\"을 말할 때 씁니다.",
+    "동사로는 \"와작와작 씹다, 바삭 소리를 내다\"이고, crunch the numbers(수치를 계산하다), crunches(복근 운동)도 자주 나옵니다.",
+    "예: \"I'm in a time crunch, so I can't stay long.\" (시간에 쫓겨서 오래 있을 수 없어.)"
+  ],
+  "conversations": [
+    {"id": 1, "title": "생활비가 부담될 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Why are you cooking at home every night now?", "meaning": "요즘 왜 매일 밤 집에서 요리해?"},
+      {"speaker": "B", "text": "The cost of living crunch is real. Eating out is too expensive.", "meaning": "생활비 압박이 심각해. 외식은 너무 비싸."}]},
+    {"id": 2, "title": "회사 예산이 줄었을 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Why was the team trip canceled?", "meaning": "팀 여행은 왜 취소됐어?"},
+      {"speaker": "B", "text": "We're in a budget crunch, so every extra expense is on hold.", "meaning": "예산이 빠듯해서 추가 지출은 전부 보류됐어."}]},
+    {"id": 3, "title": "대출이 어려워졌을 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Why can't small businesses get loans these days?", "meaning": "요즘 왜 소상공인은 대출을 못 받아?"},
+      {"speaker": "B", "text": "A credit crunch. Banks have become very strict about lending.", "meaning": "신용 경색 때문이야. 은행들이 대출에 아주 엄격해졌어."}]},
+    {"id": 4, "title": "집을 구하기 힘들 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Have you found an apartment yet?", "meaning": "아파트는 구했어?"},
+      {"speaker": "B", "text": "Not yet. The housing crunch in this city is brutal.", "meaning": "아직. 이 도시의 주택난이 정말 심해."}]},
+    {"id": 5, "title": "자영업 가게의 자금 사정", "description": "", "lines": [
+      {"speaker": "A", "text": "Is the bakery doing okay?", "meaning": "그 빵집은 잘 되고 있어?"},
+      {"speaker": "B", "text": "It's hit by a cash crunch and might miss this month's payroll.", "meaning": "자금난에 빠져서 이번 달 월급을 못 줄 수도 있대."}]},
+    {"id": 6, "title": "마감 직전의 상황", "description": "", "lines": [
+      {"speaker": "A", "text": "Can you join us for lunch?", "meaning": "같이 점심 먹을 수 있어?"},
+      {"speaker": "B", "text": "Sorry, I'm in a time crunch. The report is due at two.", "meaning": "미안, 시간에 쫓기고 있어. 보고서가 2시까지야."}]},
+    {"id": 7, "title": "병원의 인력 문제", "description": "", "lines": [
+      {"speaker": "A", "text": "Why are the waiting times so long at the hospital?", "meaning": "병원 대기 시간이 왜 이렇게 길어?"},
+      {"speaker": "B", "text": "There's a staffing crunch. Too many nurses have quit.", "meaning": "인력난 때문이야. 그만둔 간호사가 너무 많아."}]},
+    {"id": 8, "title": "겨울철 난방비 이야기", "description": "", "lines": [
+      {"speaker": "A", "text": "Why are heating bills so high this winter?", "meaning": "올겨울엔 난방비가 왜 이렇게 높아?"},
+      {"speaker": "B", "text": "The energy crunch has pushed gas prices way up.", "meaning": "에너지난 때문에 가스 가격이 많이 올랐어."}]},
+    {"id": 9, "title": "간식을 먹는 소리", "description": "", "lines": [
+      {"speaker": "A", "text": "What's that noise? It sounds so loud.", "meaning": "그게 무슨 소리야? 엄청 크게 들려."},
+      {"speaker": "B", "text": "Sorry, these chips really crunch when I bite them.", "meaning": "미안, 이 감자칩은 깨물면 정말 와삭 소리가 나."}]},
+    {"id": 10, "title": "회계 담당자와의 대화", "description": "", "lines": [
+      {"speaker": "A", "text": "Do we have enough money to hire two more people?", "meaning": "두 명을 더 뽑을 돈이 충분해?"},
+      {"speaker": "B", "text": "Give me a day to crunch the numbers, and I'll let you know.", "meaning": "수치를 계산해 볼 시간을 하루만 줘, 그러고 알려줄게."}]}
+  ]
+}

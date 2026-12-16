@@ -1,0 +1,181 @@
+{
+  "title": "fall apart",
+  "description": [
+    "동사구(구동사): (물건이) 산산조각 나다, 부서지다 / (계획·관계·조직 등이) 무너지다, 와해되다 / (사람이 감정적으로) 무너지다, 자제력을 잃다",
+    "원래 형태나 구조를 유지하던 것이 더 이상 버티지 못하고 조각나거나 붕괴되는 느낌을 줍니다. 물리적 파손부터 멘탈 붕괴, 계획의 실패까지 폭넓게 쓰입니다.",
+    "'break down'은 기계 고장이나 감정적 오열에 초점이 맞춰진 반면, 'fall apart'는 구조나 틀 자체가 흩어지고 와해되는 이미지가 강합니다. 시제에 따라 fall / fell / fallen apart로 활용하며, 진행형(falling apart)은 '서서히 무너지고 있는 중'임을 강조합니다.",
+    "My old sneakers are literally falling apart, so I need to buy a new pair. (내 낡은 운동화가 말 그대로 다 떨어져 나가고 있어서 새 신발을 사야 해.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "낡은 신발이 망가졌을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you still wearing those running shoes?",
+          "meaning": "아직도 그 러닝화 신고 다니는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, though the soles are falling apart. I really need to get a new pair this weekend.",
+          "meaning": "응, 밑창이 다 떨어져 나가고 있긴 한데 말이야. 이번 주말엔 진짜 새 거 하나 사야겠어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "오래된 책이나 물건이 부서질 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Be careful with that dictionary. The binding is super old.",
+          "meaning": "그 사전 조심해서 다뤄. 제본이 엄청 오래됐거든."
+        },
+        {
+          "speaker": "B",
+          "text": "I can tell. The pages are practically falling apart every time I turn one.",
+          "meaning": "딱 봐도 알겠어. 한 장 넘길 때마다 페이지가 거의 다 떨어져 나가네."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "여행 계획이 수포로 돌아갔을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How was your weekend camping trip?",
+          "meaning": "주말 캠핑 여행 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Our plans completely fell apart because of the sudden storm.",
+          "meaning": "갑작스러운 폭풍우 때문에 우리 계획이 완전히 무너졌어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "협상이나 거래가 결렬될 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you guys finally sign the contract with the new supplier?",
+          "meaning": "새 공급업체랑 드디어 계약서 썼어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, the deal is falling apart over pricing disagreements.",
+          "meaning": "아니, 가격 이견 때문에 거래가 깨지고 있는 중이야."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "심리적으로 무너지는 친구를 위로할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You've been working nonstop for weeks. How are you holding up?",
+          "meaning": "몇 주 동안 쉬지도 않고 일했잖아. 좀 버틸 만해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Honestly, I feel like I'm falling apart. I just need a break.",
+          "meaning": "솔직히 나 지금 멘탈이 무너지는 기분이야. 그냥 좀 쉬어야겠어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "이별 후 힘들어하는 지인 이야기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you talked to Jake since the breakup?",
+          "meaning": "헤어진 뒤에 제이크랑 얘기해 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, he's really falling apart. We should go check on him tonight.",
+          "meaning": "응, 걔 완전히 무너져 내렸어. 오늘 밤에 가서 좀 살펴봐야겠어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "요리할 때 음식이 부서질 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why didn't you flip the fish fillets yet?",
+          "meaning": "왜 생선 살 아직 안 뒤집었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "They're so tender that they keep falling apart in the pan.",
+          "meaning": "살이 너무 연해서 팬에서 자꾸 부서지네."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "오래된 집이나 건물의 노후화",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you thinking about buying that fixer-upper on Oak Street?",
+          "meaning": "오크 스트리트에 있는 그 수리 필요한 집 살 생각 중이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I looked inside, and the roof is literally falling apart. It'll cost too much.",
+          "meaning": "안쪽을 봤는데 지붕이 말 그대로 다 무너져 내리고 있더라. 비용이 너무 많이 들 거야."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "팀워크나 조직이 와해될 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What happened to the project team? You guys started off so strong.",
+          "meaning": "프로젝트 팀에 무슨 일 있었어? 처음엔 기세가 엄청 좋았잖아."
+        },
+        {
+          "speaker": "B",
+          "text": "Once the team lead left, communication stopped and everything started falling apart.",
+          "meaning": "팀장이 떠나고 나니까 소통이 끊기면서 모든 게 와해되기 시작했어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "가방이나 지퍼가 낡아 뜯어질 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Careful, your backpack is wide open!",
+          "meaning": "조심해, 네 백팩 활짝 열려 있어!"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, thanks. The zipper is falling apart, so it won't stay closed anymore.",
+          "meaning": "아, 고마워. 지퍼가 다 망가져서 이제 닫혀 있질 않네."
+        }
+      ]
+    }
+  ]
+}

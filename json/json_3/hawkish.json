@@ -1,0 +1,181 @@
+{
+  "title": "hawkish",
+  "description": [
+    "\"매파적인\", \"강경한\", \"호전적인\"이라는 뜻의 형용사입니다.",
+    "정치, 외교, 경제 정책에서 타협보다 강경한 대응이나 군사적, 금융적 압박을 지지할 때 씁니다.",
+    "hawk(매)와 dove(비둘기)의 대비에서 나온 말로, hawkish는 강경파의 입장을 뜻합니다. 외교에서는 전쟁이나 제재를, 중앙은행에서는 금리 인상을 지지하는 태도를 말할 때 자주 쓰입니다. 일상 대화보다는 뉴스, 정치, 경제 기사에서 많이 보이는 표현입니다.",
+    "예: \"The central bank took a hawkish stance on interest rates.\" (중앙은행이 금리에 대해 매파적인 입장을 취했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "중앙은행의 금리 입장을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Will the central bank raise interest rates again?",
+          "meaning": "중앙은행이 금리를 또 올릴까?"
+        },
+        {
+          "speaker": "B",
+          "text": "The latest statement sounded hawkish, so a rate hike is likely.",
+          "meaning": "최근 발표가 매파적으로 들렸으니 금리 인상 가능성이 커."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "외교 정책을 두고 토론할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we negotiate with them or take a tougher approach?",
+          "meaning": "그들과 협상해야 할까, 아니면 더 강경하게 나가야 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Some leaders prefer a hawkish policy, but others want diplomacy first.",
+          "meaning": "일부 지도자는 매파적인 정책을 선호하지만, 다른 이들은 외교를 먼저 원해."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "선거 후보의 안보 공약을 볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This candidate talks a lot about increasing military spending.",
+          "meaning": "이 후보는 국방비 증액을 많이 얘기해."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, he has a hawkish view on national security.",
+          "meaning": "응, 그는 국가 안보에 대해 매파적인 견해를 가지고 있어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "금리 인상 뉴스를 해석할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The stock market fell after the central bank meeting. Why?",
+          "meaning": "중앙은행 회의 후에 주식 시장이 떨어졌어. 왜 그래?"
+        },
+        {
+          "speaker": "B",
+          "text": "Investors thought the comments were more hawkish than expected.",
+          "meaning": "투자자들이 그 발언이 예상보다 더 매파적이라고 생각했거든."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "매파와 비둘기파를 비교할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What’s the difference between hawks and doves in politics?",
+          "meaning": "정치에서 매파와 비둘기파의 차이가 뭐야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Hawks support a hawkish, forceful approach, while doves prefer peace and talks.",
+          "meaning": "매파는 강경하고 단호한 접근을 지지하고, 비둘기파는 평화와 대화를 선호해."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "무역 제재를 논의할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we put strong sanctions on that country?",
+          "meaning": "그 나라에 강한 제재를 가해야 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "A hawkish stance might work, but it could also hurt our own economy.",
+          "meaning": "매파적인 입장이 통할 수도 있지만, 우리 경제에도 해가 될 수 있어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "경제 수업에서 용어를 배울 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My teacher said the bank governor is a hawk. What does that mean?",
+          "meaning": "선생님이 중앙은행 총재가 매파라고 하셨어. 무슨 뜻이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "It means he has a hawkish attitude and prefers higher interest rates to fight inflation.",
+          "meaning": "그분은 매파적인 태도를 가지고 있어서 인플레이션을 잡기 위해 높은 금리를 선호한다는 뜻이야."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "기자 회견을 보고 반응할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The president’s speech sounded very tough today.",
+          "meaning": "대통령의 오늘 연설이 아주 강경하게 들렸어."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, his hawkish tone surprised even his own supporters.",
+          "meaning": "응, 그의 매파적인 어조는 지지자들조차 놀라게 했어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "회사 협상에서 강경한 태도를 볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our manager refused to compromise in the meeting.",
+          "meaning": "우리 부장이 회의에서 타협을 거부했어."
+        },
+        {
+          "speaker": "B",
+          "text": "He took a hawkish position, so the other side walked away.",
+          "meaning": "그는 매파적인 입장을 취해서 상대방이 그냥 나가버렸어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "국제 분쟁 뉴스를 볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Some politicians want to send troops right away.",
+          "meaning": "일부 정치인들은 당장 군대를 보내자고 해."
+        },
+        {
+          "speaker": "B",
+          "text": "That’s a hawkish idea. Most people want a peaceful solution first.",
+          "meaning": "그건 매파적인 생각이야. 대부분의 사람들은 먼저 평화로운 해결을 원해."
+        }
+      ]
+    }
+  ]
+}

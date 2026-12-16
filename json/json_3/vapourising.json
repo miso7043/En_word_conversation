@@ -1,0 +1,181 @@
+{
+  "title": "vapourising",
+  "description": [
+    "\"증발하는\", \"기화하는\", \"사라지는\"이라는 뜻의 동사입니다.",
+    "액체가 열을 받아 기체로 변하거나, 돈이나 기회, 희망 등이 흔적 없이 사라질 때 씁니다.",
+    "영국식 철자인 vapourising(미국식은 vaporizing)은 원래 물이 증발하는 물리적 현상을 말하지만, 비유적으로 돈이나 자신감이 순식간에 사라지는 상황을 표현할 때도 자주 쓰입니다. be vapourising, vapourised처럼 시제에 따라 형태가 바뀝니다.",
+    "예: \"The water was vapourising in the hot sun.\" (물이 뜨거운 햇빛에 증발하고 있었다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "뜨거운 햇빛에 물이 마를 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The puddle was here this morning. Where did it go?",
+          "meaning": "오늘 아침에 여기 물웅덩이가 있었는데 어디 갔어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It was vapourising in the hot sun all day.",
+          "meaning": "하루 종일 뜨거운 햇빛에 증발하고 있었어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "주전자에서 김이 올라올 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is steam coming out of the kettle?",
+          "meaning": "주전자에서 왜 김이 나와?"
+        },
+        {
+          "speaker": "B",
+          "text": "The water inside is vapourising because it’s boiling.",
+          "meaning": "안에 있는 물이 끓으면서 증발하고 있는 거야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "용돈이 순식간에 사라졌을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I had fifty dollars yesterday, and now it’s gone.",
+          "meaning": "어제 50달러가 있었는데 지금은 없어졌어."
+        },
+        {
+          "speaker": "B",
+          "text": "Your money is vapourising every time you go shopping.",
+          "meaning": "쇼핑 갈 때마다 네 돈이 순식간에 사라지고 있어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "과학 수업에서 증발을 배울 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What happens when water gets very hot?",
+          "meaning": "물이 아주 뜨거워지면 어떻게 돼?"
+        },
+        {
+          "speaker": "B",
+          "text": "It starts vapourising and turns into gas.",
+          "meaning": "증발하기 시작해서 기체가 돼."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "자신감이 사라졌을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I felt confident before the interview, but not during it.",
+          "meaning": "면접 전에는 자신감이 있었는데 면접 중에는 아니었어."
+        },
+        {
+          "speaker": "B",
+          "text": "My confidence was vapourising as soon as I sat down.",
+          "meaning": "앉자마자 내 자신감이 순식간에 사라졌어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "여름에 땀이 마를 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My shirt is already dry, even though I was sweating.",
+          "meaning": "땀을 흘렸는데 셔츠가 벌써 말랐어."
+        },
+        {
+          "speaker": "B",
+          "text": "The sweat is vapourising quickly in this dry heat.",
+          "meaning": "이 건조한 더위에서는 땀이 빨리 증발해."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "주식 가치가 급락했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My savings lost half their value in one week.",
+          "meaning": "내 저축이 일주일 만에 절반으로 줄었어."
+        },
+        {
+          "speaker": "B",
+          "text": "It feels like the money is just vapourising.",
+          "meaning": "돈이 그냥 증발하는 것 같아."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "알코올이 빨리 마를 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I put hand sanitiser on, but it dried in seconds.",
+          "meaning": "손 소독제를 발랐는데 몇 초 만에 말랐어."
+        },
+        {
+          "speaker": "B",
+          "text": "The alcohol in it is vapourising very fast.",
+          "meaning": "안에 있는 알코올이 아주 빨리 증발하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "희망이 사라졌을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We thought we would win, but then we lost by one point.",
+          "meaning": "이길 줄 알았는데 한 점 차로 졌어."
+        },
+        {
+          "speaker": "B",
+          "text": "All our hopes were vapourising in the last minute of the game.",
+          "meaning": "경기 마지막 1분에 우리의 모든 희망이 사라지고 있었어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "아침 안개가 걷힐 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The fog was thick this morning, but now I can see clearly.",
+          "meaning": "오늘 아침에는 안개가 짙었는데 지금은 잘 보여."
+        },
+        {
+          "speaker": "B",
+          "text": "It was vapourising as the sun came up.",
+          "meaning": "해가 뜨면서 안개가 증발하고 있었어."
+        }
+      ]
+    }
+  ]
+}

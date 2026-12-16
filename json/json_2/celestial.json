@@ -1,0 +1,181 @@
+{
+  "title": "celestial",
+  "description": [
+    "\"천체의\", \"하늘의\", \"천상의\"라는 뜻의 형용사입니다.",
+    "밤하늘의 별이나 행성 같은 천체를 가리키거나, 몽환적이고 신비로운 분위기를 묘사할 때 쓰입니다.",
+    "과학·천문학 맥락에서는 객관적인 천체 현상을 나타내고, 일상이나 예술·패션·음악에서는 아름답고 신비로운 느낌을 주는 긍정적·서정적 뉘앙스로 자주 쓰입니다.",
+    "예: \"We watched the celestial events through a telescope.\" (우리는 망원경으로 천체 현상들을 관찰했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "밤하늘 별자리를 관측할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Look up! The sky is completely clear tonight.",
+          "meaning": "저기 올려다봐! 오늘 밤 하늘이 완전히 맑아."
+        },
+        {
+          "speaker": "B",
+          "text": "It feels like we’re staring at a celestial map.",
+          "meaning": "마치 하늘의 별자리 지도를 들여다보는 것 같아."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "몽환적인 음악을 감상할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How would you describe this new album?",
+          "meaning": "이 새 앨범을 어떻게 표현할 수 있을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Those synth layers sound so celestial that I almost zoned out.",
+          "meaning": "그 신시사이저 소리들이 너무 몽환적이어서 나도 모르게 멍해졌어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "천문학 수업을 마친 뒤 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the professor explain how tides work?",
+          "meaning": "교수님이 조수 간만의 원리를 설명해 주셨어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, it’s all about celestial mechanics and gravity.",
+          "meaning": "응, 전부 천체 역학이랑 중력 때문이래."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "드레스나 조명의 분위기를 칭찬할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What do you think of the lighting for the stage?",
+          "meaning": "무대 조명이 어때 보여?"
+        },
+        {
+          "speaker": "B",
+          "text": "It gives the whole room a celestial glow.",
+          "meaning": "방 전체에 신비롭고 은은한 빛을 더해 주네."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "교외로 별 보러 떠나기 전 준비할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you pack the star chart and binoculars?",
+          "meaning": "성도랑 쌍안경 챙겼어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’m ready for a little celestial adventure tonight.",
+          "meaning": "오늘 밤 밤하늘 탐험 떠날 준비 다 됐어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "신화나 고대 이야기를 나눌 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did ancient people worship the sun and moon?",
+          "meaning": "고대 사람들은 왜 해와 달을 숭배했을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "They saw celestial bodies as powerful deities.",
+          "meaning": "천체들을 강력한 신격으로 여겼거든."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "미술관 전시 작품을 볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I can’t stop looking at that blue painting.",
+          "meaning": "저 파란색 그림에서 눈을 뗄 수가 없어."
+        },
+        {
+          "speaker": "B",
+          "text": "The artist has a real gift for capturing celestial beauty.",
+          "meaning": "그 작가는 우주의 아름다움을 담아내는 재능이 정말 뛰어나."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "일식이나 유성우 소식을 들을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you hear there’s going to be a meteor shower this week?",
+          "meaning": "이번 주에 유성우가 내린다는 소식 들었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I never miss a rare celestial event like that.",
+          "meaning": "그런 흔치 않은 천문 현상은 절대 놓치지 않아."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "소설 속 세계관을 설명할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What’s the city in this fantasy novel like?",
+          "meaning": "이 판타지 소설에 나오는 도시는 어떤 곳이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "It floats above the clouds like a celestial palace.",
+          "meaning": "마치 하늘 위의 궁전처럼 구름 위에 떠 있어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "조용한 새벽 산책을 마치고 돌아올 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You’re up early. How was your walk?",
+          "meaning": "일찍 일어났네. 산책은 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "So peaceful—the morning sky looked almost celestial.",
+          "meaning": "너무 평화로웠어. 아침 하늘이 거의 천상처럼 보이더라."
+        }
+      ]
+    }
+  ]
+}

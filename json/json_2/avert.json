@@ -1,0 +1,181 @@
+{
+  "title": "avert",
+  "description": [
+    "\"피하다\", \"막다\", \"(시선 등을) 돌리다\"라는 뜻의 동사입니다.",
+    "나쁜 일이나 위험이 닥치기 전에 미리 막을 때, 또는 눈길을 다른 곳으로 돌릴 때 씁니다.",
+    "주로 disaster, crisis, war, accident처럼 심각한 부정적 사건과 함께 쓰이는 다소 격식 있는 표현이며, prevent보다 임박한 위험을 막는다는 느낌이 강합니다. 시선은 avert one's eyes/gaze로 표현합니다.",
+    "예: \"The pilot's quick action averted a disaster.\" (조종사의 신속한 대처가 참사를 막았습니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "열차 사고를 막았을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What happened at the station this morning?",
+          "meaning": "아침에 역에서 무슨 일 있었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "A worker hit the emergency stop and averted a serious accident.",
+          "meaning": "직원 한 명이 비상 정지 버튼을 눌러서 큰 사고를 막았어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "프로젝트 위기를 넘겼을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you save the project from falling apart?",
+          "meaning": "프로젝트가 무너지지 않게 어떻게 살려낸 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I called the client early to avert a crisis.",
+          "meaning": "위기를 피하려고 고객에게 미리 연락했어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "눈길을 피하는 동료에 대해 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why didn’t Mina look at you during the meeting?",
+          "meaning": "회의 중에 미나는 왜 너를 쳐다보지 않았어?"
+        },
+        {
+          "speaker": "B",
+          "text": "She averted her eyes the moment I mentioned the budget.",
+          "meaning": "내가 예산 얘기를 꺼내자마자 시선을 돌리더라고."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "파업이 취소됐는지 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the strike still happening tomorrow?",
+          "meaning": "내일 파업 아직 한대?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, last-minute talks averted it.",
+          "meaning": "아니, 막판 협상으로 파업은 피했대."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "여행 중 항공편 결항을 간신히 면했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did your flight get cancelled because of the storm?",
+          "meaning": "폭풍 때문에 비행기 결항됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not quite. The storm shifted, so we narrowly averted a cancellation.",
+          "meaning": "아니, 폭풍이 방향을 틀어서 결항은 간신히 피했어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "시험 낙제를 피했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you manage to pass the course?",
+          "meaning": "그 과목 결국 통과했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Barely, but I averted failure by just two points.",
+          "meaning": "겨우 통과했어. 딱 2점 차로 낙제를 면했지."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "가족 모임에서 말다툼을 피하려 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Dinner with your uncle went smoothly. How?",
+          "meaning": "삼촌이랑 저녁 식사가 순조로웠네. 어떻게 한 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I kept changing the subject to avert an argument.",
+          "meaning": "말다툼을 피하려고 계속 화제를 돌렸어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "회사 부도 위기에 대한 뉴스를 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the company going to go bankrupt?",
+          "meaning": "그 회사 부도나는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "The new investment is averting bankruptcy for now.",
+          "meaning": "새 투자 덕분에 당장은 부도를 막고 있어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "운전 중 아찔한 순간 뒤에",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "That was close! Are you okay?",
+          "meaning": "아슬아슬했다! 괜찮아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I swerved just in time to avert a collision.",
+          "meaning": "응, 딱 맞춰 핸들을 꺾어서 충돌은 피했어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "민망해서 눈을 피하는 친구에게",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do you keep averting your gaze?",
+          "meaning": "왜 자꾸 시선을 피해?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’m embarrassed. I forgot her name right after she introduced herself.",
+          "meaning": "민망해서 그래. 그분이 자기소개하자마자 이름을 까먹었거든."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "title": "material weaknesses",
+  "description": [
+    "\"중대한 결함\", \"중대한 약점\", \"중대한 취약점\"이라는 뜻의 관용 표현입니다.",
+    "주로 회계와 감사 맥락에서, 재무제표에 중대한 오류를 일으킬 수 있는 내부통제의 심각한 결함을 말할 때 씁니다.",
+    "material은 '중대한, 중요한'이라는 뜻으로, 사소한 문제가 아니라 재무 결과에 영향을 줄 수 있을 만큼 심각한 결함을 뜻합니다. significant deficiency(중요한 결함)보다 더 심각한 단계이며, material weaknesses in internal control over financial reporting처럼 격식 있는 비즈니스, 금융, 감사 보고서에서 자주 쓰입니다.",
+    "예: \"The audit found material weaknesses in the company's internal controls.\" (감사에서 회사의 내부통제에 중대한 결함이 발견되었다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "감사 결과를 보고받을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What did the auditors find this year?",
+          "meaning": "올해 감사에서 뭘 발견했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "They found material weaknesses in our internal controls over financial reporting.",
+          "meaning": "재무 보고 내부통제에 중대한 결함이 발견됐대."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "투자자가 회사 리스크를 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is there anything in the report that worries investors?",
+          "meaning": "보고서에서 투자자들이 걱정할 만한 내용이 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the company disclosed two material weaknesses last quarter.",
+          "meaning": "응, 회사가 지난 분기에 중대한 결함 두 가지를 공개했어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "재무팀이 문제를 수정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How long will it take to fix the control problems?",
+          "meaning": "통제 문제를 고치는 데 얼마나 걸릴까?"
+        },
+        {
+          "speaker": "B",
+          "text": "We need to fix the material weaknesses first, then improve the smaller issues.",
+          "meaning": "중대한 결함부터 고치고, 그 다음에 작은 문제들을 개선해야 해."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "은행이 대출을 심사할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Will the bank approve our loan?",
+          "meaning": "은행에서 우리 대출을 승인해줄까?"
+        },
+        {
+          "speaker": "B",
+          "text": "It might be difficult. The bank saw material weaknesses in our financial controls.",
+          "meaning": "어려울 수도 있어. 은행이 우리 재무 통제의 중대한 결함을 봤거든."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "스타트업 실사를 받을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The investors are checking our accounts before they invest.",
+          "meaning": "투자자들이 투자하기 전에 우리 회계를 확인하고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "I hope they don’t find any material weaknesses in our records.",
+          "meaning": "우리 기록에서 중대한 결함을 찾지 않기를 바랄 뿐이야."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "회계 수업에서 용어를 배울 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What’s the difference between a deficiency and a material weakness?",
+          "meaning": "결함과 중대한 결함의 차이가 뭐야?"
+        },
+        {
+          "speaker": "B",
+          "text": "A material weakness is more serious because it could cause a major error in the financial statements.",
+          "meaning": "중대한 결함은 재무제표에 큰 오류를 일으킬 수 있어서 더 심각해."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "이사회에 보고할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What should we tell the board about the audit?",
+          "meaning": "감사에 대해 이사회에 뭐라고 말해야 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "We must report the material weaknesses honestly and explain our plan to fix them.",
+          "meaning": "중대한 결함을 솔직히 보고하고, 고칠 계획을 설명해야 해."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "사업 계획의 약점을 검토할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our business plan looks strong, but I’m worried about the risks.",
+          "meaning": "사업 계획은 좋아 보이는데 위험이 걱정돼."
+        },
+        {
+          "speaker": "B",
+          "text": "Let’s look for any material weaknesses before we show it to investors.",
+          "meaning": "투자자들에게 보여주기 전에 중대한 약점이 있는지 확인해보자."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "작년 감사와 올해 감사를 비교할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did we have the same problems last year?",
+          "meaning": "작년에도 같은 문제가 있었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the same material weaknesses appeared in last year’s audit too.",
+          "meaning": "응, 작년 감사에서도 같은 중대한 결함이 나왔어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "뉴스에서 대기업 감사 문제를 볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did that company’s stock fall after the audit?",
+          "meaning": "왜 그 회사 주가가 감사 후에 떨어졌어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The auditors reported material weaknesses, so investors lost confidence.",
+          "meaning": "감사인이 중대한 결함을 보고해서 투자자들이 신뢰를 잃었어."
+        }
+      ]
+    }
+  ]
+}

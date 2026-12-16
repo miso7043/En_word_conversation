@@ -1,0 +1,181 @@
+{
+  "title": "disclosures",
+  "description": [
+    "\"공개\", \"폭로\", \"공시\"라는 뜻의 명사입니다.",
+    "회사, 정부, 개인이 숨겨왔던 정보나 사실을 공식적으로 밝힐 때 씁니다.",
+    "주로 격식 있는 법률, 금융, 비즈니스 맥락에서 쓰이며, financial disclosures(재무 공시), legal disclosures(법적 고지)처럼 자주 함께 쓰입니다. 숨겨진 비밀을 드러낸다는 뉘앙스가 있을 수도 있고, 법적으로 요구되는 투명한 정보 공개라는 중립적인 의미일 수도 있습니다.",
+    "예: \"The company made several disclosures about its finances.\" (그 회사는 재무 상태에 대해 여러 가지를 공개했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "회사의 재무 공시를 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you read the company’s latest report?",
+          "meaning": "그 회사 최근 보고서 읽어봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the financial disclosures showed a big loss this year.",
+          "meaning": "응, 재무 공시를 보니 올해 큰 손실이 났더라."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "계약서에 작은 글씨로 적힌 고지를 볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is there so much small print in this contract?",
+          "meaning": "이 계약서에 왜 이렇게 작은 글씨가 많아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Those are the legal disclosures. They explain the risks and extra fees.",
+          "meaning": "그건 법적 고지 사항이야. 위험이랑 추가 수수료를 설명하는 거지."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "정치인의 비밀 폭로 뉴스를 볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you see the news about the mayor?",
+          "meaning": "시장에 대한 뉴스 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the recent disclosures about his spending shocked everyone.",
+          "meaning": "응, 그 사람 지출에 대한 최근 폭로가 모두를 놀라게 했어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "의사에게 건강 정보를 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should I tell my new doctor about my old injury?",
+          "meaning": "새 의사에게 예전 부상 얘기를 해야 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, honest disclosures help doctors give you the right treatment.",
+          "meaning": "응, 솔직하게 밝히는 게 의사가 올바른 치료를 하는 데 도움이 돼."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "집 구매 전 하자를 확인했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The seller didn’t mention the leaking roof. Is that allowed?",
+          "meaning": "집 판 사람이 지붕 누수 얘기를 안 했어. 그래도 되는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, sellers must make full disclosures about problems with the house.",
+          "meaning": "아니, 집 판 사람은 집 문제에 대해 전부 공개해야 해."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "회사 내부 고발 뉴스를 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "An employee shared secret documents with reporters. What happens now?",
+          "meaning": "직원이 비밀 문서를 기자들에게 넘겼대. 이제 어떻게 돼?"
+        },
+        {
+          "speaker": "B",
+          "text": "Those disclosures could lead to a big investigation.",
+          "meaning": "그 폭로 때문에 대대적인 조사가 시작될 수도 있어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "보험 가입 서류를 작성할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do I really need to list all my past illnesses on this form?",
+          "meaning": "이 서류에 과거 병을 전부 적어야 해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the insurance company requires complete disclosures before they approve you.",
+          "meaning": "응, 보험사는 승인하기 전에 모든 정보를 공개하라고 요구해."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "연구 논문의 이해관계 공개를 볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why does this paper list the authors’ funding sources?",
+          "meaning": "이 논문은 왜 저자들의 자금 출처를 적어놨어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Those disclosures show whether a company paid for the research.",
+          "meaning": "그 공개 사항은 기업이 연구비를 냈는지 보여주는 거야."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "면접에서 연봉을 물었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "They asked about my current salary. Should I tell them?",
+          "meaning": "지금 연봉을 물어보더라. 말해야 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "You don’t have to make salary disclosures if you don’t want to.",
+          "meaning": "원하지 않으면 연봉을 공개하지 않아도 돼."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "친구가 비밀을 털어놓았을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "She finally told me why she quit her job.",
+          "meaning": "그녀가 마침내 왜 회사를 그만뒀는지 말해줬어."
+        },
+        {
+          "speaker": "B",
+          "text": "Her disclosures were surprising, but I’m glad she trusted me.",
+          "meaning": "그녀가 털어놓은 얘기는 놀라웠지만, 나를 믿어줘서 고마워."
+        }
+      ]
+    }
+  ]
+}

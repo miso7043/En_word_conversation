@@ -1,0 +1,41 @@
+{
+  "title": "hit someone hard",
+  "description": [
+    "\"~에게 큰 타격을 주다\", \"~를 세게 후려치다\", \"~에게 크게 충격을 주다\"라는 뜻의 표현입니다.",
+    "말 그대로 사람을 세게 때릴 때도 쓰지만, 슬픔이나 경제적 어려움, 나쁜 소식 같은 일이 누군가에게 큰 충격이나 피해를 줄 때 더 자주 씁니다.",
+    "주로 \"The news hit me hard.\"처럼 무언가가 주어로 오고, \"be hit hard (by ~)\" 형태의 수동태로도 흔히 씁니다.",
+    "예: \"The loss of his job hit him hard.\" (실직은 그에게 큰 타격이었다.)"
+  ],
+  "conversations": [
+    {"id": 1, "title": "친구의 이별 소식을 들었을 때", "description": "", "lines": [
+      {"speaker": "A", "text": "How is Mike doing after the breakup?", "meaning": "Mike는 헤어지고 나서 좀 어때?"},
+      {"speaker": "B", "text": "Not great. It really hit him hard.", "meaning": "별로야. 그에게 정말 큰 충격이었어."}]},
+    {"id": 2, "title": "가게가 어려워졌을 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Is your restaurant still busy?", "meaning": "네 식당은 아직도 손님이 많아?"},
+      {"speaker": "B", "text": "Not anymore. The rising rent hit us hard.", "meaning": "이젠 아니야. 오른 임대료가 우리에게 큰 타격이었어."}]},
+    {"id": 3, "title": "반려동물을 떠나보낸 친구에게", "description": "", "lines": [
+      {"speaker": "A", "text": "Why is Emma so quiet these days?", "meaning": "Emma는 요즘 왜 이렇게 조용해?"},
+      {"speaker": "B", "text": "Losing her dog hit her hard.", "meaning": "강아지를 잃은 게 그녀에게 큰 충격이었어."}]},
+    {"id": 4, "title": "경기 침체 이야기를 할 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Which businesses suffered the most during the recession?", "meaning": "불황 때 어느 업종이 가장 힘들었어?"},
+      {"speaker": "B", "text": "Small shops were hit hard by it.", "meaning": "작은 가게들이 크게 타격을 입었어."}]},
+    {"id": 5, "title": "시험 결과를 받고 낙담했을 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Did you see your exam results?", "meaning": "시험 결과 봤어?"},
+      {"speaker": "B", "text": "Yeah. Failing the test hit me hard.", "meaning": "응. 시험에 떨어진 게 내겐 큰 충격이었어."}]},
+    {"id": 6, "title": "스포츠 경기에서 부상이 생겼을 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Why did the team play so badly?", "meaning": "그 팀은 왜 그렇게 못했대?"},
+      {"speaker": "B", "text": "Losing their star player to injury hit them hard.", "meaning": "스타 선수가 부상으로 빠진 게 팀에 큰 타격이었어."}]},
+    {"id": 7, "title": "이사 간 친구가 그리울 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Do you miss your best friend?", "meaning": "가장 친한 친구가 그립니?"},
+      {"speaker": "B", "text": "A lot. When she moved abroad, it hit me hard.", "meaning": "많이. 그 애가 해외로 이사 갔을 때 정말 크게 와닿았어."}]},
+    {"id": 8, "title": "자연재해 뉴스를 볼 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Which area suffered the most from the flood?", "meaning": "홍수로 어느 지역이 가장 큰 피해를 봤어?"},
+      {"speaker": "B", "text": "The coastal towns were hit the hardest.", "meaning": "해안 마을들이 가장 큰 타격을 입었어."}]},
+    {"id": 9, "title": "추운 날씨에 대해 말할 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Was the cold wave really that bad?", "meaning": "한파가 정말 그렇게 심했어?"},
+      {"speaker": "B", "text": "Yes, it hit farmers hard. Many crops were ruined.", "meaning": "응, 농민들에게 큰 타격이었어. 작물이 많이 망가졌거든."}]},
+    {"id": 10, "title": "복싱 경기를 보다가", "description": "", "lines": [
+      {"speaker": "A", "text": "What happened in the third round?", "meaning": "3라운드에 무슨 일이 있었어?"},
+      {"speaker": "B", "text": "He hit his opponent hard with a left hook, and the crowd went wild.", "meaning": "그가 왼쪽 훅으로 상대를 세게 가격하자 관중이 열광했어."}]}
+  ]
+}

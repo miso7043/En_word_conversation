@@ -1,0 +1,351 @@
+{
+  "title": "way (adverb & idioms)",
+  "description": [
+    "부사/관용구: 훨씬, 엄청나게, 너무 (비교급이나 전치사·부사 앞에서 정도를 강하게 강조할 때 사용)",
+    "일상 회화에서 원어민들이 압도적으로 자주 쓰는 구어체 강조 표현으로, '훨씬 더 ~한', '너무 지나치게 ~한', '저 멀리 ~에' 등의 뉘앙스를 생생하게 전달합니다.",
+    "격식 있는 자리에서는 'much', 'far', 'significantly'를 쓰지만, 캐주얼한 대화에서는 'way'를 써야 훨씬 자연스럽고 감정이 실린 느낌을 줍니다.",
+    "대표 예문: This new method is way better and way easier than the old one. (이 새로운 방식이 예전 것보다 훨씬 더 낫고 훨씬 더 쉬워.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "way better - 훨씬 더 나은 성능 비교하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How do you like your new laptop compared to your old one?",
+          "meaning": "예전 노트북이랑 비교해서 새 노트북은 어때?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, it's way better. The battery lasts twice as long and it doesn't overheat at all.",
+          "meaning": "오, 훨씬 더 좋아. 배터리도 두 배는 오래가고 발열도 전혀 없어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "way better - 개선된 음식 맛 칭찬하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I added a pinch of smoked paprika to the sauce this time. Can you tell the difference?",
+          "meaning": "이번엔 소스에 훈제 파프리카 가루를 한 꼬집 넣었는데, 차이가 느껴져?"
+        },
+        {
+          "speaker": "B",
+          "text": "Definitely! It tastes way better now—much richer and more flavorful.",
+          "meaning": "확실히! 지금이 훨씬 더 맛있어. 풍미가 훨씬 깊고 진해졌네."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "way more - 훨씬 더 많은 시간 소요 토로하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you manage to finish editing the video last night?",
+          "meaning": "어젯밤에 영상 편집 다 끝냈어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not even close. It took way more time than I originally expected.",
+          "meaning": "어림도 없지. 내가 원래 예상했던 것보다 시간이 훨씬 더 많이 걸렸어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "way more - 훨씬 더 많은 인파에 놀라기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I thought Tuesday mornings would be quiet at the museum.",
+          "meaning": "화요일 오전이면 박물관이 한산할 줄 알았는데."
+        },
+        {
+          "speaker": "B",
+          "text": "Me too, there are way more people here today than on the weekend!",
+          "meaning": "나도 그래, 오늘 주말보다 사람이 훨씬 더 많네!"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "way less - 훨씬 더 적은 스트레스 만족해하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How's the new remote job treating you so far?",
+          "meaning": "새로 시작한 재택근무는 지금까지 어때?"
+        },
+        {
+          "speaker": "B",
+          "text": "I love it. Without the daily commute, I feel way less stressed.",
+          "meaning": "너무 좋아. 매일 출퇴근을 안 하니까 스트레스를 훨씬 덜 받아."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "way less - 훨씬 더 저렴한 비용 비교하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we book a hotel or rent an apartment for our trip?",
+          "meaning": "이번 여행 때 호텔을 예약할까, 아니면 아파트를 빌릴까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Renting an apartment costs way less, especially if we cook breakfast ourselves.",
+          "meaning": "아파트를 빌리는 게 돈이 훨씬 덜 들어, 특히 우리가 직접 아침을 해 먹으면 말이지."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "way easier - 훨씬 더 쉬운 방법 알려주기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I've been copying and pasting these numbers into the spreadsheet for an hour.",
+          "meaning": "한 시간째 이 숫자들을 스프레드시트에 복사해서 붙여넣고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "Stop doing it manually! Using a simple formula makes it way easier.",
+          "meaning": "수작업 그만해! 간단한 수식 하나만 쓰면 훨씬 더 쉬워져."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "way easier - 훨씬 더 수월한 주차 경험 말하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Was it hard to find a parking spot downtown?",
+          "meaning": "시내에서 주차 자리 찾기 어려웠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Actually, it was way easier than usual because of the rain.",
+          "meaning": "사실 비가 와서 그런지 평소보다 훨씬 더 수월했어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "way too - 너무 과한 매운맛에 당황하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How's the curry? I asked the chef to make it extra spicy for you.",
+          "meaning": "카레 어때? 내가 셰프한테 너 주려고 아주 맵게 해달라고 부탁했거든."
+        },
+        {
+          "speaker": "B",
+          "text": "Whoa, this is way too spicy for me! Pass me some water, please.",
+          "meaning": "우와, 이건 나한테 너무 맵다! 물 좀 건네줘."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "way too - 너무 비싼 가격에 구매 포기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you going to buy that leather jacket we saw earlier?",
+          "meaning": "아까 봤던 그 가죽 재킷 살 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it's way too expensive for my budget right now.",
+          "meaning": "아니, 지금 내 예산에는 너무 비싸."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "way ahead - 일정보다 훨씬 앞서 나가는 진행 상황 공유하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you worried about meeting Friday's deadline for the presentation?",
+          "meaning": "금요일 발표 마감일 맞추는 거 걱정되지 않아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not at all. Our team is way ahead of schedule, so we're just polishing the slides now.",
+          "meaning": "전혀. 우리 팀이 일정보다 훨씬 앞서 있어서 지금은 그냥 슬라이드 다듬기만 하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "way ahead - 시대를 훨씬 앞서간 기술 평가하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I can't believe this movie came out in 1999. The visual effects still look amazing.",
+          "meaning": "이 영화가 1999년에 나왔다는 게 믿기지 않아. 시각 효과가 여전히 대단해 보이네."
+        },
+        {
+          "speaker": "B",
+          "text": "I know right? The director was way ahead of his time.",
+          "meaning": "내 말이. 그 감독이 시대를 훨씬 앞서갔던 거지."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "way behind - 진도가 훨씬 뒤처진 상황 걱정하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Want to grab drinks after class tonight?",
+          "meaning": "오늘 밤 수업 끝나고 한잔하러 갈래?"
+        },
+        {
+          "speaker": "B",
+          "text": "I wish I could, but I'm way behind on my reading assignments.",
+          "meaning": "나도 그러고 싶은데, 독서 과제가 너무 많이 밀려 있어."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "way behind - 한참 뒤처진 경쟁사 언급하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think our main competitor will launch a similar feature soon?",
+          "meaning": "우리 주요 경쟁사가 곧 비슷한 기능을 출시할 것 같아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Doubt it. They're still way behind us in AI integration.",
+          "meaning": "글쎄, 아닐걸. AI 통합 면에서는 걔네가 아직 우리보다 한참 뒤처져 있거든."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "way back - 아주 오래전 어린 시절 추억하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How long have you and Sarah been friends?",
+          "meaning": "너랑 사라는 친구가 된 지 얼마나 됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, we go way back! We've known each other since kindergarten.",
+          "meaning": "오, 우린 정말 오래된 사이야! 유치원 때부터 서로 알고 지냈거든."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "way back - 한참 전의 과거 시점 회상하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When was the last time you went skiing?",
+          "meaning": "마지막으로 스키 타러 갔던 게 언제야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Way back in college. I probably don't even remember how to stop anymore.",
+          "meaning": "아주 옛날 대학 시절이야. 아마 이제는 멈추는 법조차 기억 못 할걸."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "way off - 완전히 빗나간 추측 정정하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Let me guess—that vintage watch must have cost around five hundred dollars.",
+          "meaning": "내가 맞춰볼게. 저 빈티지 시계 한 500달러 정도 했겠지?"
+        },
+        {
+          "speaker": "B",
+          "text": "You're way off! I actually found it at a flea market for thirty bucks.",
+          "meaning": "완전 틀렸어! 사실 벼룩시장에서 30달러 주고 구한 거야."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "way off - 한참 잘못 들어선 길 알아차리기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you sure this highway leads to the airport?",
+          "meaning": "이 고속도로가 공항으로 가는 길 확실해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Hold on, let me check the GPS... Oh no, we're way off track!",
+          "meaning": "잠깐만, 내비게이션 좀 확인해 볼게... 오 이런, 우리 길 완전히 잘못 들었어!"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "no way - 믿기 힘든 소식에 놀라움 표현하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Guess what? I just won two front-row tickets to the concert!",
+          "meaning": "그거 알아? 나 방금 콘서트 맨 앞줄 티켓 두 장 당첨됐어!"
+        },
+        {
+          "speaker": "B",
+          "text": "No way! You're kidding me, right? That's awesome!",
+          "meaning": "말도 안 돼! 나 놀리는 거 아니지? 진짜 대박이다!"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "no way - 무리한 부탁 단호하게 거절하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you cover my shift on Sunday morning at 6 AM?",
+          "meaning": "일요일 아침 6시 내 근무 좀 대신 서줄 수 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No way! Sunday is my only day off this week.",
+          "meaning": "절대 안 돼! 이번 주에 내가 쉬는 날은 일요일 하루뿐이라고."
+        }
+      ]
+    }
+  ]
+}

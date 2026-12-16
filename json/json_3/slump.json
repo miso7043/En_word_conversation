@@ -1,0 +1,181 @@
+{
+  "title": "slump",
+  "description": [
+    "\"급락\", \"침체\", \"부진\"이라는 뜻의 명사이자 동사입니다.",
+    "주식, 판매, 경기 등이 크게 떨어지거나 나쁜 상태가 이어질 때 쓰이며, 사람이 축 처지는 자세에도 쓰입니다.",
+    "drop보다 강하고 부정적인 느낌이 있으며, be in a slump, a slump in sales 같은 형태로 자주 쓰입니다.",
+    "예: \"Asian stocks slumped sharply on Tuesday.\" (아시아 증시가 화요일에 급락했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "아시아 증시가 급락할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What happened to Asian markets today?",
+          "meaning": "오늘 아시아 시장에 무슨 일이 있었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Asian stocks slumped sharply amid concerns over export controls.",
+          "meaning": "수출 통제에 대한 우려 속에 아시아 증시가 급락했어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "판매가 부진할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the company cutting its advertising budget?",
+          "meaning": "회사가 왜 광고 예산을 줄이고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It’s trying to recover from a long sales slump.",
+          "meaning": "오랜 판매 부진에서 회복하려고 하는 중이야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "주택 시장이 침체될 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "House prices keep falling in our area.",
+          "meaning": "우리 지역 집값이 계속 떨어지고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "The housing slump is worse than many people expected.",
+          "meaning": "주택 시장 침체가 많은 사람이 예상한 것보다 심각해."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "선수가 부진에 빠졌을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "He hasn’t scored a goal in ten games.",
+          "meaning": "그는 열 경기에서 골을 넣지 못했어."
+        },
+        {
+          "speaker": "B",
+          "text": "Every player goes through a slump sometimes.",
+          "meaning": "모든 선수는 가끔 부진을 겪어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "실적 발표 후 주가가 떨어질 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did the company’s shares fall so much?",
+          "meaning": "회사 주가가 왜 그렇게 많이 떨어졌어?"
+        },
+        {
+          "speaker": "B",
+          "text": "They slumped after the company reported weak earnings.",
+          "meaning": "회사가 부진한 실적을 발표한 뒤 주가가 급락했어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "경기 침체로 일자리가 줄 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "It’s getting harder to find a job these days.",
+          "meaning": "요즘 일자리를 찾기가 점점 어려워지고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "The economic slump has hit small businesses especially hard.",
+          "meaning": "경기 침체가 특히 중소기업에 큰 타격을 줬어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "성적이 떨어졌을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My grades have dropped a lot this semester.",
+          "meaning": "이번 학기에 성적이 많이 떨어졌어."
+        },
+        {
+          "speaker": "B",
+          "text": "You’re in a slump, but you can turn things around.",
+          "meaning": "부진한 시기일 뿐이야. 다시 회복할 수 있어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "지쳐서 의자에 주저앉을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You look completely exhausted.",
+          "meaning": "완전히 지쳐 보여."
+        },
+        {
+          "speaker": "B",
+          "text": "I am. I just want to slump into a chair and rest.",
+          "meaning": "맞아. 그냥 의자에 털썩 주저앉아서 쉬고 싶어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "실망해서 어깨가 처질 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did she get the job she wanted?",
+          "meaning": "그녀가 원하던 직장에 합격했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No. Her shoulders slumped when she read the email.",
+          "meaning": "아니. 이메일을 읽고 그녀의 어깨가 축 처졌어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "수요가 급감할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are people still buying new smartphones?",
+          "meaning": "사람들이 아직도 새 스마트폰을 사고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Demand has slumped, so companies are offering big discounts.",
+          "meaning": "수요가 급감해서 회사들이 큰 할인을 제공하고 있어."
+        }
+      ]
+    }
+  ]
+}

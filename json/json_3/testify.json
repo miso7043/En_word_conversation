@@ -1,0 +1,181 @@
+{
+  "title": "testify",
+  "description": [
+    "\"증언하다\", \"입증하다\", \"증명하다\"라는 뜻의 동사입니다.",
+    "주로 법정에서 증인이 선서하고 사실을 말할 때 쓰며, 어떤 사실이나 자질을 보여줄 때도 사용됩니다.",
+    "testify in court, testify against someone, testify to something 같은 형태로 자주 쓰이고, 격식 있는 표현입니다.",
+    "예: \"She testified against her former boss.\" (그녀는 전 상사에게 불리한 증언을 했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "법정에서 증언할 차례일 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you nervous about tomorrow?",
+          "meaning": "내일 일 때문에 긴장돼?"
+        },
+        {
+          "speaker": "B",
+          "text": "A little. I have to testify in court for the first time.",
+          "meaning": "조금. 처음으로 법정에서 증언해야 하거든."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "목격자가 증언했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did the trial go today?",
+          "meaning": "오늘 재판은 어떻게 됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "A witness testified that she saw him near the scene.",
+          "meaning": "한 목격자가 현장 근처에서 그를 봤다고 증언했어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "누군가에게 불리하게 증언할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Would you really speak against your own partner?",
+          "meaning": "정말로 네 동업자에게 불리하게 말할 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I don’t want to, but I agreed to testify against him.",
+          "meaning": "그러고 싶진 않지만, 그에게 불리하게 증언하기로 했어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "의회 청문회에 출석할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the CEO in Washington this week?",
+          "meaning": "CEO가 이번 주에 왜 워싱턴에 가 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "He’s scheduled to testify before Congress on Thursday.",
+          "meaning": "목요일에 의회 앞에서 증언할 예정이래."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "증언을 거부할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the suspect answer the lawyer’s questions?",
+          "meaning": "용의자가 변호사의 질문에 답했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, he refused to testify and stayed silent.",
+          "meaning": "아니, 증언을 거부하고 침묵했어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "성공이 노력을 입증할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Her business is doing incredibly well now.",
+          "meaning": "그녀의 사업이 지금 엄청 잘되고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "That really testifies to her hard work and patience.",
+          "meaning": "그건 정말 그녀의 노력과 인내심을 입증하는 거야."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "전문가가 증언하고 있을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who’s speaking in the courtroom right now?",
+          "meaning": "지금 법정에서 말하고 있는 사람은 누구야?"
+        },
+        {
+          "speaker": "B",
+          "text": "A doctor is testifying about the victim’s injuries.",
+          "meaning": "의사가 피해자의 부상에 대해 증언하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "여러 번 증언한 경험이 있을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You seem very calm for a witness.",
+          "meaning": "증인치고는 아주 차분해 보여."
+        },
+        {
+          "speaker": "B",
+          "text": "I’ve testified in similar cases several times before.",
+          "meaning": "비슷한 사건에서 전에 몇 번 증언한 적이 있어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "건물의 역사가 보여주는 것",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This old library is still in perfect condition.",
+          "meaning": "이 오래된 도서관이 여전히 완벽한 상태야."
+        },
+        {
+          "speaker": "B",
+          "text": "It testifies to how well it was built a hundred years ago.",
+          "meaning": "백 년 전에 얼마나 잘 지어졌는지를 보여주는 거지."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "내일 증언하겠다고 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you going to tell the judge what you saw?",
+          "meaning": "본 것을 판사에게 말할 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I’ll testify tomorrow and tell the truth.",
+          "meaning": "응, 내일 증언해서 진실을 말할 거야."
+        }
+      ]
+    }
+  ]
+}

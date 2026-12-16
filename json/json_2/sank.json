@@ -1,0 +1,181 @@
+{
+  "title": "sank",
+  "description": [
+    "동사 (sink의 과거형) — (물속으로) 가라앉다, 침몰하다; (가격·가치·수준 등이) 하락하다, 떨어지다; (몸을) 털썩 주저앉히다; (마음·기분이) 철렁 내려앉다",
+    "단순히 물리적으로 물 아래로 가라앉는 것뿐만 아니라, 수치나 기분이 급격히 떨어지거나 소파·의자 등에 몸을 깊숙이 파묻는 상황까지 폭넓게 쓰이는 핵심 불규칙 동사(sink - sank - sunk)의 과거형입니다.",
+    "과거분사형인 'sunk'와 혼동하기 쉬우나, 'sank'는 단독으로 과거 시제 서술어로 쓰이고 'sunk'는 완료형(have sunk)이나 수동태(was sunk), 혹은 명사를 꾸미는 형용사적 용법으로 쓰입니다.",
+    "My heart sank when I saw the missed call from my boss. (상사에게서 온 부재중 전화를 보았을 때 내 마음이 철렁 내려앉았다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "배의 침몰에 관한 뉴스 이야기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you hear about the cargo ship caught in the storm last night?",
+          "meaning": "어젯밤 폭풍우에 휩쓸린 화물선 소식 들었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I heard it hit a reef and sank within an hour, though thankfully the crew was rescued.",
+          "meaning": "응, 암초에 부딪혀서 한 시간 만에 가라앉았다고 들었어. 다행히 선원들은 구조됐지만 말이야."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "시험 결과를 확인하고 마음이 철렁한 상황",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You looked really pale when you checked your email earlier. What happened?",
+          "meaning": "아까 이메일 확인할 때 얼굴이 엄청 창백해 보이던데, 무슨 일 있었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "My heart sank the moment I saw my final exam score. I barely missed the passing grade.",
+          "meaning": "기말고사 점수를 본 순간 마음이 철렁 내려앉았어. 간발의 차로 합격 기준에 못 미쳤거든."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "퇴근 후 소파에 털썩 주저앉는 모습",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You must be exhausted after working a twelve-hour shift.",
+          "meaning": "12시간 교대 근무하고 나서 정말 녹초가 됐겠다."
+        },
+        {
+          "speaker": "B",
+          "text": "I totally was. As soon as I got home, I sank into the sofa and didn't move for an hour.",
+          "meaning": "완전 그랬지. 집에 도착하자마자 소파에 털썩 주저앉아서 한 시간 동안 꼼짝도 안 했어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "주식 시장 급락에 대한 대화",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did tech stocks perform after the interest rate announcement?",
+          "meaning": "금리 발표 이후 기술주들은 어떻게 움직였어?"
+        },
+        {
+          "speaker": "B",
+          "text": "They sank sharply right after the news came out, wiping out last week's gains.",
+          "meaning": "소식이 나오자마자 급락해서 지난주 상승분을 다 까먹었어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "진흙탕에 발이 푹 빠진 경험",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are your hiking boots completely covered in mud?",
+          "meaning": "등산화가 왜 온통 진흙투성이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I stepped off the trail after the rain, and my boots sank right into the soft ground.",
+          "meaning": "비 온 뒤에 등산로를 살짝 벗어났다가 부츠가 무른 땅속으로 푹 빠져버렸거든."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "해가 지평선 너머로 지는 풍경 묘사",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you get any good photos at the beach yesterday?",
+          "meaning": "어제 해변에서 멋진 사진 좀 건졌어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, the sky turned deep orange just as the sun sank below the horizon.",
+          "meaning": "응, 해가 수평선 너머로 막 가라앉을 때 하늘이 짙은 주황빛으로 물들었어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "실망감에 목소리가 가라앉은 친구",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did Mark react when you told him the concert was canceled?",
+          "meaning": "콘서트가 취소됐다고 말했을 때 마크 반응이 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "His voice sank to a whisper, and he just stared at his ticket in disbelief.",
+          "meaning": "목소리가 속삭이듯 푹 가라앉더니 믿기지 않는다는 듯 티켓만 멍하니 바라보더라."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "물수제비 돌이 바로 가라앉은 상황",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How many skips did you get with that flat stone?",
+          "meaning": "그 납작한 돌로 물수제비 몇 번이나 튕겼어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Zero. I threw it at the wrong angle, so it sank straight to the bottom.",
+          "meaning": "한 번도 못 튕겼어. 각도를 잘못 던져서 바닥으로 곧장 가라앉아 버렸거든."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "치아가 과자에 푹 들어가는 느낌 표현",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How is that homemade brownie I brought?",
+          "meaning": "내가 가져온 수제 브라우니 어때?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's amazing! My teeth sank right into the fudgy center.",
+          "meaning": "정말 끝내줘! 이가 쫀득한 속살로 푹 들어가네."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "프로젝트에 막대한 자금을 쏟아부은 이야기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the company hesitant to shut down that failing app?",
+          "meaning": "회사가 왜 그 실패한 앱을 중단하는 걸 망설이는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because they sank millions of dollars into developing it over the past three years.",
+          "meaning": "지난 3년 동안 그걸 개발하는 데 수백만 달러를 쏟아부었기 때문이지."
+        }
+      ]
+    }
+  ]
+}

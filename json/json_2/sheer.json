@@ -1,0 +1,101 @@
+{
+  "title": "sheer",
+  "description": [
+    "\"순전한\", \"완전한\", \"아주 얇은\", \"가파른\"이라는 뜻의 형용사입니다.",
+    "어떤 감정이나 양, 크기를 강조할 때, 또는 천이 비칠 만큼 얇거나 절벽이 거의 수직일 때 씁니다.",
+    "명사 앞에 붙어 \"그저 ~만으로\", \"그야말로 ~\"처럼 강조하는 역할을 하며(sheer luck, sheer size), 천에 쓰면 \"비치는\", 절벽에 쓰면 \"깎아지른 듯한\"이라는 뜻이 됩니다.",
+    "예: \"He won by sheer luck.\" (그는 순전히 운으로 이겼다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "시험에 합격한 이유를 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How did you pass the exam without studying?", "meaning": "공부도 안 하고 어떻게 시험에 붙었어?" },
+        { "speaker": "B", "text": "Honestly, it was sheer luck. I guessed on most of the questions.", "meaning": "솔직히 순전히 운이었어. 대부분 찍었거든." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "건물의 크기에 놀랐을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What did you think of the new stadium?", "meaning": "새 경기장 어땠어?" },
+        { "speaker": "B", "text": "I was stunned by the sheer size of it. It’s absolutely massive.", "meaning": "그 크기 자체에 압도당했어. 정말 어마어마해." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "쇼핑하며 옷감을 고를 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Do you like this blouse for the party?", "meaning": "파티에 입을 블라우스로 이거 어때?" },
+        { "speaker": "B", "text": "It’s pretty, but the fabric is too sheer. You’d need something under it.", "meaning": "예쁜데 옷감이 너무 비쳐. 안에 뭘 받쳐 입어야겠다." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "등산 중 절벽을 마주했을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did we stop here?", "meaning": "우리 왜 여기서 멈춘 거야?" },
+        { "speaker": "B", "text": "Look at that sheer cliff ahead. We can’t climb it without ropes.", "meaning": "앞에 저 깎아지른 절벽 좀 봐. 로프 없이는 못 올라가." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "직장에서 업무량에 지쳤을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You look exhausted. What’s going on?", "meaning": "너 완전 지쳐 보여. 무슨 일이야?" },
+        { "speaker": "B", "text": "The sheer volume of emails this week is driving me crazy.", "meaning": "이번 주 이메일의 그 어마어마한 양 때문에 미치겠어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "영화를 보고 느낀 감정을 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why were you crying during the movie?", "meaning": "영화 보면서 왜 울었어?" },
+        { "speaker": "B", "text": "I cried out of sheer joy when the family finally reunited.", "meaning": "가족이 마침내 재회했을 때 순전한 기쁨에 눈물이 났어." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "무례한 행동에 화가 났을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did he really say that to your boss?", "meaning": "그 사람이 정말 네 상사한테 그렇게 말했어?" },
+        { "speaker": "B", "text": "Yes! It was sheer stupidity, and he’s going to regret it.", "meaning": "응! 완전 어리석은 짓이었고, 후회하게 될 거야." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "여행 중 폭포를 구경할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Can you believe how tall this waterfall is?", "meaning": "이 폭포가 얼마나 높은지 믿어져?" },
+        { "speaker": "B", "text": "The water drops down a sheer wall of rock. It’s breathtaking.", "meaning": "물이 거의 수직인 바위벽을 타고 떨어지네. 숨이 멎을 정도야." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "끈기로 목표를 이뤘을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How did you finally finish the marathon?", "meaning": "마라톤을 어떻게 결국 완주했어?" },
+        { "speaker": "B", "text": "By sheer determination. My legs wanted to quit at mile twenty.", "meaning": "순전히 의지로. 20마일에서는 다리가 포기하고 싶어 했거든." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "커튼을 고를 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Should we get blackout curtains for the bedroom?", "meaning": "침실에는 암막 커튼을 달까?" },
+        { "speaker": "B", "text": "Let’s get sheer ones for the living room so the sunlight can come through.", "meaning": "거실에는 햇빛이 들어오게 얇게 비치는 걸로 하자." }
+      ]
+    }
+  ]
+}

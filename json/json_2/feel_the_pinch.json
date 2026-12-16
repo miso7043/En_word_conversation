@@ -1,0 +1,41 @@
+{
+  "title": "feel the pinch",
+  "description": [
+    "\"경제적 어려움을 체감하다\", \"쪼들리다\", \"타격을 실감하다\"라는 뜻의 관용 표현입니다.",
+    "물가 상승, 수입 감소, 비용 증가 때문에 돈 사정이 빠듯해져 그 영향을 몸으로 느끼기 시작할 때 씁니다.",
+    "pinch는 원래 \"꼬집다\"라는 뜻이며, 주로 \"feel the pinch\" 형태로 쓰고 \"be feeling the pinch\"처럼 진행형으로도 자주 씁니다.",
+    "예: \"Many families are feeling the pinch as prices rise.\" (물가가 오르면서 많은 가정이 살림이 쪼들리고 있다.)"
+  ],
+  "conversations": [
+    {"id": 1, "title": "장바구니 물가가 올랐을 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Groceries seem so expensive lately.", "meaning": "요즘 장보기 물가가 너무 비싼 것 같아."},
+      {"speaker": "B", "text": "I know. Everyone is starting to feel the pinch.", "meaning": "맞아. 다들 살림이 빠듯해지기 시작했어."}]},
+    {"id": 2, "title": "월급은 그대로인데 지출이 늘었을 때", "description": "", "lines": [
+      {"speaker": "A", "text": "You stopped buying coffee every morning?", "meaning": "매일 아침 커피 사 먹던 걸 끊었어?"},
+      {"speaker": "B", "text": "Yeah, my salary hasn't changed, but I'm feeling the pinch.", "meaning": "응, 월급은 그대로인데 돈이 쪼들려."}]},
+    {"id": 3, "title": "대출 금리가 올랐을 때", "description": "", "lines": [
+      {"speaker": "A", "text": "How are you handling the higher interest rates?", "meaning": "금리가 오른 건 어떻게 감당하고 있어?"},
+      {"speaker": "B", "text": "Honestly, we're feeling the pinch every time the loan payment is due.", "meaning": "솔직히 대출 상환일마다 부담이 확 느껴져."}]},
+    {"id": 4, "title": "가게 매출이 줄었을 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Is business still good at your shop?", "meaning": "네 가게는 여전히 장사가 잘돼?"},
+      {"speaker": "B", "text": "Not really. Fewer customers means we're feeling the pinch.", "meaning": "별로. 손님이 줄어서 우리도 타격을 느끼고 있어."}]},
+    {"id": 5, "title": "겨울철 난방비 이야기", "description": "", "lines": [
+      {"speaker": "A", "text": "Did your heating bill go up this winter?", "meaning": "올겨울에 난방비가 올랐어?"},
+      {"speaker": "B", "text": "A lot. Retirees on fixed incomes really feel the pinch.", "meaning": "많이. 고정 수입으로 사는 은퇴자들은 특히 부담이 커."}]},
+    {"id": 6, "title": "대학생의 용돈이 빠듯할 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Why are you skipping the group dinner?", "meaning": "왜 단체 저녁 모임에 안 가?"},
+      {"speaker": "B", "text": "Tuition went up, and I'm feeling the pinch this semester.", "meaning": "등록금이 올라서 이번 학기엔 돈 사정이 빡빡해."}]},
+    {"id": 7, "title": "뉴스에서 경기 이야기를 할 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Which people are affected the most by inflation?", "meaning": "인플레이션 영향을 가장 많이 받는 사람들은 누구야?"},
+      {"speaker": "B", "text": "Low-income households feel the pinch first.", "meaning": "저소득층 가구가 제일 먼저 어려움을 체감해."}]},
+    {"id": 8, "title": "기름값이 올랐을 때", "description": "", "lines": [
+      {"speaker": "A", "text": "You're taking the bus to work now?", "meaning": "이제 버스로 출근해?"},
+      {"speaker": "B", "text": "Gas prices are crazy. Drivers are feeling the pinch.", "meaning": "기름값이 말도 안 돼. 운전자들이 부담을 느끼고 있어."}]},
+    {"id": 9, "title": "여행 계획을 줄일 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Are you still going on vacation this summer?", "meaning": "이번 여름에도 휴가 갈 거야?"},
+      {"speaker": "B", "text": "Probably a short trip. We've been feeling the pinch since the move.", "meaning": "아마 짧게 다녀올 것 같아. 이사하고 나서 돈이 빠듯하거든."}]},
+    {"id": 10, "title": "회사의 비용 절감 소식", "description": "", "lines": [
+      {"speaker": "A", "text": "Why did the company cut the year-end bonus?", "meaning": "회사가 왜 연말 보너스를 줄였대?"},
+      {"speaker": "B", "text": "Rising costs. Even big firms are starting to feel the pinch.", "meaning": "비용이 올라서. 대기업들도 어려움을 느끼기 시작했어."}]}
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "title": "scrutiny",
+  "description": [
+    "\"면밀한 검토\", \"엄격한 심사\", \"철저한 감시\"라는 뜻의 명사입니다.",
+    "정부, 언론, 은행 등이 사람이나 기업, 계획을 문제가 없는지 꼼꼼히 살필 때 주로 쓰입니다.",
+    "under scrutiny, face scrutiny, come under scrutiny 같은 형태로 자주 쓰이며, 의심이나 비판의 뉘앙스가 섞여 있습니다.",
+    "예: \"The company is under scrutiny for its accounting practices.\" (그 회사는 회계 관행 때문에 면밀한 조사를 받고 있다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "은행이 차입자를 더 엄격히 심사할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the loan taking so long to approve?",
+          "meaning": "대출 승인이 왜 이렇게 오래 걸려?"
+        },
+        {
+          "speaker": "B",
+          "text": "The bank is putting borrowers under more scrutiny than before.",
+          "meaning": "은행이 예전보다 차입자들을 더 엄격히 심사하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "정치인이 언론의 감시를 받을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The mayor looks stressed these days.",
+          "meaning": "시장이 요즘 스트레스를 많이 받는 것 같아."
+        },
+        {
+          "speaker": "B",
+          "text": "He’s been under intense media scrutiny since the scandal broke.",
+          "meaning": "스캔들이 터진 뒤로 언론의 집중적인 감시를 받고 있거든."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "회사의 회계가 조사받을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did the company’s stock price fall today?",
+          "meaning": "회사 주가가 오늘 왜 떨어졌어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Its accounting practices have come under scrutiny.",
+          "meaning": "회계 관행이 면밀한 조사 대상이 됐어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "정부 지출을 꼼꼼히 따질 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Taxpayers want to know where the money went.",
+          "meaning": "납세자들은 돈이 어디에 쓰였는지 알고 싶어 해."
+        },
+        {
+          "speaker": "B",
+          "text": "Public spending should always face close scrutiny.",
+          "meaning": "공공 지출은 항상 면밀한 검토를 받아야 해."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "채용 과정에서 이력을 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "They asked me about every job I’ve ever had.",
+          "meaning": "지금까지 했던 모든 직장에 대해 물어보더라."
+        },
+        {
+          "speaker": "B",
+          "text": "Senior positions usually come with a lot of scrutiny.",
+          "meaning": "고위직은 보통 엄격한 심사를 거치거든."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "연구 결과가 검증받을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Other scientists are questioning her findings.",
+          "meaning": "다른 과학자들이 그녀의 연구 결과에 의문을 제기하고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "That’s normal. New research needs scientific scrutiny.",
+          "meaning": "정상적인 일이야. 새로운 연구는 과학적인 검증이 필요하거든."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "유명인이 대중의 시선을 받을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "She deleted all her social media posts.",
+          "meaning": "그녀가 소셜 미디어 게시물을 전부 지웠어."
+        },
+        {
+          "speaker": "B",
+          "text": "She probably got tired of the constant public scrutiny.",
+          "meaning": "끊임없는 대중의 감시에 지쳤을 거야."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "기업 합병이 규제 당국의 검토를 받을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Will the merger go through this year?",
+          "meaning": "합병이 올해 안에 성사될까?"
+        },
+        {
+          "speaker": "B",
+          "text": "It’s hard to say. The deal is facing regulatory scrutiny.",
+          "meaning": "말하기 어려워. 그 거래가 규제 당국의 면밀한 검토를 받고 있거든."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "경찰의 행동이 조사받을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "People are angry about how the arrest was handled.",
+          "meaning": "사람들이 체포 과정에 대해 분노하고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "The police department is now under scrutiny.",
+          "meaning": "경찰서가 지금 조사를 받고 있어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "계획을 자세히 검토해야 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The budget proposal looks fine to me.",
+          "meaning": "예산안이 내 보기엔 괜찮아 보여."
+        },
+        {
+          "speaker": "B",
+          "text": "Let’s give it more scrutiny before we approve it.",
+          "meaning": "승인하기 전에 더 면밀히 검토해 보자."
+        }
+      ]
+    }
+  ]
+}

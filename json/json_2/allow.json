@@ -1,0 +1,182 @@
+
+{
+  "title": "allow",
+  "description": [
+    "동사: '허락하다, 가능하게 하다'",
+    "사람이 허락하는 의미로도 쓰이지만, 뉴스나 일상회화에서는 일정(schedule), 시간(time), 예산(budget), 상황(circumstances) 등이 어떤 행동을 가능하게 한다는 의미로 매우 자주 사용됩니다.",
+    "이 경우 allow는 '허락하다'보다 '여건이 되다', '가능하다', '시간이 나다' 정도로 해석하는 것이 자연스럽습니다.",
+    "If your schedule allows you to wake up naturally, that's the best thing. (일정상 자연스럽게 잠에서 깰 수 있다면 그게 가장 좋다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "회의 일정 잡기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you join the project meeting tomorrow afternoon?",
+          "meaning": "내일 오후 프로젝트 회의에 참석할 수 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "If my schedule allows, I'll be there.",
+          "meaning": "일정이 괜찮으면 참석할게요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "여행 계획 세우기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Will you stay a few extra days after the conference?",
+          "meaning": "컨퍼런스 후에 며칠 더 머물 예정인가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I will if my budget allows.",
+          "meaning": "예산이 된다면 그렇게 할 거예요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "점심 약속 잡기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you have time for lunch today?",
+          "meaning": "오늘 점심 먹을 시간 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, if time allows.",
+          "meaning": "네, 시간이 되면요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "재택근무 요청",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I work from home on Friday?",
+          "meaning": "금요일에 재택근무해도 될까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, our policy allows that.",
+          "meaning": "네, 회사 규정상 가능합니다."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "아침 기상 이야기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What's the healthiest way to wake up?",
+          "meaning": "가장 건강하게 일어나는 방법은 뭘까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "If your schedule allows you to wake up naturally, that's ideal.",
+          "meaning": "일정상 자연스럽게 잠에서 깰 수 있다면 그게 가장 이상적이에요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "회의 시간 변경",
+      "description": "if time allows = 시간이 되면",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we go over the report one more time before the deadline?",
+          "meaning": "마감 전에 보고서를 한 번 더 검토할 수 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Of course. Let's meet at 4 — if time allows, we can cover everything.",
+          "meaning": "물론이죠. 4시에 만나요. 시간이 되면 전부 다 살펴볼 수 있을 거예요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "이사 계획",
+      "description": "if circumstances allow = 상황이 허락하면",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you still thinking about moving closer to the office?",
+          "meaning": "아직 회사 근처로 이사할 생각인가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I'll move next spring if circumstances allow.",
+          "meaning": "네, 상황이 허락한다면 내년 봄에 이사할 거예요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "주말 피크닉",
+      "description": "if weather allows = 날씨가 괜찮으면",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we plan the picnic in the park for Saturday?",
+          "meaning": "토요일에 공원 피크닉 계획을 잡을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sounds good. We'll eat outside if weather allows — otherwise we can eat in.",
+          "meaning": "좋아요. 날씨가 괜찮으면 밖에서 먹고, 아니면 안에서 먹으면 되죠."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "휴가 연장하기",
+      "description": "if your budget allows = 예산이 된다면",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you planning to visit any other cities during your trip?",
+          "meaning": "여행 중에 다른 도시도 방문할 계획인가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Maybe one more stop, if your budget allows — I mean, if mine does!",
+          "meaning": "예산이 된다면 한 곳 더 들를지도 몰라요. 제 예산이요, 물론!"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "아침 운동 습관",
+      "description": "if your schedule allows = 일정이 된다면",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How do you find time to exercise in the morning?",
+          "meaning": "아침에 운동할 시간을 어떻게 확보하세요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I go for a short run before work if my schedule allows.",
+          "meaning": "일정이 된다면 출근 전에 가볍게 러닝을 하러 가요."
+        }
+      ]
+    }
+  ]
+}

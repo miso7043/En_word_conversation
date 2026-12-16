@@ -1,0 +1,181 @@
+{
+  "title": "address",
+  "description": [
+    "\"주소\", \"연설\", \"(문제를) 다루다\", \"연설하다\"라는 뜻의 명사이자 동사입니다.",
+    "택배나 이메일처럼 사람·장소를 찾아가는 정보를 말할 때, 또는 문제나 우려를 해결하려고 다룰 때 쓰는 표현입니다.",
+    "동사 address는 deal with와 비슷하지만 더 공식적이고, 문제(problem, issue, concern)와 자주 어울립니다. 또 address someone as ~는 \"~라고 부르다\"라는 호칭 표현입니다.",
+    "예: \"We need to address this issue soon.\" (우리는 이 문제를 곧 다뤄야 합니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "택배 배송지를 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Could you confirm your delivery address?",
+          "meaning": "배송 주소를 확인해 주시겠어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. It's 1250 Maple Street, Springfield, IL 62704.",
+          "meaning": "네, 일리노이주 스프링필드의 메이플 스트리트 1250번지예요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "이메일 주소를 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I get your email address for the newsletter?",
+          "meaning": "뉴스레터 받으실 이메일 주소를 알려주시겠어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Of course. My email address is on my business card.",
+          "meaning": "물론이죠. 제 이메일 주소는 명함에 있어요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "졸업식에서 연설자를 소개할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who is going to address the graduates this year?",
+          "meaning": "올해는 누가 졸업생들에게 연설하나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The mayor will address them right after the opening song.",
+          "meaning": "시장님이 개회 노래 직후에 연설하실 거예요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "회의에서 불만 사항을 다룰 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Customers keep complaining about the late deliveries.",
+          "meaning": "고객들이 배송 지연에 대해 계속 불만을 제기하고 있어요."
+        },
+        {
+          "speaker": "B",
+          "text": "We need to address that problem at tomorrow’s meeting.",
+          "meaning": "내일 회의에서 그 문제를 다뤄야겠어요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "교수님을 어떻게 부를지 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How should I address your professor in an email?",
+          "meaning": "교수님께 이메일을 쓸 때 어떻게 호칭해야 할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Just address her as Dr. May. She’s quite formal.",
+          "meaning": "그냥 May 박사님이라고 부르세요. 꽤 격식을 차리는 분이거든요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "웹사이트가 열리지 않을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I can’t open the website you sent me.",
+          "meaning": "보내주신 웹사이트가 안 열려요."
+        },
+        {
+          "speaker": "B",
+          "text": "Check the web address again. You may have mistyped it.",
+          "meaning": "웹 주소를 다시 확인해 보세요. 오타가 났을 수도 있어요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "보고서 내용을 평가할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What did you think of the climate report?",
+          "meaning": "기후 보고서 어떻게 보셨어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "It addressed the problem of rising sea levels, but it offered few real solutions.",
+          "meaning": "해수면 상승 문제는 다뤘지만, 실질적인 해결책은 거의 없었어요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "이사 후 주소를 변경할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you updated your address at the bank yet?",
+          "meaning": "은행에 주소 변경하셨어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet. I’ll change my address this week, since I’ve just moved.",
+          "meaning": "아직이요. 막 이사해서 이번 주에 주소를 바꿀 거예요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "새 시스템에 대한 우려를 해소할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I’m still worried about the safety of the new system.",
+          "meaning": "저는 아직 새 시스템의 안전성이 걱정돼요."
+        },
+        {
+          "speaker": "B",
+          "text": "Don’t worry. The team has already addressed those concerns.",
+          "meaning": "걱정 마세요. 팀에서 이미 그 우려를 해결했어요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "대통령 연설을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you watch the president’s address last night?",
+          "meaning": "어젯밤 대통령 연설 보셨어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. His address on the economy was surprisingly clear.",
+          "meaning": "네, 경제에 관한 연설이 의외로 명확했어요."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "title": "amid",
+  "description": [
+    "전치사: ~하는 가운데, ~에 둘러싸여 (여러 요소나 상황 속에 놓여 있거나 진행되는 배경을 나타냄)",
+    "뉴스 기사, 칼럼, 비즈니스 보고서, 문학에서 분주하거나 혼란스럽거나 변화가 큰 상황 속에서 어떤 일이 벌어지는지 묘사할 때 자주 쓰이며, 일상 대화에서도 분위기를 살려 쓸 수 있습니다.",
+    "in the middle of는 구체적인 물리적 위치나 한창 진행 중인 동작에 더 흔히 쓰이고, surrounded by는 물리적으로 사방에 둘러싸인 느낌을 강하게 줍니다. amid는 추상적·복합적 상황이나 군중·소음 등 배경 요소들 사이에서 벌어지는 맥락에 자연스럽게 어울립니다.",
+    "대표 예문: Sales climbed amid fierce competition in the market. (시장의 치열한 경쟁 속에서도 매출이 올랐다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "출근길 혼잡 속 약속 시간 맞추기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you going to make it to the nine o'clock meeting?",
+          "meaning": "9시 회의에 제시간에 도착할 수 있을 것 같아?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm walking fast amid heavy rain and a huge crowd, so I'll be about five minutes late.",
+          "meaning": "폭우와 엄청난 인파 속에서 빠르게 걷고 있어서 5분 정도 늦을 것 같아."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "시장 불확실성 속 투자 판단 나누기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Would you buy tech stocks right now?",
+          "meaning": "지금 바로 기술주를 살 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm holding off amid all the interest rate uncertainty.",
+          "meaning": "금리 불확실성이 큰 상황이라 일단 관망하려고."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "이사 직후 짐 정리 고충 털어놓기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How's the new apartment feeling?",
+          "meaning": "새집은 좀 어때?"
+        },
+        {
+          "speaker": "B",
+          "text": "I haven't even found my coffee mug amid all these unpacked boxes.",
+          "meaning": "아직 뜯지도 않은 상자들 사이에서 내 머그컵조차 못 찾았어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "제품 출시 전 팀 내 긴장감 이야기하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Everyone seems on edge today.",
+          "meaning": "오늘 다들 좀 예민해 보이네."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, we're doing final QA amid tight deadlines and last-minute bug fixes.",
+          "meaning": "응, 빠듯한 마감과 막판 버그 수정 속에서 최종 품질 테스트를 진행 중이거든."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "시끌벅적한 카페에서 집중하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you actually focus in here?",
+          "meaning": "여기서 진짜 집중이 돼?"
+        },
+        {
+          "speaker": "B",
+          "text": "Surprisingly yes, once I put my headphones on amid the espresso machines chattering.",
+          "meaning": "놀랍게도 돼, 에스프레소 머신 소리가 요란한 속에서 헤드폰만 쓰면 말이야."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "글로벌 공급망 이슈 뉴스 요약하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are delivery times getting longer again?",
+          "meaning": "배송 기간이 왜 다시 길어지고 있대?"
+        },
+        {
+          "speaker": "B",
+          "text": "The article says shipping costs jumped amid port delays and fuel spikes.",
+          "meaning": "기사 보니까 항만 지연과 유가 급등 속에 운송비가 뛰었대."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "논문 작성 중 자료 정리하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you find the survey data from last spring?",
+          "meaning": "지난봄 설문 데이터 찾았어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Finally pulled it up amid dozens of draft folders on my drive.",
+          "meaning": "드라이브에 초안 폴더 수십 개 속에서 겨우 찾아냈어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "야외 공연 취소 소식 전하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the park concert still happening tonight?",
+          "meaning": "오늘 밤 공원 콘서트 예정대로 열려?"
+        },
+        {
+          "speaker": "B",
+          "text": "They canceled it amid lightning warnings and strong gusts.",
+          "meaning": "낙뢰 경보와 강한 돌풍 때문에 취소됐대."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "조용한 숲길 산책 소감 말하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You look way more relaxed than this morning.",
+          "meaning": "아침보다 훨씬 편안해 보인다."
+        },
+        {
+          "speaker": "B",
+          "text": "Walking amid tall pine trees really clears my head.",
+          "meaning": "키 큰 소나무들 사이를 걸으니까 머리가 확 맑아지네."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "예산 삭감 속 신규 프로젝트 추진하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are we still launching the community app this quarter?",
+          "meaning": "이번 분기에 커뮤니티 앱 출시 그대로 가는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "We are, though we're scaling back features amid budget cuts.",
+          "meaning": "응, 예산 삭감 속에서 기능을 좀 축소해서 진행 중이야."
+        }
+      ]
+    }
+  ]
+}

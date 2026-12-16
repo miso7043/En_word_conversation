@@ -1,0 +1,181 @@
+{
+  "title": "lead time",
+  "description": [
+    "명사: '(작업·주문·프로젝트 시작 전까지의) 리드 타임, 소요 기간, 준비 기간'",
+    "어떤 일이 시작되거나 완료되기까지 걸리는 전체 대기/준비 시간(예: 주문 후 배송까지 걸리는 시간, 출시 전 준비 기간, 면접 후 결과 발표까지의 기간)을 가리킵니다.",
+    "비즈니스·물류·프로젝트 관리에서 자주 쓰이며, 'short/long lead time' 형태로 기간이 짧거나 길다는 점을 강조합니다. 시간 자체를 뜻할 때는 불가산명사로 쓰이거나 'a long lead time'처럼 관용적 표현으로 쓰입니다.",
+    "We need to order the raw materials early because the supplier has a six-week lead time. (공급업체의 리드 타임이 6주라서 원자재를 일찍 주문해야 해.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "해외 배송 소요일 확인하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When will the custom parts arrive at our warehouse?",
+          "meaning": "맞춤 제작 부품은 언제 우리 창고에 도착할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The vendor quoted a three-week lead time, so expect them late next month.",
+          "meaning": "업체에서 리드 타임이 3주 걸린다고 했으니 다음 달 말쯤 도착할 거예요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "신제품 출시 준비 기간 조율",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we launch the campaign two weeks earlier than planned?",
+          "meaning": "캠페인을 계획보다 2주 일찍 시작할 수 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Probably not—design approval and ad review need enough lead time.",
+          "meaning": "어려울 것 같아요. 디자인 승인과 광고 심의에 충분한 준비 기간이 필요하거든요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "인쇄물 제작 일정 문의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much lead time does the print shop need for 5,000 brochures?",
+          "meaning": "브로셔 5,000부를 인쇄하는 데 인쇄소 쪽 준비 기간이 얼마나 걸리나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Usually five business days once we finalize the layout.",
+          "meaning": "시안이 확정된 후 보통 영업일 기준으로 5일 정도 걸려요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "채용 면접 후 결과 대기 시간",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I had my final interview on Tuesday and haven't heard back yet.",
+          "meaning": "화요일에 최종 면접을 봤는데 아직 연락이 없네요."
+        },
+        {
+          "speaker": "B",
+          "text": "Don't worry too much—HR often has a long lead time before sending offers.",
+          "meaning": "너무 걱정 마세요. 인사팀이 오퍼를 보내기까지 시간이 꽤 걸리는 경우가 많거든요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "성수기 재고 확보 계획",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are we placing holiday inventory orders already?",
+          "meaning": "왜 벌써 연말 성수기 재고 주문을 넣는 거예요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because shipping lead times double during peak season.",
+          "meaning": "성수기에는 배송 리드 타임이 두 배로 늘어나기 때문이에요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "행사 대관 예약 시기 상담",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is calling the venue three months ahead enough?",
+          "meaning": "행사장에는 세 달 전에 연락해도 충분할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "For a weekend event, you'll want a longer lead time than that.",
+          "meaning": "주말 행사라면 그보다 더 여유 있게 일찍 예약하는 게 좋아요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "소프트웨어 기능 개발 일정",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How long is the lead time from spec sign-off to beta release?",
+          "meaning": "기획 확정부터 베타 출시까지 걸리는 기간이 어느 정도인가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "About four weeks, including QA testing and bug fixes.",
+          "meaning": "QA 테스트와 버그 수정까지 포함해서 약 4주 정도예요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "공급망 리스크 줄이기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We keep running out of this component right before assembly.",
+          "meaning": "조립 직전마다 이 부품 재고가 자꾸 떨어지네요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's factor in a buffer for lead time and reorder earlier.",
+          "meaning": "소요 기간에 여유분을 반영해서 주문을 더 일찍 넣도록 합시다."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "비자 발급 소요 기간 질문",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When should I submit my visa application for the conference?",
+          "meaning": "컨퍼런스 참석용 비자 신청서는 언제 제출하는 게 좋을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Check the embassy's current lead time and apply at least a month early.",
+          "meaning": "대사관의 현재 소요 기간을 확인하고 최소 한 달 전에는 신청하세요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "리드 타임 단축 개선 논의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our customer onboarding takes nearly three weeks right now.",
+          "meaning": "지금 우리 고객 온보딩 절차가 거의 3주나 걸려요."
+        },
+        {
+          "speaker": "B",
+          "text": "If we automate account setup, we can cut that lead time in half.",
+          "meaning": "계정 설정을 자동화하면 그 소요 기간을 절반으로 줄일 수 있어요."
+        }
+      ]
+    }
+  ]
+}

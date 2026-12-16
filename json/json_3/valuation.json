@@ -1,0 +1,181 @@
+{
+  "title": "valuation",
+  "description": [
+    "\"평가\", \"가치 평가\", \"산정\"이라는 뜻의 명사입니다.",
+    "회사, 부동산, 자산 등의 가치를 돈으로 매기거나 판단할 때 씁니다.",
+    "주로 격식 있는 비즈니스, 금융, 부동산 맥락에서 쓰이며, company valuation(기업 가치 평가), property valuation(부동산 감정 평가)처럼 자주 함께 쓰입니다. 전문가가 시장 가격이나 수익을 바탕으로 가치를 정한다는 뉘앙스가 있습니다.",
+    "예: \"The valuation of the company was higher than expected.\" (그 회사의 가치 평가는 예상보다 높았다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "스타트업 투자 가치를 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much is that startup worth now?",
+          "meaning": "그 스타트업 지금 가치가 얼마야?"
+        },
+        {
+          "speaker": "B",
+          "text": "The latest valuation is around ten million dollars.",
+          "meaning": "최근 가치 평가로는 천만 달러 정도야."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "집을 팔기 전에 감정 평가를 받을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We want to sell our house. How do we know the right price?",
+          "meaning": "우리 집을 팔고 싶어. 적정 가격을 어떻게 알 수 있을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Get a property valuation first. An expert will check the house and the area.",
+          "meaning": "먼저 부동산 감정 평가를 받아봐. 전문가가 집이랑 지역을 확인해줄 거야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "회사 인수 가격을 협상할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The buyer offered fifty million dollars for our company.",
+          "meaning": "구매자가 우리 회사에 5천만 달러를 제안했어."
+        },
+        {
+          "speaker": "B",
+          "text": "That’s too low. Our own valuation is much higher.",
+          "meaning": "너무 낮아. 우리 자체 평가 가치는 훨씬 높아."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "보험 가입을 위해 물건 가치를 매길 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I need to insure my grandmother’s painting.",
+          "meaning": "할머니 그림에 보험을 들어야 해."
+        },
+        {
+          "speaker": "B",
+          "text": "You’ll need an official valuation before the insurance company accepts it.",
+          "meaning": "보험사에서 받아주기 전에 공식 감정 평가가 필요할 거야."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "주식 가치를 분석할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is this stock overpriced right now?",
+          "meaning": "이 주식 지금 너무 비싼 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Many analysts think its valuation is too high compared to its profits.",
+          "meaning": "많은 분석가들이 수익에 비해 가치 평가가 너무 높다고 생각해."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "상속 재산의 가치를 나눌 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How will we divide my father’s land fairly?",
+          "meaning": "아버지 땅을 어떻게 공정하게 나눌 수 있을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "First, we need a professional valuation of all the property.",
+          "meaning": "먼저 모든 재산에 대한 전문가 감정 평가가 필요해."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "중고차를 팔 때 가격을 정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I want to sell my car, but I don’t know how much to ask for.",
+          "meaning": "차를 팔고 싶은데 얼마를 받아야 할지 모르겠어."
+        },
+        {
+          "speaker": "B",
+          "text": "Check an online valuation. It gives you a fair price range.",
+          "meaning": "온라인 가치 평가를 확인해봐. 적정한 가격 범위를 알려줄 거야."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "투자자가 기업 가치를 낮게 볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The investor said our business is worth less than we thought.",
+          "meaning": "투자자가 우리 사업 가치가 생각보다 낮다고 했어."
+        },
+        {
+          "speaker": "B",
+          "text": "Their valuation was based on last year’s sales, not our growth this year.",
+          "meaning": "그들의 평가는 올해 성장이 아니라 작년 매출을 기준으로 한 거야."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "미술품 경매 전에 감정을 받을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This old vase might be valuable. Should I take it to an auction house?",
+          "meaning": "이 오래된 꽃병이 값어치가 있을지도 몰라. 경매장에 가져가볼까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, ask for a valuation first so you know what to expect.",
+          "meaning": "응, 먼저 감정 평가를 받아서 어느 정도일지 알아봐."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "부동산 가격이 올랐는지 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "House prices in our neighborhood have gone up a lot.",
+          "meaning": "우리 동네 집값이 많이 올랐어."
+        },
+        {
+          "speaker": "B",
+          "text": "A new valuation could show that our house is worth much more now.",
+          "meaning": "새로운 감정 평가를 받으면 우리 집 가치가 지금 훨씬 더 높다는 걸 알 수 있을 거야."
+        }
+      ]
+    }
+  ]
+}

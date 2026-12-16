@@ -1,0 +1,41 @@
+{
+  "title": "freighter",
+  "description": [
+    "\"화물선\", \"화물 수송기\", \"화물 운송업자\"라는 뜻의 명사입니다.",
+    "배나 비행기처럼 사람이 아니라 짐을 대량으로 실어 나르는 운송 수단을 말할 때 씁니다.",
+    "주로 큰 화물선을 가리키며 비행기는 \"cargo plane\"이라고도 하고, 화물을 뜻하는 \"freight\"와 구별해야 합니다.",
+    "예: \"A huge freighter was entering the harbor.\" (거대한 화물선 한 척이 항구로 들어오고 있었다.)"
+  ],
+  "conversations": [
+    {"id": 1, "title": "바닷가에서 큰 배를 봤을 때", "description": "", "lines": [
+      {"speaker": "A", "text": "What’s that huge ship out there?", "meaning": "저기 있는 거대한 배는 뭐야?"},
+      {"speaker": "B", "text": "It’s a freighter. It’s probably carrying containers.", "meaning": "화물선이야. 아마 컨테이너를 싣고 있을 거야."}]},
+    {"id": 2, "title": "해외 배송이 늦어질 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Why is our furniture taking so long to arrive?", "meaning": "우리 가구는 왜 이렇게 안 오는 거야?"},
+      {"speaker": "B", "text": "It’s coming by freighter, so it could take a few more weeks.", "meaning": "화물선으로 오는 거라 몇 주 더 걸릴 수 있어."}]},
+    {"id": 3, "title": "회사에서 운송 방법을 정할 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Should we send the parts by sea or by air?", "meaning": "부품을 배로 보낼까요, 비행기로 보낼까요?"},
+      {"speaker": "B", "text": "Let’s book space on an air freighter. The client needs them this week.", "meaning": "화물기에 자리를 예약합시다. 고객이 이번 주에 필요로 해요."}]},
+    {"id": 4, "title": "공항에서 비행기를 구경할 때", "description": "", "lines": [
+      {"speaker": "A", "text": "That plane doesn’t have any windows.", "meaning": "저 비행기는 창문이 하나도 없네."},
+      {"speaker": "B", "text": "That’s because it’s a freighter, not a passenger jet.", "meaning": "여객기가 아니라 화물기라서 그래."}]},
+    {"id": 5, "title": "할아버지의 직업을 이야기할 때", "description": "", "lines": [
+      {"speaker": "A", "text": "What did your grandfather do for a living?", "meaning": "할아버지는 무슨 일을 하셨어?"},
+      {"speaker": "B", "text": "He worked on freighters for almost thirty years.", "meaning": "거의 30년 동안 화물선에서 일하셨어."}]},
+    {"id": 6, "title": "뉴스에서 해상 사고를 봤을 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Did you see the news about the accident at sea?", "meaning": "해상 사고 뉴스 봤어?"},
+      {"speaker": "B", "text": "Yeah, a freighter ran aground during the storm.", "meaning": "응, 폭풍 때 화물선이 좌초됐대."}]},
+    {"id": 7, "title": "색다른 여행 방법을 이야기할 때", "description": "", "lines": [
+      {"speaker": "A", "text": "I want to try a really unusual trip someday.", "meaning": "언젠가 아주 색다른 여행을 해보고 싶어."},
+      {"speaker": "B", "text": "How about crossing the Pacific on a freighter?", "meaning": "화물선 타고 태평양을 건너는 건 어때?"}]},
+    {"id": 8, "title": "항구 도시를 소개할 때", "description": "", "lines": [
+      {"speaker": "A", "text": "Is this port always this busy?", "meaning": "이 항구는 늘 이렇게 붐벼?"},
+      {"speaker": "B", "text": "Pretty much. Dozens of freighters come and go every day.", "meaning": "거의 그래. 매일 화물선 수십 척이 드나들어."}]},
+    {"id": 9, "title": "역사 수업 과제를 할 때", "description": "", "lines": [
+      {"speaker": "A", "text": "What’s your history report about?", "meaning": "역사 보고서 주제가 뭐야?"},
+      {"speaker": "B", "text": "It’s about a freighter that sank during a winter storm.", "meaning": "겨울 폭풍 때 침몰한 화물선에 관한 거야."}]},
+    {"id": 10, "title": "SF 영화 이야기를 할 때", "description": "", "lines": [
+      {"speaker": "A", "text": "What happens at the beginning of the movie?", "meaning": "그 영화 초반에 무슨 일이 일어나?"},
+      {"speaker": "B", "text": "The crew of an old space freighter picks up a strange signal.", "meaning": "낡은 우주 화물선의 승무원들이 이상한 신호를 포착해."}]}
+  ]
+}

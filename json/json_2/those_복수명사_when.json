@@ -1,0 +1,101 @@
+{
+  "title": "those + 복수명사 + when ~",
+  "description": [
+    "\"~하는 그런 날들\", \"~할 때의 그런 순간들\", \"~하곤 하는 그런 시간들\"이라는 뜻의 표현 패턴입니다.",
+    "듣는 사람도 공감할 만한 경험이나 상황을 가리키며 \"있잖아, ~할 때 같은 거\"라고 말할 때 씁니다.",
+    "those 뒤에는 days, moments, times, nights, mornings처럼 때를 나타내는 복수명사가 오고, when절이 그 때를 설명합니다. one of those days when ~(~하는 그런 날 중 하루)처럼 단수 느낌으로도 자주 쓰입니다.",
+    "예: \"I love those mornings when I can sleep in.\" (늦잠을 잘 수 있는 그런 아침이 정말 좋아요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "하는 일마다 꼬인 하루를 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How was work today?", "meaning": "오늘 일은 어땠어?" },
+        { "speaker": "B", "text": "You know those days when nothing goes right? That was today.", "meaning": "있잖아, 뭐 하나 제대로 되는 게 없는 그런 날. 오늘이 딱 그랬어." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "가족과의 행복한 순간을 떠올릴 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why are you smiling at your phone?", "meaning": "왜 휴대폰 보면서 웃고 있어?" },
+        { "speaker": "B", "text": "I’m looking at old photos. I miss those moments when the whole family was together.", "meaning": "옛날 사진 보고 있어. 온 가족이 함께 있던 그런 순간들이 그리워서." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "아침에 일어나기 힘들 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why are you so late today?", "meaning": "오늘 왜 이렇게 늦었어?" },
+        { "speaker": "B", "text": "Ugh, I hate those mornings when I can’t even open my eyes.", "meaning": "아, 눈도 못 뜨겠는 그런 아침은 정말 싫어." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "학창 시절이 그리울 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Do you ever miss high school?", "meaning": "가끔 고등학교 때가 그립지 않아?" },
+        { "speaker": "B", "text": "Sometimes. I miss those afternoons when we played soccer until sunset.", "meaning": "가끔은. 해 질 때까지 축구하던 그런 오후들이 그리워." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "잠이 안 오는 밤에",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You look exhausted. Did you sleep at all?", "meaning": "너 완전 지쳐 보인다. 잠은 좀 잤어?" },
+        { "speaker": "B", "text": "No. It was one of those nights when I couldn’t fall asleep no matter what.", "meaning": "아니. 뭘 해도 잠이 안 오는 그런 밤이었어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "마감이 몰린 직장 분위기를 설명할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is everyone so stressed at the office?", "meaning": "사무실 사람들은 왜 다들 이렇게 예민해?" },
+        { "speaker": "B", "text": "It’s one of those weeks when every deadline lands at once.", "meaning": "모든 마감이 한꺼번에 몰리는 그런 주간이라서 그래." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "힘들어하는 친구를 위로할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I feel like I’m failing at everything lately.", "meaning": "요즘 모든 게 다 엉망인 것 같아." },
+        { "speaker": "B", "text": "We all have those times when nothing seems to work out. It’ll pass.", "meaning": "다들 뭐가 안 풀리는 그런 때가 있어. 지나갈 거야." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "시골의 저녁 풍경을 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What do you like most about living in the countryside?", "meaning": "시골에 사는 게 뭐가 제일 좋아?" },
+        { "speaker": "B", "text": "Those evenings when the whole sky turns orange. Nothing beats that.", "meaning": "하늘 전체가 주황빛으로 물드는 그런 저녁들. 그만한 게 없어." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "아기 돌보기의 힘든 점을 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is it hard taking care of a newborn?", "meaning": "신생아 돌보는 거 힘들어?" },
+        { "speaker": "B", "text": "Mostly joyful, but those nights when she cries nonstop are really tough.", "meaning": "대체로 행복한데, 아기가 쉬지 않고 우는 그런 밤은 정말 힘들어." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "아무 계획 없는 주말을 좋아할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Do you want to go camping this weekend?", "meaning": "이번 주말에 캠핑 갈래?" },
+        { "speaker": "B", "text": "Honestly, I love those weekends when we have nothing planned.", "meaning": "솔직히 난 아무 계획도 없는 그런 주말이 좋아." }
+      ]
+    }
+  ]
+}

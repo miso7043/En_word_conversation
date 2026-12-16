@@ -1,0 +1,181 @@
+{
+  "title": "embattle",
+  "description": [
+    "\"전투 태세를 갖추다\", \"진형을 갖추다\", \"곤경에 빠뜨리다\"라는 뜻의 동사입니다.",
+    "주로 수동태나 과거분사(embattled) 형태로 쓰여 사면초가에 빠지거나 극심한 압박·비난에 시달리는 상황을 묘사할 때 자주 사용됩니다.",
+    "뉴스 기사나 비즈니스·정치 맥락에서 위기에 몰린 리더, 기업, 기관을 수식할 때 격식 있는 어조로 흔히 쓰입니다.",
+    "예: \"The embattled CEO finally agreed to step down after months of criticism.\" (수개월간의 비판 끝에 궁지에 몰린 CEO가 마침내 사임하기로 합의했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "위기에 빠진 CEO에 대해 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you hear the news about the tech company’s board meeting?",
+          "meaning": "그 IT 회사 이사회 소식 들었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, the embattled CEO is facing calls to resign after the data leak.",
+          "meaning": "응, 데이터 유출 사건 이후 궁지에 몰린 CEO가 사임 압박을 받고 있대."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "스포츠 감독이 성적 부진으로 압박받을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think the manager will keep his job if they lose tonight?",
+          "meaning": "오늘 밤에도 지면 감독이 자리를 지킬 수 있을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Probably not. He’s been embattled all season with fans demanding a change.",
+          "meaning": "아마 힘들 거야. 팬들이 교체를 요구하면서 시즌 내내 사면초가였잖아."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "지역 도서관 폐쇄 위기를 걱정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is everyone signing that petition outside the community center?",
+          "meaning": "사람들이 왜 다들 주민센터 앞에서 서명 운동을 하고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "They’re trying to save the embattled neighborhood library from budget cuts.",
+          "meaning": "예산 삭감으로 존폐 위기에 놓인 동네 도서관을 살리려고 하는 거야."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "정치인의 스캔들 뉴스를 볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The senator is holding a press conference in ten minutes.",
+          "meaning": "그 상원의원이 10분 뒤에 기자회견을 연대."
+        },
+        {
+          "speaker": "B",
+          "text": "I wonder how the embattled politician will explain those leaked emails.",
+          "meaning": "궁지에 몰린 그 정치인이 유출된 이메일들을 어떻게 해명할지 궁금하네."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "적자 난에 시달리는 스타트업에 대해 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you still thinking about investing in that delivery startup?",
+          "meaning": "그 배달 스타트업에 투자할 생각 아직도 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not anymore. The company is too embattled by lawsuits and rising costs.",
+          "meaning": "이제 안 해. 그 회사는 소송이랑 비용 상승 때문에 너무 사면초가에 빠졌어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "역사 다큐멘터리에서 성 방어전을 볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Look at how high those stone walls around the fortress are.",
+          "meaning": "요새를 둘러싼 저 돌담들이 얼마나 높은지 봐."
+        },
+        {
+          "speaker": "B",
+          "text": "The defenders had to embattle the whole ridge before the enemy arrived.",
+          "meaning": "수비병들이 적이 도착하기 전에 능선 전체에 전투 진형을 갖춰야 했대."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "비판받는 신작 영화를 평가할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you seen the reviews for the director’s latest sci-fi film?",
+          "meaning": "그 감독의 최신 SF 영화 리뷰 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, critics tore it apart, and the embattled director even deleted his social media.",
+          "meaning": "응, 평론가들이 혹평을 쏟아냈고, 비난에 시달린 감독은 SNS 계정까지 삭제했대."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "파업 위기에 놓인 항공사 일정을 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should I book my flight home with that budget airline?",
+          "meaning": "집에 가는 비행기 표를 그 저가 항공사로 예약해도 될까?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’d avoid it right now—the embattled carrier is dealing with pilot strikes.",
+          "meaning": "지금은 피하는 게 좋겠어. 곤경에 처한 그 항공사가 조종사 파업 문제를 겪고 있거든."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "학내 논란에 휩싸인 대학 총장 이야기를 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The students are planning another protest on the main quad tomorrow.",
+          "meaning": "학생들이 내일 중앙 광장에서 또 시위를 계획하고 있대."
+        },
+        {
+          "speaker": "B",
+          "text": "That puts even more pressure on the embattled university president.",
+          "meaning": "그러면 사면초가에 빠진 대학 총장이 훨씬 더 큰 압박을 받겠네."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "환경 규제로 어려움에 처한 공장을 논의할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the local factory going to stay open next year?",
+          "meaning": "지역 공장이 내년에도 계속 운영될 예정이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "It’s uncertain. The embattled plant has been hit with heavy environmental fines.",
+          "meaning": "불확실해. 곤경에 빠진 그 공장이 막대한 환경 벌금을 부과받았거든."
+        }
+      ]
+    }
+  ]
+}

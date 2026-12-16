@@ -1,0 +1,181 @@
+{
+  "title": "gust",
+  "description": [
+    "명사: 돌풍, 한줄기 바람 / 동사: (돌풍이) 세차게 불다 (갑작스럽고 짧은 바람이나 감정·웃음 등의 폭발적 분출을 뜻함)",
+    "날씨 예보나 야외 활동 상황을 말할 때 가장 흔히 쓰이며, 동사로는 바람이 순간적으로 몰아치는 모양을 생생하게 묘사합니다. 비유적으로는 웃음이나 분노, 향기 등이 확 밀려오는 순간에도 쓰입니다.",
+    "wind는 일반적인 바람이나 기류를 넓게 가리키는 반면, gust는 짧고 갑작스럽게 불어닥치는 세찬 바람 한 줄기를 강조합니다. gale은 훨씬 더 강하고 지속적인 강풍에 가깝습니다.",
+    "대표 예문: A sudden gust of wind blew my hat off into the yard. (갑작스러운 돌풍이 내 모자를 날려 마당으로 떨어뜨렸다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "야외 산책 중 갑작스러운 돌풍 겪기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Whoa, did you feel that?",
+          "meaning": "어, 방금 그거 느꼈어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, a sharp gust almost knocked my umbrella inside out.",
+          "meaning": "응, 거센 돌풍 때문에 우산이 뒤집힐 뻔했어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "기상 예보 확인하며 바람 세기 묻기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we tie down the canopy before we head home?",
+          "meaning": "집에 가기 전에 천막 단단히 묶어 둘까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Good idea, the forecast warns of gusts up to forty miles an hour tonight.",
+          "meaning": "좋은 생각이야, 예보에 오늘 밤 시속 40마일짜리 돌풍이 분다고 돼 있어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "창문을 열었을 때 들어오는 바람 묘사하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did the front door slam shut?",
+          "meaning": "현관문이 왜 쾅 닫혔지?"
+        },
+        {
+          "speaker": "B",
+          "text": "A cool gust swept through the hallway right after I cracked the back window.",
+          "meaning": "뒤쪽 창문을 살짝 열자마자 시원한 바람이 복도를 홱 휩쓸고 지나갔어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "해안가 자전거 타기 전 날씨 점검하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How are the crosswinds along the coast today?",
+          "meaning": "오늘 해안가 쪽 옆바람은 어때?"
+        },
+        {
+          "speaker": "B",
+          "text": "Pretty gusty near the open shore, so keep both hands firm on the handlebars.",
+          "meaning": "트인 해변 근처엔 돌풍이 꽤 부니까 핸들을 두 손으로 꽉 잡아야 해."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "캠핑장 텐트 설치 요령 나누기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we really need extra guy lines tonight?",
+          "meaning": "오늘 밤엔 고정줄을 더 쳐야 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Better safe than sorry if gusts pick up down in the valley.",
+          "meaning": "계곡 쪽으로 돌풍이 강해지면 대비해 두는 게 안전하지."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "모임에서 터져 나온 웃음 표현하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What happened over at the corner table?",
+          "meaning": "구석 테이블 쪽에서 무슨 일 있었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Someone told a punchline and a gust of laughter broke out across the room.",
+          "meaning": "누군가 농담을 던졌는데 방 안에 웃음이 한꺼번에 터져 나왔어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "꽃향기가 스쳐 지나간 순간 말하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you smell jasmine all of a sudden?",
+          "meaning": "갑자기 재스민 향기 안 나?"
+        },
+        {
+          "speaker": "B",
+          "text": "A warm gust carried the scent right over from the garden.",
+          "meaning": "따뜻한 바람 한 줄기가 정원에서 그 향기를 바로 실어 왔네."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "정원 나뭇가지가 흔들리는 모습 보기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Looks like rain might be moving in soon.",
+          "meaning": "곧 비가 오려나 보다."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, the trees have been gusting hard for the last ten minutes.",
+          "meaning": "응, 지난 10분 동안 나무들이 거센 바람에 세차게 흔들리고 있어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "건설 현장 안전 브리핑 전하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the site supervisor pause crane work this morning?",
+          "meaning": "오늘 아침에 현장 소장이 크레인 작업을 멈췄대?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, sudden gusts made lifting materials too risky.",
+          "meaning": "응, 갑작스러운 돌풍 때문에 자재를 들어 올리기가 너무 위험해졌거든."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "감정의 파도가 이는 마음 상태 설명하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How are you holding up after the big presentation?",
+          "meaning": "큰 발표 끝나고 기분은 좀 어때?"
+        },
+        {
+          "speaker": "B",
+          "text": "Relief hit me in gusts once I stepped out of the room.",
+          "meaning": "회의실을 나오자마자 안도감이 물밀듯이 밀려왔어."
+        }
+      ]
+    }
+  ]
+}

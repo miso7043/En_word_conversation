@@ -1,0 +1,164 @@
+{
+  "title": "filling a prescription / reimburse / reimbursement",
+  "description": [
+    "filling a prescription은 \"처방약을 조제하다(조제받다)\"라는 표현입니다. 약사가 조제할 때도, 환자가 약을 받을 때도 fill a prescription을 씁니다.",
+    "reimburse는 \"(먼저 쓴 비용을) 돌려주다, 변제하다\"라는 뜻의 동사입니다. reimburse 사람 for 비용 형태로 자주 씁니다.",
+    "reimbursement는 \"환급, 비용 상환\"이라는 뜻의 명사입니다. get, request, process 같은 동사와 함께 씁니다.",
+    "예: \"After filling a prescription, keep the receipt for reimbursement.\" (처방약을 받은 뒤에는 환급용으로 영수증을 보관하세요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "filling a prescription: 약국에 처방전을 맡길 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hi, can I help you?",
+          "meaning": "안녕하세요, 무엇을 도와드릴까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’m here about filling a prescription.",
+          "meaning": "처방약을 조제받으러 왔어요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "filling a prescription: 대기 시간을 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How long does filling a prescription usually take here?",
+          "meaning": "여기서는 처방약 조제가 보통 얼마나 걸리나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "About fifteen minutes. You can wait over there.",
+          "meaning": "15분 정도요. 저쪽에서 기다리시면 돼요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "filling a prescription: 일정이 늦어진 이유를 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What took you so long?",
+          "meaning": "왜 이렇게 오래 걸렸어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The pharmacist had trouble filling my prescription. One medicine was out of stock.",
+          "meaning": "약사가 내 처방약을 조제하는 데 문제가 있었어. 약 하나가 재고가 없었거든."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "reimburse: 출장비를 먼저 냈을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I paid for the hotel with my own card.",
+          "meaning": "호텔비를 제 카드로 냈어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Don’t worry. The company will reimburse you.",
+          "meaning": "걱정 마세요. 회사에서 돌려드릴 거예요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "reimburse: 대신 산 물건값을 갚을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I picked up the office supplies you asked for.",
+          "meaning": "부탁한 사무용품 사 왔어."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks. Send me the receipt and I’ll reimburse you.",
+          "meaning": "고마워. 영수증 보내 주면 돈 돌려줄게."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "reimburse: 보험 적용을 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Will my insurance reimburse me for this medicine?",
+          "meaning": "이 약값은 보험에서 돌려받을 수 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "It depends on your plan, so you should check with them.",
+          "meaning": "가입하신 상품에 따라 달라서 보험사에 확인해 보셔야 해요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "reimbursement: 신청 방법을 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How do I get reimbursement for my taxi fare?",
+          "meaning": "택시비는 어떻게 환급받아요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Fill out this form and attach the receipt.",
+          "meaning": "이 양식을 작성하고 영수증을 첨부하세요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "reimbursement: 처리 상황을 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Has my reimbursement been processed yet?",
+          "meaning": "제 환급 건은 처리됐나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, you should receive it by Friday.",
+          "meaning": "네, 금요일까지는 받으실 거예요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "reimbursement: 교육비 지원을 알아볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does your company pay for online courses?",
+          "meaning": "너희 회사는 온라인 강의비를 지원해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we get reimbursement for job-related courses.",
+          "meaning": "응, 업무 관련 강의는 환급받아."
+        }
+      ]
+    }
+  ]
+}

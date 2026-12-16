@@ -1,0 +1,231 @@
+{
+  "title": "push (noun: concentrated effort / surge)",
+  "description": [
+    "한국어 뜻 및 품사 설명: 명사 'push'는 물리적으로 '밀기'라는 기본 뜻 외에, 목표 달성을 위한 '집중적인 노력, 캠페인, 대대적인 추진' 또는 특정 시기에 인파·수요가 한꺼번에 몰리는 '러시(급증)'라는 뜻으로 쓰입니다.",
+    "핵심 뉘앙스 및 사용 맥락: 평소처럼 흘러가는 상태가 아니라 단기간에 에너지를 한곳에 모아 강하게 밀어붙이는(concentrated effort) 역동적인 뉘앙스를 가집니다. 비즈니스에서는 마케팅·영업·채용의 대대적인 확대를 뜻하고, 교통·여행 맥락에서는 명절·연휴 기간에 귀성객이나 여행객이 한꺼번에 몰리는 '러시'를 가리킵니다.",
+    "유사 표현과의 비교 및 문법적 특징: 'campaign'(체계적 활동), 'drive'(조직적 운동·추진), 'surge/rush'(급증·러시)와 비슷하지만, 'push'는 앞에 명사를 붙여 복합명사(marketing push, sales push, recruitment push, holiday travel push)로 매우 간결하게 쓸 수 있다는 점이 특징입니다. 가산명사로 쓰여 'a major push', 'the big holiday push'처럼 관사나 형용사와 자주 어울립니다.",
+    "대표 예문과 해석: The company is launching a major sales push ahead of the fourth quarter. (그 회사는 4분기를 앞두고 대대적인 판매 확대 노력을 시작하고 있다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "연휴 여행 러시와 공항 혼잡",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are flight prices so high for next Friday?",
+          "meaning": "다음 주 금요일 항공권 가격이 왜 이렇게 비싸죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "That's the start of the big holiday travel push, so seats are filling up fast.",
+          "meaning": "그때가 대대적인 연휴 여행 러시가 시작되는 시점이라 좌석이 빠르게 차고 있어요."
+        },
+        {
+          "speaker": "A",
+          "text": "I'd better book my ticket tonight before prices jump again.",
+          "meaning": "가격이 또 오르기 전에 오늘 밤에 표를 예매해야겠네요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "신제품 집중 마케팅 캠페인 논의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How do we plan to boost brand awareness before summer?",
+          "meaning": "여름 전에 브랜드 인지도를 어떻게 높일 계획인가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We're rolling out an aggressive social media marketing push next month.",
+          "meaning": "다음 달에 공격적인 소셜 미디어 집중 마케팅 캠페인을 전개할 예정입니다."
+        },
+        {
+          "speaker": "A",
+          "text": "Make sure the ad creatives are finalized by this Friday.",
+          "meaning": "이번 주 금요일까지 광고 소재가 최종 확정되도록 해 주세요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "분기 말 판매 확대 노력",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We're still ten percent short of our quarterly revenue target.",
+          "meaning": "분기 매출 목표에서 아직 10퍼센트 정도 부족합니다."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's organize a final two-week sales push with special bundle discounts.",
+          "meaning": "특별 묶음 할인을 내걸고 마지막 2주간 판매 확대 노력을 집중적으로 펼쳐 봅시다."
+        },
+        {
+          "speaker": "A",
+          "text": "Agreed. I'll notify the account managers right away.",
+          "meaning": "좋습니다. 영업 담당자들에게 바로 공지하겠습니다."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "개발 인력 채용 확대 작업",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "HR seems unusually busy with interviews lately.",
+          "meaning": "요즘 인사팀이 면접 일정으로 유독 바빠 보이네요."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we're in the middle of a major recruitment push for senior engineers.",
+          "meaning": "네, 시니어 엔지니어 확보를 위한 대대적인 채용 확대 작업이 한창이거든요."
+        },
+        {
+          "speaker": "A",
+          "text": "That explains why they're offering referral bonuses again.",
+          "meaning": "그래서 사내 추천 보너스를 다시 지급하고 있었군요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "연말 쇼핑 시즌 물류 대비",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are the regional warehouses ready for December orders?",
+          "meaning": "지역 물류센터들이 12월 주문량을 감당할 준비가 되었나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We hired extra staff to handle the year-end shopping push.",
+          "meaning": "연말 쇼핑 러시에 대응하기 위해 추가 인력을 채용했습니다."
+        },
+        {
+          "speaker": "A",
+          "text": "Good, fast delivery will be our biggest advantage this season.",
+          "meaning": "좋아요, 이번 시즌에는 빠른 배송이 우리의 가장 큰 강점이 될 겁니다."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "친환경 전환 추진 노력",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the city installing so many charging stations downtown?",
+          "meaning": "시에서 왜 도심에 충전소를 이렇게 많이 설치하고 있죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's part of a broader sustainability push to cut carbon emissions.",
+          "meaning": "탄소 배출을 줄이기 위한 광범위한 친환경 추진 노력의 일환이에요."
+        },
+        {
+          "speaker": "A",
+          "text": "It definitely makes switching to an electric car more tempting.",
+          "meaning": "확실히 전기차로 바꾸고 싶은 마음이 더 드네요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "모금 목표 달성을 위한 막판 캠페인",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much more do we need to fund the new community library?",
+          "meaning": "새 지역 도서관 건립 자금을 모으려면 얼마가 더 필요한가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Just five thousand dollars, so we're doing a weekend fundraising push.",
+          "meaning": "딱 5천 달러만 더 있으면 돼서 주말 동안 집중 모금 캠페인을 벌일 거예요."
+        },
+        {
+          "speaker": "A",
+          "text": "Count me in—I'll share the donation link with my neighbors.",
+          "meaning": "저도 동참할게요. 이웃들에게 후원 링크를 공유하겠습니다."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "글로벌 시장 진출 확대 전략",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What's the main focus of the company's five-year roadmap?",
+          "meaning": "회사의 5개년 로드맵에서 핵심 초점은 무엇인가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Our top priority is an international expansion push into Southeast Asia.",
+          "meaning": "최우선 과제는 동남아시아 시장을 겨냥한 해외 진출 확대 추진입니다."
+        },
+        {
+          "speaker": "A",
+          "text": "We'll need to localize our customer support before launching there.",
+          "meaning": "그곳에 출시하기 전에 고객 지원 서비스를 현지화해야겠네요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "출시 전 막바지 개발 총력전",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Will the new app update be ready by Monday morning?",
+          "meaning": "새 앱 업데이트가 월요일 아침까지 준비될까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The dev team is doing one last push over the weekend to fix remaining bugs.",
+          "meaning": "개발팀이 남은 버그를 잡으려고 주말 동안 마지막 총력전을 펼치고 있어요."
+        },
+        {
+          "speaker": "A",
+          "text": "Make sure everyone gets compensatory time off next week.",
+          "meaning": "다음 주에 팀원 모두가 대체 휴무를 꼭 챙겨 쓰도록 해 주세요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "신학기 등록 유치 캠페인",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Enrollment numbers for the fall semester look lower than expected.",
+          "meaning": "가을 학기 등록 인원이 예상보다 적어 보이네요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's start an enrollment push targeting working professionals this week.",
+          "meaning": "이번 주부터 직장인을 겨냥한 수강 등록 확대 캠페인을 시작합시다."
+        },
+        {
+          "speaker": "A",
+          "text": "Highlighting our evening and online classes should help a lot.",
+          "meaning": "야간반과 온라인 수업을 강조하면 큰 도움이 될 거예요."
+        }
+      ]
+    }
+  ]
+}

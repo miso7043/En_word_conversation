@@ -1,0 +1,181 @@
+{
+  "title": "correction",
+  "description": [
+    "\"수정\", \"교정\", \"정정\"이라는 뜻의 명사입니다.",
+    "틀린 글이나 말, 행동, 숫자를 바로잡거나 고칠 때 씁니다.",
+    "make a correction(정정하다), correction to ~(~에 대한 수정)처럼 자주 쓰이며, 시험 답안부터 공식 문서, 말실수까지 폭넓게 쓸 수 있는 중립적인 표현입니다. 사람을 꾸짖는 느낌보다는 틀린 부분을 고친다는 의미에 가깝습니다.",
+    "예: \"Please make a correction to your answer.\" (답을 정정해 주세요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "시험 답안을 고칠 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I wrote the wrong date on my test. Can I fix it?",
+          "meaning": "시험지에 날짜를 잘못 썼어. 고쳐도 될까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, just make a correction and write the right date next to it.",
+          "meaning": "응, 정정하고 옆에 올바른 날짜를 쓰면 돼."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "선생님이 발음을 고쳐줄 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My teacher stopped me in the middle of my sentence.",
+          "meaning": "선생님이 내가 문장 말하는 도중에 멈추셨어."
+        },
+        {
+          "speaker": "B",
+          "text": "She probably wanted to make a small correction to your pronunciation.",
+          "meaning": "아마 네 발음을 살짝 교정해주려고 하신 거야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "이메일에서 오타를 발견했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I just sent an email with the wrong price. What should I do?",
+          "meaning": "가격을 잘못 적어서 이메일을 보냈어. 어떻게 해야 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Send a quick correction email and apologize for the mistake.",
+          "meaning": "빨리 정정 메일을 보내고 실수에 대해 사과해."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "뉴스 기사의 오류를 지적할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This article says the concert is on Friday, but it’s on Saturday.",
+          "meaning": "이 기사에는 콘서트가 금요일이라고 돼 있는데, 토요일이야."
+        },
+        {
+          "speaker": "B",
+          "text": "The newspaper will probably publish a correction tomorrow.",
+          "meaning": "신문사에서 내일 아마 정정 기사를 낼 거야."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "친구가 잘못된 정보를 말했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I told everyone the meeting was at ten, but it’s at eleven.",
+          "meaning": "회의가 열 시라고 모두에게 말했는데, 사실 열한 시야."
+        },
+        {
+          "speaker": "B",
+          "text": "Don’t worry. Just send a message with the correction.",
+          "meaning": "걱정 마. 정정 내용을 담은 메시지를 보내면 돼."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "회계 장부의 숫자를 고칠 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I found a mistake in last month’s report.",
+          "meaning": "지난달 보고서에서 실수를 발견했어."
+        },
+        {
+          "speaker": "B",
+          "text": "We need to make a correction before we send it to the client.",
+          "meaning": "고객에게 보내기 전에 수정해야 해."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "운동 자세를 교정받을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My coach keeps changing my posture when I run.",
+          "meaning": "코치님이 내가 달릴 때 자꾸 자세를 바꿔주셔."
+        },
+        {
+          "speaker": "B",
+          "text": "Those small corrections will help you run faster and avoid injuries.",
+          "meaning": "그런 작은 교정이 더 빨리 달리고 부상을 피하는 데 도움이 될 거야."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "아이의 숙제를 봐줄 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My daughter spelled ‘friend’ wrong in her homework.",
+          "meaning": "딸이 숙제에서 ‘friend’를 잘못 썼어."
+        },
+        {
+          "speaker": "B",
+          "text": "Point out the correction gently so she remembers it next time.",
+          "meaning": "다음에 기억할 수 있게 부드럽게 고쳐줘."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "길 안내를 잘못했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I told him to turn left, but he should turn right.",
+          "meaning": "왼쪽으로 가라고 했는데, 오른쪽으로 가야 해."
+        },
+        {
+          "speaker": "B",
+          "text": "Call him quickly and give him the correction.",
+          "meaning": "빨리 전화해서 정정해줘."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "발표 자료의 내용을 수정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "There’s a mistake on slide three. The number is wrong.",
+          "meaning": "슬라이드 3에 실수가 있어. 숫자가 틀렸어."
+        },
+        {
+          "speaker": "B",
+          "text": "I’ll make the correction now so we don’t show the wrong data.",
+          "meaning": "잘못된 자료를 보여주지 않게 지금 바로 수정할게."
+        }
+      ]
+    }
+  ]
+}

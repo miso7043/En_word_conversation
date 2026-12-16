@@ -1,0 +1,287 @@
+{
+  "title": "divert, avert, revert, subvert, convert, invert, pervert, controvert",
+  "description": [
+    "divert: \"방향을 돌리다\", \"우회시키다\", \"(주의·자금을) 다른 데로 돌리다\"라는 뜻의 동사입니다. 원래 향하던 곳에서 다른 곳으로 돌릴 때 씁니다. 예: \"Traffic was diverted to a side road.\" (교통이 샛길로 우회되었습니다.)",
+    "avert: \"피하다\", \"막다\", \"(시선을) 돌리다\"라는 뜻의 동사입니다. 위기·사고·재난을 미리 막거나 시선을 피할 때 쓰며, 막는 대상은 보통 disaster, crisis, war 같은 나쁜 일입니다. 예: \"They averted a crisis at the last minute.\" (그들은 막판에 위기를 막았습니다.)",
+    "revert: \"되돌아가다\", \"복귀하다\", \"원래 상태로 되돌리다\"라는 뜻의 동사입니다. 이전 상태·설정·습관으로 돌아갈 때 쓰며 보통 revert to 형태로 씁니다. 예: \"The file reverted to its original version.\" (파일이 원래 버전으로 되돌아갔습니다.)",
+    "subvert: \"전복시키다\", \"뒤엎다\", \"(기대·권위를) 약화시키다\"라는 뜻의 동사입니다. 체제나 권위를 안에서부터 무너뜨리거나, 관습과 기대를 뒤집는 작품을 말할 때 씁니다. 예: \"The film subverts our expectations.\" (그 영화는 우리의 기대를 뒤집습니다.)",
+    "convert: \"전환하다\", \"변환하다\", \"개종시키다\"라는 뜻의 동사입니다. 단위, 형식, 용도, 신념 등을 다른 것으로 바꿀 때 쓰며 convert A into/to B 형태가 흔합니다. 예: \"Can you convert this file to PDF?\" (이 파일을 PDF로 변환해 줄 수 있나요?)",
+    "invert: \"뒤집다\", \"반전시키다\", \"거꾸로 하다\"라는 뜻의 동사입니다. 위아래·순서·색상·관계 등을 정반대로 바꿀 때 쓰며 수학, 이미지 편집, 음악에서 자주 나옵니다. 예: \"Invert the fraction before multiplying.\" (곱하기 전에 분수를 뒤집으세요.)",
+    "pervert: \"왜곡하다\", \"오용하다\", \"타락시키다\"라는 뜻의 동사입니다. 동사로는 pərVÉRT로 발음하며, 법·진실·의미를 잘못된 방향으로 비틀 때 씁니다. 명사 pervert(변태)는 강세와 뜻이 달라 혼동하지 않도록 주의하세요. 예: \"He perverted the course of justice.\" (그는 사법 절차를 왜곡했습니다.)",
+    "controvert: \"반박하다\", \"논박하다\", \"논쟁하다\"라는 뜻의 격식 있는 동사입니다. 주장이나 증거에 이의를 제기할 때 쓰며 법률·학술 문맥에서 주로 나옵니다. 명사형 controversy(논란)와 연결해 기억하면 쉽습니다. 예: \"No one could controvert her argument.\" (아무도 그녀의 주장을 반박할 수 없었습니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "도로 공사로 우회할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are we taking this road?",
+          "meaning": "왜 이 길로 가는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "The highway’s closed, so they’re diverting all traffic through downtown.",
+          "meaning": "고속도로가 막혀서 모든 차량을 시내로 우회시키고 있어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "추궁을 피하려고 화제를 돌릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Stop trying to divert the conversation. Did you break the vase?",
+          "meaning": "화제 돌리려고 하지 마. 네가 꽃병 깼어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Okay, okay. Yes, I did.",
+          "meaning": "알았어, 알았다고. 응, 내가 그랬어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "사고를 가까스로 피했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you avoid that crash?",
+          "meaning": "그 충돌을 어떻게 피했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I swerved at the last second and averted a disaster.",
+          "meaning": "마지막 순간에 핸들을 꺾어서 참사를 막았어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "불편해서 시선을 피할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did she avert her eyes when I mentioned the money?",
+          "meaning": "내가 돈 얘기를 꺼냈을 때 그녀는 왜 시선을 피했을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "She’s probably embarrassed about it.",
+          "meaning": "아마 그 일이 창피한가 봐."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "앱 업데이트 후 이전 버전으로 돌릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The new update is awful. Everything’s slower.",
+          "meaning": "새 업데이트 최악이야. 다 느려졌어."
+        },
+        {
+          "speaker": "B",
+          "text": "You can revert to the old version in the settings.",
+          "meaning": "설정에서 이전 버전으로 되돌릴 수 있어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "옛 습관으로 돌아갔을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I thought you quit smoking.",
+          "meaning": "너 담배 끊은 줄 알았는데."
+        },
+        {
+          "speaker": "B",
+          "text": "I did, but I reverted to my old habits when work got stressful.",
+          "meaning": "끊었었지, 근데 일이 스트레스받자 옛 습관으로 돌아갔어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "정부가 단체를 금지한 이유",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why was the group banned?",
+          "meaning": "그 단체는 왜 금지됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The government claimed they were trying to subvert the state.",
+          "meaning": "정부는 그들이 국가를 전복하려 했다고 주장했어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "영화 감상을 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How was the movie?",
+          "meaning": "영화 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It subverts every cliché of the genre. I loved it.",
+          "meaning": "그 장르의 모든 클리셰를 뒤집어 놨어. 정말 좋았어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "단위를 환산할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much is 10 miles in kilometers?",
+          "meaning": "10마일은 몇 킬로미터야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Hang on, let me convert it. About 16 kilometers.",
+          "meaning": "잠깐만, 환산해 볼게. 약 16킬로미터야."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "취향이 바뀌었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You hate sushi, don’t you?",
+          "meaning": "너 초밥 싫어하지 않아?"
+        },
+        {
+          "speaker": "B",
+          "text": "I used to, but my sister converted me last month.",
+          "meaning": "예전엔 그랬는데, 지난달에 언니가 나를 초밥 팬으로 만들어 놨어."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "사진 색이 이상할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why does this photo look so weird?",
+          "meaning": "이 사진은 왜 이렇게 이상해 보여?"
+        },
+        {
+          "speaker": "B",
+          "text": "I accidentally inverted the colors.",
+          "meaning": "내가 실수로 색을 반전시켰어."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "그래프가 이상할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The graph looks wrong.",
+          "meaning": "그래프가 잘못된 것 같아."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh no, I inverted the axes by mistake.",
+          "meaning": "아이고, 내가 실수로 축을 뒤집었네."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "변호사가 비난받을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are people so angry at that lawyer?",
+          "meaning": "사람들은 그 변호사에게 왜 그렇게 화가 났어?"
+        },
+        {
+          "speaker": "B",
+          "text": "He perverted the course of justice by hiding evidence.",
+          "meaning": "증거를 숨겨서 사법 절차를 왜곡했거든."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "시인의 말이 광고에 쓰였을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "They used the poet’s words in an ad.",
+          "meaning": "그들이 시인의 말을 광고에 썼어."
+        },
+        {
+          "speaker": "B",
+          "text": "That’s perverting his message. He’d be furious.",
+          "meaning": "그건 그의 메시지를 왜곡하는 거야. 그가 알면 격분할 거야."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "연구 결과를 검토할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can anyone controvert these findings?",
+          "meaning": "이 연구 결과에 반박할 사람 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not really. The data is solid.",
+          "meaning": "별로 없을걸. 데이터가 탄탄하거든."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "재판 결과를 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did the trial go?",
+          "meaning": "재판은 어떻게 됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The defense controverted every claim the witness made.",
+          "meaning": "변호인 측이 증인의 모든 주장을 반박했어."
+        }
+      ]
+    }
+  ]
+}

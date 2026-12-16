@@ -1,0 +1,231 @@
+{
+  "title": "pick up",
+  "description": [
+    "한국어 뜻 및 품사 설명: 구동사(phrasal verb) 'pick up'은 상황에 따라 '(물건·사람·음식 등을) 집어 들다, 데리러 가다, 픽업하다', '(기술·언어·습관 등을) 익히다, 배우다', '(매출·경기·분위기·속도 등이) 살아나다, 회복되다, 빨라지다', '(소식·정보·신호 등을) 알아차리다, 접하다' 등 폭넓은 의미를 가진 다의어 표현입니다.",
+    "핵심 뉘앙스 및 사용 맥락: '아래에서 위로 들어 올리거나, 흩어진 요소·흐름·단서를 붙잡아 자기 것으로 만들거나 앞으로 끌어올린다'는 역동적인 이미지가 바탕에 있습니다. 일상 대화에서 택배·아이·음식을 픽업할 때뿐 아니라, 업무나 시장 흐름이 다시 살아나거나 새로운 스킬을 자연스럽게 습득할 때 매우 자주 쓰입니다.",
+    "유사 표현과의 비교 및 문법적 특징: 'collect/get'(픽업하다), 'learn/acquire'(익히다), 'recover/improve'(회복되다) 등으로 나누어 대체할 수 있습니다. 타동사로 쓰일 때 대명사 목적어(it, them, her 등)가 오면 반드시 동사와 부사 사이에 두어야 하며(pick it up O / pick up it X), 자동사로 쓰여 '회복되다·빨라지다'를 뜻할 때는 목적어 없이 'sales are picking up', 'traffic picked up'처럼 씁니다.",
+    "대표 예문과 해석: Sales started to pick up after we launched the new promotion. (새로운 프로모션을 시작한 뒤로 매출이 살아나기 시작했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "퇴근길 택배·식료품 픽업",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you passing by the grocery store on your way home?",
+          "meaning": "집에 가는 길에 식료품점 앞을 지나가?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I can pick up some milk and eggs for breakfast tomorrow.",
+          "meaning": "응, 내일 아침에 먹을 우유랑 달걀 좀 사 갈 수 있어."
+        },
+        {
+          "speaker": "A",
+          "text": "Awesome, thanks for picking them up!",
+          "meaning": "최고야, 사 와 줘서 고마워!"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "비수기 이후 매출 회복",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "February was pretty slow for online orders.",
+          "meaning": "2월에는 온라인 주문이 꽤 한산했죠."
+        },
+        {
+          "speaker": "B",
+          "text": "Fortunately, demand is starting to pick up again this month.",
+          "meaning": "다행히 이번 달 들어 수요가 다시 살아나기 시작하고 있어요."
+        },
+        {
+          "speaker": "A",
+          "text": "Good news—let's make sure our inventory can keep up.",
+          "meaning": "반가운 소식이네요. 재고가 따라갈 수 있는지 확인해 둡시다."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "새로운 툴이나 스킬 자연스럽게 익히기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How are you finding the new project management software?",
+          "meaning": "새 프로젝트 관리 소프트웨어는 써 보니까 어때?"
+        },
+        {
+          "speaker": "B",
+          "text": "It looked complicated at first, but I picked it up in a couple of days.",
+          "meaning": "처음엔 복잡해 보였는데 며칠 만에 금방 감을 잡고 익혔어."
+        },
+        {
+          "speaker": "A",
+          "text": "Nice! Let me know if you discover any helpful shortcuts.",
+          "meaning": "잘됐네! 유용한 단축키 찾으면 나한테도 알려 줘."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "공항이나 역에서 데리러 가기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My train gets into Seoul Station around six thirty.",
+          "meaning": "내 기차가 6시 30분쯤 서울역에 도착해."
+        },
+        {
+          "speaker": "B",
+          "text": "I'll pick you up at the east exit so you don't have to carry your bag far.",
+          "meaning": "가방 멀리 안 들고 가도 되게 동쪽 출구에서 픽업할게."
+        },
+        {
+          "speaker": "A",
+          "text": "You're a lifesaver. See you then!",
+          "meaning": "정말 살았다. 그때 보자!"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "회의 흐름이나 대화 맥락 이어받기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Sorry, I had to step out for a quick call—where were we?",
+          "meaning": "죄송해요, 잠깐 통화하느라 나갔다 왔는데 어디까지 얘기했죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "We were just talking about the budget—I can pick up right where you left off.",
+          "meaning": "방금 예산 얘기 중이었어요. 끊긴 부분부터 바로 이어서 말씀드릴게요."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks, that saves us a lot of time.",
+          "meaning": "고마워요, 덕분에 시간을 많이 아끼겠네요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "출근 시간대 교통량 증가",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the highway moving so slowly all of a sudden?",
+          "meaning": "고속도로가 갑자기 왜 이렇게 천천히 가죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "Traffic usually picks up around eight o'clock on weekdays.",
+          "meaning": "평일에는 보통 8시쯤 차가 늘어나면서 흐름이 느려져요."
+        },
+        {
+          "speaker": "A",
+          "text": "I'll leave twenty minutes earlier tomorrow morning.",
+          "meaning": "내일 아침엔 20분 일찍 출발해야겠어요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "현지 생활 속에서 언어 감각 늘리기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you take formal Spanish classes before your trip?",
+          "meaning": "여행 가기 전에 정식으로 스페인어 수업을 들었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not really—I mostly picked up basic phrases by chatting with locals.",
+          "meaning": "아니, 주로 현지인들이랑 대화하면서 기본 표현들을 자연스럽게 익혔어."
+        },
+        {
+          "speaker": "A",
+          "text": "Immersion really works wonders for everyday conversation.",
+          "meaning": "현지 환경에 녹아드는 게 일상 회화에는 정말 효과가 크구나."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "중단했던 업무나 취미 다시 시작하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you still working on that photography course?",
+          "meaning": "그 사진 강의는 아직 듣고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I paused it during finals, but I plan to pick it back up this weekend.",
+          "meaning": "기말고사 기간에 멈췄는데 이번 주말에 다시 이어서 하려고."
+        },
+        {
+          "speaker": "A",
+          "text": "Great, I'd love to see the photos you take.",
+          "meaning": "좋아, 찍은 사진들 꼭 보여 줘."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "세미나·미팅 분위기 활기 띠기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Everyone seemed a bit quiet at the start of the workshop.",
+          "meaning": "워크숍 초반에는 다들 조금 조용해 보였어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Once we split into small groups, the energy really picked up.",
+          "meaning": "소그룹으로 나누고 나니까 분위기가 확 살아나더라고요."
+        },
+        {
+          "speaker": "A",
+          "text": "Interactive sessions always get people talking.",
+          "meaning": "참여형 세션은 확실히 사람들이 말을 트게 만드네요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "단서나 신호를 포착하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you know the client wasn't happy with the first draft?",
+          "meaning": "클라이언트가 첫 번째 초안에 만족하지 않는다는 걸 어떻게 알았어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I picked up on a few subtle hints during their feedback call.",
+          "meaning": "피드백 통화 중에 미묘한 뉘앙스나 신호 몇 가지를 눈치챘거든요."
+        },
+        {
+          "speaker": "A",
+          "text": "Good catch—let's revise the proposal before the next meeting.",
+          "meaning": "잘 캐치했네요. 다음 회의 전에 제안서를 수정합시다."
+        }
+      ]
+    }
+  ]
+}

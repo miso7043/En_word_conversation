@@ -1,0 +1,181 @@
+{
+  "title": "set aside",
+  "description": [
+    "\"따로 떼어 두다\", \"제쳐 두다\", \"(판결을) 파기하다\"라는 뜻의 구동사입니다.",
+    "돈, 시간, 자리를 특정 목적을 위해 남겨 두거나 감정, 문제를 잠시 접어 둘 때 씁니다.",
+    "목적은 for와 함께 말하며, 대명사는 set it aside처럼 가운데에 넣습니다. 과거형과 과거분사도 set입니다.",
+    "예: \"I set aside some money for emergencies.\" (비상시를 위해 돈을 조금 따로 떼어 둬.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "여행 자금을 모을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How can you afford a trip to Europe?",
+          "meaning": "유럽 여행 갈 돈은 어떻게 마련해?"
+        },
+        {
+          "speaker": "B",
+          "text": "I set aside a little money every month.",
+          "meaning": "매달 조금씩 따로 모아 둬."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "공부 시간을 정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When do you study English?",
+          "meaning": "영어 공부는 언제 해?"
+        },
+        {
+          "speaker": "B",
+          "text": "I set aside thirty minutes before work.",
+          "meaning": "출근 전에 30분을 따로 비워 둬."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "의견 차이를 잠시 접어 둘 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We still don’t agree on the design.",
+          "meaning": "우리 디자인에 대해 아직 의견이 안 맞아."
+        },
+        {
+          "speaker": "B",
+          "text": "Let’s set aside our differences and finish the project.",
+          "meaning": "의견 차이는 접어 두고 프로젝트부터 끝내자."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "요리 순서를 설명할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What do I do with the chopped onions?",
+          "meaning": "썬 양파는 어떻게 해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Set them aside for now.",
+          "meaning": "일단 옆에 따로 둬."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "자리를 예약해 두었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is there any room for us at the front?",
+          "meaning": "앞쪽에 우리 앉을 자리 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, two seats have been set aside for you.",
+          "meaning": "응, 너희 자리 두 개를 따로 잡아 뒀어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "걱정을 잠시 내려놓을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I can’t stop thinking about work.",
+          "meaning": "일 생각이 멈추질 않아."
+        },
+        {
+          "speaker": "B",
+          "text": "Try setting your worries aside for the weekend.",
+          "meaning": "주말 동안은 걱정을 내려놔 봐."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "예산을 배정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we have money for staff training?",
+          "meaning": "직원 교육에 쓸 돈이 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the company has set aside funds for it.",
+          "meaning": "네, 회사에서 그 용도로 예산을 따로 잡아 놨어요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "읽던 책을 내려놓았을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you finish that novel?",
+          "meaning": "그 소설 다 읽었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I set it aside when exams started.",
+          "meaning": "아니, 시험이 시작되면서 잠시 밀어 뒀어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "법원 판결 소식을 전할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What happened to the court’s decision?",
+          "meaning": "그 법원 결정은 어떻게 됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "A higher court set it aside.",
+          "meaning": "상급 법원이 그 결정을 파기했어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "가족 시간을 챙길 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You’ve been really busy lately.",
+          "meaning": "너 요즘 정말 바쁘더라."
+        },
+        {
+          "speaker": "B",
+          "text": "I am, but I always set aside Sundays for my family.",
+          "meaning": "맞아, 그래도 일요일은 항상 가족을 위해 비워 둬."
+        }
+      ]
+    }
+  ]
+}

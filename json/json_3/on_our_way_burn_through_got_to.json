@@ -1,0 +1,165 @@
+{
+  "title": "on our way to / burn through something / I’ve got to",
+  "description": [
+    "we’re on our way to는 \"~로 가는 길이다\"라는 뜻입니다. 목표를 향해 잘 나아가고 있다는 뜻으로도 씁니다.",
+    "on the way to나 on our way to가 자연스러운 형태이며, 보통 on a way to라고 하지 않습니다.",
+    "burn through는 \"(돈, 자원 등을) 빠르게 써 버리다\"라는 뜻입니다.",
+    "I’ve got to는 \"~해야 해\"라는 뜻으로 have to와 비슷합니다. 말할 때는 I’ve gotta처럼 들리기도 합니다.",
+    "예: \"I’ve got to stop burning through money.\" (돈을 펑펑 쓰는 걸 그만해야 해.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "on our way to: 이동 중 전화를 받을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where are you guys?",
+          "meaning": "너희 어디야?"
+        },
+        {
+          "speaker": "B",
+          "text": "We’re on our way to the airport.",
+          "meaning": "공항 가는 길이야."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "on our way to: 목표 달성이 가까울 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Sales went up again this month.",
+          "meaning": "이번 달에도 매출이 올랐어."
+        },
+        {
+          "speaker": "B",
+          "text": "Great. We’re on our way to reaching our goal.",
+          "meaning": "좋아. 목표 달성을 향해 잘 가고 있네."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "on our way to: 가는 길에 부탁을 받을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Could you pick up some coffee?",
+          "meaning": "커피 좀 사다 줄 수 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, we’re on our way to the office now.",
+          "meaning": "그래, 지금 사무실 가는 길이야."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "burn through: 돈을 빨리 써 버릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is your paycheck already gone?",
+          "meaning": "월급을 벌써 다 썼어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I burned through it on my vacation.",
+          "meaning": "응, 휴가 때 다 써 버렸어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "burn through: 배터리가 빨리 닳을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is your phone dead again?",
+          "meaning": "휴대폰이 왜 또 꺼졌어?"
+        },
+        {
+          "speaker": "B",
+          "text": "This game burns through the battery.",
+          "meaning": "이 게임이 배터리를 엄청 빨리 잡아먹어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "burn through: 회사 자금을 걱정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How is the startup doing?",
+          "meaning": "그 스타트업은 어떻게 돼 가?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not well. They’re burning through their cash.",
+          "meaning": "안 좋아. 자금을 빠르게 소진하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "I’ve got to: 먼저 자리를 뜰 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you want another cup of tea?",
+          "meaning": "차 한 잔 더 할래?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, thanks. I’ve got to get going.",
+          "meaning": "아니, 괜찮아. 이제 가 봐야 해."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "I’ve got to: 해야 할 일이 있을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you come out tonight?",
+          "meaning": "오늘 밤에 나올 수 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I can’t. I’ve got to finish this report.",
+          "meaning": "안 돼. 이 보고서를 끝내야 해."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "I’ve got to: 강하게 추천할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How was that new restaurant?",
+          "meaning": "새로 생긴 식당 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’ve got to say, it was fantastic.",
+          "meaning": "정말이지, 끝내줬어."
+        }
+      ]
+    }
+  ]
+}
