@@ -1,7 +1,8 @@
+import type { VerbPattern } from '../shared/verb-pattern';
 import type { Lesson } from '../shared/lesson';
 import type { NewsArticle } from '../shared/news';
 export type User = { sub: string; admin: boolean; csrf: string };
-export type StudyPage = 'dialogues' | 'sentences' | 'news';
+export type StudyPage = 'dialogues' | 'sentences' | 'news' | 'verb-patterns';
 export type PlaybackOrder = 'reverse' | 'forward';
 export type SelectionModifiers = { shiftKey: boolean; ctrlKey: boolean; metaKey: boolean };
 export type ImportResult = Record<'added' | 'updated' | 'unchanged' | 'skipped' | 'failed', string[]>;
@@ -9,5 +10,5 @@ export type ImportResult = Record<'added' | 'updated' | 'unchanged' | 'skipped' 
 // 서버에서 전달하는 공개 스냅샷. 사용자 진도·인증 정보는 포함하지 않는다.
 export type InitialStudyData = {
   page?: StudyPage; administration?: boolean; lessons?: Lesson[]; lessonId?: string;
-  articles?: NewsArticle[]; articleId?: string;
+  verbPatterns?: VerbPattern[]; articles?: NewsArticle[]; articleId?: string;
 };

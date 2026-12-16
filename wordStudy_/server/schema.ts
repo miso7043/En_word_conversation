@@ -1,4 +1,5 @@
-import { boolean, foreignKey, integer, pgTable, primaryKey, text, timestamp } from 'drizzle-orm/pg-core';
+import { sql } from 'drizzle-orm';
+import { jsonb, boolean, foreignKey, integer, pgTable, primaryKey, text, timestamp } from 'drizzle-orm/pg-core';
 
 export const lessons = pgTable('lessons', {
   id: text().primaryKey(),
@@ -38,3 +39,15 @@ export const progress = pgTable('progress', {
   lessonId: text('lesson_id').notNull().references(() => lessons.id, { onDelete: 'cascade' }),
   position: integer().notNull(),
 }, table => [primaryKey({ columns: [table.userId, table.lessonId] })]);
+
+// 동사 패턴은 기존 학습 자료·진도와 독립적으로 관리한다.
+export const verbPatterns = pgTable('verb_patterns', {
+  id: text().primaryKey(), category: text().notNull(), subgroup: text().notNull(), ordinal: integer().notNull(),
+  verb: text().notNull(), meaning: text().notNull(), enMeaning: text('en_meaning').notNull().default(''),
+  description: text().notNull().default(''), enDescription: text('en_description').notNull().default(''),
+  usages: jsonb().$type<import('../shared/verb-pattern.ts').VerbUsage[]>().notNull(),
+  revision: text().notNull().default(sql`gen_random_uuid()::text`),
+});
+export const verbPatternImports = pgTable('verb_pattern_imports', {
+  id: text().primaryKey(), importedAt: timestamp('imported_at', { withTimezone: true }).notNull().defaultNow(),
+});

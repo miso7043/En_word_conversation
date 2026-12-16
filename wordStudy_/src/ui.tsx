@@ -1,7 +1,7 @@
 import { createPortal } from 'react-dom';
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react';
 
-export type IconName = 'repeat' | 'play' | 'pause' | 'stop' | 'next' | 'up' | 'down' | 'settings' | 'list' | 'news' | 'chat' | 'read' | 'close' | 'collapse' | 'expand';
+export type IconName = 'repeat' | 'play' | 'pause' | 'stop' | 'next' | 'up' | 'down' | 'settings' | 'list' | 'news' | 'chat' | 'read' | 'patterns' | 'close' | 'collapse' | 'expand';
 export function Icon({ name }: { name: IconName }) {
   const paths: Record<IconName, ReactNode> = {
     repeat: <><path d="m17 2 4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4m14-1v2a3 3 0 0 1-3 3H3" /></>,
@@ -16,6 +16,7 @@ export function Icon({ name }: { name: IconName }) {
     news: <><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M7 8h4v4H7zM15 8h2M15 12h2M7 16h10" /></>,
     chat: <><path d="M21 11a8 8 0 0 1-8 8H8l-5 3V11a9 9 0 0 1 18 0Z" /><path d="M7 9h10M7 13h7" /></>,
     read: <><path d="M12 5v16M12 5C9 3 5 3 2 5v15c3-2 7-2 10 1 3-3 7-3 10-1V5c-3-2-7-2-10 0Z" /></>,
+    patterns: <><path d="M4 5h6v6H4zM15 4h5M15 8h5M4 17h6M10 17h5m-3-3 3 3-3 3M19 14v6" /></>,
     collapse: <path d="m15 5-7 7 7 7" />,
     expand: <path d="m9 5 7 7-7 7" />,
     close: <path d="m6 6 12 12M6 18 18 6" />,

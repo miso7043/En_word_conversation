@@ -1,3 +1,4 @@
+import { registerVerbPatterns } from './verb-patterns.ts';
 import { parseLessonEdit } from '../shared/lesson-edit.ts';
 import { ApiRouter } from './http.ts';
 import { parseNews } from '../shared/news.ts';
@@ -11,6 +12,7 @@ import { listLessons, pool, saveProgress, importLesson, ImportConflictError, rec
 export const apiRouter = new ApiRouter();
 const app = apiRouter;
 registerAuth(app);
+registerVerbPatterns(app);
 app.get(route('/api/news/articles'), async (_request, reply) => reply.header('cache-control', 'no-store').send(await listNews()));
 
 app.get(route('/api/health'), async () => {

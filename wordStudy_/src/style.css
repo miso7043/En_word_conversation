@@ -188,3 +188,27 @@ html { scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
   .repeat-mobile { display:none; }
   .repeat-desktop { display:inline-flex; align-items:center; justify-content:center; min-height:44px; }
 }
+
+/* 서버 앱 전용 동사 패턴 자료·비교·관리 화면 */
+.verb-pattern-reader { padding-bottom: 2rem; }
+.verb-categories { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+.verb-categories [aria-pressed="true"] { background: var(--color-accent); color: var(--color-panel); font-weight: 700; }
+.verb-search { display: grid; gap: .4rem; }
+.verb-search input, .verb-editor input, .verb-editor textarea, .verb-editor select { width: 100%; min-width: 0; padding: .6rem; border: 1px solid var(--color-edge); border-radius: .5rem; background: var(--color-panel); color: inherit; }
+.verb-group { margin: 1.75rem 0; }
+.verb-card-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.verb-card { min-width: 0; padding: 1.1rem; border: 1px solid var(--color-edge); border-radius: .9rem; background: var(--color-panel); overflow-wrap: anywhere; }
+.verb-comparison { grid-column: 1 / -1; }
+.verb-usages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
+.verb-usages > :only-child { grid-column: 1 / -1; }
+.verb-usage { min-width: 0; padding: .8rem; border-left: 3px solid var(--color-accent); }
+.verb-secondary { font-size: .85rem; opacity: .8; }
+.verb-example { display: block; width: 100%; margin-top: .7rem; padding: .75rem; border: 1px solid var(--color-edge); border-radius: .5rem; text-align: left; line-height: 1.65; cursor: pointer; }
+.verb-example:hover, .verb-example[aria-current="true"] { background: var(--color-accent); color: var(--color-panel); }
+.verb-player { position: sticky; bottom: 0; z-index: 10; padding: 1rem; background: var(--color-panel); border: 1px solid var(--color-edge); border-radius: .9rem; box-shadow: 0 -2px 12px #0002; }
+.verb-editor { margin: auto; width: min(46rem, calc(100% - 2rem)); max-height: 88dvh; overflow-y: auto; padding: 1.25rem; background: var(--color-panel); color: var(--color-accent); border: 1px solid var(--color-edge); border-radius: 1rem; }
+.verb-editor::backdrop { background: #0008; }
+.verb-editor label { display: grid; gap: .4rem; }
+.verb-usage-editor { display: grid; gap: .75rem; padding: 1rem; border: 1px solid var(--color-edge); border-radius: .5rem; }
+.verb-delete { padding: 1rem; border: 1px solid var(--color-accent); border-radius: .5rem; overflow-wrap: anywhere; }
+@media (max-width: 639px) { .verb-card-grid, .verb-usages { grid-template-columns: minmax(0, 1fr); } .verb-player { padding: .65rem; } }

@@ -11,7 +11,7 @@ import { useLessonImport } from './useLessonImport';
 
 function pageFromAddress(): StudyPage {
   const tab = new URL(location.href).searchParams.get('tab');
-  return tab === 'news' || tab === 'sentences' ? tab : 'dialogues';
+  return tab === 'news' || tab === 'sentences' || tab === 'verb-patterns' ? tab : 'dialogues';
 }
 
 export function useStudyApp(initial: InitialStudyData = {}) {

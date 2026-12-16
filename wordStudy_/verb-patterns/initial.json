@@ -1,0 +1,3927 @@
+{
+  "sourceUrl": "https://thyoon7043.com/bc_life/ving-toverb",
+  "sourceTitle": "to + Verb vs Verb + ing",
+  "sourceDescription": "Examples — Be careful as the meaning changes depending on the context.",
+  "items": [
+    {
+      "id": "to-1",
+      "category": "to",
+      "subgroup": "계획 및 결정",
+      "ordinal": 0,
+      "verb": "decide",
+      "meaning": "결정하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "결정하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I decided to take the CELPIP test.",
+            "We decided to leave before sunrise."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-2",
+      "category": "to",
+      "subgroup": "계획 및 결정",
+      "ordinal": 1,
+      "verb": "plan",
+      "meaning": "계획하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "계획하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "We plan to move to Canada.",
+            "They plan to open a small bakery."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-3",
+      "category": "to",
+      "subgroup": "계획 및 결정",
+      "ordinal": 2,
+      "verb": "choose",
+      "meaning": "선택하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "선택하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "She chose to stay at home.",
+            "He chose to study abroad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-4",
+      "category": "to",
+      "subgroup": "계획 및 결정",
+      "ordinal": 3,
+      "verb": "determine",
+      "meaning": "결심하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "결심하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "He determined to finish the project.",
+            "She determined to find the missing documents."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-5",
+      "category": "to",
+      "subgroup": "계획 및 결정",
+      "ordinal": 4,
+      "verb": "resolve",
+      "meaning": "다짐하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "다짐하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "They resolved to improve their skills.",
+            "I resolved to exercise every morning."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-6",
+      "category": "to",
+      "subgroup": "계획 및 결정",
+      "ordinal": 5,
+      "verb": "prepare",
+      "meaning": "준비하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "준비하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I'm preparing to give a presentation.",
+            "The team is preparing to launch the new service."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-7",
+      "category": "to",
+      "subgroup": "소망 및 의도",
+      "ordinal": 6,
+      "verb": "want",
+      "meaning": "원하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "원하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I want to buy a new car.",
+            "Do you want to join our study group?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-8",
+      "category": "to",
+      "subgroup": "소망 및 의도",
+      "ordinal": 7,
+      "verb": "wish",
+      "meaning": "바라다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "바라다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I wish to see you soon.",
+            "They wish to speak with the owner."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-9",
+      "category": "to",
+      "subgroup": "소망 및 의도",
+      "ordinal": 8,
+      "verb": "hope",
+      "meaning": "희망하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "희망하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "We hope to hear from you.",
+            "I hope to visit my family next month."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-10",
+      "category": "to",
+      "subgroup": "소망 및 의도",
+      "ordinal": 9,
+      "verb": "expect",
+      "meaning": "기대하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "기대하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I expect to arrive by 6 PM.",
+            "We expect to finish the repairs today."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-11",
+      "category": "to",
+      "subgroup": "소망 및 의도",
+      "ordinal": 10,
+      "verb": "aim",
+      "meaning": "목표로 하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "목표로 하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "We aim to increase sales.",
+            "She aims to run a marathon this year."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-12",
+      "category": "to",
+      "subgroup": "소망 및 의도",
+      "ordinal": 11,
+      "verb": "intend",
+      "meaning": "의도하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "의도하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I didn't intend to hurt you.",
+            "They intend to stay for two weeks."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-13",
+      "category": "to",
+      "subgroup": "소망 및 의도",
+      "ordinal": 12,
+      "verb": "desire",
+      "meaning": "몹시 바라다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "몹시 바라다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "He desires to travel the world.",
+            "She desires to make a difference in her community."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-14",
+      "category": "to",
+      "subgroup": "소망 및 의도",
+      "ordinal": 13,
+      "verb": "long",
+      "meaning": "갈망하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "갈망하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I long to go back home.",
+            "He longs to see his children again."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-15",
+      "category": "to",
+      "subgroup": "약속 및 거절",
+      "ordinal": 14,
+      "verb": "promise",
+      "meaning": "약속하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "약속하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "He promised to help me.",
+            "I promise to return your book tomorrow."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-16",
+      "category": "to",
+      "subgroup": "약속 및 거절",
+      "ordinal": 15,
+      "verb": "refuse",
+      "meaning": "거절하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "거절하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "She refused to answer the question.",
+            "The driver refused to stop the bus."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-17",
+      "category": "to",
+      "subgroup": "약속 및 거절",
+      "ordinal": 16,
+      "verb": "agree",
+      "meaning": "동의하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "동의하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "They agreed to sign the contract.",
+            "We agreed to share the cost."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-18",
+      "category": "to",
+      "subgroup": "약속 및 거절",
+      "ordinal": 17,
+      "verb": "offer",
+      "meaning": "제안하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "제안하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "He offered to drive me home.",
+            "She offered to carry my suitcase."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-19",
+      "category": "to",
+      "subgroup": "약속 및 거절",
+      "ordinal": 18,
+      "verb": "swear",
+      "meaning": "맹세하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "맹세하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I swear to tell the truth.",
+            "He swore to protect his family."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-20",
+      "category": "to",
+      "subgroup": "약속 및 거절",
+      "ordinal": 19,
+      "verb": "threaten",
+      "meaning": "협박하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "협박하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "They threatened to call the police.",
+            "The landlord threatened to raise the rent."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-21",
+      "category": "to",
+      "subgroup": "약속 및 거절",
+      "ordinal": 20,
+      "verb": "consent",
+      "meaning": "승낙하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "승낙하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "The boss consented to give a raise.",
+            "She consented to take part in the interview."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-22",
+      "category": "to",
+      "subgroup": "시도 및 능력",
+      "ordinal": 21,
+      "verb": "attempt",
+      "meaning": "시도하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "시도하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I attempted to fix the computer.",
+            "They attempted to climb the mountain."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-23",
+      "category": "to",
+      "subgroup": "시도 및 능력",
+      "ordinal": 22,
+      "verb": "manage",
+      "meaning": "겨우 해내다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "겨우 해내다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I managed to catch the last bus.",
+            "She managed to solve the problem without help."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-24",
+      "category": "to",
+      "subgroup": "시도 및 능력",
+      "ordinal": 23,
+      "verb": "fail",
+      "meaning": "실패하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "실패하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "He failed to pass the exam.",
+            "We failed to notice the warning sign."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-25",
+      "category": "to",
+      "subgroup": "시도 및 능력",
+      "ordinal": 24,
+      "verb": "learn",
+      "meaning": "배우다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "배우다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "She is learning to play the piano.",
+            "He learned to swim at the age of six."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-26",
+      "category": "to",
+      "subgroup": "시도 및 능력",
+      "ordinal": 25,
+      "verb": "afford",
+      "meaning": "~할 여유가 되다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~할 여유가 되다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I can't afford to buy this house.",
+            "We cannot afford to lose another customer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-27",
+      "category": "to",
+      "subgroup": "시도 및 능력",
+      "ordinal": 26,
+      "verb": "strive",
+      "meaning": "애쓰다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "애쓰다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "We strive to provide the best service.",
+            "She strives to improve her pronunciation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-28",
+      "category": "to",
+      "subgroup": "시도 및 능력",
+      "ordinal": 27,
+      "verb": "seek",
+      "meaning": "찾다/시도하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "찾다/시도하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "They seek to find a solution.",
+            "The researchers seek to understand the cause."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-29",
+      "category": "to",
+      "subgroup": "시도 및 능력",
+      "ordinal": 28,
+      "verb": "endeavor",
+      "meaning": "노력하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "노력하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I will endeavor to do my best.",
+            "We endeavor to respond within two business days."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-30",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 29,
+      "verb": "ask",
+      "meaning": "요청하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "요청하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I asked to see the manager.",
+            "She asked to leave work early."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-31",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 30,
+      "verb": "wait",
+      "meaning": "기다리다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "기다리다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I'm waiting to get my results.",
+            "We waited to hear the final decision."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-32",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 31,
+      "verb": "appear",
+      "meaning": "~처럼 보이다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~처럼 보이다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "He appears to be tired.",
+            "The road appears to be closed."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-33",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 32,
+      "verb": "seem",
+      "meaning": "~인 것 같다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~인 것 같다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "Everything seems to be fine.",
+            "You seem to understand the instructions."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-34",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 33,
+      "verb": "pretend",
+      "meaning": "~인 척하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~인 척하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "She pretended to be asleep.",
+            "He pretended to read the newspaper."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-35",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 34,
+      "verb": "tend",
+      "meaning": "~하는 경향이 있다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~하는 경향이 있다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "It tends to rain a lot in Vancouver.",
+            "She tends to forget people's names."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-36",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 35,
+      "verb": "happen",
+      "meaning": "우연히 ~하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "우연히 ~하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I happened to meet her on the street.",
+            "I happened to find your keys under the sofa."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-37",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 36,
+      "verb": "care",
+      "meaning": "상관하다/하고 싶다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "상관하다/하고 싶다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "Would you care to join us?",
+            "Would you care to try some tea?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-38",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 37,
+      "verb": "deserve",
+      "meaning": "~할 가치가 있다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~할 가치가 있다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "You deserve to win the prize.",
+            "She deserves to receive an award for her work."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-39",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 38,
+      "verb": "hesitate",
+      "meaning": "망설이다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "망설이다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "Don't hesitate to ask questions.",
+            "He hesitated to share his opinion."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-40",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 39,
+      "verb": "guarantee",
+      "meaning": "보장하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "보장하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "We guarantee to deliver on time.",
+            "The store guarantees to replace faulty products."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-41",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 40,
+      "verb": "volunteer",
+      "meaning": "자원하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "자원하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I volunteered to clean the park.",
+            "They volunteered to serve meals at the shelter."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-42",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 41,
+      "verb": "claim",
+      "meaning": "주장하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "주장하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "He claims to know the secret.",
+            "She claims to have seen the accident."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-43",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 42,
+      "verb": "demand",
+      "meaning": "요구하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "요구하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "She demanded to know the truth.",
+            "The workers demanded to speak to the director."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-44",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 43,
+      "verb": "neglect",
+      "meaning": "소홀히 하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "소홀히 하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "Don't neglect to lock the door.",
+            "He neglected to pay the electricity bill."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-45",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 44,
+      "verb": "prove",
+      "meaning": "~로 판명되다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~로 판명되다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "The task proved to be difficult.",
+            "The new method proved to be effective."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-46",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 45,
+      "verb": "arrange",
+      "meaning": "마련하다/정하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "마련하다/정하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I'll arrange to meet you.",
+            "We arranged to meet outside the station."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-47",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 46,
+      "verb": "proceed",
+      "meaning": "이어서 ~하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "이어서 ~하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "He proceeded to tell the story.",
+            "After lunch, she proceeded to explain the next task."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-48",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 47,
+      "verb": "pledge",
+      "meaning": "약속/서약하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "약속/서약하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "The company pledged to reduce waste.",
+            "He pledged to support local businesses."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "to-49",
+      "category": "to",
+      "subgroup": "기타 중요한 동사",
+      "ordinal": 48,
+      "verb": "vow",
+      "meaning": "맹세하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "맹세하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "They vowed to stay together.",
+            "I vowed to keep their secret."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-50",
+      "category": "gerund",
+      "subgroup": "중단 및 회피",
+      "ordinal": 49,
+      "verb": "finish",
+      "meaning": "끝내다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "끝내다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I finished writing the report.",
+            "Have you finished cleaning the kitchen?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-51",
+      "category": "gerund",
+      "subgroup": "중단 및 회피",
+      "ordinal": 50,
+      "verb": "stop",
+      "meaning": "그만두다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "그만두다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "Please stop making that noise.",
+            "He stopped checking his phone during dinner."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-52",
+      "category": "gerund",
+      "subgroup": "중단 및 회피",
+      "ordinal": 51,
+      "verb": "quit",
+      "meaning": "그만두다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "그만두다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "He quit smoking last year.",
+            "She quit drinking soda a month ago."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-53",
+      "category": "gerund",
+      "subgroup": "중단 및 회피",
+      "ordinal": 52,
+      "verb": "give up",
+      "meaning": "포기하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "포기하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "Don't give up trying.",
+            "He gave up looking for his old watch."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-54",
+      "category": "gerund",
+      "subgroup": "중단 및 회피",
+      "ordinal": 53,
+      "verb": "avoid",
+      "meaning": "피하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "피하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "You should avoid driving in rush hour.",
+            "I avoid eating heavy meals late at night."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-55",
+      "category": "gerund",
+      "subgroup": "중단 및 회피",
+      "ordinal": 54,
+      "verb": "escape",
+      "meaning": "모면하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "모면하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "He escaped being punished.",
+            "The hikers escaped being trapped by the flood."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-56",
+      "category": "gerund",
+      "subgroup": "중단 및 회피",
+      "ordinal": 55,
+      "verb": "postpone",
+      "meaning": "연기하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "연기하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "We postponed having the meeting.",
+            "They postponed moving until the summer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-57",
+      "category": "gerund",
+      "subgroup": "중단 및 회피",
+      "ordinal": 56,
+      "verb": "delay",
+      "meaning": "미루다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "미루다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "They delayed sending the package.",
+            "The airline delayed announcing the departure time."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-58",
+      "category": "gerund",
+      "subgroup": "중단 및 회피",
+      "ordinal": 57,
+      "verb": "put off",
+      "meaning": "미루다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "미루다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "Don't put off doing your homework.",
+            "She put off calling the dentist for weeks."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-59",
+      "category": "gerund",
+      "subgroup": "중단 및 회피",
+      "ordinal": 58,
+      "verb": "resist",
+      "meaning": "저항하다/참다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "저항하다/참다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I couldn't resist eating the cake.",
+            "He could not resist buying another book."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-60",
+      "category": "gerund",
+      "subgroup": "즐거움 및 의견",
+      "ordinal": 59,
+      "verb": "enjoy",
+      "meaning": "즐기다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "즐기다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I enjoy living in Vancouver.",
+            "They enjoy hiking in the mountains."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-61",
+      "category": "gerund",
+      "subgroup": "즐거움 및 의견",
+      "ordinal": 60,
+      "verb": "mind",
+      "meaning": "꺼려하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "꺼려하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "Do you mind opening the window?",
+            "Would you mind helping me with this box?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-62",
+      "category": "gerund",
+      "subgroup": "즐거움 및 의견",
+      "ordinal": 61,
+      "verb": "dislike",
+      "meaning": "싫어하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "싫어하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I dislike getting up early.",
+            "She dislikes waiting for the bus in the rain."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-63",
+      "category": "gerund",
+      "subgroup": "즐거움 및 의견",
+      "ordinal": 62,
+      "verb": "appreciate",
+      "meaning": "고마워하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "고마워하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I appreciate your helping me.",
+            "We appreciate your taking the time to explain."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-64",
+      "category": "gerund",
+      "subgroup": "즐거움 및 의견",
+      "ordinal": 63,
+      "verb": "fancy",
+      "meaning": "하고 싶다/상상하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "하고 싶다/상상하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "Do you fancy going out for a drink?",
+            "She fancies trying the new restaurant."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-65",
+      "category": "gerund",
+      "subgroup": "즐거움 및 의견",
+      "ordinal": 64,
+      "verb": "miss",
+      "meaning": "그리워하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "그리워하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I miss walking in the park.",
+            "He misses playing football with his friends."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-66",
+      "category": "gerund",
+      "subgroup": "즐거움 및 의견",
+      "ordinal": 65,
+      "verb": "feel like",
+      "meaning": "~하고 싶다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~하고 싶다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I feel like having pizza today.",
+            "I feel like taking a short walk."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-67",
+      "category": "gerund",
+      "subgroup": "즐거움 및 의견",
+      "ordinal": 66,
+      "verb": "can't help",
+      "meaning": "~하지 않을 수 없다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~하지 않을 수 없다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I can't help laughing.",
+            "She cannot help smiling when she sees the puppy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-68",
+      "category": "gerund",
+      "subgroup": "즐거움 및 의견",
+      "ordinal": 67,
+      "verb": "can't stand",
+      "meaning": "참을 수 없다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "참을 수 없다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I can't stand waiting in line.",
+            "He cannot stand listening to loud music at night."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-69",
+      "category": "gerund",
+      "subgroup": "제안 및 고려",
+      "ordinal": 68,
+      "verb": "suggest",
+      "meaning": "제안하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "제안하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "She suggested going to the beach.",
+            "He suggested taking the train instead."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-70",
+      "category": "gerund",
+      "subgroup": "제안 및 고려",
+      "ordinal": 69,
+      "verb": "recommend",
+      "meaning": "추천하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "추천하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I recommend buying this book.",
+            "She recommends visiting the museum early."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-71",
+      "category": "gerund",
+      "subgroup": "제안 및 고려",
+      "ordinal": 70,
+      "verb": "consider",
+      "meaning": "고려하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "고려하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I'm considering moving to a new house.",
+            "We are considering hiring another teacher."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-72",
+      "category": "gerund",
+      "subgroup": "제안 및 고려",
+      "ordinal": 71,
+      "verb": "imagine",
+      "meaning": "상상하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "상상하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "Can you imagine living on Mars?",
+            "Imagine waking up beside the ocean."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-73",
+      "category": "gerund",
+      "subgroup": "제안 및 고려",
+      "ordinal": 72,
+      "verb": "admit",
+      "meaning": "인정하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "인정하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "He admitted stealing the money.",
+            "She admitted making a mistake in the report."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-74",
+      "category": "gerund",
+      "subgroup": "제안 및 고려",
+      "ordinal": 73,
+      "verb": "deny",
+      "meaning": "부인하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "부인하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "She denied breaking the vase.",
+            "He denied sharing the password."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-75",
+      "category": "gerund",
+      "subgroup": "제안 및 고려",
+      "ordinal": 74,
+      "verb": "recall",
+      "meaning": "회상하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "회상하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I don't recall meeting him.",
+            "She recalls learning to ride a bicycle."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-76",
+      "category": "gerund",
+      "subgroup": "제안 및 고려",
+      "ordinal": 75,
+      "verb": "recollect",
+      "meaning": "기억해내다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "기억해내다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I don't recollect seeing her there.",
+            "He recollects visiting that village as a child."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-77",
+      "category": "gerund",
+      "subgroup": "제안 및 고려",
+      "ordinal": 76,
+      "verb": "involve",
+      "meaning": "포함/수반하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "포함/수반하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "The job involves traveling a lot.",
+            "This course involves writing an essay every week."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-78",
+      "category": "gerund",
+      "subgroup": "제안 및 고려",
+      "ordinal": 77,
+      "verb": "discuss",
+      "meaning": "논의하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "논의하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "We discussed opening a new branch.",
+            "They discussed changing the delivery schedule."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-79",
+      "category": "gerund",
+      "subgroup": "실천 및 습관",
+      "ordinal": 78,
+      "verb": "practice",
+      "meaning": "연습하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "연습하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I practice speaking English every day.",
+            "She practices playing the violin after school."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-80",
+      "category": "gerund",
+      "subgroup": "실천 및 습관",
+      "ordinal": 79,
+      "verb": "keep",
+      "meaning": "계속하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "계속하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "Keep working on your project.",
+            "He kept asking the same question."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-81",
+      "category": "gerund",
+      "subgroup": "실천 및 습관",
+      "ordinal": 80,
+      "verb": "risk",
+      "meaning": "위험을 무릅쓰다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "위험을 무릅쓰다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "Don't risk losing all your money.",
+            "You risk damaging the screen if you drop it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-82",
+      "category": "gerund",
+      "subgroup": "실천 및 습관",
+      "ordinal": 81,
+      "verb": "mention",
+      "meaning": "언급하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "언급하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "He mentioned going to the party.",
+            "She mentioned seeing you at the library."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-83",
+      "category": "gerund",
+      "subgroup": "실천 및 습관",
+      "ordinal": 82,
+      "verb": "report",
+      "meaning": "보고하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "보고하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "They reported seeing a UFO.",
+            "A neighbor reported hearing a loud crash."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-84",
+      "category": "gerund",
+      "subgroup": "실천 및 습관",
+      "ordinal": 83,
+      "verb": "complete",
+      "meaning": "완료하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "완료하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "She completed building the model.",
+            "We completed painting the fence before dark."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-85",
+      "category": "gerund",
+      "subgroup": "실천 및 습관",
+      "ordinal": 84,
+      "verb": "anticipate",
+      "meaning": "예상하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "예상하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "We anticipate having a good time.",
+            "They anticipate receiving more orders next month."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-86",
+      "category": "gerund",
+      "subgroup": "실천 및 습관",
+      "ordinal": 85,
+      "verb": "advise",
+      "meaning": "충고하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "충고하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I advise waiting until tomorrow.",
+            "The doctor advises getting plenty of rest."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-87",
+      "category": "gerund",
+      "subgroup": "실천 및 습관",
+      "ordinal": 86,
+      "verb": "encourage",
+      "meaning": "권장하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "권장하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "They encourage recycling paper.",
+            "The school encourages walking or cycling to class."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-88",
+      "category": "gerund",
+      "subgroup": "실천 및 습관",
+      "ordinal": 87,
+      "verb": "propose",
+      "meaning": "제안하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "제안하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "He proposed starting a club.",
+            "She proposed holding the workshop online."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-89",
+      "category": "gerund",
+      "subgroup": "기타 필수 동사",
+      "ordinal": 88,
+      "verb": "understand",
+      "meaning": "이해하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "이해하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I understand your feeling nervous.",
+            "We understand your wanting to spend time with your family."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-90",
+      "category": "gerund",
+      "subgroup": "기타 필수 동사",
+      "ordinal": 89,
+      "verb": "pardon",
+      "meaning": "용서하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "용서하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "Pardon my interrupting you.",
+            "Pardon my asking, but is this seat taken?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-91",
+      "category": "gerund",
+      "subgroup": "기타 필수 동사",
+      "ordinal": 90,
+      "verb": "excuse",
+      "meaning": "변명/용서하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "변명/용서하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "Please excuse my being late.",
+            "Please excuse my leaving the meeting early."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-92",
+      "category": "gerund",
+      "subgroup": "기타 필수 동사",
+      "ordinal": 91,
+      "verb": "dread",
+      "meaning": "두려워하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "두려워하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I dread flying in airplanes.",
+            "He dreads speaking in front of a large audience."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-93",
+      "category": "gerund",
+      "subgroup": "기타 필수 동사",
+      "ordinal": 92,
+      "verb": "fancy",
+      "meaning": "상상하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "상상하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "Fancy meeting you here!",
+            "Fancy seeing you again so soon!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-94",
+      "category": "gerund",
+      "subgroup": "기타 필수 동사",
+      "ordinal": 93,
+      "verb": "imagine",
+      "meaning": "상상하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "상상하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I can't imagine him working hard.",
+            "Can you imagine her running a large company?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-95",
+      "category": "gerund",
+      "subgroup": "기타 필수 동사",
+      "ordinal": 94,
+      "verb": "end up",
+      "meaning": "결국 ~하게 되다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "결국 ~하게 되다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "We ended up staying home.",
+            "They ended up eating at a nearby cafe."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-96",
+      "category": "gerund",
+      "subgroup": "기타 필수 동사",
+      "ordinal": 95,
+      "verb": "go",
+      "meaning": "~하러 가다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~하러 가다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "Let's go shopping.",
+            "We go swimming every Saturday."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-97",
+      "category": "gerund",
+      "subgroup": "기타 필수 동사",
+      "ordinal": 96,
+      "verb": "look forward to",
+      "meaning": "~를 고대하다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~를 고대하다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I look forward to meeting you.",
+            "She looks forward to hearing from her sister."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-98",
+      "category": "gerund",
+      "subgroup": "기타 필수 동사",
+      "ordinal": 97,
+      "verb": "be busy",
+      "meaning": "~하느라 바쁘다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~하느라 바쁘다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I am busy preparing for the exam.",
+            "They are busy organizing the school festival."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-99",
+      "category": "gerund",
+      "subgroup": "기타 필수 동사",
+      "ordinal": 98,
+      "verb": "spend time",
+      "meaning": "~하며 시간을 보내다",
+      "enMeaning": "",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~하며 시간을 보내다",
+          "enMeaning": "",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I spent time reading books.",
+            "He spends time practicing his pronunciation."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-123",
+      "category": "both",
+      "subgroup": "의미 차이가 거의 없는 동사",
+      "ordinal": 99,
+      "verb": "Begin",
+      "meaning": "시작하다",
+      "enMeaning": "to start",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "to부정사",
+          "meaning": "시작하다",
+          "enMeaning": "to start",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "It began to snow.",
+            "The audience began to applaud."
+          ]
+        },
+        {
+          "label": "동명사",
+          "meaning": "시작하다",
+          "enMeaning": "to start",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "It began snowing.",
+            "The audience began applauding."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-124",
+      "category": "both",
+      "subgroup": "의미 차이가 거의 없는 동사",
+      "ordinal": 100,
+      "verb": "Start",
+      "meaning": "시작하다",
+      "enMeaning": "to start",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "to부정사",
+          "meaning": "시작하다",
+          "enMeaning": "to start",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I started to learn French.",
+            "She started to work at the hospital."
+          ]
+        },
+        {
+          "label": "동명사",
+          "meaning": "시작하다",
+          "enMeaning": "to start",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I started learning French.",
+            "She started working at the hospital."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-125",
+      "category": "both",
+      "subgroup": "의미 차이가 거의 없는 동사",
+      "ordinal": 101,
+      "verb": "Continue",
+      "meaning": "계속하다",
+      "enMeaning": "to go on",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "to부정사",
+          "meaning": "계속하다",
+          "enMeaning": "to go on",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "He continued to speak.",
+            "They continued to discuss the proposal."
+          ]
+        },
+        {
+          "label": "동명사",
+          "meaning": "계속하다",
+          "enMeaning": "to go on",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "He continued speaking.",
+            "They continued discussing the proposal."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-126",
+      "category": "both",
+      "subgroup": "의미 차이가 거의 없는 동사",
+      "ordinal": 102,
+      "verb": "Like",
+      "meaning": "좋아하다",
+      "enMeaning": "to enjoy",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "to부정사",
+          "meaning": "좋아하다",
+          "enMeaning": "to enjoy",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I like to swim.",
+            "I like to walk after dinner."
+          ]
+        },
+        {
+          "label": "동명사",
+          "meaning": "좋아하다",
+          "enMeaning": "to enjoy",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I like swimming.",
+            "I like walking after dinner."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-127",
+      "category": "both",
+      "subgroup": "의미 차이가 거의 없는 동사",
+      "ordinal": 103,
+      "verb": "Love",
+      "meaning": "사랑하다",
+      "enMeaning": "to love",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "to부정사",
+          "meaning": "사랑하다",
+          "enMeaning": "to love",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "She loves to cook.",
+            "He loves to travel by train."
+          ]
+        },
+        {
+          "label": "동명사",
+          "meaning": "사랑하다",
+          "enMeaning": "to love",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "She loves cooking.",
+            "He loves traveling by train."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-128",
+      "category": "both",
+      "subgroup": "의미 차이가 거의 없는 동사",
+      "ordinal": 104,
+      "verb": "Hate",
+      "meaning": "싫어하다",
+      "enMeaning": "to dislike strongly",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "to부정사",
+          "meaning": "싫어하다",
+          "enMeaning": "to dislike strongly",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I hate to clean.",
+            "They hate to wait outside in the cold."
+          ]
+        },
+        {
+          "label": "동명사",
+          "meaning": "싫어하다",
+          "enMeaning": "to dislike strongly",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I hate cleaning.",
+            "They hate waiting outside in the cold."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-129",
+      "category": "both",
+      "subgroup": "의미 차이가 거의 없는 동사",
+      "ordinal": 105,
+      "verb": "Prefer",
+      "meaning": "선호하다",
+      "enMeaning": "to prefer",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "to부정사",
+          "meaning": "선호하다",
+          "enMeaning": "to prefer",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I prefer to eat early.",
+            "She prefers to study in the morning."
+          ]
+        },
+        {
+          "label": "동명사",
+          "meaning": "선호하다",
+          "enMeaning": "to prefer",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I prefer eating early.",
+            "She prefers studying in the morning."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-130",
+      "category": "both",
+      "subgroup": "의미 차이가 거의 없는 동사",
+      "ordinal": 106,
+      "verb": "Intend",
+      "meaning": "의도하다",
+      "enMeaning": "to plan",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "to부정사",
+          "meaning": "의도하다",
+          "enMeaning": "to plan",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I intend to stay.",
+            "We intend to make a formal complaint."
+          ]
+        },
+        {
+          "label": "동명사",
+          "meaning": "의도하다",
+          "enMeaning": "to plan",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I intend staying.",
+            "We intend making a formal complaint."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-131",
+      "category": "both",
+      "subgroup": "의미 차이가 거의 없는 동사",
+      "ordinal": 107,
+      "verb": "Can't bear",
+      "meaning": "못 견디다",
+      "enMeaning": "to not tolerate",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "to부정사",
+          "meaning": "못 견디다",
+          "enMeaning": "to not tolerate",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I can't bear to see this.",
+            "She cannot bear to watch animals suffer."
+          ]
+        },
+        {
+          "label": "동명사",
+          "meaning": "못 견디다",
+          "enMeaning": "to not tolerate",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I can't bear seeing this.",
+            "She cannot bear watching animals suffer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-132",
+      "category": "both",
+      "subgroup": "의미 차이가 있는 동사 (주의 필요!)",
+      "ordinal": 108,
+      "verb": "Remember",
+      "meaning": "기억하다",
+      "enMeaning": "to recall",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "Remember + to",
+          "meaning": "~할 것을 기억하다 (미래/할 일)",
+          "enMeaning": "Remember to do something (Future task)",
+          "description": "문 잠그는 거 잊지 마. (해야 할 의무)",
+          "enDescription": "Don't forget the task you need to do.",
+          "examples": [
+            "Please remember to lock the door.",
+            "Remember to send the application before Friday."
+          ]
+        },
+        {
+          "label": "Remember + -ing",
+          "meaning": "~했던 것을 기억하다 (과거/경험)",
+          "enMeaning": "Remember doing something (Past memory)",
+          "description": "문 잠갔던 게 기억나. (과거의 경험)",
+          "enDescription": "You have a memory of doing the action in the past.",
+          "examples": [
+            "I remember locking the door.",
+            "She remembers sending the application last week."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-133",
+      "category": "both",
+      "subgroup": "의미 차이가 있는 동사 (주의 필요!)",
+      "ordinal": 109,
+      "verb": "Forget",
+      "meaning": "잊다",
+      "enMeaning": "to forget",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "Forget + to",
+          "meaning": "~할 것을 잊다 (미래/할 일)",
+          "enMeaning": "Forget to do something (Future task)",
+          "description": "3시에 그를 만나는 거 잊지 마. (할 일)",
+          "enDescription": "Failure to perform a future task.",
+          "examples": [
+            "Don't forget to meet him at 3.",
+            "He forgot to bring his passport."
+          ]
+        },
+        {
+          "label": "Forget + -ing",
+          "meaning": "~했던 것을 잊다 (과거/경험)",
+          "enMeaning": "Forget doing something (Past memory)",
+          "description": "그를 만났던 걸 절대 못 잊어. (과거 추억)",
+          "enDescription": "To lose the memory of a past event.",
+          "examples": [
+            "I'll never forget meeting him.",
+            "I will never forget seeing the northern lights."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-134",
+      "category": "both",
+      "subgroup": "의미 차이가 있는 동사 (주의 필요!)",
+      "ordinal": 110,
+      "verb": "Regret",
+      "meaning": "후회/유감",
+      "enMeaning": "to regret / feel sorry",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "Regret + to",
+          "meaning": "~하게 되어 유감이다 (현재/미래)",
+          "enMeaning": "Regret to do something (Sharing bad news)",
+          "description": "이런 말을 하게 되어 유감입니다. (주로 say, tell 등과 사용)",
+          "enDescription": "Feeling sorry about something you are about to say or do.",
+          "examples": [
+            "I regret to say that you failed.",
+            "We regret to inform you that the flight is canceled."
+          ]
+        },
+        {
+          "label": "Regret + -ing",
+          "meaning": "~했던 것을 후회하다 (과거)",
+          "enMeaning": "Regret doing something (Past action)",
+          "description": "이 차를 산 게 후회돼. (과거의 잘못된 선택)",
+          "enDescription": "Feeling sorry about a past action or mistake.",
+          "examples": [
+            "I regret buying this car.",
+            "He regrets selling his old guitar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-135",
+      "category": "both",
+      "subgroup": "의미 차이가 있는 동사 (주의 필요!)",
+      "ordinal": 111,
+      "verb": "Try",
+      "meaning": "시도/노력",
+      "enMeaning": "to try",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "Try + to",
+          "meaning": "~하려고 노력하다 (애쓰다)",
+          "enMeaning": "Try to do (Make an effort)",
+          "description": "테이블을 옮기려고 끙끙거렸어. (힘든 일 시도)",
+          "enDescription": "Making a serious effort to achieve something difficult.",
+          "examples": [
+            "I tried to move the table.",
+            "She tried to lift the heavy suitcase."
+          ]
+        },
+        {
+          "label": "Try + -ing",
+          "meaning": "시험 삼아 ~해보다",
+          "enMeaning": "Try doing (Experiment)",
+          "description": "아스피린 한번 먹어봐. (효과가 있는지 확인용)",
+          "enDescription": "Doing something as an experiment to see if it works.",
+          "examples": [
+            "Try taking some aspirin.",
+            "Try restarting your computer to fix the problem."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-136",
+      "category": "both",
+      "subgroup": "의미 차이가 있는 동사 (주의 필요!)",
+      "ordinal": 112,
+      "verb": "Stop",
+      "meaning": "멈추다",
+      "enMeaning": "to stop",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "Stop + to",
+          "meaning": "~하기 위해(서) 멈추다",
+          "enMeaning": "Stop in order to do something",
+          "description": "그는 담배를 피우기 위해 (가던 길을) 멈췄다.",
+          "enDescription": "Interrupting one activity to start another.",
+          "examples": [
+            "He stopped to smoke.",
+            "We stopped to buy some water on the way."
+          ]
+        },
+        {
+          "label": "Stop + -ing",
+          "meaning": "~하던 것을 그만두다",
+          "enMeaning": "Stop the action itself",
+          "description": "그는 담배를 끊었다. (행위의 종료)",
+          "enDescription": "Ceasing or finishing an ongoing activity.",
+          "examples": [
+            "He stopped smoking.",
+            "She stopped drinking coffee after dinner."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-137",
+      "category": "both",
+      "subgroup": "의미 차이가 있는 동사 (주의 필요!)",
+      "ordinal": 113,
+      "verb": "Like",
+      "meaning": "좋아하다",
+      "enMeaning": "to like",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "Like + to",
+          "meaning": "~하는 것이 옳다/좋다고 생각하다",
+          "enMeaning": "Believe it's a good idea/habit",
+          "description": "일요일에 청소하는 게 좋다고 생각해/습관이야.",
+          "enDescription": "Choosing an action because it's beneficial or right.",
+          "examples": [
+            "I like to clean the house on Sundays.",
+            "He likes to check his schedule every morning."
+          ]
+        },
+        {
+          "label": "Like + -ing",
+          "meaning": "(즐기며) 좋아하다",
+          "enMeaning": "Enjoy the action itself",
+          "description": "나는 청소하는 것 자체를 즐겨. (취미/즐거움)",
+          "enDescription": "Getting pleasure or enjoyment from the activity.",
+          "examples": [
+            "I like cleaning the house.",
+            "He likes checking out new cafes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-138",
+      "category": "both",
+      "subgroup": "의미 차이가 있는 동사 (주의 필요!)",
+      "ordinal": 114,
+      "verb": "Hate",
+      "meaning": "싫어하다",
+      "enMeaning": "to hate",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "Hate + to",
+          "meaning": "~하게 되어 유감이다 (의무감)",
+          "enMeaning": "Feel bad about a necessary task",
+          "description": "방해하기 싫지만 (해야 해서) 유감이야.",
+          "enDescription": "Disliking a specific necessary or upcoming action.",
+          "examples": [
+            "I hate to interrupt, but there's a call.",
+            "I hate to disappoint you, but the tickets are sold out."
+          ]
+        },
+        {
+          "label": "Hate + -ing",
+          "meaning": "~하는 행위 자체가 싫다",
+          "enMeaning": "Dislike the experience",
+          "description": "줄 서서 기다리는 것 자체가 정말 싫어.",
+          "enDescription": "General dislike of the process or feeling of the action.",
+          "examples": [
+            "I hate waiting in long lines.",
+            "She hates washing dishes by hand."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-139",
+      "category": "both",
+      "subgroup": "의미 차이가 있는 동사 (주의 필요!)",
+      "ordinal": 115,
+      "verb": "Mean",
+      "meaning": "의미/의도",
+      "enMeaning": "to mean",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "Mean + to",
+          "meaning": "~할 의도이다",
+          "enMeaning": "Intend to do",
+          "description": "너를 아프게 할 의도는 아니었어.",
+          "enDescription": "Having the intention or plan to do something.",
+          "examples": [
+            "I didn't mean to hurt you.",
+            "We meant to call you yesterday."
+          ]
+        },
+        {
+          "label": "Mean + -ing",
+          "meaning": "~을 의미하다/수반하다",
+          "enMeaning": "Involve or signify",
+          "description": "성공은 열심히 일하는 것을 의미한다. (대가/수반)",
+          "enDescription": "The action results in or defines something else.",
+          "examples": [
+            "Success means working hard.",
+            "Taking this job means moving to another city."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-140",
+      "category": "both",
+      "subgroup": "기타 의미가 변하는 중요 동사",
+      "ordinal": 116,
+      "verb": "Go on",
+      "meaning": "계속하다 / 이어서 하다",
+      "enMeaning": "continue / move forward",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "Go on + to",
+          "meaning": "(다른 일을) 이어서 하다",
+          "enMeaning": "Move to a new action",
+          "description": "처음 일을 끝내고 다음 일을 시작했다.",
+          "enDescription": "Finishing one activity and moving to another.",
+          "examples": [
+            "He welcomed us, then went on to explain the rules.",
+            "She finished the introduction and went on to discuss the results."
+          ]
+        },
+        {
+          "label": "Go on + ing",
+          "meaning": "(하던 일을) 계속하다",
+          "enMeaning": "Continue the same action",
+          "description": "같은 일을 계속해서 진행했다.",
+          "enDescription": "Proceeding with the same activity without stopping.",
+          "examples": [
+            "She went on talking.",
+            "They went on working despite the noise."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-141",
+      "category": "both",
+      "subgroup": "기타 의미가 변하는 중요 동사",
+      "ordinal": 117,
+      "verb": "Advise",
+      "meaning": "충고하다 / 제안하다",
+      "enMeaning": "to suggest / give advice",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "Advise + to",
+          "meaning": "(목적어 있을 때) 권고",
+          "enMeaning": "Specific advice to someone",
+          "description": "특정 사람에게 하는 권고(목적어 있음).",
+          "enDescription": "Giving advice to a specific person.",
+          "examples": [
+            "I advise you to book early.",
+            "The doctor advised me to get more sleep."
+          ]
+        },
+        {
+          "label": "Advise + ing",
+          "meaning": "(목적어 없을 때) 제안",
+          "enMeaning": "General advice",
+          "description": "일반적인 조언(주어 없음).",
+          "enDescription": "Suggesting something as general advice.",
+          "examples": [
+            "They advise booking early.",
+            "The guide advises wearing comfortable shoes."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-142",
+      "category": "both",
+      "subgroup": "기타 의미가 변하는 중요 동사",
+      "ordinal": 118,
+      "verb": "Allow/Permit",
+      "meaning": "허용하다 / 허락하다",
+      "enMeaning": "to permit",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "Allow + to",
+          "meaning": "(목적어 있을 때) 허락",
+          "enMeaning": "Permission for a person",
+          "description": "특정 사람에게 하는 허락/금지.",
+          "enDescription": "Giving permission to a specific person.",
+          "examples": [
+            "We don't allow/permit people to smoke.",
+            "The museum permits visitors to take photos without flash."
+          ]
+        },
+        {
+          "label": "Allow(Permit) + ing",
+          "meaning": "(목적어 없을 때) 허용",
+          "enMeaning": "General permission",
+          "description": "일반적인 금지/허용.",
+          "enDescription": "Permitting or forbidding an activity in general.",
+          "examples": [
+            "We don't allow/permit smoking.",
+            "The library does not allow eating near the computers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-143",
+      "category": "both",
+      "subgroup": "기타 의미가 변하는 중요 동사",
+      "ordinal": 119,
+      "verb": "Need",
+      "meaning": "필요하다 / 필요로 하다",
+      "enMeaning": "to require",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "Need + to",
+          "meaning": "~할 필요가 있다 (능동)",
+          "enMeaning": "Subject needs to do (Active)",
+          "description": "내가 차를 씻을 필요가 있다(능동태 의미).",
+          "enDescription": "The subject needs to perform an action.",
+          "examples": [
+            "I need to wash my car.",
+            "You need to charge your phone before we leave."
+          ]
+        },
+        {
+          "label": "Need + ing",
+          "meaning": "~될 필요가 있다 (수동)",
+          "enMeaning": "Needs to be done (Passive)",
+          "description": "차가 씻겨질 필요가 있다(수동태 의미).",
+          "enDescription": "Something needs to be done to the subject.",
+          "examples": [
+            "The car needs washing.",
+            "These windows need cleaning."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-144",
+      "category": "both",
+      "subgroup": "기타 의미가 변하는 중요 동사",
+      "ordinal": 120,
+      "verb": "Dread",
+      "meaning": "두려워하다 / 무서워하다",
+      "enMeaning": "to fear",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "Dread + to",
+          "meaning": "~하기가 두렵다 (think 등)",
+          "enMeaning": "Fear the thought of",
+          "description": "무슨 일이 일어났을지 생각하기가 두렵다.",
+          "enDescription": "Fearing the consequences of thinking about something.",
+          "examples": [
+            "I dread to think what happened.",
+            "I dread to think how much the repairs will cost."
+          ]
+        },
+        {
+          "label": "Dread + ing",
+          "meaning": "(미래 일을) 두려워하다",
+          "enMeaning": "Fear a future event",
+          "description": "늙어지는 미래를 두려워한다.",
+          "enDescription": "Fearing a potential future happening.",
+          "examples": [
+            "I dread getting old.",
+            "She dreads driving on icy roads."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-145",
+      "category": "both",
+      "subgroup": "기타 의미가 변하는 중요 동사",
+      "ordinal": 121,
+      "verb": "Propose",
+      "meaning": "제안하다 / 계획하다",
+      "enMeaning": "to suggest / plan",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "Propose + to",
+          "meaning": "의도/계획하다",
+          "enMeaning": "Plan to do",
+          "description": "이 문제를 어떻게 해결할 계획인가?",
+          "enDescription": "Planning or intending to do something.",
+          "examples": [
+            "How do you propose to solve this?",
+            "They propose to expand the service next year."
+          ]
+        },
+        {
+          "label": "Propose + ing",
+          "meaning": "제안하다",
+          "enMeaning": "Make a suggestion",
+          "description": "조금 더 기다리자고 제안한다.",
+          "enDescription": "Suggesting an action to others.",
+          "examples": [
+            "I propose waiting for a bit.",
+            "He proposed meeting at the library."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-146",
+      "category": "both",
+      "subgroup": "기타 의미가 변하는 중요 동사",
+      "ordinal": 122,
+      "verb": "Be used to",
+      "meaning": "~에 익숙하다 / ~하곤 했다",
+      "enMeaning": "accustomed to / past habit",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "Used to + base",
+          "meaning": "~하곤 했다 (과거)",
+          "enMeaning": "Past habit",
+          "description": "나는 예전에 일찍 일어나곤 했다(과거 습관).",
+          "enDescription": "A habit from the past that no longer happens.",
+          "examples": [
+            "I used to get up early.",
+            "She used to live near the beach."
+          ]
+        },
+        {
+          "label": "Be used to + ing",
+          "meaning": "~에 익숙하다",
+          "enMeaning": "To be accustomed to",
+          "description": "나는 일찍 일어나는 게 익숙하다(현재 상태).",
+          "enDescription": "Currently accustomed or familiar with something.",
+          "examples": [
+            "I am used to getting up early.",
+            "She is used to living in a busy city."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-147",
+      "category": "both",
+      "subgroup": "기타 의미가 변하는 중요 동사",
+      "ordinal": 123,
+      "verb": "Cease",
+      "meaning": "멈추다 / 중단하다",
+      "enMeaning": "to stop",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "Cease + to",
+          "meaning": "(점차) 중단되다",
+          "enMeaning": "To gradually stop",
+          "description": "그는 그것을 믿기를 그만뒀다(점차적으로).",
+          "enDescription": "Gradually discontinuing or ceasing to be true.",
+          "examples": [
+            "He ceased to believe in it.",
+            "The old factory ceased to operate in June."
+          ]
+        },
+        {
+          "label": "Cease + ing",
+          "meaning": "(완전히) 중단하다",
+          "enMeaning": "To stop completely",
+          "description": "그들은 싸움을 완전히 멈췄다.",
+          "enDescription": "Ending an action abruptly and completely.",
+          "examples": [
+            "They ceased fighting.",
+            "The company ceased producing that model last year."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-100",
+      "category": "bare",
+      "subgroup": "사역동사 (남에게 일을 시킬 때)",
+      "ordinal": 124,
+      "verb": "make",
+      "meaning": "(강제로) ~하게 하다",
+      "enMeaning": "make someone do (forcefully)",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "(강제로) ~하게 하다",
+          "enMeaning": "make someone do (forcefully)",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "My boss made me redo the report.",
+            "The coach made us run another lap."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-101",
+      "category": "bare",
+      "subgroup": "사역동사 (남에게 일을 시킬 때)",
+      "ordinal": 125,
+      "verb": "have",
+      "meaning": "(책임/부탁으로) ~하게 하다",
+      "enMeaning": "have someone do (by responsibility/request)",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "(책임/부탁으로) ~하게 하다",
+          "enMeaning": "have someone do (by responsibility/request)",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I'll have him call you back.",
+            "We had a plumber fix the leaking tap."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-102",
+      "category": "bare",
+      "subgroup": "사역동사 (남에게 일을 시킬 때)",
+      "ordinal": 126,
+      "verb": "let",
+      "meaning": "(허락하여) ~하게 두다",
+      "enMeaning": "let someone do (by permission)",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "(허락하여) ~하게 두다",
+          "enMeaning": "let someone do (by permission)",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "Please let me know your decision.",
+            "Her parents let her stay up late on weekends."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-103",
+      "category": "bare",
+      "subgroup": "사역동사 (남에게 일을 시킬 때)",
+      "ordinal": 127,
+      "verb": "help",
+      "meaning": "(준사역동사 - to부정사도 가능)",
+      "enMeaning": "help (semi-causative - to-infinitive possible)",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "(준사역동사 - to부정사도 가능)",
+          "enMeaning": "help (semi-causative - to-infinitive possible)",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "She helped me (to) move the boxes.",
+            "He helped me carry the groceries upstairs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-104",
+      "category": "bare",
+      "subgroup": "지각동사 (보고, 듣고, 느낄 때)",
+      "ordinal": 128,
+      "verb": "see",
+      "meaning": "보다",
+      "enMeaning": "see",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "보다",
+          "enMeaning": "see",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I saw him enter the building.",
+            "We saw the bird fly out of its cage."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-105",
+      "category": "bare",
+      "subgroup": "지각동사 (보고, 듣고, 느낄 때)",
+      "ordinal": 129,
+      "verb": "watch",
+      "meaning": "지켜보다",
+      "enMeaning": "watch",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "지켜보다",
+          "enMeaning": "watch",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "We watched the sun rise.",
+            "She watched the children cross the street."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-106",
+      "category": "bare",
+      "subgroup": "지각동사 (보고, 듣고, 느낄 때)",
+      "ordinal": 130,
+      "verb": "hear",
+      "meaning": "듣다",
+      "enMeaning": "hear",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "듣다",
+          "enMeaning": "hear",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I heard her sing a song.",
+            "I heard the door slam downstairs."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-107",
+      "category": "bare",
+      "subgroup": "지각동사 (보고, 듣고, 느낄 때)",
+      "ordinal": 131,
+      "verb": "listen to",
+      "meaning": "경청하다",
+      "enMeaning": "listen to",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "경청하다",
+          "enMeaning": "listen to",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I listened to them argue for an hour.",
+            "We listened to the guide describe the old castle."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-108",
+      "category": "bare",
+      "subgroup": "지각동사 (보고, 듣고, 느낄 때)",
+      "ordinal": 132,
+      "verb": "feel",
+      "meaning": "느끼다",
+      "enMeaning": "feel",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "느끼다",
+          "enMeaning": "feel",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I felt the house shake.",
+            "She felt someone touch her shoulder."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-109",
+      "category": "bare",
+      "subgroup": "지각동사 (보고, 듣고, 느낄 때)",
+      "ordinal": 133,
+      "verb": "notice",
+      "meaning": "알아채다",
+      "enMeaning": "notice",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "알아채다",
+          "enMeaning": "notice",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I noticed him leave early.",
+            "Did you notice the light turn green?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-110",
+      "category": "bare",
+      "subgroup": "조동사 뒤 (가장 기본)",
+      "ordinal": 134,
+      "verb": "can",
+      "meaning": "~할 수 있다",
+      "enMeaning": "can (ability)",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~할 수 있다",
+          "enMeaning": "can (ability)",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I can speak English.",
+            "She can solve this puzzle in a minute."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-111",
+      "category": "bare",
+      "subgroup": "조동사 뒤 (가장 기본)",
+      "ordinal": 135,
+      "verb": "will",
+      "meaning": "~할 것이다",
+      "enMeaning": "will (future)",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~할 것이다",
+          "enMeaning": "will (future)",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I will send the email.",
+            "They will arrive at the station soon."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-112",
+      "category": "bare",
+      "subgroup": "조동사 뒤 (가장 기본)",
+      "ordinal": 136,
+      "verb": "must",
+      "meaning": "~해야 한다",
+      "enMeaning": "must (necessity)",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~해야 한다",
+          "enMeaning": "must (necessity)",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "You must wear a seatbelt.",
+            "You must turn off your phone during the exam."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-113",
+      "category": "bare",
+      "subgroup": "조동사 뒤 (가장 기본)",
+      "ordinal": 137,
+      "verb": "should",
+      "meaning": "~해야 한다",
+      "enMeaning": "should (recommendation)",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~해야 한다",
+          "enMeaning": "should (recommendation)",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "You should take a break.",
+            "We should leave before the roads get busy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-114",
+      "category": "bare",
+      "subgroup": "조동사 뒤 (가장 기본)",
+      "ordinal": 138,
+      "verb": "may / might",
+      "meaning": "~일지도 모른다",
+      "enMeaning": "may/might (possibility)",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~일지도 모른다",
+          "enMeaning": "may/might (possibility)",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "It might rain tonight.",
+            "You may borrow my umbrella."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-115",
+      "category": "bare",
+      "subgroup": "조동사 뒤 (가장 기본)",
+      "ordinal": 139,
+      "verb": "could",
+      "meaning": "~할 수도 있었다",
+      "enMeaning": "could (possibility/past ability)",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~할 수도 있었다",
+          "enMeaning": "could (possibility/past ability)",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "He could arrive late.",
+            "We could take a taxi to the airport."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-116",
+      "category": "bare",
+      "subgroup": "조동사 뒤 (가장 기본)",
+      "ordinal": 140,
+      "verb": "would",
+      "meaning": "~할 것이다(가정)",
+      "enMeaning": "would (conditional)",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~할 것이다(가정)",
+          "enMeaning": "would (conditional)",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I would like to help.",
+            "She would help if she had more time."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-117",
+      "category": "bare",
+      "subgroup": "관용구 및 특수 표현",
+      "ordinal": 141,
+      "verb": "had better",
+      "meaning": "~하는 게 좋겠다 (강한 권고)",
+      "enMeaning": "had better (strong recommendation)",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~하는 게 좋겠다 (강한 권고)",
+          "enMeaning": "had better (strong recommendation)",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "You had better start now.",
+            "You had better check the address first."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-118",
+      "category": "bare",
+      "subgroup": "관용구 및 특수 표현",
+      "ordinal": 142,
+      "verb": "would rather",
+      "meaning": "차라리 ~하겠다",
+      "enMeaning": "would rather (preference)",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "차라리 ~하겠다",
+          "enMeaning": "would rather (preference)",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I would rather stay home.",
+            "He would rather cook than order takeout."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-119",
+      "category": "bare",
+      "subgroup": "관용구 및 특수 표현",
+      "ordinal": 143,
+      "verb": "cannot but",
+      "meaning": "~하지 않을 수 없다",
+      "enMeaning": "cannot but (inevitable action)",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~하지 않을 수 없다",
+          "enMeaning": "cannot but (inevitable action)",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I cannot but laugh.",
+            "She cannot but admire their courage."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-120",
+      "category": "bare",
+      "subgroup": "관용구 및 특수 표현",
+      "ordinal": 144,
+      "verb": "why not",
+      "meaning": "~하는 게 어때?",
+      "enMeaning": "why not (suggestion)",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~하는 게 어때?",
+          "enMeaning": "why not (suggestion)",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "Why not try this one?",
+            "Why not ask your teacher for advice?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-121",
+      "category": "bare",
+      "subgroup": "관용구 및 특수 표현",
+      "ordinal": 145,
+      "verb": "do nothing but",
+      "meaning": "~하기만 하다",
+      "enMeaning": "do nothing but (only doing)",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~하기만 하다",
+          "enMeaning": "do nothing but (only doing)",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "He does nothing but complain.",
+            "She does nothing but watch television all day."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-122",
+      "category": "bare",
+      "subgroup": "관용구 및 특수 표현",
+      "ordinal": 146,
+      "verb": "can't help but",
+      "meaning": "~하지 않을 수 없다",
+      "enMeaning": "can't help but (unable to avoid)",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "예문",
+          "meaning": "~하지 않을 수 없다",
+          "enMeaning": "can't help but (unable to avoid)",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "I can't help but wonder.",
+            "I cannot help but notice the improvement."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-148",
+      "category": "bare",
+      "subgroup": "유용한 팁",
+      "ordinal": 147,
+      "verb": "Have someone do",
+      "meaning": "~가 ~하도록 하다 (책임/부탁)",
+      "enMeaning": "Make someone do (by request)",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "Formal Request Usage",
+          "meaning": "서비스 센터 이메일 작성 시 유용",
+          "enMeaning": "Useful for service center emails",
+          "description": "Writing Task 1 (이메일)에서 서비스 센터에 연락할 때 매우 유용한 표현입니다.",
+          "enDescription": "Very useful when contacting service centers in Writing Task 1 (email).",
+          "examples": [
+            "I would like to have a technician check my heater.",
+            "Could you have someone inspect the air conditioner?"
+          ]
+        },
+        {
+          "label": "Alternative Expression",
+          "meaning": "같은 의미의 다른 표현",
+          "enMeaning": "Equivalent expression",
+          "description": "위 문장과 같은 의미이지만 구조가 다릅니다. 'to 부정사' 형태로 표현했습니다.",
+          "enDescription": "Same meaning as above, but using a different structure with 'to-infinitive'.",
+          "examples": [
+            "I would like a technician to check my heater.",
+            "Could you ask someone to inspect the air conditioner?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bare-149",
+      "category": "bare",
+      "subgroup": "유용한 팁",
+      "ordinal": 148,
+      "verb": "Let me know",
+      "meaning": "알려주다 / 연락주다",
+      "enMeaning": "Inform / notify",
+      "description": "",
+      "enDescription": "",
+      "usages": [
+        {
+          "label": "Essential Email Closing",
+          "meaning": "이메일 마무리 필수 표현",
+          "enMeaning": "Must-know email closing phrase",
+          "description": "이메일을 마무리할 때 가장 자주 사용되는 표현입니다. 공손하고 자연스러운 마무리입니다.",
+          "enDescription": "The most frequently used expression for closing emails. Polite and natural.",
+          "examples": [
+            "Please let me know if you have any questions.",
+            "Please let me know when the package arrives."
+          ]
+        },
+        {
+          "label": "Alternative Expression",
+          "meaning": "같은 의미의 다른 표현",
+          "enMeaning": "Equivalent expression",
+          "description": "'Let me know'와 같은 의미이지만 'inform'을 사용하면 약간 더 격식있는 느낌입니다.",
+          "enDescription": "Same meaning, but 'inform' sounds slightly more formal than 'let me know'.",
+          "examples": [
+            "Please inform me if you have any questions.",
+            "Please inform me when the package arrives."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund-preposition-tip",
+      "category": "gerund",
+      "subgroup": "전치사 to를 조심",
+      "ordinal": 10000,
+      "verb": "전치사 to + -ing",
+      "meaning": "전치사 뒤에는 동명사를 사용",
+      "enMeaning": "Be Careful with the Preposition to",
+      "description": "'to'만 보면 뒤에 동사원형을 쓰려고 하지만 아래 표현들은 'to'가 전치사이기 때문에 반드시 동명사(-ing)가 와야 함",
+      "enDescription": "When you see 'to', you might think to use the base form of the verb. However, in these expressions, 'to' is a PREPOSITION, so you must use gerunds (-ing) instead.",
+      "usages": [
+        {
+          "label": "Look forward to + -ing",
+          "meaning": "~를 고대하다",
+          "enMeaning": "to look forward to something",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "We look forward to welcoming you to our school.",
+            "I look forward to working with your team."
+          ]
+        },
+        {
+          "label": "Be used to + -ing",
+          "meaning": "~에 익숙하다",
+          "enMeaning": "to be accustomed to something",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "He is used to driving on the left.",
+            "We are used to getting up before sunrise."
+          ]
+        },
+        {
+          "label": "Object to + -ing",
+          "meaning": "~에 반대하다",
+          "enMeaning": "to oppose something",
+          "description": "",
+          "enDescription": "",
+          "examples": [
+            "They object to paying an additional fee.",
+            "She objects to working on Sundays."
+          ]
+        }
+      ]
+    }
+  ],
+  "additionalExamplesNote": "원본 예문을 보존하고 용법 카드마다 예문이 2개가 되도록 자체 작성 예문을 추가했습니다."
+}
