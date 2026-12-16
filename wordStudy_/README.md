@@ -56,7 +56,8 @@ Python `browser-preview.py`는 정적 HTML 검증용 보조 서버입니다. `ht
 - `POST /api/auth/login` (아이디·비밀번호), `GET /api/auth/session`, `GET /api/auth/login`, `GET /api/auth/callback`, `POST /api/auth/logout`
 - `POST /api/import`: `name`, `modified`, `data`, 선택 `policy: update|skip`. 기존 자료 변경 시 `confirmation_required`와 기존 `id`, `title`, `revision`을 반환합니다. 승인 후 같은 요청에 `confirmation: { id, revision }`을 추가해 재요청하면 `updated`를 반환합니다. 확인 대상이 바뀌었으면 409이며, 그 밖의 결과는 `added|unchanged|skipped`입니다.
 - `PUT /api/progress`: 로그인 계정의 `id`, `position`; 익명은 브라우저에 저장
-- `POST /api/study-completions`: 관리자 완주 기록; `id`, `eventId`
+- `GET /api/study-records`: 로그인 사용자 본인의 자료별 학습 횟수·마지막 완료 시각
+- `POST /api/study-completions`: 로그인 사용자 본인의 완료 이력 기록; `kind`, `id`, `version`, `sentenceCount`, `eventId`, `completedAt`, `method`
 - `PUT /api/memorized`: 관리자 암기 상태 변경; `id`, `memorized`
 - `POST /api/admin/claim-progress`: 관리자 자신의 기존 공동 진도 복사
 
@@ -69,7 +70,7 @@ Python `browser-preview.py`는 정적 HTML 검증용 보조 서버입니다. `ht
 | `app/layout.tsx`, `app/client.tsx`, `src/StudyApp.tsx` | 스타일과 클라이언트 전용 앱·ToastProvider를 연결하는 진입점 |
 | `src/App.tsx` | 대화연습·문장읽기·관리자 화면과 목록/선택 팝업을 조립 |
 | `src/components/` | 재생 바, 대화 카드, 자료 목록/항목, 선택 팝업, 상단 메뉴, 문장읽기, 관리자 화면/가져오기 결과 등 작은 화면 컴포넌트 |
-| `src/hooks/useStudyApp.ts` | 로그인 상태, 자료 조회, 선택·연속 재생, 진도·관리자 학습 기록 |
+| `src/hooks/useStudyApp.ts` | 로그인 상태, 자료 조회, 선택·연속 재생, 진도·사용자별 학습 이력 |
 | `src/hooks/useLessonImport.ts` | JSON 가져오기와 결과·진행 상태 |
 | `src/hooks/useSentenceReader.ts` | 문장읽기 음성·일시정지·반복·원문 저장 |
 | `src/hooks/usePlaybackKeyboard.ts` | 대화 재생의 스페이스바 제어 |
@@ -157,3 +158,9 @@ React 서버 방식(`wordStudy_/`)의 대화 재생은 아래 역할로 나눕�
 `?tab=verb-patterns`로 공개 학습 자료를 직접 열 수 있으며 최초 HTML에도 자료를 제공합니다. 관리자 로그인 후 학습 화면의 추가·수정·삭제 버튼으로 편집합니다. 동사 패턴 편집은 관리자 권한과 CSRF를 검사하며 파일 가져오기 설정(`ENABLE_IMPORT`)과 독립적입니다. `htmlVersion/`에는 적용하지 않습니다.
 
 최초 자료는 `0008_verb_patterns` 마이그레이션에서 한 번만 등록하며 기존 자료와 학습 진도를 보존합니다. 이후 자료 변경은 DB에서 관리합니다. 세부 기능·API와 검증 명령은 [동사 패턴 안내](docs/verb-patterns.md)를 참조하세요.
+
+## 사용자별 학습 완료 이력
+
+대화·뉴스·동사 패턴 카드에서 모든 문장을 한 번씩 완료하면 로그인 사용자별로 날짜·시간이 있는 이력을 1건 저장합니다. 한 문장 반복·개별 듣기·일반 재생을 섞어도 문장별로 누적하고 완료 후 초기화합니다. 기존 공통 횟수는 현재 관리자에게 귀속하며 자료별 마지막 기록 시각으로 횟수만큼 복원합니다. 해당 시각이 없으면 전체 과거 기록 중 최신 시각을 사용합니다. 이관 원본과 추정 기준은 보존합니다.
+
+`0009_learning_history`는 신규 테이블·인덱스만 만들고, `initialize`가 기존 데이터 이관을 같은 트랜잭션에서 한 번 수행합니다. 관리자 ID는 기존 로컬 인증 설정으로 결정하며 명시적 계정 지정이 필요하면 `LEGACY_STUDY_USER_ID`를 사용합니다. 사용자 ID와 비밀값을 문서·커밋에 적지 마세요. 통계에 필요한 컬럼·시간대·복원·재시도·검증은 [사용자별 학습 이력 안내](docs/learning-history.md)를 참조하세요. 이 기능은 `htmlVersion/`에 적용하지 않습니다.

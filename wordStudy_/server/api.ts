@@ -1,3 +1,5 @@
+import { recordLearning, studySummaries, StudyConflictError, StudyMaterialChangedError } from './learning-history.ts';
+import type { StudyEvent } from '../shared/learning-record.ts';
 import { registerVerbPatterns } from './verb-patterns.ts';
 import { parseLessonEdit } from '../shared/lesson-edit.ts';
 import { ApiRouter } from './http.ts';
@@ -7,7 +9,7 @@ import type { ImportConfirmation } from '../shared/import.ts';
 import { route } from './paths.ts';
 import { parseLesson } from '../shared/lesson.ts';
 import { identity, registerAuth, requireUser, requireAdmin } from './auth.ts';
-import { listLessons, pool, saveProgress, importLesson, ImportConflictError, recordStudy, saveMemorized, deleteLesson, LessonDeleteConflictError } from './store.ts';
+import { listLessons, pool, saveProgress, importLesson, ImportConflictError, saveMemorized, deleteLesson, LessonDeleteConflictError } from './store.ts';
 
 export const apiRouter = new ApiRouter();
 const app = apiRouter;
@@ -22,7 +24,7 @@ app.get(route('/api/health'), async () => {
 app.get(route('/api/lessons'), async (request, reply) => {
   const user = await identity(request);
   const items = await listLessons(user?.sub);
-  return reply.header('cache-control', 'no-store').send(user?.admin ? items : items.map(({ studyCount, memorized, ...lesson }) => lesson));
+  return reply.header('cache-control', 'no-store').send(user?.admin ? items : user ? items.map(({ memorized, ...lesson }) => lesson) : items.map(({ studyCount, memorized, ...lesson }) => lesson));
 });
 
 app.put<{ Body: { id: string; position: number } }>(route('/api/progress'), {
@@ -38,17 +40,30 @@ app.put<{ Body: { id: string; position: number } }>(route('/api/progress'), {
   return { ok: true };
 });
 
-// 관리자만 공통 학습 횟수를 기록한다. 인증·권한·CSRF를 모두 확인한다.
-app.post<{ Body: { id: string; eventId: string } }>(route('/api/study-completions'), {
+// 로그인한 사용자 본인의 완료 이력만 기록·조회한다. 사용자 ID는 요청 본문에서 받지 않는다.
+app.get(route('/api/study-records'), async (request, reply) => {
+  const user = await identity(request);
+  if (!user) return reply.code(401).send({ message: '로그인이 필요합니다.' });
+  return studySummaries(user.sub);
+});
+app.post<{ Body: StudyEvent }>(route('/api/study-completions'), {
   schema: { body: {
-    type: 'object', required: ['id', 'eventId'], additionalProperties: false,
-    properties: { id: { type: 'string', maxLength: 225 }, eventId: { type: 'string', format: 'uuid' } },
+    type: 'object', required: ['id','eventId','kind','version','sentenceCount','completedAt','method'], additionalProperties: false,
+    properties: { id: {type:'string',minLength:1,maxLength:1000},eventId:{type:'string',format:'uuid'},kind:{type:'string',enum:['dialogue','news','verb-pattern']},
+      version:{type:'string',maxLength:800000},sentenceCount:{type:'integer',minimum:1,maximum:100000},completedAt:{type:'string',format:'date-time'},method:{type:'string',enum:['continuous','single','mixed']} },
   } },
 }, async (request, reply) => {
-  if (!await requireAdmin(request, reply)) return;
-  const count = await recordStudy(request.body.id, request.body.eventId);
-  if (count === undefined) return reply.code(404).send({ message: '자료를 찾을 수 없습니다.' });
-  return { studyCount: count };
+  const user = await requireUser(request,reply);
+  if (!user) return;
+  const completedAt = Date.parse(request.body.completedAt);
+  if (!Number.isFinite(completedAt) || completedAt > Date.now()+300000 || completedAt < Date.UTC(2000,0,1)) return reply.code(400).send({message:'학습 완료 시각이 올바르지 않습니다. 기기의 날짜·시간을 확인해 주세요.'});
+  try {
+    const saved = await recordLearning(user.sub,request.body);
+    return saved ?? reply.code(404).send({message:'학습 자료를 찾을 수 없습니다.'});
+  } catch(error) {
+    if (error instanceof StudyConflictError || error instanceof StudyMaterialChangedError) return reply.code(409).send({message:error.message});
+    throw error;
+  }
 });
 
 // 암기 상태 변경도 관리자에게만 허용한다.

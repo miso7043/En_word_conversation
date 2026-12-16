@@ -79,10 +79,12 @@ export async function listLessons(userId = ''): Promise<Lesson[]> {
     )).orderBy(sql`${lessons.date} DESC NULLS LAST`, asc(lessons.id));
     const dialogueRows = await tx.select().from(conversations).orderBy(asc(conversations.ordinal));
     const lineRows = await tx.select().from(lines).orderBy(asc(lines.ordinal));
+    const counts = userId ? await tx.execute<{ material_id: string; count: number }>(sql`SELECT material_id,count(*)::integer AS count FROM learning_events WHERE user_id=${userId} AND kind='dialogue' GROUP BY material_id`) : { rows: [] };
+    const personalCounts = new Map(counts.rows.map(row => [row.material_id,row.count]));
     const byId = new Map<string, Lesson>();
     for (const row of rows) {
       byId.set(row.lessons.id, {
-        ...row.lessons, date: row.lessons.date?.toISOString() ?? null, position: row.progress?.position ?? 0, conversations: [],
+        ...row.lessons, ...(userId ? { studyCount: personalCounts.get(row.lessons.id) ?? 0 } : {}), date: row.lessons.date?.toISOString() ?? null, position: row.progress?.position ?? 0, conversations: [],
       });
     }
     for (const row of dialogueRows) {
@@ -123,20 +125,6 @@ export async function claimLegacyProgress(userId: string) {
     return !!claim.rowCount;
   } catch (error) { await client.query('ROLLBACK'); throw error; }
   finally { client.release(); }
-}
-
-// 완료 이벤트 재전송과 동시 요청의 중복 집계·갱신 유실을 방지한다.
-export async function recordStudy(id: string, eventId: string) {
-  return db.transaction(async tx => {
-    const [lesson] = await tx.select().from(lessons).where(eq(lessons.id, id)).for('update');
-    if (!lesson) return undefined;
-    const inserted = await tx.execute(sql`INSERT INTO study_completions (event_id, lesson_id)
-      VALUES (${eventId}::uuid, ${id}) ON CONFLICT DO NOTHING RETURNING event_id`);
-    if (!inserted.rowCount) return lesson.studyCount;
-    const [updated] = await tx.update(lessons).set({ studyCount: sql`${lessons.studyCount} + 1` })
-      .where(eq(lessons.id, id)).returning({ count: lessons.studyCount });
-    return updated.count;
-  });
 }
 
 export async function saveMemorized(id: string, memorized: boolean) {

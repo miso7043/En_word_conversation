@@ -8,13 +8,13 @@ import { useRoleTurn } from './playback/useRoleTurn';
 import { useIntroduction } from './playback/useIntroduction';
 
 export function usePlayback(lesson: Lesson, save: (position: number) => void,
-  options: { autoPlay?: boolean; onComplete?: () => void; onStudied?: () => void; settings?: Settings } = {}) {
+  options: { autoPlay?: boolean; onComplete?: () => void; onSentenceHeard?: (index: number, method: 'single' | 'continuous') => void; settings?: Settings } = {}) {
   const settings = useRef(options.settings);
   settings.current = options.settings;
   const repeats = useRef(0);
-  const coverage = useRef<number | null>(null);
-  const studied = useRef(options.onStudied);
-  studied.current = options.onStudied;
+  const manualSentence = useRef(false);
+  const sentenceHeard = useRef(options.onSentenceHeard);
+  sentenceHeard.current = options.onSentenceHeard;
   const synth = typeof window === 'undefined' ? undefined : window.speechSynthesis;
   const flat = useMemo(() => lesson.conversations.flatMap((dialogue, group) =>
     dialogue.lines.map(line => ({ ...line, group })),
@@ -126,7 +126,6 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     clearConversationRepeat();
     clearLineRepeat();
     clearIntroduction();
-    coverage.current = null;
     changeMode('idle');
     cancelSpeech();
     if (!preservePosition) move(0);
@@ -143,6 +142,8 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   }
 
   function finishLine(index: number, assignments: typeof cast) {
+    sentenceHeard.current?.(index, manualSentence.current || loopTarget.current !== null || conversationTarget.current !== null ? 'single' : 'continuous');
+    manualSentence.current = false;
     const step = repeatStep(index, loopTarget.current, conversationTarget.current);
     if (step) {
       if (state.current !== 'playing') return;
@@ -162,10 +163,8 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
       speak(step.index, nextAssignments);
       return;
     }
-    const nextStep = sequentialStep(index, repeats.current, settings.current?.repeat ?? 1, coverage.current, flat.length);
+    const nextStep = sequentialStep(index, repeats.current, settings.current?.repeat ?? 1);
     repeats.current = nextStep.repeats;
-    coverage.current = nextStep.coverage;
-    if (nextStep.studied) studied.current?.();
     const next = nextStep.index;
     if (next >= flat.length) finishLesson();
     else if (state.current === 'playing') speak(next, assignments);
@@ -236,7 +235,6 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     cancelSpeech();
     clearIntroduction();
     repeats.current = 0;
-    coverage.current = conversationTarget.current === null && loopTarget.current === null && index === 0 ? 0 : null;
     const assignments = assignVoices(lesson, currentVoices, previous.current);
     previous.current = assignments.map(group => {
       const first = group.values().next().value;
@@ -278,8 +276,6 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
       moveRepeatedLine(1);
       return;
     }
-    const skippingDescription = !!introRun.current;
-    if (!skippingDescription) coverage.current = null;
     const next = introRun.current?.index ?? current.current + 1;
     clearIntroduction();
     cancelSpeech(); repeats.current = 0;
@@ -310,7 +306,6 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     clearConversationRepeat();
     loopTarget.current = index;
     setLoopLine(index);
-    coverage.current = null;
     start(index);
   }
 
@@ -330,7 +325,6 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     clearLineRepeat();
     conversationTarget.current = { group, start: startIndex, end: startIndex + dialogue.lines.length };
     setLoopConversation(group);
-    coverage.current = null;
     start(startIndex);
   }
 
@@ -352,6 +346,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     cast, mode, position, toggle, stop, nextLine, turnProgress, checkVoices, loopLine, toggleLineRepeat, moveRepeatedLine,
     canPlay: !!voices.length && !!flat.length,
     playLine: (index: number) => {
+      manualSentence.current = true;
       clearConversationRepeat();
       if (loopTarget.current !== null && loopTarget.current !== index) clearLineRepeat();
       if (!introRun.current && state.current !== 'idle' && current.current === index) toggle();

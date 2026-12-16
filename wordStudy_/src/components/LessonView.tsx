@@ -7,8 +7,8 @@ import { Paragraphs } from './Paragraphs';
 import { LessonPlaybackBar } from './LessonPlaybackBar';
 import { ConversationCard } from './ConversationCard';
 
-export function LessonView({ lesson, save, startSelected, autoPlay, onComplete, selectionCount, order, changeOrder, settings, changeSettings, repeat, changeRepeat, onStudied, showStudyCount }: {
-  onStudied?: () => void; showStudyCount: boolean;
+export function LessonView({ lesson, save, startSelected, autoPlay, onComplete, selectionCount, order, changeOrder, settings, changeSettings, repeat, changeRepeat, onSentenceHeard, showStudyCount }: {
+  onSentenceHeard?: (index: number, method: 'single' | 'continuous') => void; showStudyCount: boolean;
   repeat: boolean; changeRepeat: (repeat: boolean) => void;
   lesson: Lesson; save: (position: number) => void;
   startSelected: () => boolean;
@@ -19,7 +19,7 @@ export function LessonView({ lesson, save, startSelected, autoPlay, onComplete, 
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
   }, [lesson.id]);
 
-  const player = usePlayback(lesson, save, { autoPlay, onComplete, settings, onStudied });
+  const player = usePlayback(lesson, save, { autoPlay, onComplete, settings, onSentenceHeard });
   const wakeStatus = useWakeLock(settings.wake);
   const flat = lesson.conversations.flatMap(group => group.lines);
   usePlaybackKeyboard(player);

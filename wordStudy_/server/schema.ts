@@ -1,5 +1,5 @@
 import { sql } from 'drizzle-orm';
-import { jsonb, boolean, foreignKey, integer, pgTable, primaryKey, text, timestamp } from 'drizzle-orm/pg-core';
+import { index, uuid, jsonb, boolean, foreignKey, integer, pgTable, primaryKey, text, timestamp } from 'drizzle-orm/pg-core';
 
 export const lessons = pgTable('lessons', {
   id: text().primaryKey(),
@@ -50,4 +50,17 @@ export const verbPatterns = pgTable('verb_patterns', {
 });
 export const verbPatternImports = pgTable('verb_pattern_imports', {
   id: text().primaryKey(), importedAt: timestamp('imported_at', { withTimezone: true }).notNull().defaultNow(),
+});
+
+// 이력은 자료 삭제 후에도 통계를 위해 유지한다. 계정 ID는 인증 주체(sub)와 동일하다.
+export const learningEvents = pgTable('learning_events', {
+  userId: text('user_id').notNull(), eventId: uuid('event_id').notNull(), kind: text().notNull(),
+  materialId: text('material_id').notNull(), materialTitle: text('material_title').notNull(), materialVersion: text('material_version').notNull().default(''),
+  sentenceCount: integer('sentence_count').notNull(), method: text().notNull(),
+  completedAt: timestamp('completed_at', {withTimezone:true}), recordedAt: timestamp('recorded_at', {withTimezone:true}).notNull().defaultNow(),
+  source: text().notNull(), timeBasis: text('time_basis').notNull(),
+}, table => [primaryKey({columns:[table.userId,table.eventId]}), index('learning_events_user_time').on(table.userId,table.completedAt.desc()), index('learning_events_material').on(table.userId,table.kind,table.materialId,table.completedAt.desc())]);
+export const learningHistoryImports = pgTable('learning_history_imports', {
+  id:text().primaryKey(), userId:text('user_id').notNull(), importedCount:integer('imported_count').notNull(),
+  importedAt:timestamp('imported_at',{withTimezone:true}).notNull().defaultNow(),
 });

@@ -129,3 +129,16 @@ filtered.load([{en:'Allowed voice only.'}]);filtered.toggle();assert.equal(spoke
 spoken.onend();assert.equal(spoken.voice,voices[1]);
 filtered.stop();filtered.voiceAllowed=()=>false;filtered.toggle();assert.equal(filtered.state,'stopped');
 console.log('PASS: 뉴스 선택한 목소리만 재생·반복 적용·전부 해제 시 차단');
+
+// 학습 이력에 쓰는 문장 완료 알림은 자연 종료 1회에만 발생한다.
+const finished=[];
+const completionPlayer=new Player(synth,text=>({text}),()=>{});
+completionPlayer.onSentenceEnd=(index,method)=>finished.push({index,method});
+completionPlayer.load([{en:'One.'},{en:'Two.'}]);completionPlayer.setMode('all');
+completionPlayer.click(1);const done=spoken;done.onend();done.onend();
+assert.deepEqual(finished,[{index:1,method:'single'}]);
+completionPlayer.toggle();const canceledSpeech=spoken;completionPlayer.stop();canceledSpeech.onend();
+assert.equal(finished.length,1);
+completionPlayer.toggle();const failed=spoken;failed.onerror();failed.onend();assert.equal(finished.length,1);
+completionPlayer.stop();completionPlayer.toggle();spoken.onend();assert.deepEqual(finished.at(-1),{index:0,method:'continuous'});completionPlayer.stop();
+console.log('PASS: 이력용 문장 완료 인덱스·개별/일반 방법·자연 종료만 집계·중복 종료/정지/음성 오류 후 종료 무시');

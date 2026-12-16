@@ -149,9 +149,10 @@ try {
   assert.deepEqual(await request('memorized','PUT',{id:name,memorized:true}),{memorized:true});
   assert.equal((await find()).memorized,true);
   const eventId='00000000-0000-4000-8000-000000000001';
-  for (const [token, code] of [['',401],['member-token',403],['expired-token',401]]) {
+  const completion={id:name,eventId,kind:'dialogue',version:(await find()).revision,sentenceCount:(await find()).conversations.flatMap(c=>c.lines).length,completedAt:new Date().toISOString(),method:'continuous'};
+  for (const [token, code] of [['',401],['expired-token',401]]) {
     who=token;
-    await request('study-completions','POST',{id:name,eventId},code);
+    await request('study-completions','POST',completion,code);
     await request('memorized','PUT',{id:name,memorized:false},code);
     const publicLesson=await find();
     assert.equal('studyCount' in publicLesson,false);assert.equal('memorized' in publicLesson,false);
@@ -159,16 +160,17 @@ try {
   assert.equal((await db.query('SELECT study_count,memorized FROM lessons WHERE id=$1',[name])).rows[0].study_count,0);
   assert.equal((await db.query('SELECT memorized FROM lessons WHERE id=$1',[name])).rows[0].memorized,true);
   assert.equal((await db.query('SELECT count(*)::int AS count FROM study_completions WHERE lesson_id=$1',[name])).rows[0].count,0);
+  who='member-token';assert.equal((await request('study-completions','POST',completion)).studyCount,1);assert.equal((await find()).studyCount,1);assert.equal('memorized' in await find(),false);
   who='admin-token';csrf='wrong';
-  await request('study-completions','POST',{id:name,eventId},403);
+  await request('study-completions','POST',completion,403);
   await request('memorized','PUT',{id:name,memorized:false},403);csrf='test-csrf';
-  await request('study-completions','POST',{id:name,eventId},403,{origin:'https://evil.example'});
-  await request('study-completions','POST',{id:name,eventId},403,{origin:'http://127.0.0.1:43872'});
-  assert.equal((await request('study-completions','POST',{id:name,eventId})).studyCount,1);
-  assert.equal((await request('study-completions','POST',{id:name,eventId})).studyCount,1);
-  await request('study-completions','POST',{id:name,eventId:'invalid'},400);
-  await request('study-completions','POST',{id:'missing.json',eventId},404);
-  await Promise.all([2,3,4].map(n=>request('study-completions','POST',{id:name,eventId:`00000000-0000-4000-8000-00000000000${n}`})));
+  await request('study-completions','POST',completion,403,{origin:'https://evil.example'});
+  await request('study-completions','POST',completion,403,{origin:'http://127.0.0.1:43872'});
+  assert.equal((await request('study-completions','POST',completion)).studyCount,1);
+  assert.equal((await request('study-completions','POST',completion)).studyCount,1);
+  await request('study-completions','POST',{...completion,eventId:'invalid'},400);
+  await request('study-completions','POST',{...completion,id:'missing.json',eventId:'00000000-0000-4000-8000-000000000099'},404);
+  await Promise.all([2,3,4].map(n=>request('study-completions','POST',{...completion,eventId:`00000000-0000-4000-8000-00000000000${n}`})));
   assert.equal((await find()).studyCount,4);
   who='admin-token';
   assert.deepEqual((await find()).conversations[0].lines[0].keyPhrase,['Hello']);
@@ -201,7 +203,7 @@ try {
   data.conversations[0].title='남은 대화';
   data.conversations[0].lines=[{speaker:'A',text:'Only remaining.'}];await confirmedImport(payload());assert.equal((await find()).position,0);
   await request('progress','PUT',{id:name,position:1},404);await request('progress','PUT',{id:name,position:-1},400);
-  await request('import','POST',{...payload(),data:{title:'invalid'}},400);assert.equal((await find()).title,'수정 자료');
+  await request('import','POST',{...payload(),data:{title:42}},400);assert.equal((await find()).title,'수정 자료');
   const concurrent=await Promise.all(Array.from({length:3},()=>request('import','POST',{...payload(),name:`concurrent-${Math.random()}.json`,data:{...data,title:'동시 등록'}})));
   assert.equal(concurrent.filter(r=>r.status==='added').length,1);assert.equal(concurrent.filter(r=>r.status==='unchanged').length,2);
   // DB 제약 실패가 자료 교체 전체를 롤백하는지 확인한다.
@@ -223,5 +225,5 @@ try {
   await request('admin/audio','POST',{},404);
   await request('auth/logout','POST',{});await request('import','POST',payload(),401);
   await stop();await start('0');assert.deepEqual(await request('config'),{canImport:false});await request('import','POST',payload(),404);await request('news/import','POST',news,404);await request(editPath,'PUT',editBody,404);
-  console.log('PASS: 업데이트 확인 전 무변경·승인 갱신·기존 ID/기록 보존·오래된 확인 거부·학습 횟수 기존 1/신규 0·관리자 완주 저장·익명/일반/만료 쓰기 차단·공개 관리 필드 숨김·중복/동시 요청·갱신/재시작 보존, 구형 DB 마이그레이션·기존 seed·진도 보존, 관리자/일반/익명/만료 권한, CSRF, 변경 해시, 갱신·문장 이동·보정, 동시 가져오기, 롤백, 공동 진도 복사, 음성 생성 API 제거, 로그아웃, 가져오기 기본 차단');
+  console.log('PASS: 업데이트 확인 전 무변경·승인 갱신·기존 ID/기록 보존·오래된 확인 거부·학습 횟수 기존 1/신규 0·로그인 사용자별 완료 저장·익명/만료 쓰기 차단·공개 관리 필드 숨김·중복/동시 요청·갱신/재시작 보존, 구형 DB 마이그레이션·기존 seed·진도 보존, 관리자/일반/익명/만료 권한, CSRF, 변경 해시, 갱신·문장 이동·보정, 동시 가져오기, 롤백, 공동 진도 복사, 음성 생성 API 제거, 로그아웃, 가져오기 기본 차단');
 } finally { await stop();await db.end();await admin.query(`DROP DATABASE ${database} WITH (FORCE)`);await admin.end();await rm(temp,{recursive:true,force:true}); }

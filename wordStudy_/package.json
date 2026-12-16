@@ -18,7 +18,10 @@
     "verify:next": "node scripts/verify-next-auth-news.mjs",
     "verify:ssr": "node --experimental-transform-types scripts/verify-ssr.mjs",
     "verify:verb-patterns": "node --experimental-transform-types scripts/verify-verb-patterns.mjs && node scripts/verify-news-player.mjs",
-    "verify:verb-patterns:api": "node --experimental-transform-types scripts/verify-verb-patterns-api.mjs"
+    "verify:verb-patterns:api": "node --experimental-transform-types scripts/verify-verb-patterns-api.mjs",
+    "verify:history": "node --experimental-transform-types scripts/verify-learning-history.mjs",
+    "verify:history:api": "node --experimental-transform-types scripts/verify-learning-history-api.mjs",
+    "verify:history:browser": "node --experimental-transform-types scripts/verify-learning-history-browser.mjs"
   },
   "dependencies": {
     "drizzle-orm": "0.45.4",

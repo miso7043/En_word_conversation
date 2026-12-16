@@ -9,10 +9,8 @@ export function repeatStep(index: number, line: number | null, conversation: Con
   return line === index ? { index, voice: 'line' } : null;
 }
 
-export function sequentialStep(index: number, repeats: number, limit: number, coverage: number | null, length: number) {
+// 화면 재생 순서와 문장 반복 횟수만 결정한다. 학습 집계는 사용자별 문장 완료 누적에서 처리한다.
+export function sequentialStep(index: number, repeats: number, limit: number) {
   repeats++;
-  if (repeats < limit) return { index, repeats, coverage, studied: false };
-  const covered = coverage === index ? index + 1 : coverage;
-  const studied = coverage === index && covered === length;
-  return { index: index + 1, repeats: 0, coverage: studied ? null : covered, studied };
+  return repeats < limit ? { index, repeats } : { index: index + 1, repeats: 0 };
 }

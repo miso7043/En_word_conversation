@@ -1,3 +1,5 @@
+import type { LearningRecords } from '../hooks/useLearningRecords';
+import type { User } from '../types';
 import { RepeatControl } from './RepeatControl';
 import { appBaseUrl } from '../basePath';
 import { summaryParts, summaryRoles, summaryCategories } from '../news/summary';
@@ -26,7 +28,7 @@ function SummaryLabel({ label, offset, paused }: { label: string; offset: number
   return <strong ref={element} data-summary={label} className="news-summary-label" style={{ marginTop: `${-offset * 1.3}em`, animationPlayState: paused ? 'paused' : 'running' }}>{label}</strong>;
 }
 
-export function NewsReader({ settings, initialArticles = [], initialArticleId = '' }: { settings: Settings; initialArticles?: NewsArticle[]; initialArticleId?: string }) {
+export function NewsReader({ settings, initialArticles = [], initialArticleId = '', user, learning }: { user?: User | null; learning?: LearningRecords; settings: Settings; initialArticles?: NewsArticle[]; initialArticleId?: string }) {
   const [articles, setArticles] = useState<NewsArticle[]>(initialArticles);
   const [selectedId, setSelectedId] = useState(initialArticles.find(item => item.id === initialArticleId)?.id ?? initialArticles[0]?.id ?? '');
   const [notice, setNotice] = useState('');
@@ -40,6 +42,9 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
   const container = useRef<HTMLElement | null>(null);
   const controls = useRef<HTMLElement | null>(null);
   const article = articles.find(item => item.id === selectedId);
+  const loadedArticle = useRef<NewsArticle | undefined>(undefined);
+  const heard = useRef<(index: number, method: 'single' | 'continuous') => void>(() => {});
+  heard.current = (index, method) => { const loaded = loadedArticle.current; if (loaded && index > 0) learning?.heard({ kind: 'news', id: loaded.id, version: JSON.stringify(loaded.sentences.map(s => s.en)), sentenceCount: loaded.sentences.length }, index - 1, method); };
   const articleContent = JSON.stringify(article && [article.id, article.title, article.sentences]);
   useWakeLock(settings.wake);
 
@@ -58,6 +63,7 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
       setPlayback({ index: value.index, state: value.state, mode: value.mode, charIndex: value.charIndex, run: value.run });
       setStatus(message);
     });
+    instance.onSentenceEnd = (index, method) => heard.current(index, method);
     player.current = instance;
     const stop = () => instance.stop();
     const keyboard = (event: KeyboardEvent) => { handleNewsKeyboard(event, instance); };
@@ -101,7 +107,8 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
   }, [articles]);
 
   useEffect(() => {
-    if (!article) return;
+    if (!article) { loadedArticle.current = undefined; player.current?.load([]); return; }
+    loadedArticle.current = article;
     player.current?.load([{ en: article.title }, ...article.sentences]);
     const previousTitle = document.title;
     document.title = `${article.title} · 영어 학습`;
@@ -137,6 +144,7 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
     </select></label>
     {error && <p role="alert">{error}</p>}
     {notice && <p role="status">{notice}</p>}
+    {user && article && <p className="mt-3 text-sm" aria-live="polite">학습 {learning?.count('news', article.id) ?? 0}회</p>}
     <h1 id="news-title" ref={node => { if (playback.index === 0) current.current = node; }} className={playback.index === 0 && playback.state !== 'stopped' ? 'news-current' : ''} lang="en"><button type="button" className="news-title-play" title="제목부터 재생" disabled={!article} onClick={() => player.current?.click(0)}>{article?.title || '영어뉴스'}</button></h1>
     {visible && article?.kr_title && <p lang="ko" className="news-title-translation">{article.kr_title}</p>}
     {source && <a className="text-accent underline" href={source} target="_blank" rel="noopener noreferrer">{article?.source_label || '출처 보기'}</a>}

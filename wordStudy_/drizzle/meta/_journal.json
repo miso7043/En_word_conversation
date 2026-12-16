@@ -64,6 +64,13 @@
       "when": 1797379200000,
       "tag": "0008_verb_patterns",
       "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1797379200001,
+      "tag": "0009_learning_history",
+      "breakpoints": true
     }
   ]
 }

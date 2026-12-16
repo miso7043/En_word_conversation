@@ -3,7 +3,8 @@ import { Player } from '../news/player.mjs';
 import { isVoiceSelected } from '../playback/voices';
 import type { Settings } from '../study';
 type Example = { en: string; key: string };
-export function useVerbPatternPlayback(examples: Example[], settings: Settings) {
+export function useVerbPatternPlayback(examples: Example[], settings: Settings, onExampleEnd?: (key: string, method: 'single' | 'continuous') => void) {
+  const heard = useRef(onExampleEnd); heard.current = onExampleEnd;
   const player = useRef<Player | null>(null);
   const queue = useRef<Example[]>([]);
   const kind = useRef<'all' | 'single'>('all');
@@ -14,6 +15,7 @@ export function useVerbPatternPlayback(examples: Example[], settings: Settings) 
     const p = new Player(window.speechSynthesis, text => new SpeechSynthesisUtterance(text), (value, message) => {
       setSnapshot({ state: value.state, key: value.state === 'stopped' ? '' : queue.current[value.index]?.key ?? '', message });
     });
+    p.onSentenceEnd = index => { const example = queue.current[index]; if (example) heard.current?.(example.key, kind.current === 'single' ? 'single' : 'continuous'); };
     p.mode = 'none'; player.current = p;
     const stop = () => p.stop();
     window.addEventListener('pagehide', stop);

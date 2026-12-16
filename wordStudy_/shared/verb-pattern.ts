@@ -36,5 +36,5 @@ export function filterVerbPatterns(items: VerbPattern[], category: VerbCategory,
     .sort((a, b) => a.ordinal - b.ordinal || a.id.localeCompare(b.id));
 }
 export function verbPatternExamples(items: VerbPattern[]) {
-  return items.flatMap(item => item.usages.flatMap((usage, usageIndex) => usage.examples.map((en, exampleIndex) => ({ en, key: `${item.id}:${usageIndex}:${exampleIndex}` }))));
+  return items.flatMap(item => item.usages.flatMap((usage, usageIndex) => usage.examples.map((en, exampleIndex) => ({ en, key: `${item.id}:${item.revision}:${usageIndex}:${exampleIndex}` }))));
 }

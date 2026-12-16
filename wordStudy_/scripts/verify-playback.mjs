@@ -1,7 +1,13 @@
+import { emptyLearningState, hearSentence } from '../src/learning-coverage.ts';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { stripTypeScriptTypes } from 'node:module';
 import vm from 'node:vm';
+
+function countStudy(completed) {
+  const state=emptyLearningState();let sequence=0;
+  return (index,method) => { if(hearSentence(state,{kind:'dialogue',id:'fixture',version:'fixture',sentenceCount:lesson.conversations.flatMap(c=>c.lines).length},index,method,()=>`event-${++sequence}`,()=>new Date().toISOString()))completed(); };
+}
 
 // Run the real hook with a deterministic speech engine and React hook harness.
 const slots = [];
@@ -173,19 +179,19 @@ spoken.at(-1).onend({elapsedTime:1});render();advance(2999);assert.equal(complet
 player.playLine(1);render();flush();spoken.at(-1).onerror({error:'synthesis-failed'});render();assert.equal(player.mode,'idle');assert.equal(player.turnProgress,null);advance(5000);assert.equal(completed,1);
 console.log('PASS: 내 역할 음소거 재시작·마지막 문장 자동 완료·음성 오류 취소');
 
-// 처음부터 실제로 모든 문장을 마친 경우에만 학습 횟수 이벤트를 보낸다.
+// 순서·재생 방식과 관계없이 모든 문장을 끝까지 듣고 나면 학습 이력을 1회 생성하고 초기화한다.
 slots.length=0;spoken.length=0;timers.clear();let studied=0;
-options={onStudied:()=>studied++,settings:{rate:1,repeat:1,role:''}};
+options={onSentenceHeard:countStudy(()=>studied++),settings:{rate:1,repeat:1,role:''}};
 render();render();player.playLine(1);render();flush();spoken.at(-1).onend();render();assert.equal(studied,0);
 player.playLine(0);render();flush();player.nextLine();render();flush();spoken.at(-1).onend();render();assert.equal(studied,0);
 player.playLine(0);render();flush();spoken.at(-1).onend();render();flush();player.toggle();render();player.toggle();render();flush();
 const finalSpeech=spoken.at(-1);finalSpeech.onend();render();assert.equal(studied,1);finalSpeech.onend();render();assert.equal(studied,1);
-player.playLine(0);render();flush();spoken.at(-1).onend();render();flush();player.stop();render();assert.equal(studied,1);
-options={onStudied:()=>studied++,settings:{rate:1,repeat:2,role:'B'}};render();
+player.playLine(0);render();flush();spoken.at(-1).onend();render();flush();player.stop();render();assert.equal(studied,2);
+options={onSentenceHeard:countStudy(()=>studied++),settings:{rate:1,repeat:2,role:'B'}};render();
 player.playLine(0);render();flush();spoken.at(-1).onend();render();flush();spoken.at(-1).onend();render();flush();
-spoken.at(-1).onend({elapsedTime:1});render();advance(3000);flush();assert.equal(studied,1);
-spoken.at(-1).onend({elapsedTime:1});render();advance(3000);assert.equal(studied,2);
-console.log('PASS: 전체 재생만 집계·중간 시작/건너뛰기/정지 제외·일시정지 유지·중복 종료 제외·문장 반복과 역할 연습 완료 집계');
+spoken.at(-1).onend({elapsedTime:1});render();advance(3000);flush();assert.equal(studied,3);
+spoken.at(-1).onend({elapsedTime:1});render();advance(3000);assert.equal(studied,3);
+console.log('PASS: 문장별 완료 누적·건너뛴 문장 제외·정지/일시정지 유지·중복 종료 제외·자동 문장 반복과 역할 연습 집계');
 
 // 화면 전환 대기 중 정지하면 다음 학습으로 이동하지 않는다.
 slots.length=0;spoken.length=0;timers.clear();completed=0;
@@ -208,7 +214,7 @@ function descriptionCase(nextOptions = {}) {
   options=nextOptions; render(); render();
 }
 let descriptionStudied=0;
-descriptionCase({settings:{rate:.8,repeat:1,role:'A'},onStudied:()=>descriptionStudied++});
+descriptionCase({settings:{rate:.8,repeat:1,role:'A'},onSentenceHeard:countStudy(()=>descriptionStudied++)});
 player.toggle();render();flush();
 const intro=spoken.at(-1);
 assert.equal(intro.text,lesson.description.join('\n\n'));
@@ -222,7 +228,7 @@ assert.equal(spoken.at(-1).text,'First sentence.');assert.equal(spoken.at(-1).vo
 spoken.at(-1).onend({elapsedTime:1});render();advance(3000);flush();
 assert.equal(spoken.at(-1).text,'Second sentence.');spoken.at(-1).onend();render();assert.equal(descriptionStudied,1);
 // 설명 도중 다음 문장은 첫 영어 문장으로 이동하고, 영어 완주 집계는 유지한다.
-descriptionCase({onStudied:()=>descriptionStudied++});player.toggle();render();flush();const skippedIntro=spoken.at(-1);
+descriptionCase({onSentenceHeard:countStudy(()=>descriptionStudied++)});player.toggle();render();flush();const skippedIntro=spoken.at(-1);
 player.nextLine();render();flush();assert.equal(spoken.at(-1).text,'First sentence.');
 skippedIntro.onend();render();assert.equal(spoken.length,2);
 spoken.at(-1).onend();render();flush();spoken.at(-1).onend();render();assert.equal(descriptionStudied,2);
@@ -262,7 +268,7 @@ console.log('PASS: 음성 0개 알림·재생/이어 듣기 차단·늦게 준�
 // 제목은 영어, 상단 설명은 한국어로 읽은 뒤 영어 대화로 이어진다.
 lesson.title='imply';lesson.description=['동사: 암시하다, 은연중에 내비치다.'];
 synth.getVoices=()=>[voice,korean];let introStudied=0;
-descriptionCase({settings:{rate:.8,repeat:1,role:'A'},onStudied:()=>introStudied++});
+descriptionCase({settings:{rate:.8,repeat:1,role:'A'},onSentenceHeard:countStudy(()=>introStudied++)});
 player.toggle();render();flush();const titleSpeech=spoken.at(-1);
 assert.equal(titleSpeech.text,'imply');assert.equal(titleSpeech.lang,'en-US');assert.equal(titleSpeech.voice,voice);
 assert.equal(titleSpeech.volume,1);assert.equal(titleSpeech.rate,.8);assert.equal(player.status,'영어 단어를 읽는 중');
@@ -288,7 +294,7 @@ console.log('PASS: imply 영어 제목→한국어 설명→영어 대화·단�
 // 화자 아래 아이콘은 한 대사만 반복하고 해제하면 현재 대사 종료 후 정상 진행한다.
 lesson.title='';lesson.description=[];synth.getVoices=()=>[voice];
 let lineLoopStudied=0,lineLoopCompleted=0;
-descriptionCase({settings:{repeat:1,role:'A'},onStudied:()=>lineLoopStudied++,onComplete:()=>lineLoopCompleted++});
+descriptionCase({settings:{repeat:1,role:'A'},onSentenceHeard:countStudy(()=>lineLoopStudied++),onComplete:()=>lineLoopCompleted++});
 player.toggleLineRepeat(0);render();flush();
 assert.equal(player.loopLine,0);assert.equal(spoken.at(-1).text,'First sentence.');
 assert.equal(spoken.at(-1).volume,1,'한 문장 반복은 내 역할 설정과 관계없이 들을 수 있다');
@@ -298,7 +304,7 @@ player.toggle();render();assert.equal(player.mode,'paused');assert.equal(player.
 player.toggle();render();flush();assert.equal(spoken.at(-1).text,'First sentence.');
 player.toggleLineRepeat(0);render();assert.equal(player.loopLine,null);
 spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).text,'Second sentence.');
-spoken.at(-1).onend();render();advance(300);assert.equal(lineLoopStudied,0);assert.equal(lineLoopCompleted,1);
+spoken.at(-1).onend();render();advance(300);assert.equal(lineLoopStudied,1);assert.equal(lineLoopCompleted,1);
 // 다른 반복 아이콘으로 전환하고 이전 종료 이벤트와 예약 재생은 무시한다.
 descriptionCase();player.toggleLineRepeat(0);render();flush();const oldLoop=spoken.at(-1);
 player.toggleLineRepeat(1);render();oldLoop.onend();render();flush();
@@ -312,7 +318,7 @@ descriptionCase();player.toggleLineRepeat(0);render();flush();player.nextLine();
 // 음성 없음·음성 오류도 반복 상태를 남기지 않는다.
 synth.getVoices=()=>[];descriptionCase();player.toggleLineRepeat(0);render();flush();assert.equal(player.loopLine,null);assert.equal(player.mode,'idle');
 synth.getVoices=()=>[voice];descriptionCase();player.toggleLineRepeat(1);render();flush();spoken.at(-1).onerror({error:'synthesis-failed'});render();assert.equal(player.loopLine,null);assert.equal(player.mode,'idle');
-console.log('PASS: 대사 한 문장 반복·해제 후 진행·내 역할 음성·일시정지·전환/정지·완주 제외·늦은 이벤트·음성 없음/오류');
+console.log('PASS: 대사 한 문장 반복·해제 후 진행·내 역할 음성·일시정지·전환/정지·완료 누적·늦은 이벤트·음성 없음/오류');
 
 // 한 문장 반복의 자연 종료마다 직전 음성과 다른 사용 가능한 성인 영어 음성을 고른다.
 const british = { name:'British adult', lang:'en-GB', voiceURI:'british' };
@@ -361,7 +367,7 @@ console.log('PASS: 반복 대상 좌우 이동·순환·일시정지 중 이동�
 // 연결 대화 반복은 다른 구간·전체 완주로 넘어가지 않고 모든 화자를 한 번씩 읽는다.
 lesson.conversations.push({lines:[{speaker:'C',text:'Other conversation.'},{speaker:'D',text:'Other ending.'}]});
 let conversationCompleted=0, conversationStudied=0;
-const conversationOptions={settings:{repeat:3,role:'A'},onComplete:()=>conversationCompleted++,onStudied:()=>conversationStudied++};
+const conversationOptions={settings:{repeat:3,role:'A'},onComplete:()=>conversationCompleted++,onSentenceHeard:countStudy(()=>conversationStudied++)};
 descriptionCase(conversationOptions);
 player.toggle();render();flush();const fullBefore=spoken.at(-1);
 player.toggleConversationRepeat(0);render();flush();
@@ -390,7 +396,7 @@ player.toggleConversationRepeat(1);render();flush();player.stop();render();asser
 player.toggleConversationRepeat(1);render();flush();spoken.at(-1).onerror({error:'synthesis-failed'});render();assert.equal(player.loopConversation,null);assert.equal(player.mode,'idle');
 synth.getVoices=()=>[];player.toggleConversationRepeat(0);render();assert.equal(player.loopConversation,null);
 synth.getVoices=()=>[voice];player.toggleConversationRepeat(1);render();flush();synth.getVoices=()=>[];spoken.at(-1).onend();render();assert.equal(player.loopConversation,null);assert.equal(player.mode,'idle');
-console.log('PASS: 대화 구간 반복·구간 경계·역할/문장 횟수 제외·전체/문장 반복 전환·일시정지·해제/정지·완주 제외·이전 이벤트·음성 오류/소멸');
+console.log('PASS: 대화 구간 반복·구간 경계·역할/문장 횟수 제외·전체/문장 반복 전환·일시정지·해제/정지·미청취 구간 제외·이전 이벤트·음성 오류/소멸');
 
 // 대화 한 바퀴 안에서는 화자 음성을 유지하고, 처음으로 돌아갈 때 모든 화자의 음성을 바꾼다.
 synth.getVoices=()=>[voice,british,duplicate,korean,child];descriptionCase();

@@ -1,3 +1,4 @@
+import { useLearningRecords } from './useLearningRecords';
 import { useAdminConfig } from './useAdminConfig';
 import { useEffect, useRef, useState } from 'react';
 import type { Lesson } from '../../shared/lesson';
@@ -18,6 +19,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   const notify = useToast();
   const administration = initial.administration === true;
   const [user, setUser] = useState<User | null>(null);
+  const learning = useLearningRecords(user);
   const [authReady, setAuthReady] = useState(false);
   const [authEnabled, setAuthEnabled] = useState(false);
   const [settings, changeSettings] = useSettings();
@@ -112,18 +114,6 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     setAutoPlay(true);
   }
 
-  function recordCompletion(id: string) {
-    if (!user?.admin) return;
-    const bytes = crypto.getRandomValues(new Uint8Array(16));
-    bytes[6] = (bytes[6] & 15) | 64;
-    bytes[8] = (bytes[8] & 63) | 128;
-    const hex = Array.from(bytes, value => value.toString(16).padStart(2, '0')).join('');
-    const eventId = `${hex.slice(0, 8)}-${hex.slice(8, 12)}-${hex.slice(12, 16)}-${hex.slice(16, 20)}-${hex.slice(20)}`;
-    void api<{ studyCount: number }>('study-completions', 'POST', { id, eventId }).then(result => {
-      setLessons(items => items.map(item => item.id === id ? { ...item, studyCount: Math.max(item.studyCount ?? 0, result.studyCount) } : item));
-    }).catch(() => setProgressError('학습 횟수를 저장하지 못했습니다. 서버 연결을 확인하세요.'));
-  }
-
   async function toggleMemorized(id: string, memorized: boolean) {
     if (!user?.admin) return;
     setMemorizedPending(items => new Set(items).add(id));
@@ -207,6 +197,6 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     lessons, orderedLessons, visibleLessons, lessonSearch, setLessonSearch, memorizedPending, selected, session, autoPlay, setAutoPlay,
     repeat, setRepeat, checkedIds, playlist, allChecked, status, setStatus, progressError, ...config,
     positions, checkLesson, checkAll, selectLesson, startSelected, playPreviousLesson,
-    recordCompletion, toggleMemorized, deleteLesson, reload, save, ...imports,
+    learning, toggleMemorized, deleteLesson, reload, save, ...imports,
   };
 }

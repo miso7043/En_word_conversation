@@ -1,14 +1,14 @@
 export class Player {
   constructor(synth, createUtterance, changed) {
     this.synth = synth; this.createUtterance = createUtterance; this.changed = changed;
-    this.sentences = []; this.index = 0; this.mode = 'all'; this.state = 'stopped'; this.rate = 1; this.token = 0; this.voice = null; this.voiceAllowed = () => true;
+    this.sentences = []; this.index = 0; this.mode = 'all'; this.state = 'stopped'; this.rate = 1; this.token = 0; this.voice = null; this.voiceAllowed = () => true; this.onSentenceEnd = null; this.manual = false;
   }
   emit(message) { this.changed(this, message); }
   cancel() { this.run = (this.run || 0) + 1; this.charIndex = -1; this.token++; clearInterval(this.boundaryTimer); this.synth?.cancel(); }
-  load(sentences) { this.stop(); this.sentences = sentences; this.emit('재생할 문장을 선택하거나 재생 버튼을 누르세요.'); }
+  load(sentences) { this.stop(); this.manual = false; this.sentences = sentences; this.emit('재생할 문장을 선택하거나 재생 버튼을 누르세요.'); }
   setMode(mode) { this.mode = this.mode === mode ? 'none' : mode; this.emit(this.mode === 'all' ? '전체 반복 켜짐' : this.mode === 'one' ? '한 문장 반복 켜짐' : '반복 꺼짐 · 순차 재생'); }
   stop() { this.cancel(); this.changeVoice(); this.index = 0; this.state = 'stopped'; this.emit('정지 · 첫 문장으로 돌아왔습니다.'); }
-  click(index) { if (!this.sentences[index]) return; this.cancel(); this.index = index; this.changeVoice(); this.speak(); }
+  click(index) { if (!this.sentences[index]) return; this.cancel(); this.index = index; this.manual = true; this.changeVoice(); this.speak(); }
   moveRepeated(direction, first = 0) {
     if (this.mode === 'one') this.move(direction, first);
   }
@@ -36,6 +36,9 @@ export class Player {
     const voices = this.synth?.getVoices().filter(v => /^en(?:[-_]|$)/i.test(v.lang) && this.voiceAllowed(v)) ?? [];
     if (!voices.length) { this.state = 'stopped'; this.emit('재생할 영어 목소리가 없습니다. 학습 설정에서 목소리를 선택하거나 기기의 영어 음성을 설치해 주세요.'); return; }
     const token = ++this.token;
+    const spokenIndex = this.index;
+    const method = this.manual || this.mode === 'one' ? 'single' : 'continuous';
+    this.manual = false;
     const u = this.createUtterance(this.sentences[this.index].en);
     if (!this.voice || !voices.some(v => (v.voiceURI || `${v.name}:${v.lang}`) === (this.voice.voiceURI || `${this.voice.name}:${this.voice.lang}`))) this.changeVoice();
     const voice = this.voice;
@@ -57,6 +60,8 @@ export class Player {
     u.onend = () => {
       if (token !== this.token) return;
       clearInterval(this.boundaryTimer);
+      this.token++;
+      this.onSentenceEnd?.(spokenIndex, method);
       if (this.mode === 'one') this.changeVoice();
       else {
         if (this.index + 1 < this.sentences.length) this.index++;
@@ -65,7 +70,7 @@ export class Player {
       }
       this.speak();
     };
-    u.onerror = () => { if (token !== this.token) return; clearInterval(this.boundaryTimer); this.state = 'stopped'; this.emit('음성 재생에 실패했습니다. 재생 버튼으로 다시 시도하세요.'); };
+    u.onerror = () => { if (token !== this.token) return; this.token++; clearInterval(this.boundaryTimer); this.state = 'stopped'; this.emit('음성 재생에 실패했습니다. 재생 버튼으로 다시 시도하세요.'); };
     this.state = 'playing'; this.emit(`${this.index + 1} / ${this.sentences.length} 문장 읽는 중`);
     if (this.synth.paused) this.synth.resume();
     this.synth.speak(u);

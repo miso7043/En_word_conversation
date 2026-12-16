@@ -1,3 +1,4 @@
+import { importLegacyLearning } from './learning-history.ts';
 import { readdir, readFile, stat } from 'node:fs/promises';
 import { join } from 'node:path';
 import { migrate } from 'drizzle-orm/node-postgres/migrator';
@@ -6,6 +7,7 @@ import { db, pool, importLesson } from './store.ts';
 export async function initialize() {
   if (!process.env.DATABASE_URL) throw new Error('DATABASE_URL이 필요합니다.');
   await migrate(db, { migrationsFolder: 'drizzle' });
+  await importLegacyLearning();
   const deleted = new Set((await pool.query('SELECT id FROM deleted_lessons')).rows.map(row => row.id));
   for (const entry of await readdir('seed', { withFileTypes: true })) {
     if (!entry.isFile() || !/\.json$/i.test(entry.name)) continue;

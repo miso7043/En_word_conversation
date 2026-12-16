@@ -1,5 +1,6 @@
 export class Player {
   constructor(synth: SpeechSynthesis | undefined, createUtterance: (text: string) => SpeechSynthesisUtterance, changed: (player: Player, message: string) => void);
+  onSentenceEnd: ((index: number, method: 'single' | 'continuous') => void) | null;
   index: number;
   charIndex: number;
   run: number;
