@@ -72,6 +72,12 @@ try{
  await page.getByLabel('전체 반복',{exact:true}).check();await page.getByRole('button',{name:'전체 재생',exact:true}).click();
  await page.evaluate(()=>{for(let i=0;i<4;i++)window.spoken.at(-1).onend();});await page.getByRole('button',{name:'정지',exact:true}).click();
  await page.locator('.verb-card').getByText('학습 4회',{exact:true}).waitFor({timeout:10000});await page.unroute('**/api/study-completions');
+ // 단어 단독 재생에서 전체로 전환할 때 원래 문장의 완료를 정확한 카드에 기록한다.
+ await page.getByRole('searchbox').fill('계획 및 결정');
+ await page.getByRole('button',{name:'choose 재생',exact:true}).click();await page.evaluate(()=>window.spoken.at(-1).onend());
+ const convertingLength=await page.evaluate(()=>window.spoken.length);await page.getByRole('button',{name:'전체 재생',exact:true}).click();assert.equal(await page.evaluate(()=>window.spoken.length),convertingLength);
+ await page.evaluate(()=>window.spoken.at(-1).onend());await page.locator('.verb-card').filter({has:page.getByRole('heading',{name:'choose',exact:true})}).getByText('학습 1회',{exact:true}).waitFor();await page.getByRole('button',{name:'정지',exact:true}).click();
+ assert.equal((await pool.query("SELECT method FROM learning_events WHERE user_id='learner-a' AND kind='verb-pattern' AND material_id='to-3'")).rows[0].method,'mixed');
  await page.getByRole('button',{name:'둘 다 가능',exact:true}).click();await page.getByRole('searchbox').fill('Remember');
  for(let i=0;i<3;i++){await page.locator('.verb-example').nth(i).click();await page.evaluate(()=>window.spoken.at(-1).onend());}
  await page.locator('.verb-card').getByText('학습 0회',{exact:true}).waitFor();await page.locator('.verb-example').nth(3).click();await page.evaluate(()=>window.spoken.at(-1).onend());await page.locator('.verb-card').getByText('학습 1회',{exact:true}).waitFor();

@@ -43,6 +43,27 @@ try {
   assert.equal(await page.getByRole('button',{name:'자료 추가',exact:true}).count(),0);
   assert.equal(await page.locator('.verb-card').count(),49);
   assert.equal(await page.locator('.verb-card').first().locator('.verb-example').count(),2);
+  await page.getByRole('searchbox').fill('계획 및 결정');
+  assert.equal(await page.locator('.verb-card').count(),6);
+  await page.getByRole('button',{name:'plan 재생',exact:true}).click();
+  assert.equal(await page.evaluate(()=>window.__spoken.at(-1).text),'We plan to move to Canada.');
+  await page.evaluate(()=>window.__spoken.at(-1).onend());assert.equal(await page.evaluate(()=>window.__spoken.at(-1).text),'They plan to open a small bakery.');
+  let cardLength=await page.evaluate(()=>window.__spoken.length);await page.evaluate(()=>window.__spoken.at(-1).onend());assert.equal(await page.evaluate(()=>window.__spoken.length),cardLength);
+  await page.getByRole('button',{name:'plan 재생',exact:true}).click();
+  cardLength=await page.evaluate(()=>window.__spoken.length);await page.getByRole('button',{name:'plan 일시정지',exact:true}).click();await page.getByRole('button',{name:'plan 이어 듣기',exact:true}).click();assert.equal(await page.evaluate(()=>window.__spoken.length),cardLength);
+  await page.evaluate(()=>window.__spoken.at(-1).onend());
+  // 단어 재생 중 전체 재생으로 바꿔도 목록 첫머리로 돌아가지 않는다.
+  cardLength=await page.evaluate(()=>window.__spoken.length);await page.getByRole('button',{name:'전체 재생',exact:true}).click();assert.equal(await page.evaluate(()=>window.__spoken.length),cardLength);assert.equal(await page.evaluate(()=>window.__spoken.at(-1).text),'They plan to open a small bakery.');
+  await page.evaluate(()=>window.__spoken.at(-1).onend());assert.equal(await page.evaluate(()=>window.__spoken.at(-1).text),'She chose to stay at home.');
+  cardLength=await page.evaluate(()=>window.__spoken.length);await page.getByRole('button',{name:'전체 일시정지',exact:true}).click();await page.getByRole('button',{name:'전체 이어 듣기',exact:true}).click();assert.equal(await page.evaluate(()=>window.__spoken.length),cardLength);
+  await page.evaluate(()=>window.__staleWord=window.__spoken.at(-1));
+  await page.getByRole('button',{name:'determine 재생',exact:true}).click();assert.equal(await page.evaluate(()=>window.__spoken.at(-1).text),'He determined to finish the project.');
+  cardLength=await page.evaluate(()=>window.__spoken.length);await page.evaluate(()=>window.__staleWord.onend());assert.equal(await page.evaluate(()=>window.__spoken.length),cardLength);
+  await page.evaluate(()=>{window.__spoken.at(-1).onend();window.__spoken.at(-1).onend();});assert.equal(await page.evaluate(()=>window.__spoken.at(-1).text),'They resolved to improve their skills.');
+  await page.locator('.verb-card').filter({has:page.getByRole('heading',{name:'plan',exact:true})}).locator('.verb-example').first().click();
+  await page.evaluate(()=>window.__spoken.at(-1).onend());assert.equal(await page.evaluate(()=>window.__spoken.at(-1).text),'They plan to open a small bakery.');
+  await page.getByRole('button',{name:'정지',exact:true}).click();await page.getByRole('button',{name:'전체 재생',exact:true}).click();assert.equal(await page.evaluate(()=>window.__spoken.at(-1).text),'I decided to take the CELPIP test.');await page.getByRole('button',{name:'정지',exact:true}).click();
+  await page.getByRole('searchbox').fill('');await page.evaluate(()=>{window.__paused=0;window.__resumed=0;window.__spoken=[];});
   await page.getByRole('button',{name:'둘 다 가능',exact:true}).click();
   await page.getByRole('searchbox').fill('Remember');assert.equal(await page.locator('.verb-card').count(),1);
   assert.equal(await page.locator('.verb-example').count(),4);
@@ -50,8 +71,8 @@ try {
   await page.screenshot({path:'/tmp/verb-patterns-desktop.png'});
   await page.getByRole('button',{name:'전체 재생',exact:true}).click();
   assert.equal(await page.evaluate(()=>window.__spoken.at(-1).text),'Please remember to lock the door.');
-  await page.getByRole('button',{name:'일시정지',exact:true}).click();assert.equal(await page.evaluate(()=>window.__paused),1);
-  await page.getByRole('button',{name:'이어 듣기',exact:true}).click();assert.equal(await page.evaluate(()=>window.__resumed),1);
+  await page.getByRole('button',{name:'전체 일시정지',exact:true}).click();assert.equal(await page.evaluate(()=>window.__paused),1);
+  await page.getByRole('button',{name:'전체 이어 듣기',exact:true}).click();assert.equal(await page.evaluate(()=>window.__resumed),1);
   await page.evaluate(()=>window.__spoken.at(-1).onend());
   assert.equal(await page.evaluate(()=>window.__spoken.at(-1).text),'Remember to send the application before Friday.');
   await page.getByLabel('전체 반복',{exact:true}).check();

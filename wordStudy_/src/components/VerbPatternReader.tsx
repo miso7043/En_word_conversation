@@ -1,3 +1,4 @@
+import { Icon } from '../ui';
 import type { LearningRecords } from '../hooks/useLearningRecords';
 import type { User } from '../types';
 import { useEffect, useMemo, useState } from 'react';
@@ -65,17 +66,22 @@ export function VerbPatternReader({ initialItems = [], canManage, settings, chan
     </div></section>}
     {!loading && !visible.length && <p className="py-8">{search.trim() ? '검색 결과가 없습니다.' : '등록된 자료가 없습니다.'}</p>}
     {groups.map((group,groupIndex) => <section key={`${group.name}:${groupIndex}`} className="verb-group"><h3 className="text-lg font-bold mb-3">{group.name}</h3><div className="verb-card-grid">
-      {group.items.map(item => <article key={item.id} className={`verb-card ${item.usages.length > 1 ? 'verb-comparison' : ''}`}><header className="flex flex-wrap justify-between items-start gap-3"><div><h4 lang="en" className="text-xl font-bold">{item.verb}</h4><p>{item.meaning}</p>{user && <p className="text-sm" aria-live="polite">학습 {learning?.count('verb-pattern', item.id) ?? 0}회</p>}{item.enMeaning && <p lang="en" className="verb-secondary">{item.enMeaning}</p>}</div>
-        {canManage && <div className="flex gap-2"><button className="control border border-edge" onClick={() => edit(item)}>수정</button><button className="control border border-edge" onClick={() => { playback.stop(); setEditor(null); setError(''); setDeleteTarget(item); }}>삭제</button></div>}
+      {group.items.map(item => {
+        const cardExamples = verbPatternExamples([item]);
+        const active = playback.scope !== 'single' && cardExamples.some(example => example.key === playback.key);
+        const label = active ? playback.state === 'paused' ? '이어 듣기' : '일시정지' : '재생';
+        return <article key={item.id} className={`verb-card ${item.usages.length > 1 ? 'verb-comparison' : ''}`}><header className="flex flex-wrap justify-between items-start gap-3"><div><h4 lang="en" className="text-xl font-bold">{item.verb}</h4><p>{item.meaning}</p>{user && <p className="text-sm" aria-live="polite">학습 {learning?.count('verb-pattern', item.id) ?? 0}회</p>}{item.enMeaning && <p lang="en" className="verb-secondary">{item.enMeaning}</p>}</div>
+        <div className="flex flex-wrap gap-2"><button type="button" className="control border border-edge gap-2" aria-label={`${item.verb} ${label}`} title={`${item.verb} ${label}`} aria-pressed={active} disabled={!cardExamples.length} onClick={() => playback.playCard(cardExamples)}><Icon name={active && playback.state === 'playing' ? 'pause' : 'play'} /><span>{label}</span></button>
+        {canManage && <><button className="control border border-edge" onClick={() => edit(item)}>수정</button><button className="control border border-edge" onClick={() => { playback.stop(); setEditor(null); setError(''); setDeleteTarget(item); }}>삭제</button></>}</div>
       </header>{item.description && <p className="mt-3 whitespace-pre-wrap">{item.description}</p>}{item.enDescription && <p lang="en" className="verb-secondary mt-2">{item.enDescription}</p>}
         <div className="verb-usages">{item.usages.map((usage,ui) => <section key={ui} className="verb-usage"><h5 className="font-semibold">{usage.label}</h5>{usage.meaning && usage.meaning !== item.meaning && <p>{usage.meaning}</p>}{usage.enMeaning && usage.enMeaning !== item.enMeaning && <p lang="en" className="verb-secondary">{usage.enMeaning}</p>}{usage.description && <p className="whitespace-pre-wrap mt-2">{usage.description}</p>}{usage.enDescription && <p lang="en" className="verb-secondary mt-2">{usage.enDescription}</p>}
           {usage.examples.map((en,ei) => { const key = `${item.id}:${item.revision}:${ui}:${ei}`; return <button key={ei} type="button" lang="en" className="verb-example" aria-label={`예문 재생: ${en}`} aria-current={playback.key === key ? 'true' : undefined} onClick={() => playback.playExample({ en, key })}>{en}<span aria-hidden="true"> ▶</span></button>; })}
         </section>)}</div>
-      </article>)}
+      </article>; })}
     </div></section>)}
     <section aria-label="동사 패턴 재생 제어" className="verb-player"><div className="flex flex-wrap items-center gap-3">
-      <button className="control border border-edge" disabled={!examples.length} onClick={playback.playAll}>전체 재생</button>
-      {playback.state !== 'stopped' && <button className="control border border-edge" onClick={playback.toggle}>{playback.state === 'paused' ? '이어 듣기' : '일시정지'}</button>}
+      <button className="control border border-edge" disabled={!examples.length} onClick={playback.playAll}>{playback.scope === 'all' && playback.state !== 'stopped' ? playback.state === 'paused' ? '전체 이어 듣기' : '전체 일시정지' : '전체 재생'}</button>
+      {playback.scope !== 'all' && playback.state !== 'stopped' && <button className="control border border-edge" onClick={playback.toggle}>{playback.state === 'paused' ? '이어 듣기' : '일시정지'}</button>}
       <button className="control border border-edge" disabled={playback.state === 'stopped'} onClick={playback.stop}>정지</button>
       <label className="flex gap-2 items-center"><input type="checkbox" checked={playback.repeat} onChange={e => playback.changeRepeat(e.target.checked)} />전체 반복</label>
       <StudyControls settings={settings} change={changeSettings} />

@@ -17,7 +17,7 @@
     "typecheck": "next typegen && tsc --noEmit",
     "verify:next": "node scripts/verify-next-auth-news.mjs",
     "verify:ssr": "node --experimental-transform-types scripts/verify-ssr.mjs",
-    "verify:verb-patterns": "node --experimental-transform-types scripts/verify-verb-patterns.mjs && node scripts/verify-news-player.mjs",
+    "verify:verb-patterns": "node --experimental-transform-types scripts/verify-verb-patterns.mjs && node scripts/verify-news-player.mjs && node scripts/verify-verb-pattern-player.mjs",
     "verify:verb-patterns:api": "node --experimental-transform-types scripts/verify-verb-patterns-api.mjs",
     "verify:history": "node --experimental-transform-types scripts/verify-learning-history.mjs",
     "verify:history:api": "node --experimental-transform-types scripts/verify-learning-history-api.mjs",
