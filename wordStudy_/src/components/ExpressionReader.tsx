@@ -1,3 +1,5 @@
+import { usePlayerKeyboard } from '../hooks/usePlayerKeyboard';
+import { playbackRate } from '../playback/keyboard.mjs';
 import { useEffect, useMemo, useState } from 'react';
 import { expressionSpeech, type ExpressionTopic } from '../../shared/expression';
 import { api } from '../api';
@@ -27,6 +29,8 @@ export function ExpressionReader({ initialTopics, user, learning, settings, chan
     const found = targets.get(key);
     if (found) learning.heard(found.target, found.index, method);
   }, ExpressionPlayer);
+  usePlayerKeyboard({ toggle: playback.toggle, stop: playback.stop, move: playback.move,
+    speed: direction => changeSettings({ ...settings, rate: playbackRate(settings.rate, direction) }) });
   const wakeStatus = useWakeLock(settings.wake && playback.state === 'playing');
   useEffect(() => {
     if (initialTopics && !attempt) return;

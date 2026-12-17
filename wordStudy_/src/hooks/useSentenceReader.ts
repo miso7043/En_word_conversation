@@ -88,7 +88,10 @@ export function useSentenceReader(settings: Settings) {
     setMessage(`재생 중 · ${label}`);
     utterance.onend = () => {
       if (active.current !== utterance) return;
-      if (singleRepeating.current || repeating.current) speak(content);
+      if (singleRepeating.current) speak(content);
+      else if (currentSentence.current + 1 < sentences.length) {
+        currentSentence.current++; setSentenceIndex(currentSentence.current); speak(sentences[currentSentence.current]);
+      } else if (repeating.current) { currentSentence.current = 0; setSentenceIndex(0); speak(sentences[0]); }
       else {
         active.current = null;
         setPlaying(false);
@@ -122,7 +125,7 @@ export function useSentenceReader(settings: Settings) {
       setPaused(!paused);
     } else {
       if (singleRepeating.current) playSentence(currentSentence.current);
-      else if (text.trim()) speak(text.trim());
+      else if (sentences.length) playSentence(currentSentence.current);
     }
   }
   function changeText(value: string) {
@@ -134,7 +137,7 @@ export function useSentenceReader(settings: Settings) {
   }
   function changeRepeat(value: boolean) { repeating.current = value; setRepeat(value); }
   function playSentence(index: number) {
-    if (!singleRepeating.current || !sentences[index]) return;
+    if (!sentences[index]) return;
     // cancel()의 늦은 종료 이벤트가 이전 문장을 다시 시작하지 못하게 한다.
     active.current = null;
     synth?.cancel();

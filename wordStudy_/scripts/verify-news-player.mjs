@@ -102,14 +102,15 @@ for (const mode of ['all','one','none']) {
  keyboardPlayer.load([{en:'Title'},{en:'First.'},{en:'Second.'},{en:'Third.'}]);
  if(mode==='one')keyboardPlayer.setMode('one');
  if(mode==='none')keyboardPlayer.setMode('all');
- handleNewsKeyboard(key('ArrowDown'),keyboardPlayer);assert.equal(keyboardPlayer.index,1);
+ handleNewsKeyboard(key('ArrowDown'),keyboardPlayer);assert.equal(keyboardPlayer.index,0);assert.equal(keyboardPlayer.rate,.95);
+ handleNewsKeyboard(key('ArrowRight'),keyboardPlayer);assert.equal(keyboardPlayer.index,1);
  handleNewsKeyboard(key('ArrowRight'),keyboardPlayer);assert.equal(keyboardPlayer.index,2);
  const sameUtterance=spoken;
  handleNewsKeyboard(key('Space'),keyboardPlayer);assert.equal(keyboardPlayer.state,'paused');assert.equal(spoken,sameUtterance);
  handleNewsKeyboard(key('Space',{repeat:true}),keyboardPlayer);assert.equal(keyboardPlayer.state,'paused');
  handleNewsKeyboard(key('Space'),keyboardPlayer);assert.equal(keyboardPlayer.state,'playing');assert.equal(spoken,sameUtterance);
- handleNewsKeyboard(key('ArrowUp'),keyboardPlayer);assert.equal(keyboardPlayer.index,1);
- handleNewsKeyboard(key('ArrowLeft'),keyboardPlayer);assert.equal(keyboardPlayer.index,3);
+ handleNewsKeyboard(key('ArrowUp'),keyboardPlayer);assert.equal(keyboardPlayer.index,2);assert.equal(keyboardPlayer.rate,1);
+ handleNewsKeyboard(key('ArrowLeft'),keyboardPlayer);assert.equal(keyboardPlayer.index,1);
  assert.equal(keyboardPlayer.mode,mode);
  const stale=spoken;
  handleNewsKeyboard(key('Escape'),keyboardPlayer);assert.equal(keyboardPlayer.state,'stopped');assert.equal(keyboardPlayer.index,0);
@@ -118,9 +119,10 @@ for (const mode of ['all','one','none']) {
  assert.equal(handleNewsKeyboard(key('Space',{target:editable}),keyboardPlayer),false);
  assert.equal(handleNewsKeyboard(key('ArrowDown',{target:editable}),keyboardPlayer),false);
  handleNewsKeyboard(key('Space'),keyboardPlayer);assert.equal(keyboardPlayer.state,'playing');
- assert.equal(handleNewsKeyboard(key('Escape',{target:editable}),keyboardPlayer),true);assert.equal(keyboardPlayer.state,'stopped');
+ assert.equal(handleNewsKeyboard(key('Escape',{target:editable}),keyboardPlayer),false);assert.equal(keyboardPlayer.state,'playing');
+ keyboardPlayer.stop();
 }
-console.log('PASS: 모든 반복 모드의 상하좌우 이전/다음·본문 순환, Space 일시정지/재개·중복 키다운 무시, Esc 정지·늦은 음성 무시·입력 보호');
+console.log('PASS: 모든 반복 모드의 좌우 이전/다음·상하 속도 조절·본문 순환, Space 일시정지/재개·중복 키다운 무시, Esc 정지·늦은 음성 무시·입력 보호');
 
 const filtered = new Player(synth,text=>({text}),()=>{});
 synth.getVoices=()=>voices;

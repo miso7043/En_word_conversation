@@ -51,6 +51,29 @@
   }
   theme();
   const checks = new Set([].concat(read('html-selection-v1', [])).filter(x => typeof x === 'string'));
+  let spaceHandled = false;
+  document.addEventListener('keydown', event => {
+    if (!['Space', 'Escape', 'ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'].includes(event.code)
+      || event.defaultPrevented || event.isComposing || event.ctrlKey || event.altKey || event.metaKey || event.shiftKey
+      || event.target?.isContentEditable || event.target?.closest?.('input, textarea, select, a, dialog, [role="textbox"], [role="tab"]')) return;
+    const player = document.getElementById('dialogue-panel').hidden ? window.study.reader : window.study.dialogue;
+    if (!player) return;
+    event.preventDefault();
+    if (event.code === 'Space') spaceHandled = true;
+    if (event.repeat) return;
+    if (event.code === 'Space') player.toggle();
+    else if (event.code === 'Escape') player.stop();
+    else if (event.code === 'ArrowLeft' || event.code === 'ArrowRight') player.move(event.code === 'ArrowLeft' ? -1 : 1);
+    else {
+      settings.rate = Math.max(.5, Math.min(1.5, Math.round((settings.rate + (event.code === 'ArrowUp' ? .05 : -.05)) * 100) / 100));
+      panel.querySelector('[data-setting=rate]').value = settings.rate;
+      write('html-settings-v1', { ...settings, role: '' });
+      window.dispatchEvent(new Event('study-settings'));
+    }
+  });
+  document.addEventListener('keyup', event => {
+    if (event.code === 'Space' && spaceHandled) { event.preventDefault(); spaceHandled = false; }
+  });
   window.study = {
     settings, read, write, checks,
     play(value) { playing = value; void updateWake(); },

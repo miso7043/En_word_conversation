@@ -419,5 +419,11 @@
   }
   refreshVoices();
 
-  study.dialogue = { stop() { if (state !== 'idle') resetPlayback(); } };
+  study.dialogue = { toggle() { if (!play.disabled) play.click(); }, move(direction) {
+    if (!lines.length || !voices.length) return;
+    if (!lines[current]?.voice) assignVoices();
+    utterance = null; synth.cancel(); repeatCount = 0; clearRoleTurn();
+    for (const line of lines) line.element.classList.remove('reading');
+    current = (current + direction + lines.length) % lines.length; state = 'playing'; speakCurrent();
+  }, stop() { if (state !== 'idle') resetPlayback(); } };
 })();

@@ -12,6 +12,7 @@ export class VerbPatternPlayer {
   load(examples: VerbExample[]): void;
   stop(): void;
   cancel(): void;
+  move(direction: -1 | 1): void;
   toggle(): void;
   setRepeat(value: boolean): void;
   playAll(): void;

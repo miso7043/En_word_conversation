@@ -267,16 +267,17 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     } else start(current.current, true);
   }
 
-  function nextLine() {
+  function nextLine() { moveLine(1); }
+  function moveLine(direction: -1 | 1) {
     if (conversationTarget.current !== null) {
-      moveRepeatedConversation(1);
+      moveRepeatedConversation(direction);
       return;
     }
     if (loopTarget.current !== null) {
-      moveRepeatedLine(1);
+      moveRepeatedLine(direction);
       return;
     }
-    const next = introRun.current?.index ?? current.current + 1;
+    const next = introRun.current?.index ?? Math.max(0, current.current + direction);
     clearIntroduction();
     cancelSpeech(); repeats.current = 0;
     if (next >= flat.length) { finishLesson(); return; }
@@ -343,7 +344,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
 
   return {
     loopConversation, toggleConversationRepeat, moveRepeatedConversation,
-    cast, mode, position, toggle, stop, nextLine, turnProgress, checkVoices, loopLine, toggleLineRepeat, moveRepeatedLine,
+    cast, mode, position, toggle, stop, nextLine, moveLine, turnProgress, checkVoices, loopLine, toggleLineRepeat, moveRepeatedLine,
     canPlay: !!voices.length && !!flat.length,
     playLine: (index: number) => {
       manualSentence.current = true;

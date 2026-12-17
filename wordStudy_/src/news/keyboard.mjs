@@ -1,26 +1,9 @@
-const arrows = ['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown'];
-function ignored(event) {
-  return event.defaultPrevented || event.isComposing || event.ctrlKey || event.altKey || event.metaKey || event.shiftKey;
-}
-function editing(event) {
-  const target = event.target;
-  return target?.isContentEditable || target?.closest?.('input, textarea, select, [role="textbox"], dialog');
-}
-// 제목(0번)을 제외한 본문을 반복 모드와 관계없이 이전/다음으로 이동한다.
+import { handlePlaybackKeyboard, playbackRate } from '../playback/keyboard.mjs';
 export function handleNewsArrow(event, player) {
-  if (!arrows.includes(event.code) || ignored(event) || editing(event)) return false;
-  event.preventDefault();
-  if (!event.repeat) player.move(event.code === 'ArrowRight' || event.code === 'ArrowDown' ? 1 : -1, 1);
-  return true;
+  if (!['ArrowLeft', 'ArrowRight'].includes(event.code)) return false;
+  return handleNewsKeyboard(event, player);
 }
 export function handleNewsKeyboard(event, player) {
-  if (handleNewsArrow(event, player)) return true;
-  if (!['Space', 'Escape'].includes(event.code) || ignored(event) || event.target?.closest?.('dialog')) return false;
-  if (event.code === 'Space' && (event.target?.isContentEditable || event.target?.closest?.('input:not([type=range]), textarea, select, [role="textbox"]'))) return false;
-  event.preventDefault();
-  if (!event.repeat) {
-    if (event.code === 'Escape') player.stop();
-    else player.toggle();
-  }
-  return true;
+  return handlePlaybackKeyboard(event, { toggle: () => player.toggle(), stop: () => player.stop(),
+    move: direction => player.move(direction, 1), speed: direction => { player.rate = playbackRate(player.rate, direction); } });
 }

@@ -47,6 +47,7 @@ export function useVerbPatternPlayback(examples: VerbExample[], settings: Settin
   }
   function changeRepeat(value: boolean) { setRepeat(value); player.current?.setRepeat(value); }
   return { ...snapshot, readerRef, repeat, changeRepeat, stop: () => player.current?.stop(),
+    move: (direction: -1 | 1) => player.current?.move(direction),
     playAll: () => { if (available()) player.current?.playAll(); },
     playCard: (card: VerbExample[]) => { if (available()) player.current?.playCard(card); },
     playExample: (example: VerbExample) => { if (available()) player.current?.playExample(example); },

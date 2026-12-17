@@ -1,3 +1,5 @@
+import { usePlayerKeyboard } from '../hooks/usePlayerKeyboard';
+import { playbackRate } from '../playback/keyboard.mjs';
 import { Icon } from '../ui';
 import type { LearningRecords } from '../hooks/useLearningRecords';
 import type { User } from '../types';
@@ -22,6 +24,8 @@ export function VerbPatternReader({ initialItems = [], canManage, settings, chan
   const examples = useMemo(() => verbPatternExamples(visible), [visible]);
   const exampleTargets = useMemo(() => new Map(items.flatMap(item => verbPatternExamples([item]).map((example,index,array) => [example.key, {target:{kind:'verb-pattern' as const,id:item.id,version:item.revision,sentenceCount:array.length},index}] as const))), [items]);
   const playback = useVerbPatternPlayback(examples, settings, (key,method) => { const found = exampleTargets.get(key); if (found) learning?.heard(found.target, found.index, method); });
+  usePlayerKeyboard({ toggle: playback.toggle, stop: playback.stop, move: playback.move,
+    speed: direction => changeSettings({ ...settings, rate: playbackRate(settings.rate, direction) }) });
   const wakeStatus = useWakeLock(settings.wake);
   async function reload() {
     setLoading(true);

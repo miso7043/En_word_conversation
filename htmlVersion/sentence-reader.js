@@ -9,6 +9,8 @@
     const repeat = document.querySelector('#reader-repeat');
     const synth = window.speechSynthesis;
     let active = null;
+    let paused = false, sentenceIndex = 0;
+    const sentences = () => input.value.split(/\r?\n/).flatMap(line => Array.from(new Intl.Segmenter('en', { granularity: 'sentence' }).segment(line), part => part.segment.trim()).filter(Boolean));
     let previousVoice = '';
 
     const voiceKey = voice => voice.voiceURI || `${voice.name}:${voice.lang}`;
@@ -35,6 +37,7 @@
         active = null;
         synth.cancel();
       }
+      paused = false;
       stop.disabled = true;window.study.play(false);
     }
 
@@ -63,10 +66,12 @@
 
       utterance.onend = () => {
         if (active !== utterance) return;
-        if (repeat.checked) speakText(text, voices);
+        if (sentenceIndex + 1 < sentences().length) { sentenceIndex++; speakText(sentences()[sentenceIndex], voices); }
+        else if (repeat.checked) { sentenceIndex = 0; speakText(sentences()[0], voices); }
         else finish('재생 완료');
       };
       utterance.onerror = () => finish('음성 재생 중 오류가 발생했습니다');
+      if (synth.paused) synth.resume();
       synth.speak(utterance);
     }
 
@@ -78,13 +83,29 @@
         return;
       }
       cancel();
-      speakText(text, voices);
+      sentenceIndex = 0;
+      speakText(sentences()[0], voices);
     });
 
     stop.addEventListener('click', () => {
       cancel();
       status.textContent = '재생을 정지했습니다.';
     });
+    window.study.reader = {
+      stop() { stop.click(); },
+      toggle() {
+        if (!active) { play.click(); return; }
+        paused = !paused;
+        if (paused) synth.pause(); else synth.resume();
+        status.textContent = paused ? '일시정지됨' : '재생 중';
+      },
+      move(direction) {
+        const parts = sentences(), voices = englishVoices();
+        if (!parts.length || !voices.length) return;
+        sentenceIndex = (sentenceIndex + direction + parts.length) % parts.length;
+        cancel(); speakText(parts[sentenceIndex], voices);
+      },
+    };
     input.addEventListener('input', refresh);
     synth?.addEventListener('voiceschanged', refresh);
     window.addEventListener('pagehide', cancel);

@@ -25,6 +25,12 @@ export class VerbPatternPlayer {
   }
   stop() { this.load(this.examples); }
   cancel() { this.engine.cancel(); }
+  move(direction) {
+    if (this.scope !== 'single') { this.engine.move(direction); return; }
+    if (!this.examples.length) return;
+    const index = Math.max(0, this.examples.findIndex(item => item.key === (this.key || this.cursorKey)));
+    this.playExample(this.examples[(index + direction + this.examples.length) % this.examples.length]);
+  }
   toggle() { this.engine.toggle(); }
   setRepeat(value) {
     this.repeat = value;

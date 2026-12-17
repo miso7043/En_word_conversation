@@ -3,7 +3,8 @@ import type { User } from '../types';
 import { RepeatControl } from './RepeatControl';
 import { appBaseUrl } from '../basePath';
 import { summaryParts, summaryRoles, summaryCategories } from '../news/summary';
-import { handleNewsKeyboard } from '../news/keyboard.mjs';
+import { usePlayerKeyboard } from '../hooks/usePlayerKeyboard';
+import { playbackRate } from '../playback/keyboard.mjs';
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { NewsArticle } from '../../shared/news';
 import { api } from '../api';
@@ -46,6 +47,8 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
   const heard = useRef<(index: number, method: 'single' | 'continuous') => void>(() => {});
   heard.current = (index, method) => { const loaded = loadedArticle.current; if (loaded && index > 0) learning?.heard({ kind: 'news', id: loaded.id, version: JSON.stringify(loaded.sentences.map(s => s.en)), sentenceCount: loaded.sentences.length }, index - 1, method); };
   const articleContent = JSON.stringify(article && [article.id, article.title, article.sentences]);
+  usePlayerKeyboard({ toggle: () => player.current?.toggle(), stop: () => player.current?.stop(),
+    move: direction => player.current?.move(direction, 1), speed: direction => setRate(value => playbackRate(value, direction)) });
   useWakeLock(settings.wake);
 
   useEffect(() => {
@@ -66,14 +69,11 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
     instance.onSentenceEnd = (index, method) => heard.current(index, method);
     player.current = instance;
     const stop = () => instance.stop();
-    const keyboard = (event: KeyboardEvent) => { handleNewsKeyboard(event, instance); };
     window.addEventListener('pagehide', stop);
-    document.addEventListener('keydown', keyboard);
     return () => {
       instance.cancel();
       player.current = null;
       window.removeEventListener('pagehide', stop);
-      document.removeEventListener('keydown', keyboard);
     };
   }, []);
 
@@ -176,7 +176,7 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
         <RepeatControl disabled={!article} checked={playback.mode === 'all'} onChange={() => player.current?.setMode('all')} />
         <button className="control border border-edge" aria-label="한 문장 반복" title="한 문장 반복" aria-pressed={playback.mode === 'one'} onClick={() => player.current?.setMode('one')}>1</button>
         <button className="control border border-edge" aria-label="한국어 해석 표시" aria-pressed={visible} onClick={() => setVisible(value => !value)}>A가</button>
-        <label className="news-rate">속도 <input type="range" aria-label="뉴스 재생 속도" min="0.5" max="1.5" step="0.1" value={rate} onChange={event => setRate(Number(event.target.value))} />{rate.toFixed(1)}×</label>
+        <label className="news-rate">속도 <input type="range" aria-label="뉴스 재생 속도" min="0.5" max="1.5" step="0.05" value={rate} onChange={event => setRate(Number(event.target.value))} />{rate.toFixed(2)}×</label>
       </div>
       <p role="status">{status}</p>
     </footer>

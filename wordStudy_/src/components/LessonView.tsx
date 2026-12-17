@@ -22,7 +22,7 @@ export function LessonView({ lesson, save, startSelected, autoPlay, onComplete, 
   const player = usePlayback(lesson, save, { autoPlay, onComplete, settings, onSentenceHeard });
   const wakeStatus = useWakeLock(settings.wake);
   const flat = lesson.conversations.flatMap(group => group.lines);
-  usePlaybackKeyboard(player);
+  usePlaybackKeyboard(player, settings, changeSettings);
   const playLabel = player.mode === 'playing' ? '일시정지' : player.mode === 'paused' || player.position > 0 ? '이어 듣기' : '재생';
   let offset = 0;
 

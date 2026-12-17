@@ -1,3 +1,5 @@
+import { usePlayerKeyboard } from '../hooks/usePlayerKeyboard';
+import { playbackRate } from '../playback/keyboard.mjs';
 import { RepeatControl } from './RepeatControl';
 import { useEffect, useRef } from 'react';
 import { Icon } from '../ui';
@@ -10,7 +12,6 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
   const passage = useRef<HTMLDivElement>(null);
   const input = useRef<HTMLTextAreaElement>(null);
   const focusEditor = useRef(false);
-  const spaceHandled = useRef(false);
   useEffect(() => {
     if (singleRepeat) passage.current?.focus();
     else if (focusEditor.current) {
@@ -18,24 +19,8 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
       input.current?.focus();
     }
   }, [singleRepeat]);
-  useEffect(() => {
-    if (!singleRepeat) return;
-    function down(event: KeyboardEvent) {
-      if (!['Space', 'ArrowLeft', 'ArrowRight'].includes(event.code) || event.defaultPrevented || event.isComposing
-        || event.ctrlKey || event.altKey || event.metaKey || event.shiftKey) return;
-      if (event.target instanceof HTMLElement && (event.target.isContentEditable
-        || event.target.closest('input, textarea, select, a, dialog, [role="textbox"]'))) return;
-      event.preventDefault();
-      if (event.code === 'Space') spaceHandled.current = true;
-      if (!event.repeat) reader.moveSentence(event.code === 'ArrowLeft' ? -1 : 1);
-    }
-    function up(event: KeyboardEvent) {
-      if (event.code === 'Space' && spaceHandled.current) { event.preventDefault(); spaceHandled.current = false; }
-    }
-    window.addEventListener('keydown', down);
-    window.addEventListener('keyup', up);
-    return () => { window.removeEventListener('keydown', down); window.removeEventListener('keyup', up); };
-  }, [singleRepeat, reader.moveSentence]);
+  usePlayerKeyboard({ toggle: reader.toggle, stop: reader.stop, move: reader.moveSentence,
+    speed: direction => changeSettings({ ...settings, rate: playbackRate(settings.rate, direction) }) });
   useEffect(() => {
     if (singleRepeat) passage.current?.querySelector('[aria-current="true"]')?.scrollIntoView({ block: 'nearest' });
   }, [singleRepeat, sentenceIndex]);
@@ -67,7 +52,7 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
       </div>
       {singleRepeat ? (
         <>
-          <p id="sentence-repeat-help" className="sr-only" title="문장 클릭·스페이스바·좌우 방향키로 반복할 문장을 바꿉니다. 처음과 마지막 문장은 서로 이어집니다.">문장 클릭·스페이스바·좌우 방향키로 반복할 문장을 바꿉니다. 처음과 마지막 문장은 서로 이어집니다.</p>
+          <p id="sentence-repeat-help" className="sr-only" title="문장 클릭·좌우 방향키로 반복할 문장을 바꿉니다. 처음과 마지막 문장은 서로 이어집니다.">문장 클릭·좌우 방향키로 반복할 문장을 바꿉니다. 처음과 마지막 문장은 서로 이어집니다.</p>
           <div ref={passage} tabIndex={-1} lang="en" className="sentence-passage" role="region" aria-label="문장별 반복 읽기" aria-describedby="sentence-repeat-help">
             {lines}{text.slice(cursor)}
           </div>
