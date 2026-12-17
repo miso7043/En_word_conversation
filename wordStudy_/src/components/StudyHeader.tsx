@@ -7,7 +7,7 @@ export function StudyHeader({ page, onChangePage, onOpenPicker }: {
   return (
     <header className="study-header">
       <nav aria-label="학습 메뉴" className="flex shrink-0 gap-1">
-        {([['dialogues', '대화연습', 'chat'], ['news', '영어뉴스', 'news'], ['sentences', '문장읽기', 'read'], ['verb-patterns', '동사 패턴', 'patterns']] as const).map(([value, label, icon]) => (
+        {([['dialogues', '대화연습', 'chat'], ['news', '영어뉴스', 'news'], ['sentences', '문장읽기', 'read'], ['verb-patterns', '동사 패턴', 'patterns'], ['expressions', '영어 표현', 'read']] as const).map(([value, label, icon]) => (
           <button key={value} aria-label={label} title={label} aria-current={page === value ? 'page' : undefined} onClick={() => {
             onChangePage(value);
           }} className={`menu-button border ${page === value ? 'border-accent bg-sky-950 text-accent' : 'border-edge'}`}><Icon name={icon} /><span className="hidden md:inline">{label}</span></button>

@@ -1,5 +1,6 @@
 import { recordLearning, studySummaries, StudyConflictError, StudyMaterialChangedError } from './learning-history.ts';
 import type { StudyEvent } from '../shared/learning-record.ts';
+import { listExpressions } from './expressions.ts';
 import { registerVerbPatterns } from './verb-patterns.ts';
 import { parseLessonEdit } from '../shared/lesson-edit.ts';
 import { ApiRouter } from './http.ts';
@@ -15,6 +16,7 @@ export const apiRouter = new ApiRouter();
 const app = apiRouter;
 registerAuth(app);
 registerVerbPatterns(app);
+app.get(route('/api/expressions'), async () => listExpressions());
 app.get(route('/api/news/articles'), async (_request, reply) => reply.header('cache-control', 'no-store').send(await listNews()));
 
 app.get(route('/api/health'), async () => {
@@ -49,7 +51,7 @@ app.get(route('/api/study-records'), async (request, reply) => {
 app.post<{ Body: StudyEvent }>(route('/api/study-completions'), {
   schema: { body: {
     type: 'object', required: ['id','eventId','kind','version','sentenceCount','completedAt','method'], additionalProperties: false,
-    properties: { id: {type:'string',minLength:1,maxLength:1000},eventId:{type:'string',format:'uuid'},kind:{type:'string',enum:['dialogue','news','verb-pattern']},
+    properties: { id: {type:'string',minLength:1,maxLength:1000},eventId:{type:'string',format:'uuid'},kind:{type:'string',enum:['dialogue','news','verb-pattern','expression']},
       version:{type:'string',maxLength:800000},sentenceCount:{type:'integer',minimum:1,maximum:100000},completedAt:{type:'string',format:'date-time'},method:{type:'string',enum:['continuous','single','mixed']} },
   } },
 }, async (request, reply) => {

@@ -21,7 +21,10 @@
     "verify:verb-patterns:api": "node --experimental-transform-types scripts/verify-verb-patterns-api.mjs",
     "verify:history": "node --experimental-transform-types scripts/verify-learning-history.mjs",
     "verify:history:api": "node --experimental-transform-types scripts/verify-learning-history-api.mjs",
-    "verify:history:browser": "node --experimental-transform-types scripts/verify-learning-history-browser.mjs"
+    "verify:history:browser": "node --experimental-transform-types scripts/verify-learning-history-browser.mjs",
+    "verify:expressions": "node --experimental-transform-types scripts/verify-expressions.mjs",
+    "verify:expressions:api": "node --experimental-transform-types scripts/verify-expressions-api.mjs",
+    "verify:expressions:browser": "node --experimental-transform-types scripts/verify-expressions-browser.mjs"
   },
   "dependencies": {
     "drizzle-orm": "0.45.4",

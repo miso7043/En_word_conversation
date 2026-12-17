@@ -24,7 +24,7 @@ export function restoreLearningState(raw: string | null): LearningState {
       if(!c || typeof c.version!=='string' || !Number.isSafeInteger(c.sentenceCount) || c.sentenceCount<=0 || !Array.isArray(c.heard) || !Array.isArray(c.methods)) continue;
       state.coverage[key]={version:c.version,sentenceCount:c.sentenceCount,heard:[...new Set(c.heard.filter(i=>Number.isSafeInteger(i)&&i>=0&&i<c.sentenceCount))],methods:c.methods.filter(m=>m==='continuous'||m==='single')};
     }
-    state.pending=value.pending.filter((e:StudyEvent)=>e&&typeof e.id==='string'&&typeof e.eventId==='string'&&typeof e.completedAt==='string'&&typeof e.version==='string'&&['dialogue','news','verb-pattern'].includes(e.kind)&&['continuous','single','mixed'].includes(e.method)&&Number.isSafeInteger(e.sentenceCount)&&e.sentenceCount>0);
+    state.pending=value.pending.filter((e:StudyEvent)=>e&&typeof e.id==='string'&&typeof e.eventId==='string'&&typeof e.completedAt==='string'&&typeof e.version==='string'&&['dialogue','news','verb-pattern','expression'].includes(e.kind)&&['continuous','single','mixed'].includes(e.method)&&Number.isSafeInteger(e.sentenceCount)&&e.sentenceCount>0);
     return state;
   } catch{return emptyLearningState();}
 }

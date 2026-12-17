@@ -1,0 +1,63 @@
+import assert from 'node:assert/strict';
+import { listExpressions } from '../server/expressions.ts';
+import { expressionSpeech } from '../shared/expression.ts';
+import { emptyLearningState, hearSentence, restoreLearningState } from '../src/learning-coverage.ts';
+import { ExpressionPlayer } from '../src/expressions/player.mjs';
+const topics = listExpressions(), items = topics.flatMap(topic => topic.items);
+assert.equal(topics.length, 7); assert.equal(items.length, 30);
+assert.equal(new Set([...topics.map(t => t.id), ...items.map(i => i.id)]).size, 37);
+assert(topics.every(topic => topic.title && !/part\s*\d/i.test(topic.title)));
+assert.deepEqual(items.map(item => item.number), Array.from({length:30}, (_,i) => i+1));
+const dialogueIds = new Set();
+for (const item of items) {
+  assert.match(item.version, /^[a-f0-9]{64}$/);
+  assert(item.awkward !== 'Phrase:'); assert.notEqual(item.awkward, item.natural);
+  assert.equal(item.dialogues.length, 5);
+  for (const dialogue of item.dialogues) {
+    assert(dialogue.title.trim()); assert(!dialogueIds.has(dialogue.id)); dialogueIds.add(dialogue.id);
+    assert.deepEqual(dialogue.lines.map(line => line.speaker), ['A','B','A','B']);
+    for (const line of dialogue.lines) { assert(line.en.trim()); assert.match(line.ko, /[가-힣]/); }
+  }
+  const speech = expressionSpeech(item);
+  assert.equal(speech.length, 29); assert.equal(new Set(speech.map(s => s.key)).size, 29);
+  assert(speech.every(s => s.en && !/[가-힣]|Phrase:/.test(s.en)));
+  assert(speech[0].en.includes(item.title)); assert(speech[3].en.includes(item.why));
+  assert.equal(speech[4].en, item.dialogues[0].title);
+  assert.equal(speech.at(-1).en, item.dialogues[4].lines[3].en);
+  const state = emptyLearningState(), otherUser = emptyLearningState();
+  const target = {kind:'expression', id:item.id, version:item.version, sentenceCount:speech.length};
+  let sequence = 0;
+  const hear = (index, method='single', value=target) => hearSentence(state, value, index, method, () => `event-${++sequence}`, () => '2026-12-17T00:00:00Z');
+  for (let i=4;i<29;i++) assert.equal(hear(i), null);
+  for (let i=0;i<10;i++) assert.equal(hear(4), null);
+  for (let i=0;i<3;i++) assert.equal(hear(i,'continuous'), null);
+  assert.equal(hear(3).method, 'mixed'); assert.equal(state.pending.length, 1);
+  assert.deepEqual(otherUser, emptyLearningState());
+  assert.deepEqual(restoreLearningState(JSON.stringify(state)), state);
+  hear(0); hear(1);
+  assert.equal(hear(2,'single',{...target,version:'changed'}), null);
+  assert.deepEqual(state.coverage[`expression:${item.id}`].heard, [2]);
+  for (let i=0;i<29;i++) hear(i,'continuous',{...target,version:'changed'});
+  assert.equal(state.pending.length,2);
+}
+assert.equal(dialogueIds.size,150);
+let spoken, canceled=0; const ended=[];
+const synth={paused:false,getVoices:()=>[{voiceURI:'en',name:'English',lang:'en-US'}],speak:u=>{spoken=u;},cancel(){canceled++;},pause(){this.paused=true;},resume(){this.paused=false;}};
+const speech=items.slice(0,2).flatMap(expressionSpeech);
+const p=new ExpressionPlayer(synth,text=>({text}),()=>{},(key,method)=>ended.push({key,method}));
+p.load(speech); p.playAll(); assert.equal(spoken.text,speech[0].en);
+p.playCard(speech.slice(29)); assert.equal(p.scope,'card'); assert.equal(spoken.text,speech[29].en);
+p.playCard(speech.slice(29)); assert.equal(p.state,'paused'); p.playCard(speech.slice(29)); assert.equal(p.state,'playing');
+p.playExample(speech[3]); assert.equal(p.scope,'single'); spoken.onend(); assert.equal(p.state,'stopped'); assert.equal(ended.at(-1).key,speech[3].key);
+p.stop(); p.playAll(); const aborted=spoken; p.stop(); const length=ended.length; aborted.onend(); assert.equal(ended.length,length);
+p.playAll(); spoken.onerror(); assert.equal(ended.length,length); assert.equal(p.state,'stopped');
+p.playAll(); const duplicate=spoken; duplicate.onend(); duplicate.onend(); assert.equal(ended.length,length+1);
+p.toggle(); assert.equal(p.state,'paused'); p.toggle(); assert.equal(p.state,'playing');
+p.load(speech.slice(29)); const before=ended.length; duplicate.onend(); assert.equal(ended.length,before);
+p.playCard(speech.slice(29)); for(let i=0;i<29;i++) spoken.onend(); assert.equal(p.state,'stopped');
+assert.deepEqual(ended.slice(-29).map(e=>e.key), speech.slice(29).map(e=>e.key));
+p.load(speech); p.playAll(); const start=ended.length; for(let i=0;i<58;i++) spoken.onend(); assert.equal(p.state,'stopped');
+assert.deepEqual(ended.slice(start).map(e=>e.key), speech.map(e=>e.key));
+p.playAll(); const stale=spoken; p.cancel(); stale.onend(); assert(canceled>0);
+synth.getVoices=()=>[]; p.stop(); p.playAll(); assert.equal(p.state,'stopped');
+console.log('PASS: 7개 주제·30개 표현·150개 대화·600개 대사/해석, 영어 전용 순서, 전체 필수 구간 누적·회차 초기화·계정 분리·버전 변경·미전송 복원, 재생 범위·일시정지·중단/오류/늦은 종료 제외');

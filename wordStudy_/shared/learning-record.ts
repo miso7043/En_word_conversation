@@ -1,4 +1,4 @@
-export type StudyKind = 'dialogue' | 'news' | 'verb-pattern';
+export type StudyKind = 'dialogue' | 'news' | 'verb-pattern' | 'expression';
 export type PlaybackMethod = 'continuous' | 'single' | 'mixed';
 export type StudyTarget = { kind: StudyKind; id: string; version: string; sentenceCount: number };
 export type StudyEvent = StudyTarget & { eventId: string; completedAt: string; method: PlaybackMethod };

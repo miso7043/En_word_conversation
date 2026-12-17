@@ -71,6 +71,13 @@
       "when": 1797379200001,
       "tag": "0009_learning_history",
       "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1797465600000,
+      "tag": "0010_expression_learning",
+      "breakpoints": true
     }
   ]
 }

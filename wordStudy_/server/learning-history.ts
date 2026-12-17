@@ -1,3 +1,5 @@
+import { listExpressions } from './expressions.ts';
+import { expressionSpeech } from '../shared/expression.ts';
 import { readFile } from 'node:fs/promises';
 import { pool } from './store.ts';
 import type { StudyEvent, StudySummary } from '../shared/learning-record.ts';
@@ -52,6 +54,10 @@ export async function recordLearning(userId: string, event: StudyEvent) {
       if (event.kind === 'dialogue') material = (await client.query(`SELECT id,title,revision AS version,(SELECT count(*)::integer FROM lines WHERE lesson_id=l.id) AS size FROM lessons l WHERE id=$1 FOR SHARE`,[event.id])).rows[0];
       if (event.kind === 'news') material = (await client.query(`SELECT id,title,(SELECT jsonb_agg(en ORDER BY position)::text FROM news_sentences WHERE article_id=a.id) AS content,(SELECT count(*)::integer FROM news_sentences WHERE article_id=a.id) AS size FROM news_articles a WHERE id=$1 FOR SHARE`,[event.id])).rows[0];
       if (event.kind === 'verb-pattern') material = (await client.query(`SELECT id,verb AS title,revision AS version,usages FROM verb_patterns WHERE id=$1 FOR SHARE`,[event.id])).rows[0];
+      if (event.kind === 'expression') {
+        const item = listExpressions().flatMap(topic => topic.items).find(item => item.id === event.id);
+        if (item) material = { id: item.id, title: item.title, version: item.version, size: expressionSpeech(item).length };
+      }
       if (!material) { await client.query('ROLLBACK'); return undefined; }
       if (event.kind === 'verb-pattern') material.size = material.usages.reduce((sum: number,u: {examples:string[]})=>sum+u.examples.length,0);
       // 뉴스는 공개 revision이 없으므로 실제로 들은 영문 배열을 버전으로 대조한다.

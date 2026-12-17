@@ -1,3 +1,4 @@
+import { ExpressionReader } from './components/ExpressionReader';
 import { VerbPatternReader } from './components/VerbPatternReader';
 import { AdminConfigNotice } from './components/AdminConfigNotice';
 import type { InitialStudyData } from './types';
@@ -46,6 +47,7 @@ export function App({ initial = {} }: { initial?: InitialStudyData }) {
         <LessonPicker dialogRef={picker}>{page === 'dialogues' && <LessonList {...listProps} />}</LessonPicker>
         <div className="min-w-0">
           {app.importResult && <ImportSummary result={app.importResult} close={() => app.setImportResult(null)} />}
+          {page === 'expressions' && <ExpressionReader key={app.user?.sub ?? 'anonymous'} user={app.user} learning={app.learning} settings={settings} changeSettings={changeSettings} initialTopics={initial.expressions} />}
           {page === 'verb-patterns' && <VerbPatternReader key={app.user?.sub ?? 'anonymous'} user={app.user} learning={app.learning} settings={settings} changeSettings={changeSettings} canManage={!!app.user?.admin} initialItems={initial.verbPatterns} />}
           {page === 'news' && <NewsReader key={app.user?.sub ?? 'anonymous'} user={app.user} learning={app.learning} settings={settings} initialArticles={initial.articles} initialArticleId={initial.articleId} />}
           {page === 'sentences' && <SentenceReader settings={settings} changeSettings={changeSettings} />}

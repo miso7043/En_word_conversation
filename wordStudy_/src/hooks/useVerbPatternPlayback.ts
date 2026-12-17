@@ -2,19 +2,19 @@ import { useEffect, useRef, useState } from 'react';
 import { VerbPatternPlayer, type VerbExample } from '../verb-patterns/player.mjs';
 import { isVoiceSelected } from '../playback/voices';
 import type { Settings } from '../study';
-export function useVerbPatternPlayback(examples: VerbExample[], settings: Settings, onExampleEnd?: (key: string, method: 'single' | 'continuous') => void) {
+export function useVerbPatternPlayback(examples: VerbExample[], settings: Settings, onExampleEnd?: (key: string, method: 'single' | 'continuous') => void, PlayerClass: typeof VerbPatternPlayer = VerbPatternPlayer) {
   const heard = useRef(onExampleEnd); heard.current = onExampleEnd;
   const player = useRef<VerbPatternPlayer | null>(null);
   const [repeat, setRepeat] = useState(false);
   const [snapshot, setSnapshot] = useState({ state: 'stopped', key: '', scope: 'all', message: '' });
   useEffect(() => {
-    const p = new VerbPatternPlayer(window.speechSynthesis, text => new SpeechSynthesisUtterance(text), (value, message) => {
+    const p = new PlayerClass(window.speechSynthesis, text => new SpeechSynthesisUtterance(text), (value, message) => {
       setSnapshot({ state: value.state, key: value.key, scope: value.scope, message });
     }, (key, method) => heard.current?.(key, method));
     player.current = p;
     const stop = () => p.stop(); window.addEventListener('pagehide', stop);
     return () => { p.cancel(); player.current = null; window.removeEventListener('pagehide', stop); };
-  }, []);
+  }, [PlayerClass]);
   useEffect(() => { player.current?.load(examples); }, [examples]);
   useEffect(() => { if (player.current) player.current.engine.rate = settings.rate; }, [settings.rate]);
   useEffect(() => {
