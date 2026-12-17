@@ -6,12 +6,17 @@ export type Expression = {
 };
 export type ExpressionTopic = { id: string; title: string; items: Expression[] };
 
-// 화면 재생과 학습 완료 판정은 같은 영어 목록을 사용한다. 해석·조작 문구는 제외한다.
-export function expressionSpeech(item: Expression): { en: string; key: string }[] {
-  const texts = [
-    `${item.number}. ${item.title}`, `Awkward. ${item.awkward}`,
-    `Natural. ${item.natural.replaceAll(' / ', ' or ')}`, `Why. ${item.why}`,
-    ...item.dialogues.flatMap(dialogue => [dialogue.title, ...dialogue.lines.map(line => line.en)]),
+export type ExpressionSpeech = { en: string; key: string; dialogueId?: string; speaker?: 'A' | 'B' };
+
+// 화자 정보를 음성 엔진까지 전달하되 영어 목록·키·학습 완료 구간은 유지한다.
+export function expressionSpeech(item: Expression): ExpressionSpeech[] {
+  const segments: Omit<ExpressionSpeech, 'key'>[] = [
+    { en: `${item.number}. ${item.title}` }, { en: `Awkward. ${item.awkward}` },
+    { en: `Natural. ${item.natural.replaceAll(' / ', ' or ')}` }, { en: `Why. ${item.why}` },
+    ...item.dialogues.flatMap(dialogue => [
+      { en: dialogue.title },
+      ...dialogue.lines.map(line => ({ en: line.en, dialogueId: dialogue.id, speaker: line.speaker })),
+    ]),
   ];
-  return texts.map((en, index) => ({ en, key: `${item.id}:${item.version}:${index}` }));
+  return segments.map((segment, index) => ({ ...segment, key: `${item.id}:${item.version}:${index}` }));
 }

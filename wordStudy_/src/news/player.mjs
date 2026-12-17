@@ -1,7 +1,7 @@
 export class Player {
   constructor(synth, createUtterance, changed) {
     this.synth = synth; this.createUtterance = createUtterance; this.changed = changed;
-    this.sentences = []; this.index = 0; this.mode = 'all'; this.state = 'stopped'; this.rate = 1; this.token = 0; this.voice = null; this.voiceAllowed = () => true; this.onSentenceEnd = null; this.manual = false; this.pendingResume = false;
+    this.sentences = []; this.index = 0; this.mode = 'all'; this.state = 'stopped'; this.rate = 1; this.token = 0; this.voice = null; this.voiceAllowed = () => true; this.onSentenceEnd = null; this.voiceForSentence = null; this.manual = false; this.pendingResume = false;
   }
   emit(message) { this.changed(this, message); }
   cancel() { this.pendingResume = false; this.run = (this.run || 0) + 1; this.charIndex = -1; this.token++; clearInterval(this.boundaryTimer); this.synth?.cancel(); }
@@ -42,7 +42,8 @@ export class Player {
     const sentence = this.sentences[this.index];
     const u = this.createUtterance(sentence.en);
     if (!this.voice || !voices.some(v => (v.voiceURI || `${v.name}:${v.lang}`) === (this.voice.voiceURI || `${this.voice.name}:${this.voice.lang}`))) this.changeVoice();
-    const voice = this.voice;
+    const preferred = this.voiceForSentence?.(sentence, voices);
+    const voice = voices.includes(preferred) ? preferred : this.voice;
     u.voice = voice; u.lang = voice.lang; u.rate = this.rate;
     this.run = (this.run || 0) + 1; this.charIndex = 0;
     let elapsed = 0, boundaries = false;

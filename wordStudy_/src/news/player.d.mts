@@ -1,7 +1,9 @@
+export type SpeechSentence = { en: string; key?: string; dialogueId?: string; speaker?: string };
 export class Player {
   constructor(synth: SpeechSynthesis | undefined, createUtterance: (text: string) => SpeechSynthesisUtterance, changed: (player: Player, message: string) => void);
+  voiceForSentence: ((sentence: SpeechSentence, voices: SpeechSynthesisVoice[]) => SpeechSynthesisVoice | null) | null;
   onSentenceEnd: ((index: number, method: 'single' | 'continuous', sentence?: {en: string; key?: string}) => void) | null;
-  sentences: {en: string; key?: string}[];
+  sentences: SpeechSentence[];
   index: number;
   charIndex: number;
   run: number;
