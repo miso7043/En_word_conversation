@@ -42,7 +42,7 @@ export function ExpressionReader({ initialTopics, user, learning, settings, chan
     return <button type="button" lang="en" className="expression-speech" aria-label={`영어 재생: ${text}`}
       aria-current={playback.key === segment.key ? 'true' : undefined} onClick={() => playback.playExample(segment)}>{text}</button>;
   }
-  return <main className="expression-reader lesson-content min-w-0 px-4 py-6 sm:px-8">
+  return <main ref={playback.readerRef} className="expression-reader lesson-content min-w-0 px-4 py-6 sm:px-8">
     <h1 className="text-2xl font-bold mb-4" lang="en">Natural English Expressions</h1>
     <div className="expression-toolbar">
       <label className="expression-topic">주제<select value={topic?.id ?? ''} onChange={event => { playback.stop(); setTopicId(event.target.value); }} disabled={!topics.length}>

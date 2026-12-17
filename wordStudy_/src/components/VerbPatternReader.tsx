@@ -48,7 +48,7 @@ export function VerbPatternReader({ initialItems = [], canManage, settings, chan
     if (groups.at(-1)?.name !== item.subgroup) groups.push({ name: item.subgroup, items: [] });
     groups.at(-1)!.items.push(item);
   }
-  return <main className="verb-pattern-reader min-w-0 px-4 py-4 sm:px-8" aria-labelledby="verb-pattern-title">
+  return <main ref={playback.readerRef} className="verb-pattern-reader min-w-0 px-4 py-4 sm:px-8" aria-labelledby="verb-pattern-title">
     <div className="flex flex-wrap items-center justify-between gap-3 mb-3"><h2 id="verb-pattern-title" className="text-2xl font-bold">동사 패턴</h2>
       <div className="flex gap-2"><button className="control border border-edge" disabled={loading} onClick={() => { playback.stop(); void reload(); }}>목록 새로고침</button>{canManage && <button className="control border border-edge" onClick={() => edit()}>자료 추가</button>}</div>
     </div>
