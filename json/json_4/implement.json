@@ -1,0 +1,181 @@
+{
+  "title": "implement",
+  "description": [
+    "동사: (계획·정책·시스템 등을) 시행하다, 실행하다, 구현하다 (명사: 도구, 기구)",
+    "비즈니스, 행정, IT 개발 현장에서 추상적인 계획이나 규칙, 기능을 실제로 작동하도록 현실에 적용할 때 자주 쓰이는 격식 있는 동사입니다.",
+    "'execute'는 지시나 작업을 완수하는 행위 자체에 초점을 두는 반면, 'implement'는 합의된 계획·정책·시스템을 체계적으로 도입해 실제로 돌아가게 만드는 과정 전체를 강조합니다.",
+    "대표 예문: The company plans to implement the new remote work policy next month. (회사는 다음 달에 새로운 재택근무 정책을 시행할 계획이다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "사내 새로운 보안 정책 도입하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When are we rolling out the two-factor authentication system?",
+          "meaning": "2단계 인증 시스템은 언제 도입하나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The IT team will implement it across all departments starting this Friday.",
+          "meaning": "IT 팀이 이번 주 금요일부터 전 부서에 걸쳐 시행할 예정입니다."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "소프트웨어 신규 기능 구현 논의하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we add a dark mode option before the next release?",
+          "meaning": "다음 출시 전에 다크 모드 옵션을 추가할 수 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, it's pretty straightforward to implement with our current UI framework.",
+          "meaning": "물론이죠, 현재 UI 프레임워크로는 구현하기 꽤 간단합니다."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "정부의 환경 규제 시행 뉴스 다루기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you hear about the new ban on single-use plastics?",
+          "meaning": "일회용 플라스틱에 대한 새로운 금지 조치 소식 들었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the city council voted to implement the regulation early next year.",
+          "meaning": "응, 시의회가 내년 초에 그 규제를 시행하기로 가결했대."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "회의에서 나온 피드백 반영하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The client had a lot of suggestions during yesterday's review.",
+          "meaning": "어제 검토 회의에서 고객사가 제안을 아주 많이 했어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's prioritize the key changes and implement them by Monday.",
+          "meaning": "핵심 변경 사항부터 우선순위를 정해서 월요일까지 반영합시다."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "학교의 새로운 교육 프로그램 적용하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How is the new coding curriculum going at your school?",
+          "meaning": "너희 학교의 새로운 코딩 교육 과정은 어떻게 되어 가고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It took some time to train the teachers, so it's only been implemented this semester.",
+          "meaning": "교사 연수에 시간이 좀 걸려서 이번 학기에야 비로소 시행되었어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "비용 절감 전략 실행 여부 확인하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our quarterly expenses are still higher than projected.",
+          "meaning": "분기별 지출이 여전히 예상보다 높네요."
+        },
+        {
+          "speaker": "B",
+          "text": "We need to fully implement the cost-cutting measures we discussed last month.",
+          "meaning": "지난달에 논의했던 비용 절감 대책을 전면적으로 실행해야 합니다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "건강 습관 루틴 실천하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You look much more energized lately. What's your secret?",
+          "meaning": "요즘 훨씬 활기차 보이네. 비결이 뭐야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I started implementing a strict sleep schedule and cutting back on caffeine.",
+          "meaning": "철저한 수면 일정을 실천하고 카페인을 줄이기 시작했거든."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "주방 조리 도구(명사 용법) 언급하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What is that strange metal gadget in the top drawer?",
+          "meaning": "맨 위 서랍에 있는 저 이상한 금속 도구는 뭐야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, that's a specialized baking implement for scoring bread dough.",
+          "meaning": "아, 그건 빵 반죽에 칼집을 낼 때 쓰는 전용 제빵 도구야."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "인사 평가 제도 개편안 적용하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are employees happy with the updated performance review system?",
+          "meaning": "직원들이 개편된 인사 평가 제도에 만족하고 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Mostly yes, though we're still fine-tuning how it's implemented across regional offices.",
+          "meaning": "대체로 그렇지만, 지사별로 제도가 적용되는 방식은 여전히 미세 조정 중입니다."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "마케팅 캠페인 전략 실행하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The campaign strategy looks solid on paper.",
+          "meaning": "기획안 상으로는 캠페인 전략이 탄탄해 보이네요."
+        },
+        {
+          "speaker": "B",
+          "text": "Agreed. Now the real challenge is executing and implementing it effectively.",
+          "meaning": "동의합니다. 이제 진짜 과제는 이를 효과적으로 실행에 옮기고 구현하는 것이죠."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+영어 뉴스 링크 재검증본
+검증 기준일: 2026년 12월 13일
+
+안내:
+- 확인된 링크는 실제 기사 또는 기관의 원문 페이지로 교체했습니다.
+- 기사 링크가 존재하더라도 요약문 전체의 모든 해석·추론을 뒷받침하는 것은 아닐 수 있습니다.
+- 직접적인 근거 기사를 찾지 못했거나 기존 링크가 주제와 맞지 않는 경우에는 '링크 없음'으로 표시했습니다.
+- 경제 뉴스 5번(호르무즈 해협)과 국제정치 뉴스 5번(가자지구·예멘 전반)은 기존에 붙어 있던 OECD/UN 링크가 해당 요약 전체를 직접 뒷받침하지 않아 링크를 제거했습니다.
+- 과학 뉴스 1, 2, 5번의 링크는 주제 목록 페이지나 오래된 링크 대신 해당 최신 기사로 교체했습니다.
+
+============================================================
+
+아래는 제시한 예문과 비슷한 BBC나 CNN의 영어 뉴스 리포트 스타일로 작성한 **최근 뉴스 요약 5개**입니다.
+
+- 분량: 기존 예문의 약 2~3배
+- 난이도: 중급~중상급
+- 주제: 과학, 우주, 생물학, 기후, 인공지능
+- 형식: 실제 최근 뉴스 내용을 바탕으로 자연스러운 영어 방송 뉴스 문체로 재구성
+- 기준일: 2026년 12월 초
+
+	1. 우주 – 우리 은하의 새로운 지도
+	The most detailed map of the Milky Way
+
+	[Nature – Most detailed Milky Way map yet reveals hidden black holes and host of new planets](https://www.nature.com/articles/d41586-026-03929-9)
+
+	European scientists have released an extraordinarily detailed map of the Milky Way, revealing billions of stars and other celestial objects. The data was collected by the Gaia space observatory, which spent years measuring the positions and movements of stars with remarkable precision. Researchers have already identified dozens of previously unknown dormant black holes, as well as thousands of potential planets orbiting distant stars. Unlike active black holes, dormant ones produce little detectable radiation, making them extremely difficult to find. Scientists believe the new information will help them understand how our galaxy formed and evolved, while providing valuable clues about the existence of planets beyond our solar system.
+
+
+## 3. 생물학·신소재 – 달걀껍질의 놀라운 설계
+**Why eggshells are both strong and fragile**
+
+[Nature – The strong but breakable design of eggshells](https://www.nature.com/articles/s41586-026-11323-8)
+
+New research into the structure of bird eggs has revealed how eggshells manage to be both remarkably strong and surprisingly easy to break from the inside. Scientists studied emu eggs to understand how their shells protect developing chicks while allowing them to escape when they are ready to hatch. They discovered that tiny cone-shaped structures inside the shell work together with a flexible membrane to distribute pressure and absorb energy. This helps prevent the shell from breaking when an adult bird sits on it. However, as the chick develops, changes in the shell's internal structure make it easier to crack from within. Researchers hope these findings could inspire the development of advanced materials that are both durable and capable of controlled breaking.
+
+## 4. 인공지능 – 과학자들은 AI를 어떻게 활용하고 있을까?
+**How artificial intelligence is changing scientific research**
+
+[Nature – What 580,000 ChatGPT messages reveal about AI](https://www.nature.com/articles/d41586-026-03898-z)
+
+A new study examining hundreds of thousands of ChatGPT conversations has provided insights into how scientists are using artificial intelligence in their research. The findings suggest that AI is becoming more than just a tool for answering simple questions or correcting written documents. Researchers are increasingly using it to understand complicated scientific concepts, analyse experimental results, develop computer software and prepare academic papers. AI can also help scientists explore unfamiliar fields and consider alternative explanations for difficult problems. However, researchers still need to check the accuracy of the information it produces, particularly when dealing with complex scientific evidence. The study highlights how artificial intelligence is becoming an increasingly important part of modern scientific work.
+
+## 5. 기후변화 – 슈퍼 엘니뇨가 야생동물에 미치는 영향
+**The growing threat of an unusually strong El Niño**
+
+[Nature – Super El Niño and mass animal die-offs](https://www.nature.com/articles/d41586-026-03917-z)
+
+Scientists are raising concerns about the potential effects of an unusually strong El Niño in the Pacific Ocean, as rising ocean temperatures disrupt marine ecosystems. Warmer waters can reduce the availability of nutrients near the ocean surface, making it harder for fish and other marine animals to survive. As a result, seabirds and sea lions are struggling to find enough food, raising fears of widespread animal deaths. These changes can have serious consequences throughout the food chain, affecting not only individual species but also entire coastal ecosystems. Researchers warn that prolonged warming could make conditions even more difficult for marine wildlife. They are now monitoring changes in ocean temperatures and animal populations to better understand the scale of the threat.
+
+---
+
+### 영어 학습 추천 방법
+
+각 지문을 다음 순서로 공부하면 좋습니다.
+
+1. **1차:** 영어 원문을 보면서 전체 내용 파악하기.
+2. **2차:** 문장 단위로 소리 내어 읽기.
+3. **3차:** 모르는 단어보다는 자주 사용되는 표현(Collocation) 중심으로 익히기.
+4. **4차:** 원문을 보지 않고 내용을 영어로 설명해 보기.
+
+특히 이번 지문에서 익혀두면 좋은 표현은 다음과 같습니다.
+
+| 표현 | 의미 |
+|---|---|
+| with remarkable precision | 놀라운 정확도로 |
+| withstand extreme conditions | 극한 환경을 견디다 |
+| shed light on | ~을 밝혀내다 |
+| be capable of | ~할 능력이 있다 |
+| inspire the development of | ~의 개발에 영감을 주다 |
+| raise concerns about | ~에 대한 우려를 불러일으키다 |
+| have serious consequences | 심각한 결과를 초래하다 |
+| become an increasingly important part of | 점점 더 중요한 부분이 되다 |
+
+앞으로도 이런 방식으로 **실제 최신 뉴스 기반의 영어 요약을 5개씩, 비슷한 분량과 난이도로** 학습하면 좋겠습니다.
+
+
+# 1. 경제 뉴스 (Economic News) – 5개
+
+2026년 12월 7일 기준 최근 경제 이슈를 중심으로 구성했습니다. 금리, 세계 경제, AI 투자, 에너지, 금융시장 등 다양한 주제를 선정했습니다.
+
+## 1. 미국 연준의 금리 인상 전망
+**Federal Reserve Faces Pressure to Raise Interest Rates**
+
+The US Federal Reserve is facing growing pressure to raise interest rates as inflation remains higher than expected. Economists believe that strong economic growth and a relatively stable labour market are making it difficult for policymakers to bring inflation under control. Higher energy prices and trade tariffs have also contributed to rising costs for businesses and consumers. Investors are closely watching the Fed's upcoming policy meeting, as another rate increase could affect borrowing costs, stock markets and currency exchange rates around the world. While higher interest rates may help control inflation, they could also slow economic activity and increase the financial burden on households and companies. The central bank must therefore balance the need to control prices against the risk of weakening the economy.
+
+[Reuters](https://www.investing.com/news/economy-news/fed-to-raise-interest-rates-this-month-and-again-early-next-year-5061281)
+
+
+
+
+	## 3. 아시아 증시와 엔비디아 불확실성
+	**Asian Markets Remain Cautious Amid AI Investment Concerns**
+
+	Asian stock markets have come under pressure as investors become increasingly cautious about the technology sector and upcoming central bank decisions. Concerns surrounding Nvidia's financial disclosures have added uncertainty to a market that has already experienced significant fluctuations due to heavy investment in artificial intelligence. Technology companies have attracted enormous amounts of capital, with investors expecting AI to transform industries and generate substantial profits. However, questions are emerging about whether the rapid expansion of the sector can justify its high valuations. Any disappointment in corporate earnings could trigger a wider correction in global stock markets. Investors are also monitoring interest rate decisions, as higher borrowing costs could make expensive technology investments less attractive.
+
+	[Global Banking & Finance Review](https://au.investing.com/news/economy-news/asia-shares-edge-down-with-wary-eye-on-nvidia-4816212)
+
+
+## 4. 유럽의 인플레이션과 금리 정책
+**Eurozone Inflation Complicates Central Bank Decisions**
+
+Inflation in the eurozone has eased slightly, offering some relief to consumers and businesses, but price pressures remain a major concern for European policymakers. Energy costs have been one of the main factors behind the recent increase in inflation, partly reflecting disruptions in international energy markets. Although lower energy prices have helped slow the rise in consumer prices, underlying inflation remains above the European Central Bank's target. The bank is therefore considering further interest rate increases to prevent inflation from becoming more deeply established. Higher rates could strengthen confidence in the euro and help stabilise prices, but they may also discourage business investment and weaken economic growth. European policymakers now face the difficult task of controlling inflation without creating additional economic problems.
+
+[Investing.com](https://www.investing.com/news/economy-news/euro-zone-inflation-eases-but-december-rate-hike-still-likely-5057846)
+
+
+
+
+# 2. 국제정치 뉴스 (International Politics) – 5개
+
+미국과 중국의 관계, 러시아·우크라이나 전쟁, 중동 정세, 북한 외교, 유럽의 정치적 변화 등 국제사회에서 중요한 이슈를 선정했습니다.
+
+## 1. 미국과 러시아의 우크라이나 종전 협상
+**US and Russia Face Challenges in Negotiating an End to the Ukraine War**
+
+The United States is continuing diplomatic efforts to bring an end to the war in Ukraine, but reaching an agreement remains difficult. American officials have held discussions with both Russian and Ukrainian leaders in an attempt to find common ground. However, Russia appears reluctant to make significant concessions, while Ukraine insists that any peace agreement must include reliable security guarantees. European governments are also concerned that an agreement reached without their full participation could undermine the continent's long-term security. Intelligence officials believe the conflict could continue through the winter, as neither side appears ready to abandon its strategic objectives. The negotiations highlight the difficulty of balancing diplomatic pressure, military realities and the competing interests of countries involved in the conflict.
+
+([Reuters](https://www.investing.com/news/world-news/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief-says-5069380)) [Investing.com](https://www.investing.com/news/world-news/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief-says-5069380)
+
+
+## 2. 북한과 중국의 관계 강화
+**North Korea and China Seek to Strengthen Their Strategic Partnership**
+
+North Korean leader Kim Jong Un has visited China to strengthen relations with Chinese President Xi Jinping. The meeting highlighted the importance of their longstanding partnership at a time of growing international uncertainty. North Korea is particularly interested in expanding economic cooperation with China, which remains its most important trading partner. Beijing, meanwhile, wants to maintain its influence over Pyongyang while managing regional security concerns. The two leaders discussed closer cooperation in areas such as trade, infrastructure and diplomatic relations. However, China's position on North Korea's nuclear programme remains cautious, and the meeting produced few concrete commitments on denuclearisation. Analysts believe the renewed relationship could have important implications for the balance of power in Northeast Asia, particularly given North Korea's growing military cooperation with Russia.
+
+([AP News](https://apnews.com/article/ffed5d9ba3dd258556719e7c8ae01b73)) [AP News](https://apnews.com/article/ffed5d9ba3dd258556719e7c8ae01b73)
+
+
+## 3. 중동 위기와 카타르의 외교적 역할
+
+[Al Jazeera – Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond](https://www.aljazeera.com/amp/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond)
+
+
+## 4. 유럽 우파 정치세력의 연대
+**European Right-Wing Leaders Seek Greater Political Unity**
+
+European right-wing political leaders are making renewed efforts to strengthen cooperation ahead of important elections next year. Italian Prime Minister Giorgia Meloni and French political leader Marine Le Pen are expected to meet in Rome, despite having experienced disagreements in the past. Both leaders want to increase their political influence by building stronger relationships with like-minded parties across Europe. Their political agendas include tighter immigration controls, greater national sovereignty and changes to the European Union's policies. However, differences remain over economic policy, relations with other European countries and the future direction of the EU. Analysts believe that closer cooperation between nationalist and conservative movements could reshape European politics, particularly if these parties gain additional support in upcoming elections.
+
+([Modern Diplomacy](https://moderndiplomacy.eu/2026/12/06/europes-right-seeks-unity-as-meloni-and-le-pen-work-to-mend-relations/)) [Modern Diplomacy](https://moderndiplomacy.eu/2026/12/06/europes-right-seeks-unity-as-meloni-and-le-pen-work-to-mend-relations/)
+
+
+
+
+---
+
+# 3. 이번 학습에서 중요한 영어 표현
+
+경제와 국제정치 뉴스에서 반복적으로 등장하는 표현들입니다.
+
+| 영어 표현 | 한국어 의미 |
+|---|---|
+| bring inflation under control | 인플레이션을 통제하다 |
+| economic resilience | 경제적 회복력 |
+| borrowing costs | 차입 비용 |
+| trigger a wider correction | 더 광범위한 조정을 촉발하다 |
+| put pressure on public finances | 공공 재정에 압박을 가하다 |
+| make significant concessions | 중대한 양보를 하다 |
+| reach common ground | 공통의 합의점을 찾다 |
+| security guarantees | 안보 보장 |
+| strengthen diplomatic ties | 외교 관계를 강화하다 |
+| regional stability | 지역 안정 |
+| prevent further escalation | 추가적인 긴장 고조를 막다 |
+| reshape the balance of power | 세력 균형을 재편하다 |
+| take greater responsibility | 더 큰 책임을 지다 |
+| lasting solution | 지속 가능한 해결책 |
+| underlying causes | 근본적인 원인 |
+
+### 학습 팁
+
+이번 10개 지문은 단순한 영어 독해뿐 아니라 국제 뉴스에서 사용하는 논리적 표현을 익히기에도 좋습니다.
+
+특히 다음 세 가지 표현은 기억해 두면 좋습니다.
+
+- **Despite growing concerns, ...** : 우려가 커지고 있음에도 불구하고
+- **At a time of growing uncertainty, ...** : 불확실성이 커지는 상황에서
+- **The outcome could have significant implications for ...** : 그 결과는 ~에 중대한 영향을 미칠 수 있다.
+
+이 표현들은 BBC, Reuters 등의 경제·국제정치 뉴스에서 활용하기 좋은 문장 구조입니다.
