@@ -1,3 +1,4 @@
+import { memoryRecords, changeMemory, dashboardEvents } from './dashboard.ts';
 import { recordLearning, studySummaries, StudyConflictError, StudyMaterialChangedError } from './learning-history.ts';
 import type { StudyEvent } from '../shared/learning-record.ts';
 import { listExpressions } from './expressions.ts';
@@ -10,7 +11,7 @@ import type { ImportConfirmation } from '../shared/import.ts';
 import { route } from './paths.ts';
 import { parseLesson } from '../shared/lesson.ts';
 import { identity, registerAuth, requireUser, requireAdmin } from './auth.ts';
-import { listLessons, pool, saveProgress, importLesson, ImportConflictError, saveMemorized, deleteLesson, LessonDeleteConflictError } from './store.ts';
+import { listLessons, pool, saveProgress, importLesson, ImportConflictError, deleteLesson, LessonDeleteConflictError } from './store.ts';
 
 export const apiRouter = new ApiRouter();
 const app = apiRouter;
@@ -26,7 +27,8 @@ app.get(route('/api/health'), async () => {
 app.get(route('/api/lessons'), async (request, reply) => {
   const user = await identity(request);
   const items = await listLessons(user?.sub);
-  return reply.header('cache-control', 'no-store').send(user?.admin ? items : user ? items.map(({ memorized, ...lesson }) => lesson) : items.map(({ studyCount, memorized, ...lesson }) => lesson));
+  const memories = user ? new Map((await memoryRecords(user.sub)).map(m => [m.id,m.memorized])) : new Map<string,boolean>();
+  return reply.header('cache-control', 'no-store').send(items.map(({ memorized: _legacy, studyCount, ...lesson }) => ({...lesson,...(user ? {studyCount,memorized:memories.get(lesson.id) ?? false}: {})})));
 });
 
 app.put<{ Body: { id: string; position: number } }>(route('/api/progress'), {
@@ -68,17 +70,12 @@ app.post<{ Body: StudyEvent }>(route('/api/study-completions'), {
   }
 });
 
-// 암기 상태 변경도 관리자에게만 허용한다.
-app.put<{ Body: { id: string; memorized: boolean } }>(route('/api/memorized'), {
-  schema: { body: {
-    type: 'object', required: ['id', 'memorized'], additionalProperties: false,
-    properties: { id: { type: 'string', maxLength: 225 }, memorized: { type: 'boolean' } },
-  } },
-}, async (request, reply) => {
-  if (!await requireAdmin(request, reply)) return;
-  const { id, memorized } = request.body;
-  if (!await saveMemorized(id, memorized)) return reply.code(404).send({ message: '자료를 찾을 수 없습니다.' });
-  return { memorized };
+app.get(route('/api/memory'),async(request,reply)=>{const user=await identity(request);if(!user)return reply.code(401).send({message:'로그인이 필요합니다.'});return reply.header('cache-control','no-store').send(await memoryRecords(user.sub));});
+app.get(route('/api/study-dashboard'),async(request,reply)=>{const user=await identity(request);if(!user)return reply.code(401).send({message:'로그인이 필요합니다.'});return reply.header('cache-control','no-store').send(await dashboardEvents(user.sub));});
+app.put<{Body:{id:string;action:'on'|'off'|'remember'}}>(route('/api/memory'),{schema:{body:{type:'object',required:['id','action'],additionalProperties:false,properties:{id:{type:'string',minLength:1,maxLength:225},action:{type:'string',enum:['on','off','remember']}}}}},async(request,reply)=>{
+ const user=await requireUser(request,reply);if(!user)return;
+ const value=await changeMemory(user.sub,request.body.id,request.body.action);
+ return value??reply.code(404).send({message:'자료 또는 기억 상태를 찾을 수 없습니다.'});
 });
 
 app.get(route('/api/config'), async request => ({ canImport: process.env.ENABLE_IMPORT === '1' && !!(await identity(request))?.admin }));

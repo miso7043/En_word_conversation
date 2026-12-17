@@ -64,3 +64,13 @@ export const learningHistoryImports = pgTable('learning_history_imports', {
   id:text().primaryKey(), userId:text('user_id').notNull(), importedCount:integer('imported_count').notNull(),
   importedAt:timestamp('imported_at',{withTimezone:true}).notNull().defaultNow(),
 });
+
+// 기존 공통 memorized 원본은 보존하고 로그인 사용자별 복습 상태를 관리한다.
+export const personalMemory = pgTable('personal_memory', {
+  userId: text('user_id').notNull(),
+  lessonId: text('lesson_id').notNull().references(() => lessons.id, { onDelete: 'cascade' }),
+  memorized: boolean().notNull().default(false),
+  checkedAt: timestamp('checked_at', { withTimezone: true }),
+  nextReviewAt: timestamp('next_review_at', { withTimezone: true }),
+  stage: integer().notNull().default(0),
+}, table => [primaryKey({ columns: [table.userId, table.lessonId] })]);

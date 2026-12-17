@@ -143,27 +143,28 @@ try {
   assert.equal((await find()).position,1);
   assert.equal((await find()).studyCount,0);
   assert.equal((await find()).memorized,false);
-  await request('memorized','PUT',{id:name,memorized:true},403,{origin:'https://evil.example'});
-  await request('memorized','PUT',{id:'missing.json',memorized:true},404);
-  await request('memorized','PUT',{id:name},400);
-  assert.deepEqual(await request('memorized','PUT',{id:name,memorized:true}),{memorized:true});
+  await request('memory','PUT',{id:name,action:'on'},403,{origin:'https://evil.example'});
+  await request('memory','PUT',{id:'missing.json',action:'on'},404);
+  await request('memory','PUT',{id:name},400);
+  assert.equal((await request('memory','PUT',{id:name,action:'on'})).memorized,true);
   assert.equal((await find()).memorized,true);
   const eventId='00000000-0000-4000-8000-000000000001';
   const completion={id:name,eventId,kind:'dialogue',version:(await find()).revision,sentenceCount:(await find()).conversations.flatMap(c=>c.lines).length,completedAt:new Date().toISOString(),method:'continuous'};
   for (const [token, code] of [['',401],['expired-token',401]]) {
     who=token;
     await request('study-completions','POST',completion,code);
-    await request('memorized','PUT',{id:name,memorized:false},code);
+    await request('memory','PUT',{id:name,action:'off'},code);
     const publicLesson=await find();
     assert.equal('studyCount' in publicLesson,false);assert.equal('memorized' in publicLesson,false);
   }
   assert.equal((await db.query('SELECT study_count,memorized FROM lessons WHERE id=$1',[name])).rows[0].study_count,0);
-  assert.equal((await db.query('SELECT memorized FROM lessons WHERE id=$1',[name])).rows[0].memorized,true);
+  assert.equal((await db.query('SELECT memorized FROM lessons WHERE id=$1',[name])).rows[0].memorized,false);
+  assert.equal((await db.query('SELECT memorized FROM personal_memory WHERE lesson_id=$1',[name])).rows[0].memorized,true);
   assert.equal((await db.query('SELECT count(*)::int AS count FROM study_completions WHERE lesson_id=$1',[name])).rows[0].count,0);
-  who='member-token';assert.equal((await request('study-completions','POST',completion)).studyCount,1);assert.equal((await find()).studyCount,1);assert.equal('memorized' in await find(),false);
+  who='member-token';assert.equal((await request('study-completions','POST',completion)).studyCount,1);assert.equal((await find()).studyCount,1);assert.equal((await find()).memorized,false);
   who='admin-token';csrf='wrong';
   await request('study-completions','POST',completion,403);
-  await request('memorized','PUT',{id:name,memorized:false},403);csrf='test-csrf';
+  await request('memory','PUT',{id:name,action:'off'},403);csrf='test-csrf';
   await request('study-completions','POST',completion,403,{origin:'https://evil.example'});
   await request('study-completions','POST',completion,403,{origin:'http://127.0.0.1:43872'});
   assert.equal((await request('study-completions','POST',completion)).studyCount,1);
@@ -220,7 +221,7 @@ try {
   assert.equal((await db.query("SELECT count(*) FROM progress WHERE user_id='local'")).rows[0].count,'2');
   const login=await fetch(`${base}auth/login`,{redirect:'manual'});assert.equal(login.status,302);assert.ok(login.headers.get('set-cookie').includes('HttpOnly'));assert.ok(new URL(login.headers.get('location')).searchParams.get('code_challenge'));
   await request('auth/callback?code=invalid&state=invalid','GET',undefined,400);
-  await stop();await start();assert.equal((await request('news/articles')).length,2);assert.deepEqual((await request('news/articles')).find(item=>item.id===editedStored.id),editedStored);assert.equal((await find()).memorized,true);await request('memorized','PUT',{id:name,memorized:false});assert.equal((await find()).memorized,false);assert.equal((await find()).title,'수정 자료');assert.equal((await find()).studyCount,4);assert.equal((await request('lessons')).find(l=>l.id==='legacy.json').studyCount,1);
+  await stop();await start();assert.equal((await request('news/articles')).length,2);assert.deepEqual((await request('news/articles')).find(item=>item.id===editedStored.id),editedStored);assert.equal((await find()).memorized,true);await request('memory','PUT',{id:name,action:'off'});assert.equal((await find()).memorized,false);assert.equal((await find()).title,'수정 자료');assert.equal((await find()).studyCount,4);assert.equal((await request('lessons')).find(l=>l.id==='legacy.json').studyCount,1);
   for (const path of ['audio', 'audio/old/file', 'audio/old/export']) await request(path,'GET',undefined,404);
   await request('admin/audio','POST',{},404);
   await request('auth/logout','POST',{});await request('import','POST',payload(),401);

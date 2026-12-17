@@ -66,13 +66,41 @@ try{
  assert.equal((await request('study-completions','POST',verb,'ordinary')).data.studyCount,1);
  const summaries=(await request('study-records','GET',undefined,'ordinary')).data;assert.equal(summaries.length,3);assert(summaries.every(s=>s.studyCount===1&&s.lastStudiedAt===event.completedAt));
  const ordinaryLessons=(await request('lessons','GET',undefined,'ordinary')).data;
- assert.equal(ordinaryLessons.find(l=>l.id===lesson.id).studyCount,1);assert(!ordinaryLessons.some(l=>'memorized'in l));
+ assert.equal(ordinaryLessons.find(l=>l.id===lesson.id).studyCount,1);assert(ordinaryLessons.every(l=>l.memorized===false));
+ for(const path of ['memory','study-dashboard']){const response=await apiRouter.handle(new Request(process.env.PUBLIC_ORIGIN+'/api/'+path,{headers:{cookie:'ws_session=ordinary'}}));assert.equal(response.status,200);}
+ const {importLegacyMemory}=await import('../server/import-memory.ts');
+ await pool.query('UPDATE lessons SET memorized=true WHERE id=$1',[lesson.id]);
+ await Promise.all([importLegacyMemory(),importLegacyMemory()]);
+ assert.equal((await pool.query('SELECT count(*) FROM personal_memory')).rows[0].count,'1');
+ assert.equal((await pool.query('SELECT memorized FROM lessons WHERE id=$1',[lesson.id])).rows[0].memorized,true);
+ assert.equal((await request('memory')).data[0].memorized,true);
+ assert.deepEqual((await request('memory','GET',undefined,'ordinary')).data,[]);
+ assert.equal((await request('memory','GET',undefined,'')).status,401);
+ assert.equal((await request('study-dashboard','GET',undefined,'')).status,401);
+ assert.equal((await request('memory','PUT',{id:lesson.id,action:'on'},'ordinary',false)).status,403);
+ assert.equal((await request('memory','PUT',{id:lesson.id,action:'invalid'},'ordinary')).status,400);
+ assert.equal((await request('memory','PUT',{id:'missing',action:'on'},'ordinary')).status,404);
+ let mem=(await request('memory','PUT',{id:lesson.id,action:'on'},'ordinary')).data;
+ assert.equal(mem.stage,0);assert.equal(Date.parse(mem.nextReviewAt)-Date.parse(mem.checkedAt),3*86400000);
+ const sameMemory=(await request('memory','PUT',{id:lesson.id,action:'on'},'ordinary')).data;
+ assert.equal(sameMemory.nextReviewAt,mem.nextReviewAt);
+ for(const days of [7,14,30,30]){mem=(await request('memory','PUT',{id:lesson.id,action:'remember'},'ordinary')).data;assert.equal(Date.parse(mem.nextReviewAt)-Date.parse(mem.checkedAt),days*86400000);}
+ assert.equal((await request('memory','PUT',{id:lesson.id,action:'off'},'ordinary')).data.memorized,false);
+ assert.equal((await request('memory','PUT',{id:lesson.id,action:'remember'},'ordinary')).status,404);
+ assert.equal((await request('memory','PUT',{id:lesson.id,action:'on'},'ordinary')).data.stage,0);
+ assert.equal((await studySummaries('learner-b')).find(s=>s.kind==='dialogue').studyCount,1);
+ const adminDashboard=(await request('study-dashboard')).data;
+ assert.equal(adminDashboard.filter(e=>!e.exact).length,7);
+ const memberDashboard=(await request('study-dashboard','GET',undefined,'ordinary')).data;
+ assert.equal(memberDashboard.length,3);assert(memberDashboard.every(e=>e.exact&&!e.deleted));
  const publicLessons=(await request('lessons','GET',undefined,'')).data;assert(publicLessons.every(l=>!('studyCount'in l)));
  const saved=(await pool.query("SELECT * FROM learning_events WHERE source='live'")).rows;
  assert.equal(saved.length,4);assert(saved.every(r=>r.completed_at.toISOString()===event.completedAt&&r.recorded_at instanceof Date&&r.time_basis==='client_completion'&&r.material_title));
  await pool.query('DELETE FROM lessons WHERE id=$1',[lesson.id]);await pool.query("DELETE FROM news_articles WHERE id='news-fixture'");await pool.query('DELETE FROM verb_patterns WHERE id=$1',[card.id]);
  assert.equal((await studySummaries('learner-b')).length,3);
  assert.equal((await request('study-completions','POST',verb,'ordinary')).data.studyCount,1,'삭제 후에도 완료 이벤트 재전송을 중복 집계하지 않는다');
+ const deletedDashboard=(await request('study-dashboard','GET',undefined,'ordinary')).data;assert(deletedDashboard.every(e=>e.deleted));
+ await importLegacyMemory();assert.equal((await pool.query('SELECT count(*) FROM personal_memory')).rows[0].count,'0');
  await importLegacyLearning('another-user');await migrate(store.db,{migrationsFolder:'drizzle'});assert.equal((await pool.query('SELECT count(*) FROM learning_events')).rows[0].count,'11');
- console.log('PASS: 기존 4회를 마지막 시각으로 4건 복원·기록 없는 자료는 전체 최신 시각·관리자 귀속·기존 자료/진도/원기록 보존·재이관 방지·일반 사용자별 기록·인증/CSRF·동시/중복 전송 방지·3종 자료·시각/버전/문장 수/방법·삭제 후 통계 보존');
+ console.log('PASS: 기존 4회를 마지막 시각으로 4건 복원·기록 없는 자료는 전체 최신 시각·관리자 귀속·기존 자료/진도/원기록 보존·재이관 방지·개인 기억 상태 격리·일회 이전·3/7/14/30일 재확인·읽기/쓰기 인증 및 CSRF·통계와 과거 기록/삭제 표시·일반 사용자별 기록·인증/CSRF·동시/중복 전송 방지·3종 자료·시각/버전/문장 수/방법·삭제 후 통계 보존');
 }finally{await pool?.end();await admin.query(`DROP DATABASE ${name} WITH(FORCE)`);await admin.end();await rm(old,{recursive:true,force:true});}
