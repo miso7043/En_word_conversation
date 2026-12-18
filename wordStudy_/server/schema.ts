@@ -70,7 +70,16 @@ export const personalMemory = pgTable('personal_memory', {
   userId: text('user_id').notNull(),
   lessonId: text('lesson_id').notNull().references(() => lessons.id, { onDelete: 'cascade' }),
   memorized: boolean().notNull().default(false),
+  reviewedAt: timestamp('reviewed_at', { withTimezone: true }),
   checkedAt: timestamp('checked_at', { withTimezone: true }),
   nextReviewAt: timestamp('next_review_at', { withTimezone: true }),
   stage: integer().notNull().default(0),
 }, table => [primaryKey({ columns: [table.userId, table.lessonId] })]);
+
+// 영어표현은 파일 자료이므로 API에서 현존 ID를 검증한다.
+export const expressionMemory = pgTable('expression_memory', {
+ userId:text('user_id').notNull(), expressionId:text('expression_id').notNull(),
+ memorized:boolean().notNull().default(false), stage:integer().notNull().default(0),
+ checkedAt:timestamp('checked_at',{withTimezone:true}), nextReviewAt:timestamp('next_review_at',{withTimezone:true}),
+ reviewedAt:timestamp('reviewed_at',{withTimezone:true}),
+},table=>[primaryKey({columns:[table.userId,table.expressionId]})]);

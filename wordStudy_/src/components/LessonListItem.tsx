@@ -26,7 +26,7 @@ export function LessonListItem({ lesson, checked, selected, canManage, memorized
         {lesson.title}
         {lesson.date && <span className="mt-1 block text-xs text-slate-400">{dateFormat.format(new Date(lesson.date))}</span>}
       </button>
-      {canManage && <button type="button" className="icon-button border border-edge" aria-label={`${lesson.title}: ${lesson.memorized?'기억 중, 해제':'기억하기'}`} title={lesson.memorized?'기억 중':'기억하기'} aria-pressed={!!lesson.memorized} disabled={memorizedPending}
+      {canManage && <button type="button" className="icon-button memory-toggle border border-edge" aria-label={`${lesson.title}: ${lesson.memorized?'기억 중, 해제':'기억하기'}`} title={lesson.memorized?'기억 중':'기억하기'} aria-pressed={!!lesson.memorized} disabled={memorizedPending}
         onClick={()=>void onMemorized(lesson.id,!lesson.memorized)}><MemoryIcon active={!!lesson.memorized} /></button>}
     </div>
   );

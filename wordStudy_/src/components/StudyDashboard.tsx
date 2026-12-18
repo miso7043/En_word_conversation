@@ -5,6 +5,10 @@ import type { StudyKind } from '../../shared/learning-record';
 import type { Lesson } from '../../shared/lesson';
 import type { LearningRecords } from '../hooks/useLearningRecords';
 import { api } from '../api';
+import { DashboardMemory } from './DashboardMemory';
+import type { ExpressionTopic } from '../../shared/expression';
+import type { User } from '../types';
+import type { Settings } from '../study';
 const labels: Record<StudyKind, string> = { dialogue: '대화연습', news: '영어뉴스', 'verb-pattern': '동사패턴', expression: '영어표현' };
 const date = (s: string) => new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', dateStyle: 'medium', timeStyle: 'short' }).format(new Date(s));
 function Graph({ title, keys, events, weekly = false }: {
@@ -28,7 +32,8 @@ function Graph({ title, keys, events, weekly = false }: {
     }, [latest]);
     return <section className="dashboard-panel"><h2>{title}</h2><div ref={chart} className="dashboard-chart" role="img" aria-label={title + ' ' + keys.map((k, i) => `${k}: ${values[i]}회`).join(', ')}>{keys.map((key, i) => <div key={key} className="dashboard-column" title={`${key}: ${values[i]}회`}><span>{values[i]}</span><div className="dashboard-bar" style={{ height: `${Math.max(2, values[i] / max * 110)}px` }}/><small>{key.slice(5)}</small></div>)}</div><details><summary>날짜별 수치 보기</summary><table><thead><tr><th>날짜</th><th>완료 횟수</th></tr></thead><tbody>{keys.map((key, i) => <tr key={key}><td>{key}</td><td>{values[i]}</td></tr>)}</tbody></table></details></section>;
 }
-export function StudyDashboard({ kind, userId, learning, lessons, lessonsReady, lessonError, retryLessons, onOpen }: {
+export function StudyDashboard({ kind, userId, learning, lessons, lessonsReady, lessonError, retryLessons, onOpen, user, settings, changeSettings }: {
+    user:User|null;settings:Settings;changeSettings:(settings:Settings)=>void;
     kind?: StudyKind;
     userId?: string;
     learning: LearningRecords;
@@ -45,8 +50,13 @@ export function StudyDashboard({ kind, userId, learning, lessons, lessonsReady, 
     } | null>(null);
     const [error, setError] = useState('');
     const [attempt, setAttempt] = useState(0);
-    const [pending, setPending] = useState('');
-    const [memoryFailure, setMemoryFailure] = useState('');
+    const [topics,setTopics]=useState<ExpressionTopic[]>([]);
+    const [topicsReady,setTopicsReady]=useState(false);const [topicsError,setTopicsError]=useState('');
+    const [topicAttempt,setTopicAttempt]=useState(0);
+    useEffect(()=>{if(!userId||kind&&kind!=='expression')return;let canceled=false;setTopicsError('');setTopicsReady(false);
+      void api<ExpressionTopic[]>('expressions').then(items=>{if(!canceled){setTopics(items);setTopicsReady(true);}}).catch(()=>{if(!canceled)setTopicsError('표현 자료를 불러오지 못했습니다.');});
+      return()=>{canceled=true;};
+    },[userId,kind,topicAttempt]);
     useEffect(() => {
         let canceled = false;
         setError('');
@@ -97,32 +107,17 @@ export function StudyDashboard({ kind, userId, learning, lessons, lessonsReady, 
     }
     const newly = [...grouped.keys()].filter(key => !uncertain.has(key) && weekKey(first.get(key)!) === week).length;
     const reviewed = [...grouped.keys()].filter(key => uncertain.has(key) || weekKey(first.get(key)!) < week || grouped.get(key)!.count > 1).length;
-    const count = (id: string) => learning.count('dialogue', id);
-    const memory = (id: string) => learning.memories.find(m => m.id === id);
-    const unlearned = lessons.filter(l => count(l.id) === 0);
-    const older = lessons.filter(l => !memory(l.id)?.memorized).sort((a, b) => Number(count(a.id) > 0) - Number(count(b.id) > 0) || (learning.items.find(s => s.kind === 'dialogue' && s.id === a.id)?.lastStudiedAt ?? '').localeCompare(learning.items.find(s => s.kind === 'dialogue' && s.id === b.id)?.lastStudiedAt ?? ''));
-    const scheduled = lessons.filter(l => memory(l.id)?.memorized).sort((a, b) => (memory(a.id)?.nextReviewAt ?? '').localeCompare(memory(b.id)?.nextReviewAt ?? ''));
-    const overdue = scheduled.filter(l => memory(l.id)?.nextReviewAt && new Date(memory(l.id)!.nextReviewAt!) <= now);
-    async function review(id: string, action: 'remember' | 'off') {
-        setPending(id);
-        setMemoryFailure('');
-        try {
-            await learning.changeMemory(id, action);
-        }
-        catch {
-            setMemoryFailure('기억 확인을 저장하지 못했습니다. 다시 시도해 주세요.');
-        }
-        finally {
-            setPending('');
-        }
-    }
-    function list(title: string, items: Lesson[], reviewable = false) { return <section className="dashboard-panel"><h2>{title} · {items.length}</h2>{!items.length && <p>해당 자료가 없습니다.</p>}<ul className="dashboard-list">{items.map(l => <li key={l.id}><button className="text-accent text-left" onClick={() => onOpen('dialogue', l.id)}>{l.title}</button><span>{count(l.id)}회</span>{reviewable ? <><small>재확인 {memory(l.id)?.nextReviewAt ? date(memory(l.id)!.nextReviewAt!) : ''}</small><button className="control border border-edge" disabled={pending === l.id} onClick={() => void review(l.id, 'remember')}>기억나요</button><button className="control border border-edge" disabled={pending === l.id} onClick={() => void review(l.id, 'off')}>잊었어요</button></> : <small>{learning.items.find(s => s.kind === 'dialogue' && s.id === l.id)?.lastStudiedAt ? date(learning.items.find(s => s.kind === 'dialogue' && s.id === l.id)!.lastStudiedAt!) : '학습 기록 없음'}</small>}</li>)}</ul></section>; }
-    return <main className="p-4 sm:p-8"><h1 className="text-2xl font-bold mb-4">{kind ? labels[kind] + ' ' : ''}학습 대시보드</h1>{!kind && <label>학습 항목 <select className="control border border-edge" value={filter} onChange={e => setFilter(e.target.value as StudyKind | '')}><option value="">전체</option>{Object.entries(labels).map(([key, label]) => <option key={key} value={key}>{label}</option>)}</select></label>}
+    const tabs=[['','전체'],...Object.entries(labels)];
+    function changeTab(index:number){const next=(index+tabs.length)%tabs.length;setFilter(tabs[next][0] as StudyKind|'');document.getElementById(`dashboard-tab-${tabs[next][0]||'all'}`)?.focus();}
+    return <main className="p-4 sm:p-8"><h1 className="text-2xl font-bold mb-4">{kind ? labels[kind] + ' ' : ''}학습 대시보드</h1>{!kind && <div role="tablist" aria-label="학습 항목" className="dashboard-binder-tabs">{tabs.map(([key,label],index)=><button key={key} id={`dashboard-tab-${key||'all'}`} role="tab" type="button" aria-controls="dashboard-filter-panel" aria-selected={filter===key} tabIndex={filter===key?0:-1} onClick={()=>setFilter(key as StudyKind|'')} onKeyDown={event=>{if(['ArrowLeft','ArrowRight','Home','End'].includes(event.key)){event.preventDefault();changeTab(event.key==='Home'?0:event.key==='End'?tabs.length-1:index+(event.key==='ArrowRight'?1:-1));}}}>{label}</button>)}</div>}
+ <div id="dashboard-filter-panel" role={!kind?'tabpanel':undefined} aria-labelledby={!kind?`dashboard-tab-${filter||'all'}`:undefined}>
  <div className="dashboard-summary"><p>누적 완료 <strong>{events.length}회</strong></p><p>이번 주 완료 <strong>{current.length}회</strong></p><p>이번 주 처음 학습 <strong>{newly}개</strong></p><p>이번 주 복습 <strong>{reviewed}개</strong></p><p>이번 주 학습일 <strong>{new Set(current.map(e => dayKey(e.completedAt!))).size}일</strong></p></div>
  <p className="text-sm text-slate-400">한국 시간 · 월요일부터 한 주 · 완료한 학습 기준 · 처음 학습과 복습은 같은 주에 함께 집계될 수 있습니다.</p>
  {events.some(e => !e.exact) && <p className="text-sm text-amber-300">정확한 완료일이 없는 과거 복원 기록 {events.filter(e => !e.exact).length}회는 누적 횟수에만 포함됩니다. 이력이 불확실한 자료는 첫 학습 수에서 제외합니다.</p>}
  <Graph title="최근 28일 일간 학습" keys={days} events={events}/><Graph title="최근 12주 주간 학습" keys={weeks} events={events} weekly/>
  <section className="dashboard-panel"><h2>이번 주 학습한 자료</h2>{!grouped.size && <p>이번 주 완료한 학습이 없습니다.</p>}<ul className="dashboard-list">{[...grouped].map(([key, { event: e, count }]) => <li key={key}>{e.deleted ? <span>{e.title} (삭제된 자료)</span> : <button className="text-accent text-left" onClick={() => onOpen(e.kind, e.id)}>{e.title}</button>}<span>{labels[e.kind]} · {count}회</span><small>{date(e.completedAt!)}</small></li>)}</ul></section>
- {(!selected || selected === 'dialogue') && <>{learning.memoryError && <p role="alert">{learning.memoryError}<button className="control" onClick={() => void learning.refreshMemory()}>다시 시도</button></p>}{memoryFailure && <p role="alert">{memoryFailure}</p>}{!lessonsReady ? <p role="status">{lessonError || '대화 목록을 불러오는 중입니다.'}{lessonError && <button className="control" onClick={retryLessons}>대화 목록 재시도</button>}</p> : learning.memoryReady ? <><div className="dashboard-summary"><p>미학습 {unlearned.length}개</p><p>기억 중 {scheduled.length}개</p><p>재확인 예정 {scheduled.length - overdue.length}개</p><p>기한 경과 {overdue.length}개</p></div>{list('미학습', unlearned)}{list('기억하지 못한 자료 · 오래된 학습순', older)}{list('기억 재확인 · 빠른 예정일순', scheduled, true)}</> : !learning.memoryError && <p role="status">기억 상태를 불러오는 중입니다.</p>}</>}
+ {user&&(!selected||selected==='dialogue')&&<DashboardMemory kind="dialogue" user={user} materials={lessons} ready={lessonsReady} error={lessonError} retry={retryLessons} learning={learning} settings={settings} changeSettings={changeSettings}/>}
+ {user&&(!selected||selected==='expression')&&<DashboardMemory kind="expression" user={user} materials={topics.flatMap(t=>t.items)} topics={topics} ready={topicsReady} error={topicsError} retry={()=>setTopicAttempt(n=>n+1)} learning={learning} settings={settings} changeSettings={changeSettings}/>}
+ </div>
  </main>;
 }

@@ -81,7 +81,8 @@ try{
  assert.equal((await request('memory','PUT',{id:lesson.id,action:'invalid'},'ordinary')).status,400);
  assert.equal((await request('memory','PUT',{id:'missing',action:'on'},'ordinary')).status,404);
  let mem=(await request('memory','PUT',{id:lesson.id,action:'on'},'ordinary')).data;
- assert.equal(mem.stage,0);assert.equal(Date.parse(mem.nextReviewAt)-Date.parse(mem.checkedAt),3*86400000);
+ assert.equal(mem.kind,'dialogue');assert.equal(mem.stage,0);assert.equal(Date.parse(mem.nextReviewAt)-Date.parse(mem.checkedAt),3*86400000);
+ assert.equal(mem.reviewedAt,null);
  const sameMemory=(await request('memory','PUT',{id:lesson.id,action:'on'},'ordinary')).data;
  assert.equal(sameMemory.nextReviewAt,mem.nextReviewAt);
  for(const days of [7,14,30,30]){mem=(await request('memory','PUT',{id:lesson.id,action:'remember'},'ordinary')).data;assert.equal(Date.parse(mem.nextReviewAt)-Date.parse(mem.checkedAt),days*86400000);}
@@ -89,6 +90,22 @@ try{
  assert.equal((await request('memory','PUT',{id:lesson.id,action:'remember'},'ordinary')).status,404);
  assert.equal((await request('memory','PUT',{id:lesson.id,action:'on'},'ordinary')).data.stage,0);
  assert.equal((await studySummaries('learner-b')).find(s=>s.kind==='dialogue').studyCount,1);
+
+ const expression=(await import('../server/expressions.ts')).listExpressions()[0].items[0];
+ assert.equal((await request('memory','PUT',{kind:'news',id:expression.id,action:'on'},'ordinary')).status,400);
+ assert.equal((await request('memory','PUT',{kind:'expression',id:'missing',action:'on'},'ordinary')).status,404);
+ assert.equal((await request('memory','PUT',{kind:'expression',id:expression.id,action:'on'},'ordinary',false)).status,403);
+ let expressionMem=(await request('memory','PUT',{kind:'expression',id:expression.id,action:'on'},'ordinary')).data;
+ assert.equal(expressionMem.kind,'expression');assert.equal(expressionMem.stage,0);assert.equal(expressionMem.reviewedAt,null);
+ assert.equal((await request('memory','GET',undefined,'admin')).data.some(m=>m.kind==='expression'),false);
+ expressionMem=(await request('memory','PUT',{kind:'expression',id:expression.id,action:'remember'},'ordinary')).data;
+ assert.equal(expressionMem.stage,1);assert.equal(typeof expressionMem.reviewedAt,'string');
+ const {visibleReview}=await import('../shared/dashboard.ts');
+ assert.equal(visibleReview(expressionMem),false);
+ assert.equal(visibleReview((await request('memory','GET',undefined,'ordinary')).data.find(m=>m.kind==='expression'&&m.id===expression.id)),false);
+ assert.equal((await studySummaries('learner-b')).some(m=>m.kind==='expression'),false,'기억 확인은 학습 횟수를 올리지 않는다');
+ await request('memory','PUT',{kind:'expression',id:expression.id,action:'off'},'ordinary');
+ assert.equal((await request('memory','PUT',{kind:'expression',id:expression.id,action:'on'},'ordinary')).data.stage,0);
  const adminDashboard=(await request('study-dashboard')).data;
  assert.equal(adminDashboard.filter(e=>!e.exact).length,7);
  const memberDashboard=(await request('study-dashboard','GET',undefined,'ordinary')).data;

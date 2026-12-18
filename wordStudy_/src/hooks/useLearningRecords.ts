@@ -1,10 +1,10 @@
-import type { MemoryRecord } from '../../shared/dashboard';
+import type { MemoryKind, MemoryRecord } from '../../shared/dashboard';
 import { useEffect, useRef, useState } from 'react';
 import { studyKey, type SentenceHeard, type StudySummary } from '../../shared/learning-record';
 import type { User } from '../types';
 import { api, ApiError } from '../api';
 import { emptyLearningState, hearSentence, restoreLearningState, type LearningState } from '../learning-coverage';
-export type LearningRecords = { heard: SentenceHeard; count: (kind:StudySummary['kind'],id:string)=>number; error:string; ready:boolean; items:StudySummary[]; memories:MemoryRecord[]; memoryReady:boolean; memoryError:string; refreshMemory:()=>Promise<void>; changeMemory:(id:string,action:'on'|'off'|'remember')=>Promise<void>; retry:()=>void };
+export type LearningRecords = { heard: SentenceHeard; count: (kind:StudySummary['kind'],id:string)=>number; error:string; ready:boolean; items:StudySummary[]; memories:MemoryRecord[]; memoryReady:boolean; memoryError:string; refreshMemory:()=>Promise<void>; changeMemory:(id:string,action:'on'|'off'|'remember',kind?:MemoryKind)=>Promise<void>; retry:()=>void };
 export function useLearningRecords(user: User|null): LearningRecords {
   const [records,setRecords]=useState<{owner:string;items:StudySummary[]}>({owner:'',items:[]});
   const [error,setError]=useState('');
@@ -13,7 +13,8 @@ export function useLearningRecords(user: User|null): LearningRecords {
   const [memoryReady,setMemoryReady]=useState(false);
   const [memoryError,setMemoryError]=useState('');
   async function refreshMemory(){const id=owner;if(!id)return;try{const items=await api<MemoryRecord[]>('memory');if(activeOwner.current===id){setMemoryState({owner:id,items});setMemoryReady(true);setMemoryError('');}}catch{if(activeOwner.current===id)setMemoryError('기억 상태를 불러오지 못했습니다.');}}
-  async function changeMemory(id:string,action:'on'|'off'|'remember'){const current=owner;const item=await api<MemoryRecord>('memory','PUT',{id,action});if(activeOwner.current===current)setMemoryState(previous=>({owner:current,items:[...(previous.owner===current?previous.items:[]).filter(m=>m.id!==id),item]}));}
+  function announce(id:string){try{localStorage.setItem(`learning-refresh-v1:${encodeURIComponent(id)}`,`${Date.now()}:${Math.random()}`);}catch{/* 다른 탭 알림 실패 시 복귀/재시도로 갱신 */}}
+  async function changeMemory(id:string,action:'on'|'off'|'remember',kind:MemoryKind='dialogue'){const current=owner;const item=await api<MemoryRecord>('memory','PUT',{id,action,kind});if(activeOwner.current===current)setMemoryState(previous=>({owner:current,items:[...(previous.owner===current?previous.items:[]).filter(m=>m.id!==id||m.kind!==kind),item]}));announce(current);}
 
   const owner=user?.sub??'';
   const scope=useRef({owner:'',state:emptyLearningState()});
@@ -42,6 +43,7 @@ export function useLearningRecords(user: User|null): LearningRecords {
           session.state.pending=session.state.pending.filter(e=>e.eventId!==event.eventId);save(id,session.state);
           if(activeOwner.current!==id)return;
           setRecords(previous=>({owner:id,items:[...(previous.owner===id?previous.items:[]).filter(r=>studyKey(r.kind,r.id)!==studyKey(event.kind,event.id)),{kind:event.kind,id:event.id,...result}]}));
+          announce(id);
         }catch(e){
           failure=(e as Error).message;
           // 자료 변경·삭제로 거절된 기록도 보존하되 다른 자료의 정상 기록 전송을 막지 않는다.
@@ -74,7 +76,10 @@ export function useLearningRecords(user: User|null): LearningRecords {
     void flush();
     const online=()=>{void flush();};window.addEventListener('online',online);
     const interval=setInterval(online,30000);
-    return()=>{window.removeEventListener('online',online);clearInterval(interval);};
+    const focus=()=>{if(document.visibilityState==='visible')void flush().then(()=>{void refresh();void refreshMemory();});};
+    const storage=(event:StorageEvent)=>{if(event.key===`learning-refresh-v1:${encodeURIComponent(owner)}`&&activeOwner.current===owner){void refresh();void refreshMemory();}};
+    window.addEventListener('storage',storage);window.addEventListener('focus',focus);document.addEventListener('visibilitychange',focus);
+    return()=>{window.removeEventListener('storage',storage);window.removeEventListener('focus',focus);document.removeEventListener('visibilitychange',focus);window.removeEventListener('online',online);clearInterval(interval);};
   },[owner]);
   const heard:SentenceHeard=(target,index,method)=>{
     if(!owner||activeOwner.current!==owner||scope.current.owner!==owner)return;

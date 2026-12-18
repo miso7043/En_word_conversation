@@ -27,7 +27,7 @@ app.get(route('/api/health'), async () => {
 app.get(route('/api/lessons'), async (request, reply) => {
   const user = await identity(request);
   const items = await listLessons(user?.sub);
-  const memories = user ? new Map((await memoryRecords(user.sub)).map(m => [m.id,m.memorized])) : new Map<string,boolean>();
+  const memories = user ? new Map((await memoryRecords(user.sub)).filter(m=>m.kind==='dialogue').map(m => [m.id,m.memorized])) : new Map<string,boolean>();
   return reply.header('cache-control', 'no-store').send(items.map(({ memorized: _legacy, studyCount, ...lesson }) => ({...lesson,...(user ? {studyCount,memorized:memories.get(lesson.id) ?? false}: {})})));
 });
 
@@ -72,9 +72,9 @@ app.post<{ Body: StudyEvent }>(route('/api/study-completions'), {
 
 app.get(route('/api/memory'),async(request,reply)=>{const user=await identity(request);if(!user)return reply.code(401).send({message:'로그인이 필요합니다.'});return reply.header('cache-control','no-store').send(await memoryRecords(user.sub));});
 app.get(route('/api/study-dashboard'),async(request,reply)=>{const user=await identity(request);if(!user)return reply.code(401).send({message:'로그인이 필요합니다.'});return reply.header('cache-control','no-store').send(await dashboardEvents(user.sub));});
-app.put<{Body:{id:string;action:'on'|'off'|'remember'}}>(route('/api/memory'),{schema:{body:{type:'object',required:['id','action'],additionalProperties:false,properties:{id:{type:'string',minLength:1,maxLength:225},action:{type:'string',enum:['on','off','remember']}}}}},async(request,reply)=>{
+app.put<{Body:{id:string;action:'on'|'off'|'remember';kind?:'dialogue'|'expression'}}>(route('/api/memory'),{schema:{body:{type:'object',required:['id','action'],additionalProperties:false,properties:{kind:{type:'string',enum:['dialogue','expression']},id:{type:'string',minLength:1,maxLength:225},action:{type:'string',enum:['on','off','remember']}}}}},async(request,reply)=>{
  const user=await requireUser(request,reply);if(!user)return;
- const value=await changeMemory(user.sub,request.body.id,request.body.action);
+ const value=await changeMemory(user.sub,request.body.id,request.body.action,request.body.kind);
  return value??reply.code(404).send({message:'자료 또는 기억 상태를 찾을 수 없습니다.'});
 });
 

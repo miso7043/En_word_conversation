@@ -1,3 +1,4 @@
+import { orderMemoryGroups } from '../../shared/dashboard';
 import { useLearningRecords } from './useLearningRecords';
 import { useAdminConfig } from './useAdminConfig';
 import { useEffect, useRef, useState } from 'react';
@@ -48,12 +49,13 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     url.searchParams.delete('material');
     url.searchParams.delete('lesson');
     history.pushState(null, '', url);
+    playlistSnapshot.current=null;
     setAutoPlay(false);
     setPage(value);
   }
   const [lessonsReady,setLessonsReady]=useState(false);
   const [lessons, setLessons] = useState<Lesson[]>(initial.lessons ?? []);
-  const orderedLessons = lessons.map(lesson=>({...lesson,memorized:learning.memories.find(m=>m.id===lesson.id)?.memorized??false}));
+  const orderedLessons = orderMemoryGroups(lessons.map(lesson=>({...lesson,memorized:learning.memories.find(m=>m.kind==='dialogue'&&m.id===lesson.id)?.memorized??false})),id=>learning.count('dialogue',id),id=>learning.items.find(s=>s.kind==='dialogue'&&s.id===id)?.lastStudiedAt??null,id=>learning.memories.some(m=>m.kind==='dialogue'&&m.id===id&&m.memorized));
   const [lessonSearch, setLessonSearch] = useState('');
   const searchTerm = lessonSearch.trim().toLocaleLowerCase();
   const visibleLessons = orderedLessons.filter(lesson => lesson.title.toLocaleLowerCase().includes(searchTerm));
@@ -72,6 +74,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   const currentScope = useRef(scope); currentScope.current = scope;
   const selected = lessons.find(lesson => lesson.id === selectedId) ?? lessons[0];
   const playlist = selectedPlaylist(orderedLessons, checkedIds, order);
+  const playlistSnapshot=useRef<Lesson[]|null>(null);
   const allChecked = visibleLessons.length > 0 && visibleLessons.every(lesson => checkedIds.has(lesson.id));
   useEffect(() => { if (preferencesReady) writeStored('playlist-order-v1', order); }, [order, preferencesReady]);
 
@@ -86,6 +89,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   }
 
   function selectLesson(id: string) {
+    playlistSnapshot.current=null;
     setAutoPlay(false);
     setSelectedId(id); changeSettings({ ...settings, role: '' });
     const url = new URL(location.href);
@@ -94,6 +98,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   }
 
   function startSelected() {
+    playlistSnapshot.current=[...playlist];
     const bottom = playlist[0];
     if (!bottom) return false;
     if (bottom.id !== selected?.id) changeSettings({ ...settings, role: '' });
@@ -105,8 +110,9 @@ export function useStudyApp(initial: InitialStudyData = {}) {
 
   function playPreviousLesson() {
     if (!selected) return;
-    const previous = nextPlaylistLesson(playlist, selected, repeat);
+    const previous = nextPlaylistLesson(playlistSnapshot.current??playlist, selected, repeat);
     if (!previous) {
+      playlistSnapshot.current=null;
       setAutoPlay(false);
       return;
     }
@@ -149,6 +155,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     }
     positions.current.clear();
     setLessons(data);
+    playlistSnapshot.current=null;
     setLessonsReady(true);
     const stored = readSelection(scope);
     setCheckedIds(new Set(stored.filter(id => data.some(item => item.id === id))));
