@@ -1,3 +1,4 @@
+import { useIdleCounts } from '../hooks/useIdleCounts';
 import { usePlayerKeyboard } from '../hooks/usePlayerKeyboard';
 import { playbackRate } from '../playback/keyboard.mjs';
 import { Icon } from '../ui';
@@ -20,10 +21,12 @@ export function VerbPatternReader({ initialItems = [], canManage, settings, chan
   const [deleting, setDeleting] = useState(false);
   const [editor, setEditor] = useState<VerbPatternInput | VerbPattern | null>(null);
   const [deleteTarget, setDeleteTarget] = useState<VerbPattern | null>(null);
-  const visible = useMemo(() => filterVerbPatterns(items, category, search), [items, category, search]);
+  const counts=useIdleCounts(learning);
+  const visible = useMemo(() => filterVerbPatterns(items, category, search).sort((a,b)=>(counts.items.find(r=>r.kind==='verb-pattern'&&r.id===a.id)?.studyCount??0)-(counts.items.find(r=>r.kind==='verb-pattern'&&r.id===b.id)?.studyCount??0)), [items, category, search,counts.items]);
   const examples = useMemo(() => verbPatternExamples(visible), [visible]);
   const exampleTargets = useMemo(() => new Map(items.flatMap(item => verbPatternExamples([item]).map((example,index,array) => [example.key, {target:{kind:'verb-pattern' as const,id:item.id,version:item.revision,sentenceCount:array.length},index}] as const))), [items]);
-  const playback = useVerbPatternPlayback(examples, settings, (key,method) => { const found = exampleTargets.get(key); if (found) learning?.heard(found.target, found.index, method); });
+  const playback = useVerbPatternPlayback(examples, settings, (key,method) => { const found = exampleTargets.get(key); if (found) learning?.heard(found.target, found.index, method); }, undefined, counts.active);
+  useEffect(()=>counts.sync(playback.state),[playback.state,learning?.items]);
   usePlayerKeyboard({ toggle: playback.toggle, stop: playback.stop, move: playback.move,
     speed: direction => changeSettings({ ...settings, rate: playbackRate(settings.rate, direction) }) });
   const wakeStatus = useWakeLock(settings.wake);
@@ -41,6 +44,8 @@ export function VerbPatternReader({ initialItems = [], canManage, settings, chan
       .finally(() => { if (!canceled) setLoading(false); });
     return () => { canceled = true; };
   }, []);
+  useEffect(()=>{const id=new URL(location.href).searchParams.get('material');const item=items.find(i=>i.id===id);if(item)setCategory(item.category);},[items]);
+  useEffect(()=>{const id=new URL(location.href).searchParams.get('material');if(id)requestAnimationFrame(()=>document.querySelector(`[data-pattern-id=${CSS.escape(id)}]`)?.scrollIntoView({block:'center'}));},[category,items]);
   function edit(item?: VerbPattern) {
     playback.stop(); setDeleteTarget(null);
     setEditor(item ?? { category, subgroup: '기타', ordinal: Math.min(1000000, Math.max(0, ...items.map(v => v.ordinal)) + 1), verb: '', meaning: '', enMeaning: '', description: '', enDescription: '',
@@ -74,7 +79,7 @@ export function VerbPatternReader({ initialItems = [], canManage, settings, chan
         const cardExamples = verbPatternExamples([item]);
         const active = playback.scope !== 'single' && cardExamples.some(example => example.key === playback.key);
         const label = active ? playback.state === 'paused' ? '이어 듣기' : '일시정지' : '재생';
-        return <article key={item.id} className={`verb-card ${item.usages.length > 1 ? 'verb-comparison' : ''}`}><header className="flex flex-wrap justify-between items-start gap-3"><div><h4 lang="en" className="text-xl font-bold">{item.verb}</h4><p>{item.meaning}</p>{user && <p className="text-sm" aria-live="polite">학습 {learning?.count('verb-pattern', item.id) ?? 0}회</p>}{item.enMeaning && <p lang="en" className="verb-secondary">{item.enMeaning}</p>}</div>
+        return <article data-pattern-id={item.id} key={item.id} className={`verb-card ${item.usages.length > 1 ? 'verb-comparison' : ''}`}><header className="flex flex-wrap justify-between items-start gap-3"><div><h4 lang="en" className="text-xl font-bold">{item.verb}</h4><p>{item.meaning}</p>{user && learning?.ready && <p className="text-sm" aria-live="polite">학습 {learning?.count('verb-pattern', item.id) ?? 0}회</p>}{item.enMeaning && <p lang="en" className="verb-secondary">{item.enMeaning}</p>}</div>
         <div className="flex flex-wrap gap-2"><button type="button" className="control border border-edge gap-2" aria-label={`${item.verb} ${label}`} title={`${item.verb} ${label}`} aria-pressed={active} disabled={!cardExamples.length} onClick={() => playback.playCard(cardExamples)}><Icon name={active && playback.state === 'playing' ? 'pause' : 'play'} /><span>{label}</span></button>
         {canManage && <><button className="control border border-edge" onClick={() => edit(item)}>수정</button><button className="control border border-edge" onClick={() => { playback.stop(); setEditor(null); setError(''); setDeleteTarget(item); }}>삭제</button></>}</div>
       </header>{item.description && <p className="mt-3 whitespace-pre-wrap">{item.description}</p>}{item.enDescription && <p lang="en" className="verb-secondary mt-2">{item.enDescription}</p>}

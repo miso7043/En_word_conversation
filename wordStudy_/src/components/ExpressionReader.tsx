@@ -1,3 +1,5 @@
+import { topicMinimum } from '../../shared/dashboard';
+import { useIdleCounts } from '../hooks/useIdleCounts';
 import { usePlayerKeyboard } from '../hooks/usePlayerKeyboard';
 import { playbackRate } from '../playback/keyboard.mjs';
 import { useEffect, useMemo, useState } from 'react';
@@ -14,12 +16,14 @@ export function ExpressionReader({ initialTopics, user, learning, settings, chan
   settings: Settings; changeSettings: (value: Settings) => void;
 }) {
   const [topics, setTopics] = useState(initialTopics ?? []);
-  const [topicId, setTopicId] = useState(initialTopics?.[0]?.id ?? '');
+  const [topicId, setTopicId] = useState('');
   const [showTranslation, setShowTranslation] = useState(true);
   const [loading, setLoading] = useState(!initialTopics);
   const [error, setError] = useState('');
   const [attempt, setAttempt] = useState(0);
-  const topic = topics.find(item => item.id === topicId) ?? topics[0];
+  const counts=useIdleCounts(learning);
+  const orderedTopics=useMemo(()=>[...topics].sort((a,b)=>topicMinimum(a.items.map(i=>i.id),id=>counts.items.find(r=>r.kind==='expression'&&r.id===id)?.studyCount??0)-topicMinimum(b.items.map(i=>i.id),id=>counts.items.find(r=>r.kind==='expression'&&r.id===id)?.studyCount??0)),[topics,counts.items]);
+  const topic = topics.find(item => item.id === topicId) ?? orderedTopics[0];
   const cards = useMemo(() => (topic?.items ?? []).map(item => ({ item, speech: expressionSpeech(item) })), [topic]);
   const speech = useMemo(() => cards.flatMap(card => card.speech), [cards]);
   const targets = useMemo(() => new Map(cards.flatMap(({ item, speech }) => speech.map((segment, index) => [segment.key, {
@@ -28,7 +32,8 @@ export function ExpressionReader({ initialTopics, user, learning, settings, chan
   const playback = useVerbPatternPlayback(speech, settings, (key, method) => {
     const found = targets.get(key);
     if (found) learning.heard(found.target, found.index, method);
-  }, ExpressionPlayer);
+  }, ExpressionPlayer, counts.active);
+  useEffect(()=>counts.sync(playback.state),[playback.state,learning.items]);
   usePlayerKeyboard({ toggle: playback.toggle, stop: playback.stop, move: playback.move,
     speed: direction => changeSettings({ ...settings, rate: playbackRate(settings.rate, direction) }) });
   const wakeStatus = useWakeLock(settings.wake && playback.state === 'playing');
@@ -41,6 +46,8 @@ export function ExpressionReader({ initialTopics, user, learning, settings, chan
       .finally(() => { if (!canceled) setLoading(false); });
     return () => { canceled = true; };
   }, [initialTopics, attempt]);
+  useEffect(()=>{const id=new URL(location.href).searchParams.get('material');if(id){const t=topics.find(t=>t.items.some(i=>i.id===id));if(t)setTopicId(t.id);}},[topics]);
+  useEffect(()=>{const id=new URL(location.href).searchParams.get('material');if(id)requestAnimationFrame(()=>document.querySelector(`[data-expression-id=${CSS.escape(id)}]`)?.scrollIntoView({block:'center'}));},[topic?.id]);
   function segmentButton(index: number, segments: typeof speech, text: string) {
     const segment = segments[index];
     return <button type="button" lang="en" className="expression-speech" aria-label={`영어 재생: ${text}`}
@@ -50,7 +57,7 @@ export function ExpressionReader({ initialTopics, user, learning, settings, chan
     <h1 className="text-2xl font-bold mb-4" lang="en">Natural English Expressions</h1>
     <div className="expression-toolbar">
       <label className="expression-topic">주제<select value={topic?.id ?? ''} onChange={event => { playback.stop(); setTopicId(event.target.value); }} disabled={!topics.length}>
-        {topics.map(item => <option key={item.id} value={item.id} lang="en">{item.title}</option>)}
+        {orderedTopics.map(item => <option key={item.id} value={item.id} lang="en">{item.title}</option>)}
       </select></label>
       <label className="flex gap-2 items-center"><input type="checkbox" checked={showTranslation} onChange={event => setShowTranslation(event.target.checked)} />한국어 해석 표시</label>
     </div>
@@ -65,7 +72,7 @@ export function ExpressionReader({ initialTopics, user, learning, settings, chan
         <header className="expression-card-header">
           <h3 className="text-xl font-bold">{segmentButton(0, speech, `${item.number}. ${item.title}`)}</h3>
           <div className="flex gap-3 items-center shrink-0">
-            {user && <span className="text-sm" aria-live="polite">학습 {learning.count('expression', item.id)}회</span>}
+            {user && learning.ready && <span className="text-sm" aria-live="polite">학습 {learning.count('expression', item.id)}회</span>}
             <button className="control border border-edge" aria-label={`${item.title} ${active ? playback.state === 'paused' ? '이어 듣기' : '일시정지' : '재생'}`} onClick={() => playback.playCard(speech)}>
               {active ? playback.state === 'paused' ? '이어 듣기' : '일시정지' : '표현 재생'}
             </button>

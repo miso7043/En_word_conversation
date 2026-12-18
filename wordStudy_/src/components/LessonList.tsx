@@ -36,13 +36,8 @@ export function LessonList({ search, onSearch, totalCount, lessons, checkedIds, 
           <span>전체 선택 {selectionCount}개</span>
         </div>
         <nav aria-label="대화 목록" className="lesson-list min-h-0 flex-1 space-y-2 overflow-y-auto p-1">
-          {lessons.map((lesson, index) => (
+          {lessons.map((lesson) => (
             <Fragment key={lesson.id}>
-              {canManage && lesson.memorized && (index === 0 || !lessons[index - 1].memorized) && (
-                <div role="separator" aria-label="Memorized" className="flex items-center gap-3 py-3 text-xs text-slate-400">
-                  <span className="h-px flex-1 bg-edge" /><span>Memorized</span><span className="h-px flex-1 bg-edge" />
-                </div>
-              )}
               <LessonListItem lesson={lesson} checked={checkedIds.has(lesson.id)} selected={selectedId === lesson.id}
                 canManage={canManage} memorizedPending={memorizedPending.has(lesson.id)}
                 onCheck={onCheck} onSelect={onSelect} onMemorized={onMemorized} />

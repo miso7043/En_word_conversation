@@ -3,7 +3,7 @@ import type { VerbPattern } from '../shared/verb-pattern';
 import type { Lesson } from '../shared/lesson';
 import type { NewsArticle } from '../shared/news';
 export type User = { sub: string; admin: boolean; csrf: string };
-export type StudyPage = 'dialogues' | 'sentences' | 'news' | 'verb-patterns' | 'expressions';
+export type StudyPage = 'dashboard' | 'dialogues' | 'sentences' | 'news' | 'verb-patterns' | 'expressions';
 export type PlaybackOrder = 'reverse' | 'forward';
 export type SelectionModifiers = { shiftKey: boolean; ctrlKey: boolean; metaKey: boolean };
 export type ImportResult = Record<'added' | 'updated' | 'unchanged' | 'skipped' | 'failed', string[]>;

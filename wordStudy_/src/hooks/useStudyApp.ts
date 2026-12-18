@@ -12,7 +12,7 @@ import { useLessonImport } from './useLessonImport';
 
 function pageFromAddress(): StudyPage {
   const tab = new URL(location.href).searchParams.get('tab');
-  return tab === 'news' || tab === 'sentences' || tab === 'verb-patterns' || tab === 'expressions' ? tab : 'dialogues';
+  return tab === 'dashboard' || tab === 'news' || tab === 'sentences' || tab === 'verb-patterns' || tab === 'expressions' ? tab : 'dialogues';
 }
 
 export function useStudyApp(initial: InitialStudyData = {}) {
@@ -45,13 +45,15 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     if (value === 'dialogues') url.searchParams.delete('tab');
     else url.searchParams.set('tab', value);
     url.searchParams.delete('article');
+    url.searchParams.delete('material');
     url.searchParams.delete('lesson');
     history.pushState(null, '', url);
     setAutoPlay(false);
     setPage(value);
   }
+  const [lessonsReady,setLessonsReady]=useState(false);
   const [lessons, setLessons] = useState<Lesson[]>(initial.lessons ?? []);
-  const orderedLessons = user?.admin ? [...lessons].sort((a, b) => Number(!!a.memorized) - Number(!!b.memorized)) : lessons;
+  const orderedLessons = lessons.map(lesson=>({...lesson,memorized:learning.memories.find(m=>m.id===lesson.id)?.memorized??false}));
   const [lessonSearch, setLessonSearch] = useState('');
   const searchTerm = lessonSearch.trim().toLocaleLowerCase();
   const visibleLessons = orderedLessons.filter(lesson => lesson.title.toLocaleLowerCase().includes(searchTerm));
@@ -115,11 +117,10 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   }
 
   async function toggleMemorized(id: string, memorized: boolean) {
-    if (!user?.admin) return;
+    if (!user || !learning.memoryReady) return;
     setMemorizedPending(items => new Set(items).add(id));
     try {
-      const result = await api<{ memorized: boolean }>('memorized', 'PUT', { id, memorized });
-      setLessons(items => items.map(item => item.id === id ? { ...item, memorized: result.memorized } : item));
+      await learning.changeMemory(id,memorized?'on':'off');
       setProgressError('');
     } catch {
       setProgressError('암기 상태를 저장하지 못했습니다. 서버 연결을 확인하세요.');
@@ -148,6 +149,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     }
     positions.current.clear();
     setLessons(data);
+    setLessonsReady(true);
     const stored = readSelection(scope);
     setCheckedIds(new Set(stored.filter(id => data.some(item => item.id === id))));
     setSession(value => value + 1);
@@ -161,6 +163,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   }, []);
   useEffect(() => {
     if (!authReady || (administration && !user?.admin)) return;
+    setLessonsReady(false);
     void reload().then(count => setStatus(count ? '' : '등록된 대화가 없습니다.'))
       .catch(() => setStatus('대화 목록을 불러올 수 없습니다. 서버 상태를 확인하세요.'));
   }, [authReady, scope]);
@@ -194,7 +197,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   return {
     administration, user, authReady, authEnabled, settings, changeSettings,
     sidebarCollapsed, setSidebarCollapsed, order, setOrder, page, setPage: changePage,
-    lessons, orderedLessons, visibleLessons, lessonSearch, setLessonSearch, memorizedPending, selected, session, autoPlay, setAutoPlay,
+    lessonsReady, lessons, orderedLessons, visibleLessons, lessonSearch, setLessonSearch, memorizedPending, selected, session, autoPlay, setAutoPlay,
     repeat, setRepeat, checkedIds, playlist, allChecked, status, setStatus, progressError, ...config,
     positions, checkLesson, checkAll, selectLesson, startSelected, playPreviousLesson,
     learning, toggleMemorized, deleteLesson, reload, save, ...imports,

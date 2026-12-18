@@ -1,3 +1,4 @@
+import { MemoryIcon } from './MemoryIcon';
 import type { LearningRecords } from '../hooks/useLearningRecords';
 import type { User } from '../types';
 import { RepeatControl } from './RepeatControl';
@@ -144,7 +145,7 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
     </select></label>
     {error && <p role="alert">{error}</p>}
     {notice && <p role="status">{notice}</p>}
-    {user && article && <p className="mt-3 text-sm" aria-live="polite">학습 {learning?.count('news', article.id) ?? 0}회</p>}
+    {user && learning?.ready && article && <p className="mt-3 text-sm" aria-live="polite">학습 {learning?.count('news', article.id) ?? 0}회</p>}
     <h1 id="news-title" ref={node => { if (playback.index === 0) current.current = node; }} className={playback.index === 0 && playback.state !== 'stopped' ? 'news-current' : ''} lang="en"><button type="button" className="news-title-play" title="제목부터 재생" disabled={!article} onClick={() => player.current?.click(0)}>{article?.title || '영어뉴스'}</button></h1>
     {visible && article?.kr_title && <p lang="ko" className="news-title-translation">{article.kr_title}</p>}
     {source && <a className="text-accent underline" href={source} target="_blank" rel="noopener noreferrer">{article?.source_label || '출처 보기'}</a>}
@@ -167,7 +168,7 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
     {visible && article && <div className="news-translations" lang="ko">{article.sentences.map((sentence, index) => <p key={index} className={`news-translation ${playback.index === index + 1 && playback.state !== 'stopped' ? 'news-current' : ''}`}>{sentence.ko}</p>)}</div>}
     {!!article?.vocabulary?.length && <section className="news-vocabulary" aria-label="뉴스 단어"><h2>Vocabulary</h2><dl>{article.vocabulary.map((item, index) => {
 
-      return <div key={index}><dt>{item.lesson_id ? <a href={`${appBaseUrl}?lesson=${encodeURIComponent(item.lesson_id)}`} target="_blank" rel="noopener noreferrer">{item.word}</a> : item.word}</dt><dd>{item.description}</dd></div>;
+      return <div key={index}><dt>{user && item.lesson_id && <>{learning?.memoryReady && learning.memories.some(m=>m.id===item.lesson_id&&m.memorized) && <span role="img" aria-label="기억 중"><MemoryIcon active /></span>}{learning?.ready && <span className="mr-2" aria-label={`학습 ${learning.count('dialogue',item.lesson_id)}회`}>{learning.count('dialogue',item.lesson_id)}</span>}</>}{item.lesson_id ? <a href={`${appBaseUrl}?lesson=${encodeURIComponent(item.lesson_id)}`} target="_blank" rel="noopener noreferrer">{item.word}</a> : item.word}</dt><dd>{item.description}</dd></div>;
     })}</dl></section>}
     <footer ref={controls} className="news-controls" aria-label="뉴스 재생" aria-keyshortcuts="Space Escape ArrowUp ArrowDown ArrowLeft ArrowRight">
       <div className="news-control-row">

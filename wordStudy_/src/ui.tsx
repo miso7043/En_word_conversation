@@ -1,9 +1,11 @@
 import { createPortal } from 'react-dom';
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react';
 
-export type IconName = 'repeat' | 'play' | 'pause' | 'stop' | 'next' | 'up' | 'down' | 'settings' | 'list' | 'news' | 'chat' | 'read' | 'patterns' | 'close' | 'collapse' | 'expand';
+export type IconName = 'brain' | 'chart' | 'repeat' | 'play' | 'pause' | 'stop' | 'next' | 'up' | 'down' | 'settings' | 'list' | 'news' | 'chat' | 'read' | 'patterns' | 'close' | 'collapse' | 'expand';
 export function Icon({ name }: { name: IconName }) {
   const paths: Record<IconName, ReactNode> = {
+    chart: <><path d="M3 3v18h18M7 17v-5M12 17V7M17 17V4" /></>,
+    brain: <><path d="M12 5c-3-5-8-1-7 2-4 1-4 7-1 8-1 5 5 8 8 4 3 4 9 1 8-4 3-1 3-7-1-8 1-3-4-7-7-2Zm0 0v14M5 7l3 2M4 15l4-2M19 7l-3 2M20 15l-4-2" /></>,
     repeat: <><path d="m17 2 4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4m14-1v2a3 3 0 0 1-3 3H3" /></>,
     play: <path d="m8 5 11 7-11 7Z" fill="currentColor" stroke="none" />,
     pause: <><path d="M8 5v14M16 5v14" strokeWidth="4" /></>,

@@ -7,7 +7,7 @@ const first = (value: string | string[] | undefined) => Array.isArray(value) ? v
 async function initialData(searchParams: Props['searchParams']) {
   const query = await searchParams;
   const tab = first(query.tab);
-  const page: StudyPage = tab === 'news' || tab === 'sentences' || tab === 'verb-patterns' || tab === 'expressions' ? tab : 'dialogues';
+  const page: StudyPage = tab === 'dashboard' || tab === 'news' || tab === 'sentences' || tab === 'verb-patterns' || tab === 'expressions' ? tab : 'dialogues';
   return loadPublicStudy(page, first(query.lesson), first(query.article));
 }
 export async function generateMetadata({ searchParams }: Props) {

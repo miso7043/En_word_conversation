@@ -1,12 +1,20 @@
+import type { MemoryRecord } from '../../shared/dashboard';
 import { useEffect, useRef, useState } from 'react';
 import { studyKey, type SentenceHeard, type StudySummary } from '../../shared/learning-record';
 import type { User } from '../types';
 import { api, ApiError } from '../api';
 import { emptyLearningState, hearSentence, restoreLearningState, type LearningState } from '../learning-coverage';
-export type LearningRecords = { heard: SentenceHeard; count: (kind:StudySummary['kind'],id:string)=>number; error:string; retry:()=>void };
+export type LearningRecords = { heard: SentenceHeard; count: (kind:StudySummary['kind'],id:string)=>number; error:string; ready:boolean; items:StudySummary[]; memories:MemoryRecord[]; memoryReady:boolean; memoryError:string; refreshMemory:()=>Promise<void>; changeMemory:(id:string,action:'on'|'off'|'remember')=>Promise<void>; retry:()=>void };
 export function useLearningRecords(user: User|null): LearningRecords {
   const [records,setRecords]=useState<{owner:string;items:StudySummary[]}>({owner:'',items:[]});
   const [error,setError]=useState('');
+  const [ready,setReady]=useState(false);
+  const [memoryState,setMemoryState]=useState<{owner:string;items:MemoryRecord[]}>({owner:'',items:[]});
+  const [memoryReady,setMemoryReady]=useState(false);
+  const [memoryError,setMemoryError]=useState('');
+  async function refreshMemory(){const id=owner;if(!id)return;try{const items=await api<MemoryRecord[]>('memory');if(activeOwner.current===id){setMemoryState({owner:id,items});setMemoryReady(true);setMemoryError('');}}catch{if(activeOwner.current===id)setMemoryError('기억 상태를 불러오지 못했습니다.');}}
+  async function changeMemory(id:string,action:'on'|'off'|'remember'){const current=owner;const item=await api<MemoryRecord>('memory','PUT',{id,action});if(activeOwner.current===current)setMemoryState(previous=>({owner:current,items:[...(previous.owner===current?previous.items:[]).filter(m=>m.id!==id),item]}));}
+
   const owner=user?.sub??'';
   const scope=useRef({owner:'',state:emptyLearningState()});
   const activeOwner=useRef(owner);activeOwner.current=owner;
@@ -48,16 +56,17 @@ export function useLearningRecords(user: User|null): LearningRecords {
     if(!id)return;
     try{
       const items=await api<StudySummary[]>('study-records');
-      if(activeOwner.current===id)setRecords(previous=>{
+      if(activeOwner.current===id){setReady(true);setRecords(previous=>{
         const merged=new Map(items.map(r=>[studyKey(r.kind,r.id),r]));
         if(previous.owner===id)for(const r of previous.items){const key=studyKey(r.kind,r.id);if(r.studyCount>(merged.get(key)?.studyCount??0))merged.set(key,r);}
         return {owner:id,items:[...merged.values()]};
-      });
+      });}
     }catch{if(activeOwner.current===id)setError('개인 학습 횟수를 불러오지 못했습니다.');}
   }
 
   useEffect(()=>{
-    setError('');setRecords({owner,items:[]});
+    setError('');setReady(false);setMemoryReady(false);setMemoryError('');setMemoryState({owner,items:[]});setRecords({owner,items:[]});
+    void refreshMemory();
     let state=emptyLearningState();
     if(owner){try{state=restoreLearningState(localStorage.getItem(storageKey(owner)));}catch{/* 저장소 비활성 시 메모리 상태 사용 */}}
     scope.current={owner,state};
@@ -75,5 +84,5 @@ export function useLearningRecords(user: User|null): LearningRecords {
     },()=>new Date().toISOString());
     save(owner,scope.current.state);void flush();
   };
-  return {heard,count:(kind,id)=>records.owner===owner?records.items.find(r=>r.kind===kind&&r.id===id)?.studyCount??0:0,error,retry:()=>{setError('');void refresh();void flush();}};
+  return {heard,ready:ready&&records.owner===owner,items:records.owner===owner?records.items:[],memories:memoryState.owner===owner?memoryState.items:[],memoryReady:memoryReady&&memoryState.owner===owner,memoryError,refreshMemory,changeMemory,count:(kind,id)=>records.owner===owner?records.items.find(r=>r.kind===kind&&r.id===id)?.studyCount??0:0,error,retry:()=>{setError('');void refresh();void refreshMemory();void flush();}};
 }

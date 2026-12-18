@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { VerbPatternPlayer, type VerbExample } from '../verb-patterns/player.mjs';
 import { isVoiceSelected } from '../playback/voices';
 import type { Settings } from '../study';
-export function useVerbPatternPlayback(examples: VerbExample[], settings: Settings, onExampleEnd?: (key: string, method: 'single' | 'continuous') => void, PlayerClass: typeof VerbPatternPlayer = VerbPatternPlayer) {
+export function useVerbPatternPlayback(examples: VerbExample[], settings: Settings, onExampleEnd?: (key: string, method: 'single' | 'continuous') => void, PlayerClass: typeof VerbPatternPlayer = VerbPatternPlayer, activity?: { current: boolean }) {
   const readerRef = useRef<HTMLElement>(null);
   const heard = useRef(onExampleEnd); heard.current = onExampleEnd;
   const player = useRef<VerbPatternPlayer | null>(null);
@@ -10,12 +10,14 @@ export function useVerbPatternPlayback(examples: VerbExample[], settings: Settin
   const [snapshot, setSnapshot] = useState({ state: 'stopped', key: '', scope: 'all', message: '' });
   useEffect(() => {
     const p = new PlayerClass(window.speechSynthesis, text => new SpeechSynthesisUtterance(text), (value, message) => {
+      // 학습 기록 응답과 재생 시작이 같은 렌더에 도착해도 순서를 고정한다.
+      if (activity) activity.current = value.state !== 'stopped';
       setSnapshot({ state: value.state, key: value.key, scope: value.scope, message });
     }, (key, method) => heard.current?.(key, method));
     player.current = p;
     const stop = () => p.stop(); window.addEventListener('pagehide', stop);
     return () => { p.cancel(); player.current = null; window.removeEventListener('pagehide', stop); };
-  }, [PlayerClass]);
+  }, [PlayerClass, activity]);
   useEffect(() => { player.current?.load(examples); }, [examples]);
   useEffect(() => { if (player.current) player.current.engine.rate = settings.rate; }, [settings.rate]);
   useEffect(() => {

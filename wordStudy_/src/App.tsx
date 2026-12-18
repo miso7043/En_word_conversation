@@ -1,3 +1,6 @@
+import { StudyDashboard } from './components/StudyDashboard';
+import { useEffect, useState } from 'react';
+import type { StudyKind } from '../shared/learning-record';
 import { ExpressionReader } from './components/ExpressionReader';
 import { VerbPatternReader } from './components/VerbPatternReader';
 import { AdminConfigNotice } from './components/AdminConfigNotice';
@@ -17,11 +20,19 @@ import { ImportSummary } from './components/ImportSummary';
 
 export function App({ initial = {} }: { initial?: InitialStudyData }) {
   const app = useStudyApp(initial);
+  const [dashboard,setDashboard]=useState(false);
+  useEffect(()=>setDashboard(false),[app.page]);
+  const kind=({dialogues:'dialogue',news:'news','verb-patterns':'verb-pattern',expressions:'expression'} as const)[app.page as 'dialogues'|'news'|'verb-patterns'|'expressions'];
+  function openMaterial(kind:StudyKind,id:string){
+    if(kind==='dialogue'){app.setPage('dialogues');app.selectLesson(id);setDashboard(false);return;}
+    const tab=kind==='verb-pattern'?'verb-patterns':kind==='expression'?'expressions':'news';
+    const url=new URL(location.href);url.search='';url.searchParams.set('tab',tab);if(kind==='news')url.searchParams.set('article',id);else url.searchParams.set('material',id);location.assign(url);
+  }
   const picker = useRef<HTMLDialogElement>(null);
   const { page, selected, settings, changeSettings } = app;
   const listProps: LessonListProps = {
     lessons: app.visibleLessons, search: app.lessonSearch, onSearch: app.setLessonSearch, totalCount: app.lessons.length, checkedIds: app.checkedIds, selectedId: selected?.id,
-    selectionCount: app.playlist.length, allChecked: app.allChecked, canManage: !!app.user?.admin,
+    selectionCount: app.playlist.length, allChecked: app.allChecked, canManage: !!app.user && app.learning.memoryReady,
     memorizedPending: app.memorizedPending, onCheck: app.checkLesson, onCheckAll: app.checkAll,
     onSelect: id => { app.selectLesson(id); picker.current?.close(); },
     onMemorized: app.toggleMemorized, status: app.status, progressError: app.progressError,
@@ -36,12 +47,15 @@ export function App({ initial = {} }: { initial?: InitialStudyData }) {
     <div className={`mx-auto max-w-6xl ${page === 'news' ? 'news-layout' : ''}`}>
       {configNotice}
       {app.learning.error && <div role="alert" className="p-4">{app.learning.error}<button className="control border border-edge ml-2" onClick={app.learning.retry}>학습 기록 재시도</button></div>}
+      {app.learning.memoryError && <div role="alert" className="p-4">{app.learning.memoryError}<button className="control border border-edge ml-2" onClick={()=>void app.learning.refreshMemory()}>기억 상태 재시도</button></div>}
       <StudyHeader page={page}
         onOpenPicker={() => picker.current?.showModal()} onChangePage={value => {
-          app.setAutoPlay(false); app.setPage(value); window.scrollTo(0, 0);
+          setDashboard(false); app.setAutoPlay(false); app.setPage(value); window.scrollTo(0, 0);
         }} />
+      {kind && <nav aria-label="표시 방식" className="flex gap-2 p-4"><button className="control border border-edge" aria-pressed={!dashboard} onClick={()=>setDashboard(false)}>학습</button><button className="control border border-edge" aria-pressed={dashboard} onClick={()=>{app.setAutoPlay(false);setDashboard(true);}}>대시보드</button></nav>}
+      {(page==='dashboard'||dashboard)&&<StudyDashboard key={`${app.user?.sub}:${page}`} userId={app.user?.sub} kind={page==='dashboard'?undefined:kind} learning={app.learning} lessons={app.lessons} lessonsReady={app.lessonsReady} lessonError={app.status.includes('불러올 수 없습니다')?app.status:''} retryLessons={()=>void app.reload().catch(()=>app.setStatus('대화 목록을 불러올 수 없습니다. 다시 시도해 주세요.'))} onOpen={openMaterial}/>}
       {page === 'dialogues' && (app.status || app.progressError) && <p role="status" className="mobile-message px-4 text-sm text-slate-300">{app.progressError || app.status}</p>}
-      <div className={`study-layout ${page === 'dialogues' ? `has-lessons ${app.sidebarCollapsed ? 'sidebar-collapsed' : ''}` : 'reader-layout'}`}>
+      {!dashboard && page!=='dashboard' && <div className={`study-layout ${page === 'dialogues' ? `has-lessons ${app.sidebarCollapsed ? 'sidebar-collapsed' : ''}` : 'reader-layout'}`}>
         {page === 'dialogues' && <LessonSidebar sidebarCollapsed={app.sidebarCollapsed}
           onToggle={() => app.setSidebarCollapsed(value => !value)}><LessonList {...listProps} /></LessonSidebar>}
         <LessonPicker dialogRef={picker}>{page === 'dialogues' && <LessonList {...listProps} />}</LessonPicker>
@@ -56,11 +70,11 @@ export function App({ initial = {} }: { initial?: InitialStudyData }) {
             startSelected={app.startSelected} repeat={app.repeat} changeRepeat={app.setRepeat}
             selectionCount={app.playlist.length} order={app.order} changeOrder={app.setOrder}
             settings={settings} changeSettings={changeSettings} autoPlay={app.autoPlay}
-            onComplete={app.playPreviousLesson} showStudyCount={!!app.user}
+            onComplete={app.playPreviousLesson} showStudyCount={!!app.user && app.learning.ready}
             onSentenceHeard={app.user ? (index, method) => app.learning.heard({ kind: 'dialogue', id: selected.id, version: selected.revision ?? '', sentenceCount: selected.conversations.reduce((count, group) => count + group.lines.length, 0) }, index, method) : undefined}
             save={position => app.save(selected.id, position)} /> : <main className="lesson-content min-w-0 px-4 py-6 sm:px-8"><h2 id="lesson-title" className="text-3xl font-bold">{selected.title}</h2></main>)}
         </div>
-      </div>
+      </div>}
     </div>
   );
 }

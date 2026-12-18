@@ -1,3 +1,4 @@
+import { MemoryIcon } from './MemoryIcon';
 import type { Lesson } from '../../shared/lesson';
 import type { SelectionModifiers } from '../types';
 
@@ -25,13 +26,8 @@ export function LessonListItem({ lesson, checked, selected, canManage, memorized
         {lesson.title}
         {lesson.date && <span className="mt-1 block text-xs text-slate-400">{dateFormat.format(new Date(lesson.date))}</span>}
       </button>
-      {canManage && <label className="flex shrink-0 flex-col items-center gap-1 py-2 text-[10px]">
-        <input type="checkbox" className="h-4 w-4 accent-sky-400"
-          aria-label={`${lesson.title} Memorized`} checked={!!lesson.memorized}
-          disabled={memorizedPending}
-          onChange={event => { void onMemorized(lesson.id, event.target.checked); }} />
-        Memorized
-      </label>}
+      {canManage && <button type="button" className="icon-button border border-edge" aria-label={`${lesson.title}: ${lesson.memorized?'기억 중, 해제':'기억하기'}`} title={lesson.memorized?'기억 중':'기억하기'} aria-pressed={!!lesson.memorized} disabled={memorizedPending}
+        onClick={()=>void onMemorized(lesson.id,!lesson.memorized)}><MemoryIcon active={!!lesson.memorized} /></button>}
     </div>
   );
 }

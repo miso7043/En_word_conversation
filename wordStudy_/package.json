@@ -24,7 +24,9 @@
     "verify:history:browser": "node --experimental-transform-types scripts/verify-learning-history-browser.mjs",
     "verify:expressions": "node --experimental-transform-types scripts/verify-expressions.mjs",
     "verify:expressions:api": "node --experimental-transform-types scripts/verify-expressions-api.mjs",
-    "verify:expressions:browser": "node --experimental-transform-types scripts/verify-expressions-browser.mjs"
+    "verify:expressions:browser": "node --experimental-transform-types scripts/verify-expressions-browser.mjs",
+    "verify:dashboard": "node --experimental-transform-types scripts/verify-dashboard.mjs",
+    "verify:dashboard:browser": "node --experimental-transform-types scripts/verify-dashboard-browser.mjs"
   },
   "dependencies": {
     "drizzle-orm": "0.45.4",
