@@ -1,0 +1,101 @@
+{
+  "title": "commit",
+  "description": [
+    "\"전념하다\", \"약속하다\", \"저지르다\"라는 뜻의 동사입니다.",
+    "어떤 일이나 목표에 진지하게 헌신할 때, 범죄나 실수를 저지를 때, 개발에서 변경사항을 확정할 때 두루 쓰입니다.",
+    "commit to는 '전념하다/헌신하다'로 promise보다 실행 의지와 책임이 강하고, commit a crime/mistake처럼 부정적인 행동과 함께 쓰이면 '저지르다'가 됩니다. 그 밖에 commit to memory(외우다), commit someone to prison(수감하다), commit funds(자금을 할당하다)도 자주 쓰입니다.",
+    "예: \"I’m fully committed to this project.\" (저는 이 프로젝트에 완전히 전념하고 있어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "새 프로젝트에 전념할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are you sure you can handle this new project?", "meaning": "이번 새 프로젝트, 정말 감당할 수 있겠어요?" },
+        { "speaker": "B", "text": "Yes, I’m fully committed to making it work.", "meaning": "네, 성공시키는 데 완전히 전념하고 있어요." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "영어 공부 결심을 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What’s your New Year’s resolution?", "meaning": "새해 목표가 뭐야?" },
+        { "speaker": "B", "text": "I’ve committed to studying English every single day.", "meaning": "하루도 빠짐없이 매일 영어 공부하기로 마음먹었어." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "가족에 대한 헌신을 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did you turn down the job overseas?", "meaning": "왜 해외 일자리를 거절했어요?" },
+        { "speaker": "B", "text": "Because I’m committed to my family, and I don’t want to leave them.", "meaning": "저는 가족에게 헌신적이라서, 가족을 떠나고 싶지 않았거든요." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "뉴스에서 범죄 소식을 전할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What happened on the news last night?", "meaning": "어젯밤 뉴스에 무슨 일 있었어?" },
+        { "speaker": "B", "text": "A man committed a serious crime downtown and was arrested.", "meaning": "한 남자가 시내에서 중대한 범죄를 저질러서 체포됐대." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "직장에서 실수를 했을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is the report full of errors?", "meaning": "보고서가 왜 이렇게 오류투성이죠?" },
+        { "speaker": "B", "text": "I’m so sorry. I committed a careless mistake when I copied the data.", "meaning": "정말 죄송합니다. 데이터를 옮기다가 부주의한 실수를 저질렀어요." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "시험 전에 내용을 외울 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How are you going to remember all these formulas?", "meaning": "이 공식들을 다 어떻게 기억할 거야?" },
+        { "speaker": "B", "text": "I’m going to commit them to memory tonight.", "meaning": "오늘 밤에 전부 외워 버릴 거야." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "재판 결과를 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What did the judge decide in the end?", "meaning": "판사가 결국 어떻게 판결했어?" },
+        { "speaker": "B", "text": "He was committed to prison for ten years.", "meaning": "그는 10년간 감옥에 보내졌어." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "회사 예산을 배정할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is the company going to invest in the smart farm idea?", "meaning": "회사가 그 스마트팜 아이디어에 투자할까요?" },
+        { "speaker": "B", "text": "Yes, they’ve committed two million dollars to the project.", "meaning": "네, 그 프로젝트에 200만 달러를 할당하기로 했어요." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "개발자가 코드 변경사항을 저장할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did you push your changes to the server yet?", "meaning": "변경사항 서버에 푸시했어요?" },
+        { "speaker": "B", "text": "Not yet. Let me commit the changes first.", "meaning": "아직요. 먼저 변경사항부터 커밋할게요." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "관계에서 확신이 없을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Do you want to move in together?", "meaning": "우리 같이 살래?" },
+        { "speaker": "B", "text": "I love you, but I’m not ready to commit yet.", "meaning": "사랑하지만, 아직 진지하게 약속할 준비는 안 됐어." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "title": "Sympathy, Empathy, Compassion",
+  "description": [
+    "세 단어는 모두 남의 어려움에 마음을 쓰는 것을 말하지만, 상대에게 다가가는 방식과 깊이가 다릅니다. 한눈에 비교하면 Sympathy는 '안됐다', Empathy는 '네 마음을 알겠어', Compassion은 '내가 도와줄게'에 가깝습니다.",
+    "[Sympathy: 동정, 위로, 조의] 상대의 불행을 밖에서 바라보며 안타깝게 여기는 마음입니다. 상대의 감정을 똑같이 느끼지 않아도 됩니다. 그리스어 어원은 '함께(syn)'와 '감정·고통(pathos)'입니다. 조의를 표할 때 자주 쓰며, 'sympathy card'는 조문·위로 카드입니다. 'have sympathy for'는 '~를 안쓰럽게 여기다', 'be in sympathy with'는 '~에 동의·지지하다'라는 뜻입니다. 형용사는 sympathetic(동정적인, 호의적인)입니다.",
+    "[Empathy: 공감, 감정이입] 상대의 입장에 서서 그 감정을 이해하고 함께 느끼는 능력입니다. 상대의 생각에 동의하지 않아도 공감할 수 있습니다. 접두사 em-은 '안으로'라는 뜻이어서, 상대의 감정 안으로 들어간다고 기억하면 좋습니다. 'show empathy', 'feel empathy for'로 씁니다. 형용사는 empathetic 또는 empathic, 동사는 empathize with입니다. [Compassion: 연민, 자비] 상대의 고통을 알아차리고 덜어 주고 싶어 하는 마음입니다. 실제 도움이나 너그러운 행동으로 이어지는 점이 특징입니다. 라틴어 어원은 '함께(com)'와 '괴로워하다(pati)'입니다. 'show compassion', 'act of compassion'으로 쓰며 종교·윤리의 '자비'도 뜻합니다. 형용사는 compassionate입니다. [주의] 일상에서는 세 단어가 겹쳐 쓰이기도 합니다. 또 sympathy는 상황에 따라 거리를 둔 동정처럼 들릴 수 있습니다.",
+    "예: 친구가 직장을 잃었을 때 \"I'm so sorry to hear that.\"(안타까워)는 sympathy, \"That must feel scary.\"(정말 막막하겠다)는 empathy, \"Let me help you with your résumé.\"(이력서 쓰는 거 도와줄게)는 compassion에 가깝습니다."
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "[Sympathy] 동료의 가족상 소식을 들었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My grandfather passed away over the weekend.",
+          "meaning": "주말에 할아버지가 돌아가셨어요."
+        },
+        {
+          "speaker": "B",
+          "text": "I’m so sorry. You have my deepest sympathy.",
+          "meaning": "정말 유감이에요. 깊은 애도를 표합니다."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "[Sympathy] 감기에 걸린 친구를 볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I’ve had this awful cold for a week.",
+          "meaning": "일주일째 지독한 감기에 걸려 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "You poor thing. You have all my sympathy.",
+          "meaning": "저런, 안됐다. 정말 고생이 많네."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "[Sympathy] 위로 카드를 준비할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you buying a card?",
+          "meaning": "카드는 왜 사?"
+        },
+        {
+          "speaker": "B",
+          "text": "It’s a sympathy card for our neighbor. She just lost her dog.",
+          "meaning": "이웃에게 줄 위로 카드야. 얼마 전에 개를 잃었거든."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "[Empathy] 비슷한 경험이 있을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I was so embarrassed when I froze during my presentation.",
+          "meaning": "발표하다가 머릿속이 하얘져서 정말 창피했어."
+        },
+        {
+          "speaker": "B",
+          "text": "I know that feeling. Your heart races and you just want to disappear.",
+          "meaning": "그 기분 알아. 심장이 마구 뛰고 그냥 사라지고 싶지."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "[Empathy] 좋은 상담자를 칭찬할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do you like talking to Mina so much?",
+          "meaning": "왜 그렇게 미나랑 이야기하는 걸 좋아해?"
+        },
+        {
+          "speaker": "B",
+          "text": "She has real empathy. She understands how I feel without judging me.",
+          "meaning": "공감 능력이 정말 좋아. 판단하지 않고 내 기분을 이해해 줘."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "[Empathy] 고객 응대를 논의할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "That customer was really rude to me.",
+          "meaning": "그 손님이 저한테 정말 무례했어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Try to show some empathy. Imagine waiting two hours for your order.",
+          "meaning": "입장을 헤아려 보세요. 주문을 두 시간 기다렸다고 생각해 봐요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "[Compassion] 어려운 이웃을 도울 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Mr. Kim can’t cook since he broke his arm.",
+          "meaning": "김 씨 아저씨가 팔이 부러져서 요리를 못 하신대."
+        },
+        {
+          "speaker": "B",
+          "text": "Let’s take turns bringing him dinner.",
+          "meaning": "우리가 번갈아 가며 저녁을 가져다드리자."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "[Compassion] 간호사를 칭찬할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The nurse stayed with my mom even after her shift ended.",
+          "meaning": "그 간호사분은 근무가 끝난 뒤에도 엄마 곁에 있어 주셨어."
+        },
+        {
+          "speaker": "B",
+          "text": "What an act of compassion.",
+          "meaning": "정말 따뜻한 마음에서 나온 행동이네."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "[Compassion] 실수한 사람을 대할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "He made a serious mistake. Should we just let him go?",
+          "meaning": "그 사람이 큰 실수를 했어요. 그냥 내보내야 할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let’s show some compassion and help him fix it.",
+          "meaning": "너그럽게 대하고 바로잡도록 도와줍시다."
+        }
+      ]
+    }
+  ]
+}

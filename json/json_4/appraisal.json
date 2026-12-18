@@ -1,0 +1,181 @@
+{
+  "title": "appraisal",
+  "description": [
+    "\"평가\", \"감정\"이라는 뜻의 명사입니다.",
+    "부동산이나 보석의 값을 감정할 때, 또는 직원의 업무 성과를 평가할 때 씁니다.",
+    "performance appraisal은 인사 평가를 뜻하며, 동사형은 appraise입니다.",
+    "예: \"I have my appraisal next week.\" (다음 주에 인사 평가가 있어.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "인사 평가를 앞두고 있을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You look nervous. What’s going on?",
+          "meaning": "긴장돼 보이네. 무슨 일 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I have my annual appraisal this afternoon.",
+          "meaning": "오늘 오후에 연례 인사 평가가 있거든."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "집을 팔기 전에",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you putting the house on the market soon?",
+          "meaning": "집을 곧 내놓을 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "First we need to get an appraisal.",
+          "meaning": "먼저 감정 평가를 받아야 해."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "오래된 반지의 가치를 알아볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is your grandmother’s ring worth a lot?",
+          "meaning": "할머니 반지가 값이 많이 나가?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’m not sure. I’m taking it in for an appraisal.",
+          "meaning": "잘 모르겠어. 감정을 맡기려고."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "평가 면담 결과를 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did your appraisal go?",
+          "meaning": "평가 면담은 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Really well. My boss said I’d made great progress.",
+          "meaning": "아주 잘 됐어. 상사가 내가 많이 발전했대."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "대출 심사 상황을 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Has the bank approved your loan yet?",
+          "meaning": "은행에서 대출은 승인해 줬어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet. The appraisal came in lower than we expected.",
+          "meaning": "아직. 감정가가 예상보다 낮게 나왔어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "계획에 대한 냉정한 판단을 부탁할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What do you want me to do with this business plan?",
+          "meaning": "이 사업 계획서를 어떻게 해 드릴까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I need an honest appraisal of its strengths and weaknesses.",
+          "meaning": "장단점을 솔직하게 평가해 주세요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "평가 자료를 준비할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you going through all your old emails?",
+          "meaning": "왜 예전 이메일을 다 뒤지고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’m gathering examples of my work for my performance appraisal.",
+          "meaning": "업무 평가에 쓸 성과 사례를 모으는 중이야."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "골동품 감정 비용을 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much do you charge for an appraisal?",
+          "meaning": "감정 비용은 얼마인가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "It’s fifty dollars per item.",
+          "meaning": "물건 하나당 50달러입니다."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "보험에 가입할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I insure this painting?",
+          "meaning": "이 그림에 보험을 들 수 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, but we’ll need a written appraisal first.",
+          "meaning": "네, 다만 먼저 서면 감정서가 필요합니다."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "상황 판단에 동의할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I think we underestimated how long this would take.",
+          "meaning": "이 일이 얼마나 걸릴지 우리가 너무 적게 잡은 것 같아."
+        },
+        {
+          "speaker": "B",
+          "text": "That’s a fair appraisal of the situation.",
+          "meaning": "상황을 제대로 본 거야."
+        }
+      ]
+    }
+  ]
+}

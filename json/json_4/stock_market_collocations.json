@@ -1,0 +1,997 @@
+{
+  "title": "stock market collocations",
+  "description": [
+    "\"주문\", \"가격 움직임\", \"시장 분위기\" 등 주식 시장에서 자주 쓰는 단어와 연어(collocation) 모음입니다.",
+    "증시 뉴스를 읽거나 투자·매매 이야기를 할 때 씁니다.",
+    "각 표현은 대화 2개씩이며, 빗금(/)으로 묶은 항목은 함께 익히면 좋은 관련 표현입니다.",
+    "예: \"The index hit a record high.\" (지수가 사상 최고치를 기록했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "place an order (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I want to place an order for some shares.",
+          "meaning": "주식 매수 주문을 넣고 싶어."
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. How many shares do you want?",
+          "meaning": "좋아. 몇 주 사려고?"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "place an order (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you place the order before the market closed?",
+          "meaning": "장 마감 전에 주문 넣었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I placed it just in time.",
+          "meaning": "응, 아슬아슬하게 넣었어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "fill an order (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Has my order been filled?",
+          "meaning": "내 주문 체결됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Only half of it has been filled so far.",
+          "meaning": "지금까지 절반만 체결됐어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "fill an order (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why didn’t the broker fill your order?",
+          "meaning": "왜 주문이 체결되지 않았어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The price never reached my target.",
+          "meaning": "가격이 내가 정한 값까지 안 왔거든."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "market order / limit order (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should I use a market order?",
+          "meaning": "시장가 주문을 써야 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Only if you need to buy right away.",
+          "meaning": "당장 사야 할 때만 그렇게 해."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "market order / limit order (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The price is jumping around a lot today.",
+          "meaning": "오늘 가격이 많이 출렁이네."
+        },
+        {
+          "speaker": "B",
+          "text": "Then set a limit order so you don’t overpay.",
+          "meaning": "그럼 비싸게 사지 않도록 지정가 주문을 걸어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "buy the dip (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The stock dropped eight percent today.",
+          "meaning": "그 주식 오늘 8% 떨어졌어."
+        },
+        {
+          "speaker": "B",
+          "text": "I’m going to buy the dip.",
+          "meaning": "저가 매수할 거야."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "buy the dip (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did you buy more shares yesterday?",
+          "meaning": "어제 왜 주식을 더 샀어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I bought the dip, but it kept falling.",
+          "meaning": "저점이라고 생각해서 샀는데 계속 떨어졌어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "take profits (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My stock is up forty percent!",
+          "meaning": "내 주식이 40% 올랐어!"
+        },
+        {
+          "speaker": "B",
+          "text": "Maybe it’s time to take some profits.",
+          "meaning": "일부는 차익 실현할 때인 것 같아."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "take profits (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the market falling after such a strong week?",
+          "meaning": "지난주에 그렇게 강했는데 왜 떨어지지?"
+        },
+        {
+          "speaker": "B",
+          "text": "Investors are taking profits.",
+          "meaning": "투자자들이 차익을 실현하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "cut one’s losses (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I’m still hoping it will bounce back.",
+          "meaning": "난 아직 반등하길 기대하고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "I’d cut your losses before it gets worse.",
+          "meaning": "나라면 더 나빠지기 전에 손절하겠어."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "cut one’s losses (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What happened to your biotech shares?",
+          "meaning": "네 바이오 주식은 어떻게 됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I cut my losses and sold them all.",
+          "meaning": "손절하고 전부 팔았어."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "shares surge / soar (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did shares surge this morning?",
+          "meaning": "오늘 아침에 주가가 왜 급등했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The company announced a huge contract.",
+          "meaning": "회사가 대형 계약을 발표했어."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "shares surge / soar (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you see the chip maker’s stock?",
+          "meaning": "그 반도체 회사 주식 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, its shares soared after the earnings beat.",
+          "meaning": "응, 예상을 뛰어넘는 실적이 나온 뒤 주가가 치솟았더라."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "shares plunge / tumble (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What happened to the airline stock?",
+          "meaning": "항공주에 무슨 일이 있었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Its shares plunged when oil prices spiked.",
+          "meaning": "유가가 급등하면서 주가가 폭락했어."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "shares plunge / tumble (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You look worried. Is it the market?",
+          "meaning": "걱정 있어 보이네. 주식 때문이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, tech shares tumbled overnight.",
+          "meaning": "응, 밤사이에 기술주가 급락했어."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "hit a record high (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the index still climbing?",
+          "meaning": "지수가 아직도 오르고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It just hit a record high.",
+          "meaning": "방금 사상 최고치를 기록했어."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "hit a record high (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should I buy now that it’s hit a record high?",
+          "meaning": "최고가를 찍었는데 지금 사야 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’d be careful about chasing it.",
+          "meaning": "추격 매수는 조심하는 게 좋겠어."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "rally / rebound (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The market is up again today.",
+          "meaning": "오늘도 시장이 올랐네."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, this rally has lasted three weeks.",
+          "meaning": "응, 이번 상승세가 3주째야."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "rally / rebound (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think the stock will rebound?",
+          "meaning": "그 주식이 반등할 것 같아?"
+        },
+        {
+          "speaker": "B",
+          "text": "It could, if the next earnings are solid.",
+          "meaning": "다음 실적이 탄탄하면 그럴 수 있어."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "market correction (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The market is down ten percent from its peak.",
+          "meaning": "시장이 고점보다 10% 빠졌어."
+        },
+        {
+          "speaker": "B",
+          "text": "That’s what people call a market correction.",
+          "meaning": "그런 걸 시장 조정이라고 해."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "market correction (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you worried about a market correction?",
+          "meaning": "시장 조정이 올까 봐 걱정돼?"
+        },
+        {
+          "speaker": "B",
+          "text": "A little, so I’m holding more cash.",
+          "meaning": "조금. 그래서 현금 비중을 늘렸어."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "close higher / lower (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did the market do today?",
+          "meaning": "오늘 장은 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It closed higher, led by bank stocks.",
+          "meaning": "은행주가 이끌면서 상승 마감했어."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "close higher / lower (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the index recover in the afternoon?",
+          "meaning": "지수가 오후에 회복했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it closed lower for the third day.",
+          "meaning": "아니, 사흘 연속 하락 마감했어."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "title": "bull market / bear market (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Everything I buy seems to go up.",
+          "meaning": "사는 것마다 오르는 것 같아."
+        },
+        {
+          "speaker": "B",
+          "text": "Enjoy it, but a bull market doesn’t last forever.",
+          "meaning": "즐기되, 강세장이 영원하진 않아."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "title": "bull market / bear market (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you handle the last bear market?",
+          "meaning": "지난 약세장은 어떻게 버텼어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I kept investing a little every month.",
+          "meaning": "매달 조금씩 계속 투자했어."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "title": "market sentiment (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The earnings were good, so why did the stock fall?",
+          "meaning": "실적이 좋았는데 왜 주가가 떨어졌지?"
+        },
+        {
+          "speaker": "B",
+          "text": "Market sentiment is really weak right now.",
+          "meaning": "지금 시장 심리가 많이 위축돼 있어."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "title": "market sentiment (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What’s driving market sentiment this week?",
+          "meaning": "이번 주 시장 심리를 좌우하는 게 뭐야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Mostly expectations about interest rates.",
+          "meaning": "주로 금리에 대한 기대야."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "title": "heightened volatility (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are prices swinging so wildly?",
+          "meaning": "가격이 왜 이렇게 심하게 오르내려?"
+        },
+        {
+          "speaker": "B",
+          "text": "We’re seeing heightened volatility ahead of the election.",
+          "meaning": "선거를 앞두고 변동성이 커졌어."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "title": "heightened volatility (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is this a good time for day trading?",
+          "meaning": "지금이 단타 치기 좋은 때일까?"
+        },
+        {
+          "speaker": "B",
+          "text": "With this heightened volatility, the risk is high.",
+          "meaning": "변동성이 이렇게 커진 상황에선 위험이 커."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "title": "sell-off (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What triggered the sell-off?",
+          "meaning": "대량 매도는 왜 시작된 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "A surprisingly high inflation report.",
+          "meaning": "예상보다 높은 물가 지표 때문이야."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "title": "sell-off (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you sell during the sell-off?",
+          "meaning": "투매가 나올 때 너도 팔았어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I just stayed put.",
+          "meaning": "아니, 그냥 가만히 있었어."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "title": "risk appetite (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are small caps suddenly popular?",
+          "meaning": "왜 갑자기 소형주가 인기야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Investors’ risk appetite is coming back.",
+          "meaning": "투자자들의 위험 선호가 살아나고 있어."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "title": "risk appetite (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Would you invest in this startup stock?",
+          "meaning": "이 신생 기업 주식에 투자할래?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I don’t have much risk appetite.",
+          "meaning": "아니, 난 위험을 감수하는 걸 별로 안 좋아해."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "title": "order book (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are you looking at on that screen?",
+          "meaning": "화면에서 뭘 보고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The order book. There are lots of buyers waiting.",
+          "meaning": "호가창. 대기 중인 매수자가 많아."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "title": "order book (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can the order book tell you where the price is going?",
+          "meaning": "호가창을 보면 가격 방향을 알 수 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not reliably. Orders can be canceled anytime.",
+          "meaning": "확실하진 않아. 주문은 언제든 취소될 수 있거든."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "title": "bid-ask spread (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did I lose money the moment I bought it?",
+          "meaning": "왜 사자마자 손해가 났지?"
+        },
+        {
+          "speaker": "B",
+          "text": "The bid-ask spread is wide on that stock.",
+          "meaning": "그 종목은 매수·매도 호가 차이가 커."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "title": "bid-ask spread (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is this stock easy to trade?",
+          "meaning": "이 주식은 거래하기 쉬워?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. The bid-ask spread is very narrow.",
+          "meaning": "응. 호가 차이가 아주 좁아."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "title": "trading volume (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The price jumped five percent.",
+          "meaning": "가격이 5% 뛰었어."
+        },
+        {
+          "speaker": "B",
+          "text": "Check the trading volume before you trust it.",
+          "meaning": "믿기 전에 거래량부터 확인해."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "title": "trading volume (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is everyone talking about that company?",
+          "meaning": "왜 다들 그 회사 얘기를 해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Its trading volume tripled today.",
+          "meaning": "오늘 거래량이 세 배로 늘었어."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "title": "tick size (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why can’t I enter that exact price?",
+          "meaning": "왜 그 가격은 입력이 안 되지?"
+        },
+        {
+          "speaker": "B",
+          "text": "It doesn’t match the tick size.",
+          "meaning": "호가 단위에 맞지 않아서 그래."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "title": "tick size (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does the tick size stay the same at every price?",
+          "meaning": "호가 단위는 가격에 상관없이 똑같아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not in every market. It often changes with the price.",
+          "meaning": "모든 시장이 그런 건 아니야. 가격대에 따라 달라지는 경우가 많아."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "title": "thin liquidity (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did the price move so much on one order?",
+          "meaning": "주문 하나에 가격이 왜 그렇게 움직였어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because of thin liquidity after hours.",
+          "meaning": "시간 외에는 유동성이 부족해서 그래."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "title": "thin liquidity (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I sell all these shares at once?",
+          "meaning": "이 주식을 한 번에 다 팔 수 있을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "It’s risky with such thin liquidity.",
+          "meaning": "유동성이 이렇게 부족하면 위험해."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "title": "slippage (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I paid more than the price on the screen.",
+          "meaning": "화면에 보이던 가격보다 비싸게 샀어."
+        },
+        {
+          "speaker": "B",
+          "text": "That’s slippage. It happens in fast markets.",
+          "meaning": "그게 슬리피지야. 빠르게 움직이는 장에서 생겨."
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "title": "slippage (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How can we reduce slippage in our system?",
+          "meaning": "우리 시스템에서 슬리피지를 어떻게 줄일 수 있을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "We could split large orders into smaller ones.",
+          "meaning": "큰 주문을 작게 나눌 수 있어."
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "title": "go public (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you heard the news about that startup?",
+          "meaning": "그 스타트업 소식 들었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it plans to go public next year.",
+          "meaning": "응, 내년에 상장할 계획이래."
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "title": "go public (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do companies go public?",
+          "meaning": "기업은 왜 상장해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Mainly to raise money for growth.",
+          "meaning": "주로 성장 자금을 마련하려고."
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "title": "pay a dividend (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does this company pay a dividend?",
+          "meaning": "이 회사는 배당을 줘?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it pays one every quarter.",
+          "meaning": "응, 분기마다 지급해."
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "title": "pay a dividend (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why didn’t they pay a dividend this year?",
+          "meaning": "올해는 왜 배당을 안 줬어?"
+        },
+        {
+          "speaker": "B",
+          "text": "They’re putting the cash back into the business.",
+          "meaning": "그 현금을 사업에 재투자하고 있거든."
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "title": "buy back shares (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The company is going to buy back shares.",
+          "meaning": "회사가 자사주를 매입할 거래."
+        },
+        {
+          "speaker": "B",
+          "text": "That should support the stock price.",
+          "meaning": "주가를 받쳐 주겠네."
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "title": "buy back shares (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What will they do with all that extra cash?",
+          "meaning": "남는 현금으로 뭘 한대?"
+        },
+        {
+          "speaker": "B",
+          "text": "They’ll buy back a billion dollars’ worth of shares.",
+          "meaning": "10억 달러어치 자사주를 사들인대."
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "title": "earnings report (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When is the earnings report due?",
+          "meaning": "실적 발표 자료는 언제 나와?"
+        },
+        {
+          "speaker": "B",
+          "text": "It comes out after the close on Thursday.",
+          "meaning": "목요일 장 마감 후에 나와."
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "title": "earnings report (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you read the earnings report?",
+          "meaning": "실적 보고서 읽어 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, sales were up, but margins shrank.",
+          "meaning": "응, 매출은 늘었는데 이익률은 줄었어."
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "title": "diversify a portfolio (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "All my money is in one stock.",
+          "meaning": "내 돈이 전부 한 종목에 들어가 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "You really need to diversify your portfolio.",
+          "meaning": "꼭 분산 투자를 해야 해."
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "title": "diversify a portfolio (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you diversify your portfolio?",
+          "meaning": "포트폴리오를 어떻게 분산했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I added bonds and overseas funds.",
+          "meaning": "채권과 해외 펀드를 추가했어."
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "title": "market capitalization (1)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How is market capitalization calculated?",
+          "meaning": "시가총액은 어떻게 계산해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Share price times the number of outstanding shares.",
+          "meaning": "주가에 발행 주식 수를 곱하면 돼."
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "title": "market capitalization (2)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Which company is bigger?",
+          "meaning": "어느 회사가 더 커?"
+        },
+        {
+          "speaker": "B",
+          "text": "By market capitalization, this one is twice as large.",
+          "meaning": "시가총액으로 보면 이쪽이 두 배야."
+        }
+      ]
+    }
+  ]
+}
