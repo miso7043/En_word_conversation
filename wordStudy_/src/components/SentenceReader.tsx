@@ -1,5 +1,5 @@
 import { usePlayerKeyboard } from '../hooks/usePlayerKeyboard';
-import { playbackRate } from '../playback/keyboard.mjs';
+import { useKeyboardRate } from '../hooks/useKeyboardRate';
 import { RepeatControl } from './RepeatControl';
 import { useEffect, useRef } from 'react';
 import { Icon } from '../ui';
@@ -19,8 +19,9 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
       input.current?.focus();
     }
   }, [singleRepeat]);
+  const changeKeyboardRate = useKeyboardRate(settings.rate, rate => changeSettings({ ...settings, rate }));
   usePlayerKeyboard({ toggle: reader.toggle, stop: reader.stop, move: reader.moveSentence,
-    speed: direction => changeSettings({ ...settings, rate: playbackRate(settings.rate, direction) }) });
+    speed: changeKeyboardRate });
   useEffect(() => {
     if (singleRepeat) passage.current?.querySelector('[aria-current="true"]')?.scrollIntoView({ block: 'nearest' });
   }, [singleRepeat, sentenceIndex]);

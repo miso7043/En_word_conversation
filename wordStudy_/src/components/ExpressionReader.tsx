@@ -2,7 +2,7 @@ import { MemoryIcon } from './MemoryIcon';
 import { orderMemoryGroups, topicMinimum } from '../../shared/dashboard';
 import { useIdleCounts } from '../hooks/useIdleCounts';
 import { usePlayerKeyboard } from '../hooks/usePlayerKeyboard';
-import { playbackRate } from '../playback/keyboard.mjs';
+import { useKeyboardRate } from '../hooks/useKeyboardRate';
 import { Fragment, useEffect, useMemo, useState } from 'react';
 import { expressionSpeech, type ExpressionTopic } from '../../shared/expression';
 import { api } from '../api';
@@ -45,8 +45,9 @@ export function ExpressionReader({ initialTopics, user, learning, settings, chan
     if (found) learning.heard(found.target, found.index, method);
   }, ExpressionPlayer, counts.active);
   useEffect(()=>counts.sync(playback.state),[playback.state,learning.items,learning.memories]);
+  const changeKeyboardRate = useKeyboardRate(settings.rate, rate => changeSettings({ ...settings, rate }));
   usePlayerKeyboard({ toggle: playback.toggle, stop: playback.stop, move: playback.move,
-    speed: direction => changeSettings({ ...settings, rate: playbackRate(settings.rate, direction) }) });
+    speed: changeKeyboardRate });
   const wakeStatus = useWakeLock(settings.wake && playback.state === 'playing');
   useEffect(() => {
     if (initialTopics && !attempt) return;

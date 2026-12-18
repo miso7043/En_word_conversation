@@ -274,3 +274,11 @@ html { scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
 .dashboard-expression-reader { padding:12px 0; }
 @media (max-width:480px) { .dashboard-binder-tabs [role=tab] { padding-left:13px; padding-right:13px; } }
 @media (max-width:480px) { .dashboard-binder-tabs [role=tab] { font-size:.875rem; padding-left:10px; padding-right:10px; } }
+
+
+@keyframes toast-rise {
+  from { opacity:0; transform:translateY(18px); }
+  to { opacity:1; transform:translateY(0); }
+}
+.setting-toast span { animation:toast-rise 220ms ease-out both; }
+@media (prefers-reduced-motion:reduce) { .setting-toast span { animation:none; } }

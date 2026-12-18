@@ -1,6 +1,6 @@
 import { useIdleCounts } from '../hooks/useIdleCounts';
 import { usePlayerKeyboard } from '../hooks/usePlayerKeyboard';
-import { playbackRate } from '../playback/keyboard.mjs';
+import { useKeyboardRate } from '../hooks/useKeyboardRate';
 import { Icon } from '../ui';
 import type { LearningRecords } from '../hooks/useLearningRecords';
 import type { User } from '../types';
@@ -27,8 +27,9 @@ export function VerbPatternReader({ initialItems = [], canManage, settings, chan
   const exampleTargets = useMemo(() => new Map(items.flatMap(item => verbPatternExamples([item]).map((example,index,array) => [example.key, {target:{kind:'verb-pattern' as const,id:item.id,version:item.revision,sentenceCount:array.length},index}] as const))), [items]);
   const playback = useVerbPatternPlayback(examples, settings, (key,method) => { const found = exampleTargets.get(key); if (found) learning?.heard(found.target, found.index, method); }, undefined, counts.active);
   useEffect(()=>counts.sync(playback.state),[playback.state,learning?.items]);
+  const changeKeyboardRate = useKeyboardRate(settings.rate, rate => changeSettings({ ...settings, rate }));
   usePlayerKeyboard({ toggle: playback.toggle, stop: playback.stop, move: playback.move,
-    speed: direction => changeSettings({ ...settings, rate: playbackRate(settings.rate, direction) }) });
+    speed: changeKeyboardRate });
   const wakeStatus = useWakeLock(settings.wake);
   async function reload() {
     setLoading(true);

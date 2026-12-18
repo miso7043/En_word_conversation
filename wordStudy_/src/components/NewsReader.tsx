@@ -5,7 +5,7 @@ import { RepeatControl } from './RepeatControl';
 import { appBaseUrl } from '../basePath';
 import { summaryParts, summaryRoles, summaryCategories } from '../news/summary';
 import { usePlayerKeyboard } from '../hooks/usePlayerKeyboard';
-import { playbackRate } from '../playback/keyboard.mjs';
+import { useKeyboardRate } from '../hooks/useKeyboardRate';
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { NewsArticle } from '../../shared/news';
 import { api } from '../api';
@@ -48,8 +48,9 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
   const heard = useRef<(index: number, method: 'single' | 'continuous') => void>(() => {});
   heard.current = (index, method) => { const loaded = loadedArticle.current; if (loaded && index > 0) learning?.heard({ kind: 'news', id: loaded.id, version: JSON.stringify(loaded.sentences.map(s => s.en)), sentenceCount: loaded.sentences.length }, index - 1, method); };
   const articleContent = JSON.stringify(article && [article.id, article.title, article.sentences]);
+  const changeKeyboardRate = useKeyboardRate(rate, setRate);
   usePlayerKeyboard({ toggle: () => player.current?.toggle(), stop: () => player.current?.stop(),
-    move: direction => player.current?.move(direction, 1), speed: direction => setRate(value => playbackRate(value, direction)) });
+    move: direction => player.current?.move(direction, 1), speed: changeKeyboardRate });
   useWakeLock(settings.wake);
 
   useEffect(() => {
