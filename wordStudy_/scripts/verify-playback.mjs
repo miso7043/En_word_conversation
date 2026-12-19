@@ -473,3 +473,15 @@ options={autoPlay:true,settings:{readDescription:false,excludedVoiceKeys:[]}};re
 options={autoPlay:true,settings:{readDescription:false,excludedVoiceKeys:['en-us:english']}};render();render();advance(600);
 assert.equal(spoken.at(-1).voice,selectedVoice);assert.equal(player.mode,'playing');
 console.log('PASS: 저장된 목소리 설정 복원과 자동 재생 동시 처리');
+
+const {handlePlaybackKeyboard}=await import('../src/playback/keyboard.mjs');
+player.stop();options={settings:{readDescription:false,excludedVoiceKeys:[]}};render();render();
+function press(code,ctrlKey=false){handlePlaybackKeyboard({code,ctrlKey,preventDefault(){}},{toggle:()=>player.toggle(),repeatLine:()=>{if(player.loopLine===player.position)player.toggle();else player.toggleLineRepeat(player.position);},stop:()=>player.stop(),move:d=>player.moveLine(d),speed(){}});render();flush();}
+press('Space',true);assert.equal(player.loopLine,player.position);
+for(let i=0;i<30;i++){
+ const before=spoken.length;press(i%3===0?'ArrowLeft':'ArrowRight');
+ assert.equal(spoken.length,before+1);assert.equal(spoken.at(-1).volume,1);assert.equal(player.mode,'playing');assert.equal(player.loopLine,player.position);
+ const prior=spoken.at(-1).voice;spoken.at(-1).onend();render();flush();assert.notEqual(spoken.at(-1).voice,prior);
+}
+press('Space',true);assert.equal(player.mode,'paused');press('Space',true);assert.equal(player.mode,'playing');
+console.log('PASS: Ctrl+Space 기존 반복 연결·30회 좌우 이동 후 유성 발화·매회 음성 교체·일시정지/재개');
