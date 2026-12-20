@@ -24,6 +24,7 @@ export function LessonListItem({ lesson, checked, selected, canManage, memorized
           else onSelect(lesson.id);
         }}>
         {lesson.title}
+        <span className="ml-2 text-xs text-slate-400">{lesson.isDefault ? '기본 제공' : '내 자료'}</span>
         {lesson.date && <span className="mt-1 block text-xs text-slate-400">{dateFormat.format(new Date(lesson.date))}</span>}
       </button>
       {canManage && <button type="button" className="icon-button memory-toggle border border-edge" aria-label={`${lesson.title}: ${lesson.memorized?'기억 중, 해제':'기억하기'}`} title={lesson.memorized?'기억 중':'기억하기'} aria-pressed={!!lesson.memorized} disabled={memorizedPending}

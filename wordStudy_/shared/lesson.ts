@@ -2,6 +2,9 @@ export type Line = { speaker: string; text: string; meaning?: string; keyPhrase?
 export type Dialogue = { title?: string; description: string[]; lines: Line[] };
 export type Lesson = {
   id: string;
+  isDefault?: boolean;
+  canEdit?: boolean;
+  sourceName?: string | null;
   title: string;
   date: string | null;
   description: string[];

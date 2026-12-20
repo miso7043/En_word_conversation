@@ -22,6 +22,8 @@ const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL });
 const client = await pool.connect();
 try {
   await client.query('BEGIN');
+  const ownership = await client.query("SELECT 1 FROM information_schema.columns WHERE table_name='lessons' AND column_name='owner_user_id'");
+  if (ownership.rowCount) throw new Error('개인 자료 분리 이후에는 전체 교체 도구를 사용할 수 없습니다. 자료 관리 화면을 이용하세요.');
   await client.query("SET LOCAL lock_timeout = '15s'");
   await client.query("SELECT pg_advisory_xact_lock(hashtext('wordstudy-import'))");
   await client.query('LOCK TABLE lessons, conversations, lines, progress, study_completions IN EXCLUSIVE MODE');

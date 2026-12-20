@@ -3,10 +3,10 @@ export class ApiError extends Error { constructor(message: string, public status
 let csrfToken = '';
 export function setCsrfToken(token: string) { csrfToken = token; }
 
-export async function api<T>(path: string, method = 'GET', body?: object): Promise<T> {
+export async function api<T>(path: string, method = 'GET', body?: object, expectedUser?: string): Promise<T> {
   const response = await fetch(`${appBaseUrl}api/${path}`, {
     method,
-    headers: body ? { 'Content-Type': 'application/json', 'X-CSRF-Token': csrfToken } : undefined,
+    headers: { ...(body ? { 'Content-Type': 'application/json', 'X-CSRF-Token': csrfToken } : {}), ...(expectedUser ? { 'X-Study-User': expectedUser } : {}) },
     body: body ? JSON.stringify(body) : undefined,
   });
   const data = await response.json();

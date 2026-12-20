@@ -62,7 +62,7 @@ export function StudyDashboard({ kind, userId, learning, lessons, lessonsReady, 
         setError('');
         if (!userId)
             return;
-        void api<DashboardEvent[]>('study-dashboard').then(events => {
+        void api<DashboardEvent[]>('study-dashboard','GET',undefined,userId).then(events => {
             if (!canceled)
                 setState({ owner: userId, events });
         }).catch(() => {

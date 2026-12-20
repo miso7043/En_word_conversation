@@ -1,6 +1,6 @@
 import { appBaseUrl } from '../basePath';
 import { useEffect, useState } from 'react';
-import { parseNews, type NewsArticle } from '../../shared/news';
+import { newsRevisionContent, parseNews, type NewsArticle } from '../../shared/news';
 import { api } from '../api';
 import { summaryCategories } from '../news/summary';
 
@@ -45,7 +45,7 @@ export function NewsEditor({ article, canEdit, onSaved, onBack, onDirtyChange }:
     try {
       if (newWord.trim()) throw new Error('입력 중인 단어의 추가 버튼을 누르거나 입력란을 비운 뒤 저장해 주세요.');
       const validated = parseNews([draft])[0];
-      const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(JSON.stringify(parseNews([article])[0])));
+      const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(newsRevisionContent(article)));
       const expectedRevision = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('');
       const saved = await api<NewsArticle>(`news/articles/${encodeURIComponent(article.id)}`, 'PUT', { expectedRevision, article: validated });
       setDraft(structuredClone(saved)); onSaved(saved); setMessage('저장했습니다. 학습 화면을 새로고침하면 반영됩니다.');

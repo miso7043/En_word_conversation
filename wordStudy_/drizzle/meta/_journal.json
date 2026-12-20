@@ -92,6 +92,13 @@
       "when": 1797552000001,
       "tag": "0012_expression_memory_review",
       "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1797724800000,
+      "tag": "0013_personal_lessons",
+      "breakpoints": true
     }
   ]
 }

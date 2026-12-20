@@ -9,7 +9,7 @@
     "dev": "NODE_ENV=development node --experimental-transform-types server/index.ts",
     "build": "next build --webpack",
     "start": "node --experimental-transform-types server/index.ts",
-    "verify": "node scripts/verify-playback-keyboard.mjs && node scripts/verify-playback.mjs && node scripts/verify-playlist.mjs && node --experimental-transform-types scripts/verify-learning.mjs && node --experimental-transform-types scripts/verify-auth.mjs && node --experimental-transform-types scripts/verify-local-auth.mjs && node --experimental-transform-types scripts/verify-http.mjs",
+    "verify": "node scripts/verify-playback-keyboard.mjs && node scripts/verify-playback.mjs && node scripts/verify-playlist.mjs && node --experimental-transform-types scripts/verify-learning.mjs && node --experimental-transform-types scripts/verify-auth.mjs && node --experimental-transform-types scripts/verify-http.mjs",
     "verify:api": "node scripts/verify-api.mjs",
     "verify:highlight": "node --experimental-transform-types scripts/verify-highlight.mjs",
     "verify:news": "node scripts/verify-news-player.mjs && node --experimental-transform-types scripts/verify-news.mjs",
@@ -26,7 +26,9 @@
     "verify:expressions:api": "node --experimental-transform-types scripts/verify-expressions-api.mjs",
     "verify:expressions:browser": "node --experimental-transform-types scripts/verify-expressions-browser.mjs",
     "verify:dashboard": "node --experimental-transform-types scripts/verify-dashboard.mjs",
-    "verify:dashboard:browser": "node --experimental-transform-types scripts/verify-dashboard-browser.mjs"
+    "verify:dashboard:browser": "node --experimental-transform-types scripts/verify-dashboard-browser.mjs",
+    "verify:personal": "node --experimental-transform-types scripts/verify-personal-lessons.mjs",
+    "verify:personal:browser": "PERSONAL_BROWSER_VERIFY=1 node --experimental-transform-types scripts/verify-personal-lessons.mjs"
   },
   "dependencies": {
     "drizzle-orm": "0.45.4",

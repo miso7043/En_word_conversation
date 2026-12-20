@@ -4,7 +4,8 @@ import { lessonEditData, parseLessonEdit } from '../../shared/lesson-edit';
 import { api } from '../api';
 import { appBaseUrl } from '../basePath';
 
-export function LessonJsonEditor({ lesson, canEdit, onSaved, onBack, onDirtyChange }: {
+export function LessonJsonEditor({ lesson, canEdit, onSaved, onBack, onDirtyChange, userId }: {
+  userId: string;
   lesson: Lesson; canEdit: boolean; onSaved: () => Promise<unknown>;
   onBack: () => void; onDirtyChange: (dirty: boolean) => void;
 }) {
@@ -28,7 +29,7 @@ export function LessonJsonEditor({ lesson, canEdit, onSaved, onBack, onDirtyChan
     if (new TextEncoder().encode(text).length > 3 * 1024 * 1024) { setError('JSON은 3MB 이하로 입력하세요.'); return; }
     setSaving(true);
     try {
-      const result = await api<{ revision: string }>(`lessons/${encodeURIComponent(lesson.id)}`, 'PUT', { text, expectedRevision: revision });
+      const result = await api<{ revision: string }>(`my-lessons/${encodeURIComponent(lesson.id)}`, 'PUT', { text, expectedRevision: revision }, userId);
       setRevision(result.revision); setOriginal(text); setMessage('저장했습니다.');
       try { await onSaved(); }
       catch { setMessage('저장은 완료했지만 목록을 갱신하지 못했습니다. 새로고침해 주세요.'); }

@@ -57,3 +57,9 @@ export function parseNews(value: unknown): NewsArticle[] {
     };
   });
 }
+
+// 대화 링크는 사용자별로 달라진다. 기사 편집 충돌은 공통 기사 내용으로 비교한다.
+export function newsRevisionContent(article: NewsArticle) {
+  const normalized = parseNews([article])[0];
+  return JSON.stringify({ ...normalized, vocabulary: normalized.vocabulary?.map(word => ({ ...word, lesson_id: null })) });
+}

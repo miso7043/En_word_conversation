@@ -1,15 +1,22 @@
 import { sql } from 'drizzle-orm';
-import { index, uuid, jsonb, boolean, foreignKey, integer, pgTable, primaryKey, text, timestamp } from 'drizzle-orm/pg-core';
+import { check, uniqueIndex, index, uuid, jsonb, boolean, foreignKey, integer, pgTable, primaryKey, text, timestamp } from 'drizzle-orm/pg-core';
 
 export const lessons = pgTable('lessons', {
   id: text().primaryKey(),
+  ownerUserId: text('owner_user_id'),
+  isDefault: boolean('is_default').notNull().default(false),
+  sourceName: text('source_name'),
   title: text().notNull(),
   date: timestamp({ withTimezone: true, mode: 'date' }),
   description: text().array().notNull(),
   revision: text().notNull().default(''),
   memorized: boolean().notNull().default(false),
   studyCount: integer('study_count').notNull().default(0),
-});
+}, table => [
+  uniqueIndex('lessons_owner_source').on(table.ownerUserId, table.sourceName).where(sql`${table.ownerUserId} IS NOT NULL AND ${table.sourceName} IS NOT NULL`),
+  index('lessons_visibility').on(table.ownerUserId, table.isDefault),
+  check('lessons_default_owner', sql`NOT ${table.isDefault} OR ${table.ownerUserId} IS NULL`),
+]);
 
 export const conversations = pgTable('conversations', {
   lessonId: text('lesson_id').notNull().references(() => lessons.id, { onDelete: 'cascade' }),

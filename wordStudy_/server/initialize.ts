@@ -1,3 +1,4 @@
+import { initializePersonalization } from './personalization.ts';
 import { importLegacyMemory } from './import-memory.ts';
 import { importLegacyLearning } from './learning-history.ts';
 import { readdir, readFile, stat } from 'node:fs/promises';
@@ -22,5 +23,7 @@ export async function initialize() {
       throw new Error(`${entry.name} 가져오기 실패`, { cause: error });
     }
   }
+  const ownership = await initializePersonalization();
+  if (ownership.pendingOwner) console.info('기존 자료는 Google 관리자 연결 전까지 비공개로 보존됩니다.');
 }
 export async function initializeAndClose() { try { await initialize(); } finally { await pool.end(); } }

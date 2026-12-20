@@ -51,7 +51,7 @@ export async function recordLearning(userId: string, event: StudyEvent) {
     if (existing && (existing.kind !== event.kind || existing.material_id !== event.id)) throw new StudyConflictError('같은 완료 ID를 다른 자료에 사용할 수 없습니다.');
     if (!existing) {
       let material;
-      if (event.kind === 'dialogue') material = (await client.query(`SELECT id,title,revision AS version,(SELECT count(*)::integer FROM lines WHERE lesson_id=l.id) AS size FROM lessons l WHERE id=$1 FOR SHARE`,[event.id])).rows[0];
+      if (event.kind === 'dialogue') material = (await client.query(`SELECT id,title,revision AS version,(SELECT count(*)::integer FROM lines WHERE lesson_id=l.id) AS size FROM lessons l WHERE id=$1 AND (is_default OR owner_user_id=$2) FOR SHARE`,[event.id,userId])).rows[0];
       if (event.kind === 'news') material = (await client.query(`SELECT id,title,(SELECT jsonb_agg(en ORDER BY position)::text FROM news_sentences WHERE article_id=a.id) AS content,(SELECT count(*)::integer FROM news_sentences WHERE article_id=a.id) AS size FROM news_articles a WHERE id=$1 FOR SHARE`,[event.id])).rows[0];
       if (event.kind === 'verb-pattern') material = (await client.query(`SELECT id,verb AS title,revision AS version,usages FROM verb_patterns WHERE id=$1 FOR SHARE`,[event.id])).rows[0];
       if (event.kind === 'expression') {

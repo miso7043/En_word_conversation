@@ -1,6 +1,6 @@
 import { NewsEditor } from './NewsEditor';
 import { useEffect, useState } from 'react';
-import { parseNews, type NewsArticle } from '../../shared/news';
+import { newsRevisionContent, parseNews, type NewsArticle } from '../../shared/news';
 import { api } from '../api';
 
 export function NewsAdministration({ canImport, onDirtyChange, onImported }: { onImported?: () => Promise<unknown>; canImport: boolean; onDirtyChange: (dirty: boolean) => void }) {
@@ -39,7 +39,7 @@ export function NewsAdministration({ canImport, onDirtyChange, onImported }: { o
     if (busy || !canImport || !window.confirm(`“${article.title}” 기사를 삭제할까요? 본문과 한국어 해석도 함께 삭제됩니다.`)) return;
     setBusy(true); setMessage(''); setError('');
     try {
-      const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(JSON.stringify(parseNews([article])[0])));
+      const digest = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(newsRevisionContent(article)));
       const expectedRevision = Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('');
       await api(`news/articles/${encodeURIComponent(article.id)}`, 'DELETE', { expectedRevision });
       setArticles(items => items.filter(item => item.id !== article.id));

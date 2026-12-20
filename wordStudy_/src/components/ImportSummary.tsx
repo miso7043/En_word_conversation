@@ -7,7 +7,7 @@ export function ImportSummary({ result, close }: { result: ImportResult; close: 
   return (
     <dialog ref={dialog} onClose={close} aria-labelledby="import-title"
       className="m-auto max-h-[85dvh] w-[calc(100%-2rem)] max-w-xl overflow-y-auto rounded-2xl border border-edge bg-panel p-6 text-slate-100 backdrop:bg-black/60">
-      <h2 id="import-title" className="mb-5 text-xl font-bold">폴더 가져오기 결과</h2>
+      <h2 id="import-title" className="mb-5 text-xl font-bold">자료 등록 결과</h2>
       {([
         ['새로 등록한 파일', result.added],
         ['갱신한 파일', result.updated],

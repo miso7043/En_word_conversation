@@ -1,27 +1,27 @@
 import { nounForms } from '../shared/word-forms.ts';
-import { createHash } from 'node:crypto';
+import { createHash, randomUUID } from 'node:crypto';
 import type { PoolClient } from 'pg';
 import type { NewsArticle } from '../shared/news.ts';
-import { parseNews } from '../shared/news.ts';
+import { parseNews, newsRevisionContent } from '../shared/news.ts';
 import { pool } from './store.ts';
 
 const vocabularySelect = `COALESCE((SELECT json_agg(json_build_object('word',v.word,'description',v.description,'lesson_id',v.lesson_id) ORDER BY v.position)
   FROM news_vocabulary v WHERE v.article_id=a.id),'[]'::json) AS vocabulary`;
 
-async function saveVocabulary(client: PoolClient, article: NewsArticle) {
+async function saveVocabulary(client: PoolClient, article: NewsArticle, owner?: string) {
   // 일반 자료 등록과도 직렬화하여 같은 단어의 중복 생성을 막는다.
   await client.query("SELECT pg_advisory_xact_lock(hashtext('wordstudy-import'))");
   await client.query('DELETE FROM news_vocabulary WHERE article_id=$1', [article.id]);
+  owner ||= (await client.query("SELECT owner_user_id FROM personalization_migrations WHERE id='google-personal-lessons-v1'")).rows[0]?.owner_user_id;
   for (const [position, item] of (article.vocabulary ?? []).entries()) {
     const existing = await client.query(`SELECT l.id FROM lessons l
-      WHERE wordstudy_word_key(l.title)=ANY($1::text[])
-      ORDER BY EXISTS(SELECT 1 FROM lines WHERE lesson_id=l.id) DESC,(wordstudy_word_key(l.title)=wordstudy_word_key($2)) DESC,l.id LIMIT 1`, [nounForms(item.word), item.word]);
+      WHERE wordstudy_word_key(l.title)=ANY($1::text[]) AND (l.is_default OR l.owner_user_id=$3)
+      ORDER BY EXISTS(SELECT 1 FROM lines WHERE lesson_id=l.id) DESC,(wordstudy_word_key(l.title)=wordstudy_word_key($2)) DESC,l.id LIMIT 1`, [nounForms(item.word), item.word, owner ?? null]);
     let id = existing.rows[0]?.id;
-    for (let attempt = 0; !id; attempt++) {
-      const key = (await client.query('SELECT wordstudy_word_key($1) AS key', [item.word])).rows[0].key;
-      const hash = createHash('md5').update(key + (attempt ? `:${attempt}` : '')).digest('hex');
-      const inserted = await client.query(`INSERT INTO lessons(id,title,date,description) VALUES($1,$2,now(),$3)
-        ON CONFLICT DO NOTHING RETURNING id`, [`news-vocabulary-${hash}.json`, item.word, item.description ? [item.description] : []]);
+    while (!id) {
+      const hash = randomUUID();
+      const inserted = await client.query(`INSERT INTO lessons(id,title,date,description,owner_user_id,source_name) VALUES($1,$2,now(),$3,$4,$1)
+        ON CONFLICT DO NOTHING RETURNING id`, [`news-vocabulary-${hash}.json`, item.word, item.description ? [item.description] : [], owner ?? null]);
       id = inserted.rows[0]?.id;
       if (id) await client.query('DELETE FROM deleted_lessons WHERE id=$1', [id]);
     }
@@ -30,15 +30,21 @@ async function saveVocabulary(client: PoolClient, article: NewsArticle) {
   }
 }
 
-export async function listNews(): Promise<NewsArticle[]> {
-  const { rows } = await pool.query(`SELECT a.id,a.title,a.kr_title,a.publisher,a.published_date,a.source_url,a.source_label,a.summary,${vocabularySelect},
+const visibleVocabularySelect = `COALESCE((SELECT json_agg(json_build_object('word',v.word,'description',v.description,'lesson_id',
+  (SELECT l.id FROM lessons l WHERE (l.is_default OR l.owner_user_id=$1) AND
+    (l.id=v.lesson_id OR wordstudy_word_key(l.title)=wordstudy_word_key(v.word))
+    ORDER BY (l.id=v.lesson_id) DESC,(l.owner_user_id=$1) DESC NULLS LAST,l.id LIMIT 1)) ORDER BY v.position)
+  FROM news_vocabulary v WHERE v.article_id=a.id),'[]'::json) AS vocabulary`;
+
+export async function listNews(user = ''): Promise<NewsArticle[]> {
+  const { rows } = await pool.query(`SELECT a.id,a.title,a.kr_title,a.publisher,a.published_date,a.source_url,a.source_label,a.summary,${visibleVocabularySelect},
     COALESCE((SELECT json_agg(json_build_object('en',s.en,'ko',s.ko) ORDER BY s.position)
     FROM news_sentences s WHERE s.article_id=a.id),'[]'::json) AS sentences
-    FROM news_articles a ORDER BY a.ordinal DESC,a.id`);
+    FROM news_articles a ORDER BY a.ordinal DESC,a.id`, [user]);
   return rows.length ? parseNews(rows) : [];
 }
 
-export async function importNews(value: unknown) {
+export async function importNews(value: unknown, owner?: string) {
   const articles = parseNews(value);
   const client = await pool.connect();
   let added = 0;
@@ -57,7 +63,7 @@ export async function importNews(value: unknown) {
       for (const [position, sentence] of article.sentences.entries()) {
         await client.query('INSERT INTO news_sentences (article_id,position,en,ko) VALUES ($1,$2,$3,$4)', [article.id,position,sentence.en,sentence.ko]);
       }
-      await saveVocabulary(client, article);
+      await saveVocabulary(client, article, owner);
     }
     await client.query('COMMIT');
     return { added, skipped: articles.length - added };
@@ -70,7 +76,7 @@ export async function importNews(value: unknown) {
 export class NewsEditConflictError extends Error {}
 export class NewsEditValidationError extends Error {}
 export function newsRevision(article: NewsArticle) {
-  return createHash('sha256').update(JSON.stringify(parseNews([article])[0])).digest('hex');
+  return createHash('sha256').update(newsRevisionContent(article)).digest('hex');
 }
 
 export async function deleteNews(id: string, expectedRevision: string): Promise<boolean> {
@@ -99,7 +105,7 @@ export async function deleteNews(id: string, expectedRevision: string): Promise<
 }
 
 // 기사 행과 문장을 함께 잠그고 원본을 비교해 동시 편집의 덮어쓰기를 막는다.
-export async function updateNews(id: string, expectedRevision: string, article: NewsArticle): Promise<NewsArticle | null> {
+export async function updateNews(id: string, expectedRevision: string, article: NewsArticle, owner?: string): Promise<NewsArticle | null> {
   article = parseNews([article])[0];
   const client = await pool.connect();
   try {
@@ -122,7 +128,7 @@ export async function updateNews(id: string, expectedRevision: string, article: 
       await client.query('UPDATE news_sentences SET en=$3,ko=$4 WHERE article_id=$1 AND position=$2',
         [article.id, sentences.rows[index].position, sentence.en, sentence.ko]);
     }
-    await saveVocabulary(client, article);
+    await saveVocabulary(client, article, owner);
     const linked = await client.query(`SELECT ${vocabularySelect} FROM news_articles a WHERE a.id=$1`, [id]);
     article = parseNews([{ ...article, vocabulary: linked.rows[0].vocabulary }])[0];
     await client.query('COMMIT');

@@ -9,6 +9,8 @@ import { useToast } from '../ui';
 import { useSettings } from '../study';
 import { nextPlaylistLesson, selectedPlaylist, updateSelection } from '../playlist';
 import { readStored, writeStored, readSelection, writeSelection, bookmark, restore, type Bookmark } from '../storage';
+import { adoptLegacyBrowserRecords } from '../legacy-browser';
+import { appBaseUrl } from '../basePath';
 import { useLessonImport } from './useLessonImport';
 
 function pageFromAddress(): StudyPage {
@@ -72,7 +74,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   const pending = useRef<Promise<unknown>>(Promise.resolve());
   const positions = useRef(new Map<string, number>());
   const currentScope = useRef(scope); currentScope.current = scope;
-  const selected = lessons.find(lesson => lesson.id === selectedId) ?? lessons[0];
+  const selected = selectedId ? lessons.find(lesson => lesson.id === selectedId) : lessons[0];
   const playlist = selectedPlaylist(orderedLessons, checkedIds, order);
   const playlistSnapshot=useRef<Lesson[]|null>(null);
   const allChecked = visibleLessons.length > 0 && visibleLessons.every(lesson => checkedIds.has(lesson.id));
@@ -136,7 +138,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   }
 
   async function deleteLesson(lesson: Lesson) {
-    await api(`lessons/${encodeURIComponent(lesson.id)}`, 'DELETE', { expectedRevision: lesson.revision ?? '' });
+    await api(`my-lessons/${encodeURIComponent(lesson.id)}`, 'DELETE', { expectedRevision: lesson.revision ?? '' }, user?.sub);
     positions.current.delete(lesson.id);
     setLessons(items => items.filter(item => item.id !== lesson.id));
     setCheckedIds(items => { const next = new Set(items); next.delete(lesson.id); return next; });
@@ -147,7 +149,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
 
   async function reload() {
     await pending.current;
-    const data = await api<Lesson[]>('lessons');
+    const data = await api<Lesson[]>('lessons','GET',undefined,user?.sub);
     if (currentScope.current !== scope) return 0;
     if (!user) {
       const saved = readStored<Record<string, Bookmark>>(`progress-v1:${scope}`, {});
@@ -164,15 +166,48 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   }
 
   useEffect(() => {
-    void api<{ enabled: boolean; user: User | null }>('auth/session').then(data => {
-      setCsrfToken(data.user?.csrf ?? ''); setUser(data.user); setAuthEnabled(data.enabled); setAuthReady(true);
-    }).catch(() => { setAuthReady(true); setStatus('인증 상태를 확인할 수 없습니다. 서버 연결을 확인하세요.'); });
+    let active = true;
+    let generation = 0;
+    async function refreshAuth() {
+      const request = ++generation;
+      try {
+        const data = await api<{ enabled: boolean; user: User | null }>('auth/session');
+        if (!active || request !== generation) return;
+        const nextScope = data.user?.sub ?? 'anonymous';
+        if (nextScope !== currentScope.current) {
+          window.speechSynthesis?.cancel(); setAutoPlay(false); setLessons([]); setLessonsReady(false);
+          setCheckedIds(new Set()); positions.current.clear(); playlistSnapshot.current = null;
+          setProgressError(''); setStatus(''); setLessonSearch('');
+          setSession(value => value + 1);
+        }
+        if (data.user) adoptLegacyBrowserRecords(data.user);
+        setCsrfToken(data.user?.csrf ?? '');
+        setUser(previous => previous?.sub === data.user?.sub && previous?.csrf === data.user?.csrf && previous?.admin === data.user?.admin && previous?.legacySource === data.user?.legacySource ? previous : data.user);
+        setAuthEnabled(data.enabled); setAuthReady(true);
+      } catch { if (active) { setAuthReady(true); setStatus('인증 상태를 확인할 수 없습니다. 다시 접속해 주세요.'); } }
+    }
+    const changed = (event: StorageEvent) => { if (event.key === 'auth-refresh-v1') void refreshAuth(); };
+    const focus = () => { void refreshAuth(); };
+    void refreshAuth();
+    window.addEventListener('storage', changed); window.addEventListener('focus', focus);
+    return () => { active = false; window.removeEventListener('storage', changed); window.removeEventListener('focus', focus); };
   }, []);
+  async function logout() {
+    try {
+      await api('auth/logout', 'POST', {});
+      window.speechSynthesis?.cancel(); setAutoPlay(false); setUser(null); setCsrfToken(''); setLessons([]); setLessonsReady(false);
+      try { localStorage.setItem('auth-refresh-v1', String(Date.now())); } catch { /* 현재 탭은 즉시 갱신한다. */ }
+      const url = new URL(location.href);
+      const privateView = page === 'dashboard' || administration || !!selected && !selected.isDefault;
+      location.assign(privateView ? appBaseUrl : url.pathname + url.search);
+    } catch (error) { notify(error instanceof Error ? error.message : '로그아웃하지 못했습니다.'); }
+  }
   useEffect(() => {
-    if (!authReady || (administration && !user?.admin)) return;
+    if (!authReady || (administration && !user)) return;
     setLessonsReady(false);
-    void reload().then(count => setStatus(count ? '' : '등록된 대화가 없습니다.'))
-      .catch(() => setStatus('대화 목록을 불러올 수 없습니다. 서버 상태를 확인하세요.'));
+    const loadingScope = scope;
+    void reload().then(count => { if (currentScope.current === loadingScope) setStatus(count ? '' : '등록된 대화가 없습니다.'); })
+      .catch(() => { if (currentScope.current === loadingScope) setStatus('대화 목록을 불러올 수 없습니다. 서버 상태를 확인하세요.'); });
   }, [authReady, scope]);
 
   function save(id: string, position: number) {
@@ -184,12 +219,12 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     const sub = user.sub;
     pending.current = pending.current.then(async () => {
       if (currentScope.current !== sub) return;
-      await api('progress', 'PUT', { id, position });
+      await api('progress', 'PUT', { id, position }, sub);
       setProgressError('');
     }).catch(() => setProgressError('학습 위치를 저장하지 못했습니다. 서버 연결을 확인하세요.'));
   }
 
-  const imports = useLessonImport({ reload, pending, setStatus });
+  const imports = useLessonImport({ reload, pending, setStatus, owner: user?.sub });
   function checkAll(checked: boolean) {
     selectionAnchor.current = null;
     const next = new Set(checkedIds);
@@ -202,7 +237,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     notify(checked ? '표시된 자료 선택' : '표시된 자료 선택 해제');
   }
   return {
-    administration, user, authReady, authEnabled, settings, changeSettings,
+    administration, user, authReady, authEnabled, settings, changeSettings, logout,
     sidebarCollapsed, setSidebarCollapsed, order, setOrder, page, setPage: changePage,
     lessonsReady, lessons, orderedLessons, visibleLessons, lessonSearch, setLessonSearch, memorizedPending, selected, session, autoPlay, setAutoPlay,
     repeat, setRepeat, checkedIds, playlist, allChecked, status, setStatus, progressError, ...config,

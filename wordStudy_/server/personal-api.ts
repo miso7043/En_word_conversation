@@ -1,0 +1,55 @@
+import type { ApiRouter } from './http.ts';
+import { route } from './paths.ts';
+import { requireUser } from './auth.ts';
+import { parseLessonEdit } from '../shared/lesson-edit.ts';
+import type { ImportConfirmation } from '../shared/import.ts';
+import { ImportConflictError } from './store.ts';
+import { importPersonalLesson, deletePersonalLesson, LessonAccessError, parsePersonalInput } from './personal-lessons.ts';
+
+export function registerPersonalLessons(app: ApiRouter) {
+  // 구형 관리자 URL도 같은 소유권 검사로 처리한다. 기본 제공 자료를 우회 변경할 수 없다.
+  for (const prefix of ['/api/my-lessons', '/api/lessons']) {
+    app.put<{ Params: { id: string }; Body: { text?: unknown; expectedRevision?: unknown } }>(route(`${prefix}/:id`), { bodyLimit: 4 * 1024 * 1024 }, async (request, reply) => {
+      const user = await requireUser(request, reply); if (!user) return;
+      try {
+        const { text, expectedRevision } = request.body ?? {};
+        if (typeof text !== 'string' || Buffer.byteLength(text) > 3 * 1024 * 1024) return reply.code(400).send({ message: '3MB 이하의 JSON 텍스트를 입력하세요.' });
+        if (typeof expectedRevision !== 'string' || !/^(?:[a-f0-9]{64})?$/.test(expectedRevision)) return reply.code(400).send({ message: '수정 원본 정보가 없습니다.' });
+        const lesson = parseLessonEdit(request.params.id, text);
+        return await importPersonalLesson(user.sub, lesson, 'update', { id: lesson.id, revision: expectedRevision }, true);
+      } catch (error) {
+        if (error instanceof LessonAccessError) return reply.code(403).send({ message: error.message });
+        if (error instanceof ImportConflictError) return reply.code(409).send({ message: error.message });
+        if (error instanceof Error && !(error as { code?: string }).code) return reply.code(400).send({ message: error.message });
+        throw error;
+      }
+    });
+    app.delete<{ Params: { id: string }; Body: { expectedRevision?: unknown } }>(route(`${prefix}/:id`), async (request, reply) => {
+      const user = await requireUser(request, reply); if (!user) return;
+      const revision = request.body?.expectedRevision;
+      if (typeof revision !== 'string' || !/^(?:[a-f0-9]{64})?$/.test(revision)) return reply.code(400).send({ message: '삭제 원본 정보가 없습니다.' });
+      try { await deletePersonalLesson(user.sub, request.params.id, revision); return { deleted: true }; }
+      catch (error) {
+        if (error instanceof LessonAccessError) return reply.code(403).send({ message: error.message });
+        if (error instanceof ImportConflictError) return reply.code(409).send({ message: error.message });
+        throw error;
+      }
+    });
+  }
+  for (const path of ['/api/my-lessons', '/api/import']) app.post<{ Body: { name: string; modified: number; data: unknown; policy?: 'skip' | 'update'; confirmation?: ImportConfirmation } }>(route(path), {
+    bodyLimit: 4 * 1024 * 1024,
+    schema: { body: { type: 'object', required: ['name', 'modified', 'data'], additionalProperties: false,
+      properties: { name: { type: 'string', maxLength: 220 }, modified: { type: 'number' }, data: {}, policy: { type: 'string', enum: ['skip', 'update'] },
+        confirmation: { type: 'object', required: ['id', 'revision'], additionalProperties: false, properties: { id: { type: 'string', maxLength: 225 }, revision: { type: 'string', pattern: '^(?:[a-f0-9]{64})?$' } } } } } },
+  }, async (request, reply) => {
+    const user = await requireUser(request, reply); if (!user) return;
+    let lesson;
+    try { lesson = parsePersonalInput(request.body.name, request.body.data, request.body.modified); }
+    catch (error) { return reply.code(400).send({ message: (error as Error).message }); }
+    try { return await importPersonalLesson(user.sub, lesson, request.body.policy, request.body.confirmation); }
+    catch (error) {
+      if (error instanceof ImportConflictError) return reply.code(409).send({ message: error.message });
+      throw error;
+    }
+  });
+}

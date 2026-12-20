@@ -96,6 +96,8 @@ sudo nginx -t
 
 ## 영어 학습 자료 전체 교체
 
+**개인 자료 분리 이후에는 이 전체 교체 도구가 실행을 거절합니다. 현재 자료 관리는 `/administration`을 이용하세요.** 다음 내용은 이전 운영 이력입니다.
+
 `scripts/replace-lessons.mjs`는 지정한 JSON 폴더를 검증한 뒤 하나의 트랜잭션으로 DB의 영어 학습 자료 목록을 교체합니다. 폴더에 없는 기존 자료는 삭제하며, 같은 파일명의 자료는 학습 횟수·암기 상태를 유지하고 진도를 새 문장에 맞춥니다. 삭제된 자료의 관련 진도·완료 기록은 함께 삭제됩니다. 로그인 세션·관리자 설정·DB 볼륨은 변경하지 않습니다.
 
 운영 DB를 먼저 `pg_dump -Fc`로 백업하고, 별도 임시 DB에서 검증한 뒤 적용하세요. JSON 폴더와 스크립트가 앱 컨테이너에 있어야 합니다. 예를 들어 JSON을 `/tmp/wordstudy-json-refresh`, 스크립트를 `/app/scripts/replace-lessons.mjs`에 복사했다면 다음처럼 실행합니다.
@@ -126,6 +128,6 @@ APP_BASE_PATH=/enWordStudy
 - 관리자: `https://rp-yoon.duckdns.org/enWordStudy/administration`
 - API 상태: `https://rp-yoon.duckdns.org/enWordStudy/api/health`
 
-Google 인증을 사용하는 경우 Google Cloud의 승인된 리디렉션 URI에도 `https://rp-yoon.duckdns.org/enWordStudy/api/auth/callback`을 등록합니다. 로컬 관리자 로그인은 별도 외부 설정 변경이 없습니다. `APP_BASE_PATH`가 비어 있으면 기존 루트 배포 방식을 유지합니다. `htmlVersion/`의 정적 실행 주소에는 영향을 주지 않습니다.
+Google 인증을 사용하는 경우 Google Cloud의 승인된 리디렉션 URI에도 `https://rp-yoon.duckdns.org/enWordStudy/api/auth/callback`을 등록합니다. 현재 로그인은 Google 인증만 지원합니다. 이전의 로컬 관리자 로그인 안내는 적용되지 않습니다. `APP_BASE_PATH`가 비어 있으면 기존 루트 배포 방식을 유지합니다. `htmlVersion/`의 정적 실행 주소에는 영향을 주지 않습니다.
 
 2026-11-23 경로 배포 검증: 타입 검사·하위 경로 프런트 빌드·`npm run verify`·`APP_BASE_PATH=/enWordStudy` 관리자 로그인/권한/CSRF 검증을 통과했습니다. 운영 HTTPS 도메인에서 블로그 문구, `/enWordStudy`의 308 이동, JS/CSS 응답, 관리자 페이지, 인증·상태 API와 학습 자료 84개·문장 1,901개를 확인했습니다.

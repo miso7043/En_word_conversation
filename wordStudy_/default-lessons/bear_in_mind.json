@@ -1,0 +1,181 @@
+{
+  "title": "bear in mind",
+  "description": [
+    "명심하다, 염두에 두다, 유념하다 (숙어/동사구)",
+    "어떤 결정이나 행동, 계획 등을 할 때 잊지 않고 기억해 두어야 할 조건, 주의사항, 배경 사실 등을 머릿속에 담아 둘 때 사용하는 표현입니다.",
+    "'keep in mind'와 뜻과 쓰임이 거의 같으며, 'bear in mind that ~'(~라는 점을 명심하다) 또는 'bear in mind + (명사/의문사절)' 형태로 자주 쓰입니다. 명령문('Bear in mind that ~')으로 주의를 환기할 때도 매우 자연스럽습니다.",
+    "Bear in mind that battery life drops noticeably in cold weather. (추운 날씨에는 배터리 수명이 눈에 띄게 줄어든다는 점을 염두에 두세요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "마감 기한과 리뷰 시간 염두에 두기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I plan to send the draft over on Thursday afternoon.",
+          "meaning": "목요일 오후에 초안을 보낼 계획이야."
+        },
+        {
+          "speaker": "B",
+          "text": "Bear in mind that the client takes at least two days to review changes.",
+          "meaning": "클라이언트가 수정 사항을 검토하는 데 최소 이틀은 걸린다는 걸 염두에 둬."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "외출 전 날씨 변화 명심하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm heading out for a walk along the river.",
+          "meaning": "강변 따라 산책하러 나가려고."
+        },
+        {
+          "speaker": "B",
+          "text": "Bear in mind it gets chilly pretty fast once the sun goes down.",
+          "meaning": "해가 지면 꽤 빨리 쌀쌀해진다는 걸 명심해."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "예산 계획 시 숨은 비용 기억하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The quoted price for the parts fits right inside our budget.",
+          "meaning": "부품 견적가가 우리 예산 안에 딱 들어맞네요."
+        },
+        {
+          "speaker": "B",
+          "text": "That's great, just bear in mind that shipping and taxes aren't included yet.",
+          "meaning": "다행이네요. 다만 배송비와 세금은 아직 포함되지 않았다는 점을 유념하세요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "발표 시간 배분 유념하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I added a live demo to the middle of my presentation.",
+          "meaning": "발표 중간에 라이브 데모를 추가했어."
+        },
+        {
+          "speaker": "B",
+          "text": "Bear in mind we only have twenty minutes total, including Q&A.",
+          "meaning": "질의응답을 포함해서 총 20분밖에 없다는 걸 염두에 둬야 해."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "목재 수축·팽창 특성 기억하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm going to glue the wide tabletop panels tightly together today.",
+          "meaning": "오늘 넓은 상판 패널들을 꽉 붙여서 접착하려고 해."
+        },
+        {
+          "speaker": "B",
+          "text": "Bear in mind that solid wood expands and contracts with seasonal humidity.",
+          "meaning": "원목은 계절별 습도에 따라 수축하고 팽창한다는 점을 명심해."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "영업시간 휴무일 확인하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Let's stop by that hardware store on Monday morning.",
+          "meaning": "월요일 아침에 그 철물점에 들르자."
+        },
+        {
+          "speaker": "B",
+          "text": "Bear in mind they're closed on Mondays—we should go on Tuesday.",
+          "meaning": "월요일에는 문을 닫는다는 걸 기억해 둬. 화요일에 가는 게 좋겠어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "상대방의 입장 차이 배려하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why didn't he jump at our proposal right away?",
+          "meaning": "그 사람이 우리 제안에 왜 곧바로 뛰어들지 않았을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Bear in mind he's dealing with a tight budget on his side too.",
+          "meaning": "그쪽 사정도 빠듯한 예산을 다루고 있다는 점을 염두에 둬야지."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "초안 작성 시 독자 수준 고려하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should I include detailed technical terms in the user guide?",
+          "meaning": "사용자 가이드에 상세한 기술 용어를 넣을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Bear in mind that most readers are beginners, so keep explanations simple.",
+          "meaning": "대부분의 독자가 초보자라는 걸 유념해서 설명은 쉽게 풀어가세요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "전력 소모량 계산 시 유의하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm adding two more LED strips to the enclosure.",
+          "meaning": "함체에 LED 스트립 두 개를 더 추가하고 있어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Bear in mind the peak current draw when all LEDs are at full brightness.",
+          "meaning": "모든 LED가 최대 밝기일 때의 최대 전류 소모량을 염두에 두세요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "장거리 이동 시 휴식 시간 잡기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "If we leave at eight, we'll get there around noon.",
+          "meaning": "8시에 출발하면 정오쯤 도착할 거야."
+        },
+        {
+          "speaker": "B",
+          "text": "Bear in mind we'll probably stop once or twice for coffee and rest.",
+          "meaning": "커피 마시고 쉬려고 한두 번쯤 멈출 거라는 걸 감안해야지."
+        }
+      ]
+    }
+  ]
+}

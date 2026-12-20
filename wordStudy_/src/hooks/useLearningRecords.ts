@@ -12,9 +12,9 @@ export function useLearningRecords(user: User|null): LearningRecords {
   const [memoryState,setMemoryState]=useState<{owner:string;items:MemoryRecord[]}>({owner:'',items:[]});
   const [memoryReady,setMemoryReady]=useState(false);
   const [memoryError,setMemoryError]=useState('');
-  async function refreshMemory(){const id=owner;if(!id)return;try{const items=await api<MemoryRecord[]>('memory');if(activeOwner.current===id){setMemoryState({owner:id,items});setMemoryReady(true);setMemoryError('');}}catch{if(activeOwner.current===id)setMemoryError('기억 상태를 불러오지 못했습니다.');}}
+  async function refreshMemory(){const id=owner;if(!id)return;try{const items=await api<MemoryRecord[]>('memory','GET',undefined,id);if(activeOwner.current===id){setMemoryState({owner:id,items});setMemoryReady(true);setMemoryError('');}}catch{if(activeOwner.current===id)setMemoryError('기억 상태를 불러오지 못했습니다.');}}
   function announce(id:string){try{localStorage.setItem(`learning-refresh-v1:${encodeURIComponent(id)}`,`${Date.now()}:${Math.random()}`);}catch{/* 다른 탭 알림 실패 시 복귀/재시도로 갱신 */}}
-  async function changeMemory(id:string,action:'on'|'off'|'remember',kind:MemoryKind='dialogue'){const current=owner;const item=await api<MemoryRecord>('memory','PUT',{id,action,kind});if(activeOwner.current===current)setMemoryState(previous=>({owner:current,items:[...(previous.owner===current?previous.items:[]).filter(m=>m.id!==id||m.kind!==kind),item]}));announce(current);}
+  async function changeMemory(id:string,action:'on'|'off'|'remember',kind:MemoryKind='dialogue'){const current=owner;const item=await api<MemoryRecord>('memory','PUT',{id,action,kind},current);if(activeOwner.current===current)setMemoryState(previous=>({owner:current,items:[...(previous.owner===current?previous.items:[]).filter(m=>m.id!==id||m.kind!==kind),item]}));announce(current);}
 
   const owner=user?.sub??'';
   const scope=useRef({owner:'',state:emptyLearningState()});
@@ -39,7 +39,7 @@ export function useLearningRecords(user: User|null): LearningRecords {
         attempted.add(event.eventId);
         if(activeOwner.current!==id)return;
         try{
-          const result=await api<{studyCount:number;lastStudiedAt:string|null}>('study-completions','POST',event);
+          const result=await api<{studyCount:number;lastStudiedAt:string|null}>('study-completions','POST',event,id);
           session.state.pending=session.state.pending.filter(e=>e.eventId!==event.eventId);save(id,session.state);
           if(activeOwner.current!==id)return;
           setRecords(previous=>({owner:id,items:[...(previous.owner===id?previous.items:[]).filter(r=>studyKey(r.kind,r.id)!==studyKey(event.kind,event.id)),{kind:event.kind,id:event.id,...result}]}));
@@ -57,7 +57,7 @@ export function useLearningRecords(user: User|null): LearningRecords {
     const id=owner;
     if(!id)return;
     try{
-      const items=await api<StudySummary[]>('study-records');
+      const items=await api<StudySummary[]>('study-records','GET',undefined,id);
       if(activeOwner.current===id){setReady(true);setRecords(previous=>{
         const merged=new Map(items.map(r=>[studyKey(r.kind,r.id),r]));
         if(previous.owner===id)for(const r of previous.items){const key=studyKey(r.kind,r.id);if(r.studyCount>(merged.get(key)?.studyCount??0))merged.set(key,r);}
@@ -80,7 +80,7 @@ export function useLearningRecords(user: User|null): LearningRecords {
     const storage=(event:StorageEvent)=>{if(event.key===`learning-refresh-v1:${encodeURIComponent(owner)}`&&activeOwner.current===owner){void refresh();void refreshMemory();}};
     window.addEventListener('storage',storage);window.addEventListener('focus',focus);document.addEventListener('visibilitychange',focus);
     return()=>{window.removeEventListener('storage',storage);window.removeEventListener('focus',focus);document.removeEventListener('visibilitychange',focus);window.removeEventListener('online',online);clearInterval(interval);};
-  },[owner]);
+  },[owner,user?.legacySource]);
   const heard:SentenceHeard=(target,index,method)=>{
     if(!owner||activeOwner.current!==owner||scope.current.owner!==owner)return;
     hearSentence(scope.current.state,target,index,method,()=>{

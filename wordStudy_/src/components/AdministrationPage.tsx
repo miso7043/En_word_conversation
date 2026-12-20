@@ -1,65 +1,92 @@
 import { LessonJsonEditor } from './LessonJsonEditor';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { NewsAdministration } from './NewsAdministration';
 import type { Lesson } from '../../shared/lesson';
 import type { User, ImportResult } from '../types';
 import { api } from '../api';
+import { appBaseUrl } from '../basePath';
 import { ImportSummary } from './ImportSummary';
 
-export function AdministrationPage({ user, authReady, authEnabled, lessons, canImport, busy, setBusy,
+export function AdministrationPage({ user, authReady, authEnabled, lessons, canImport, canManageNews, busy, setBusy,
   status, setStatus, importResult, onCloseImport, onImportFiles, onDeleteLesson, onReloadLessons }: {
-    user: User | null; authReady: boolean; authEnabled: boolean; lessons: Lesson[]; canImport: boolean;
+    user: User | null; authReady: boolean; authEnabled: boolean; lessons: Lesson[]; canImport: boolean; canManageNews: boolean;
     busy: boolean; setBusy: (busy: boolean) => void; status: string; setStatus: (status: string) => void;
     importResult: ImportResult | null; onCloseImport: () => void;
-    onReloadLessons: () => Promise<number>;
-    onDeleteLesson: (lesson: Lesson) => Promise<void>;
-    onImportFiles: (files: FileList | null, folder?: boolean) => Promise<void>;
+    onReloadLessons: () => Promise<number>; onDeleteLesson: (lesson: Lesson) => Promise<void>;
+    onImportFiles: (files: FileList | File[] | null, folder?: boolean) => Promise<void>;
   }) {
+  const [editing, setEditing] = useState<Lesson | null>(null);
+  const [newsDirty, setNewsDirty] = useState(false);
+  const [tab, setTab] = useState<'dialogues' | 'news'>('dialogues');
+  const [name, setName] = useState('my-dialogue.json');
+  const [text, setText] = useState('');
+  const dirty = newsDirty || !!text.trim();
+  const canLeave = () => !busy && (!dirty || window.confirm('저장하지 않은 내용이 있습니다. 저장하지 않고 이동할까요?'));
+  useEffect(() => {
+    const leaving = (event: BeforeUnloadEvent) => { if (dirty || busy) { event.preventDefault(); event.returnValue = ''; } };
+    window.addEventListener('beforeunload', leaving);
+    return () => window.removeEventListener('beforeunload', leaving);
+  }, [dirty, busy]);
   async function removeLesson(lesson: Lesson) {
-    if (busy || !canImport || !window.confirm(`“${lesson.title}” 자료를 삭제할까요? 대화·진도도 함께 삭제되며 뉴스 단어의 연결이 해제됩니다.`)) return;
+    if (busy || !canImport || !lesson.canEdit || lesson.isDefault || !window.confirm(`“${lesson.title}” 자료를 삭제할까요? 대화·이어 듣기 위치·기억 상태는 삭제되고 과거 완료 이력은 남습니다.`)) return;
     setBusy(true); setStatus('');
     try { await onDeleteLesson(lesson); setStatus('자료를 삭제했습니다.'); }
     catch (error) { setStatus(error instanceof Error ? error.message : '삭제하지 못했습니다.'); }
     finally { setBusy(false); }
   }
-  const [editing, setEditing] = useState<Lesson | null>(null);
-  const [newsDirty, setNewsDirty] = useState(false);
-  const canLeave = () => !newsDirty || window.confirm('저장하지 않은 수정 내용이 있습니다. 저장하지 않고 이동할까요?');
-  const [tab, setTab] = useState<'dialogues' | 'news'>('dialogues');
-  return (
-    <main className="mx-auto max-w-3xl space-y-5 p-6">
-      <h1 className="text-2xl font-bold">자료 관리</h1>
-      {!authReady ? <p role="status">인증 상태를 확인하고 있습니다.</p> : !user?.admin ?
-        <form className="space-y-4" onSubmit={event => {
-          event.preventDefault();
-          const data = new FormData(event.currentTarget);
-          setBusy(true); setStatus('');
-          void api('auth/login', 'POST', { username: data.get('username'), password: data.get('password') })
-            .then(() => location.reload()).catch(error => setStatus(error.message)).finally(() => setBusy(false));
-        }}>
-          <h2>관리자 인증</h2>
-          <label className="block">아이디<input className="ml-3 border p-2" name="username" autoComplete="username" required maxLength={255} /></label>
-          <label className="block">비밀번호<input className="ml-3 border p-2" name="password" type="password" autoComplete="current-password" required maxLength={1024} /></label>
-          <button className="control border" disabled={busy || !authEnabled}>로그인</button>
-          {!authEnabled && <p>서버의 관리자 인증 설정이 필요합니다.</p>}
-        </form> : <>
-          <button className="control border" onClick={() => { if (!canLeave()) return; void api('auth/logout', 'POST', {}).then(() => location.reload()).catch(error => setStatus(error.message)); }}>로그아웃</button>
-          <nav aria-label="자료 관리 메뉴" className="flex gap-2">
-            {([['dialogues', '대화 자료'], ['news', '영어뉴스']] as const).map(([value, label]) => <button key={value} className={`control border ${tab === value ? 'border-accent text-accent' : 'border-edge'}`} aria-current={tab === value ? 'page' : undefined} onClick={() => { if (value === tab || !canLeave()) return; setNewsDirty(false); setEditing(null); setTab(value); }}>{label}</button>)}
-          </nav>
-          {tab === 'news' ? <NewsAdministration onImported={onReloadLessons} canImport={canImport} onDirtyChange={setNewsDirty} /> : editing ? <LessonJsonEditor key={editing.id} lesson={editing} canEdit={canImport} onSaved={onReloadLessons} onDirtyChange={setNewsDirty} onBack={() => { setEditing(null); setNewsDirty(false); }} /> : <>
-            {canImport && <div className="flex flex-wrap gap-3">
-              <label className="control cursor-pointer border">파일 등록<input aria-label="파일 등록" className="sr-only" type="file" accept=".json" multiple disabled={busy} onChange={event => { void onImportFiles(event.target.files); event.target.value = ''; }} /></label>
-              <label className="control cursor-pointer border">폴더 등록<input aria-label="폴더 등록" className="sr-only" type="file" {...{ webkitdirectory: '' }} multiple disabled={busy} onChange={event => { void onImportFiles(event.target.files, true); event.target.value = ''; }} /></label>
-            </div>}
-            <section><h2 className="mb-3 text-lg">등록된 리스트 ({lessons.length})</h2>
-              <ul className="space-y-2">{lessons.map(lesson => <li className="rounded border border-edge p-3" key={lesson.id}>{lesson.id} · {lesson.title}{canImport && <button type="button" className="control ml-3 border border-edge" disabled={busy} aria-label={`${lesson.title} JSON 수정`} onClick={() => setEditing(lesson)}>JSON 수정</button>}{canImport && <button type="button" className="control ml-3 border border-edge" disabled={busy} aria-label={`${lesson.title} 삭제`} onClick={() => void removeLesson(lesson)}>삭제</button>}</li>)}</ul>
-            </section>
-          </>}
-        </>}
-      {status && <p role="status">{status}</p>}
-      {tab === 'dialogues' && importResult && <ImportSummary result={importResult} close={() => onCloseImport()} />}
-    </main>
-  );
-
+  return <main className="mx-auto max-w-3xl space-y-5 p-4 sm:p-6">
+    <div className="flex flex-wrap items-center justify-between gap-3"><h1 className="text-2xl font-bold">자료 관리</h1>
+      <a className="control border border-edge px-3" href={`${appBaseUrl}?tab=dashboard`} onClick={event => { if (!canLeave()) event.preventDefault(); }}>대시보드로 돌아가기</a></div>
+    {!authReady ? <p role="status">인증 상태를 확인하고 있습니다.</p> : !user ? <section className="space-y-3">
+      <p>Google 로그인 후 내 대화 자료를 등록하고 관리할 수 있습니다.</p>
+      <button className="control border border-edge px-3" disabled={!authEnabled} onClick={() => { location.href = `${appBaseUrl}api/auth/login?returnTo=${encodeURIComponent(appBaseUrl + 'administration')}`; }}>Google 로그인</button>
+      {!authEnabled && <p>운영자의 Google 로그인 설정이 필요합니다.</p>}
+    </section> : <>
+      <button className="control border border-edge px-3" onClick={() => {
+        if (!canLeave()) return;
+        void api('auth/logout', 'POST', {}).then(() => { window.speechSynthesis?.cancel(); try { localStorage.setItem('auth-refresh-v1', String(Date.now())); } catch { /* 저장소 사용 불가 시에도 로그아웃한다. */ } location.assign(appBaseUrl); }).catch(error => setStatus(error.message));
+      }}>로그아웃</button>
+      {user.admin && <nav aria-label="자료 관리 메뉴" className="flex gap-2">
+        {([['dialogues', '대화 자료'], ['news', '영어뉴스']] as const).map(([value, label]) => <button key={value} className={`control border px-3 ${tab === value ? 'border-accent text-accent' : 'border-edge'}`} aria-current={tab === value ? 'page' : undefined} onClick={() => {
+          if (value === tab || !canLeave()) return; setNewsDirty(false); setEditing(null); setTab(value);
+        }}>{label}</button>)}
+      </nav>}
+      {user.admin && tab === 'news' ? <NewsAdministration onImported={onReloadLessons} canImport={canManageNews} onDirtyChange={setNewsDirty} />
+        : editing ? <LessonJsonEditor userId={user.sub} key={editing.id} lesson={editing} canEdit={canImport && !!editing.canEdit && !editing.isDefault} onSaved={onReloadLessons} onDirtyChange={setNewsDirty} onBack={() => { setEditing(null); setNewsDirty(false); }} /> : <>
+        <section className="space-y-3" aria-label="내 대화 자료 등록">
+          <h2 className="text-lg font-semibold">내 대화 자료 등록</h2>
+          <p className="text-sm">JSON 파일을 선택하거나 텍스트를 붙여넣으세요. 등록한 자료는 본인에게만 보입니다.</p>
+          <div className="flex flex-wrap gap-3">
+            <label className="control cursor-pointer border border-edge px-3">파일 등록<input aria-label="파일 등록" className="sr-only" type="file" accept=".json" multiple disabled={busy || !canImport} onChange={event => { void onImportFiles(event.target.files); event.target.value = ''; }} /></label>
+            <label className="control cursor-pointer border border-edge px-3">폴더 등록<input aria-label="폴더 등록" className="sr-only" type="file" {...{ webkitdirectory: '' }} multiple disabled={busy || !canImport} onChange={event => { void onImportFiles(event.target.files, true); event.target.value = ''; }} /></label>
+          </div>
+          <form className="space-y-3" onSubmit={event => {
+            event.preventDefault(); if (busy || !canImport) return;
+            void onImportFiles([new File([text], name, { type: 'application/json' })]);
+          }}>
+            <label className="block">파일 이름<input className="mt-1 block w-full rounded border border-edge bg-panel p-2" aria-label="등록 파일 이름" value={name} maxLength={220} required disabled={busy} onChange={event => setName(event.target.value)} /></label>
+            <label className="block">대화 자료 JSON<textarea className="mt-1 block w-full rounded border border-edge bg-panel p-2 font-mono text-sm" aria-label="등록할 대화 JSON" value={text} rows={8} required disabled={busy} placeholder={'{"title":"나의 대화","conversations":[{"lines":[{"speaker":"A","text":"Hello!"}]}]}'} onChange={event => setText(event.target.value)} /></label>
+            <button type="submit" className="control border border-edge px-3" disabled={busy || !canImport || !text.trim()}>JSON 등록</button>
+            {!!text && <button type="button" className="control ml-2 border border-edge px-3" disabled={busy} onClick={() => { if (window.confirm('입력한 JSON을 비울까요?')) setText(''); }}>입력 비우기</button>}
+          </form>
+        </section>
+        <section><h2 className="mb-2 text-lg">등록된 리스트 ({lessons.length})</h2>
+          <p className="mb-3 text-sm text-slate-400">기본 제공 자료는 수정·삭제할 수 없습니다. 같은 표현의 대화를 내 자료로 새로 등록할 수 있습니다.</p>
+          <ul className="space-y-2">{lessons.map(lesson => {
+            const disabled = busy || !canImport || !lesson.canEdit || !!lesson.isDefault;
+            const disabledClass = ' disabled:cursor-not-allowed disabled:border-slate-300 disabled:bg-slate-200 disabled:text-slate-500 disabled:opacity-60';
+            return <li className="rounded border border-edge p-3" key={lesson.id}>
+              <span className="break-words">{lesson.title}</span><span className="ml-2 text-xs text-slate-400">{lesson.isDefault ? '기본 제공' : '내 자료'}</span>
+              <div className="mt-2 flex flex-wrap gap-2" title={lesson.isDefault ? '기본 제공 자료는 수정·삭제할 수 없습니다.' : undefined}>
+                <button type="button" className={'control border border-edge px-3' + disabledClass} disabled={disabled} aria-label={`${lesson.title} JSON 수정`} onClick={() => { if (canLeave()) setEditing(lesson); }}>JSON 수정</button>
+                <button type="button" className={'control border border-edge px-3' + disabledClass} disabled={disabled} aria-label={`${lesson.title} 삭제`} onClick={() => void removeLesson(lesson)}>삭제</button>
+              </div>
+            </li>;
+          })}</ul>
+        </section>
+      </>}
+    </>}
+    {status && <p role="status" className="whitespace-pre-wrap break-words">{status}</p>}
+    {(!user?.admin || tab === 'dialogues') && importResult && <ImportSummary result={importResult} close={onCloseImport} />}
+  </main>;
 }

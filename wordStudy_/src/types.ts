@@ -2,7 +2,7 @@ import type { ExpressionTopic } from '../shared/expression';
 import type { VerbPattern } from '../shared/verb-pattern';
 import type { Lesson } from '../shared/lesson';
 import type { NewsArticle } from '../shared/news';
-export type User = { sub: string; admin: boolean; csrf: string };
+export type User = { sub: string; admin: boolean; csrf: string; legacySource?: string };
 export type StudyPage = 'dashboard' | 'dialogues' | 'sentences' | 'news' | 'verb-patterns' | 'expressions';
 export type PlaybackOrder = 'reverse' | 'forward';
 export type SelectionModifiers = { shiftKey: boolean; ctrlKey: boolean; metaKey: boolean };

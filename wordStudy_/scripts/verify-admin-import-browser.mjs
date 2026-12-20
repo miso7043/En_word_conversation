@@ -40,7 +40,7 @@ try {
   await page.getByText('등록된 리스트 (1)', { exact: true }).waitFor();
   const data = { title: '새 자료', description: ['검증 설명'], conversations: [] };
   await page.getByLabel('파일 등록', { exact: true }).setInputFiles({ name: 'new.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(data)) });
-  const report = page.getByRole('dialog', { name: '폴더 가져오기 결과', exact: true });
+  const report = page.getByRole('dialog', { name: '자료 등록 결과', exact: true });
   await report.waitFor();
   await report.getByText('new.json', { exact: true }).waitFor();
   assert.equal(imports.length, 1);

@@ -1,0 +1,181 @@
+{
+  "title": "come up with",
+  "description": [
+    "떠올리다, 생각해 내다, 마련하다 (숙어/동사구)",
+    "아이디어, 해결책, 계획, 대안, 이름, 문구, 예산이나 일정 등을 머릿속으로 고안해 내거나 찾아낼 때 폭넓게 사용하는 매우 자연스러운 숙어입니다.",
+    "단순히 기억에서 끄집어내는 'remember'나 'recall'과 달리, 없던 아이디어나 답을 '만들어 내어 떠올린다'는 창조적·문제 해결적 뉘앙스가 강합니다. 주로 'come up with + (아이디어/계획/해결책 등)' 형태로 쓰이며, 구어체와 비즈니스 대화 모두에서 자주 쓰입니다.",
+    "We need to come up with a practical solution before the client meeting tomorrow. (내일 클라이언트 미팅 전에 실용적인 해결책을 생각해 내야 합니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "브레인스토밍에서 아이디어 제안하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we have a catchy name for the new timer app yet?",
+          "meaning": "새 타이머 앱에 딱 맞는 이름 아직 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I came up with a few options last night—how about FlipPulse?",
+          "meaning": "어젯밤에 몇 가지 후보를 생각해 봤는데, 'FlipPulse'는 어때?"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "예상치 못한 문제에 대안 찾기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The supplier says the original bracket won't be in stock until next month.",
+          "meaning": "공급업체에서 원래 쓰던 브래킷이 다음 달에나 입고된대."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's come up with a workaround so we can keep testing this week.",
+          "meaning": "이번 주에 계속 테스트할 수 있도록 우회 방안을 생각해 보자."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "목공 프로젝트 구조 아이디어 논의하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I want a clean table leg joint without visible metal screws from the outside.",
+          "meaning": "바깥에서 금속 나사가 보이지 않는 깔끔한 테이블 다리 이음새를 원해."
+        },
+        {
+          "speaker": "B",
+          "text": "We can come up with a hidden mortise-and-tenon design that fits your tools.",
+          "meaning": "네 공구에 맞는 숨겨진 장부맞춤 디자인을 고안해 볼 수 있지."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "회의 안건과 시간표 짜기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Friday's workshop has a lot of topics to cover in two hours.",
+          "meaning": "금요일 워크숍은 두 시간 안에 다뤄야 할 주제가 많네요."
+        },
+        {
+          "speaker": "B",
+          "text": "I'll come up with a tight agenda today and share it with everyone.",
+          "meaning": "오늘 촘촘한 안건을 만들어서 모두와 공유할게요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "영어 표현의 자연스러운 대안 찾기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "'Think about it again' sounds a bit too plain for this sentence.",
+          "meaning": "이 문장에는 'Think about it again'이 좀 너무 밋밋하게 들리네."
+        },
+        {
+          "speaker": "B",
+          "text": "Can you come up with a more natural phrase for everyday conversation?",
+          "meaning": "일상 대화에 더 자연스러운 표현을 생각해 낼 수 있어?"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "예산 한도 내에서 절약 방안 모색하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our current quote is slightly over the approved budget.",
+          "meaning": "현재 견적이 승인된 예산을 약간 넘었습니다."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's come up with a way to trim costs without hurting quality.",
+          "meaning": "품질을 해치지 않으면서 비용을 줄일 방법을 찾아봅시다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "주말 저녁 메뉴 정하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm tired of cooking, and delivery feels a bit pricey tonight.",
+          "meaning": "요리하기도 귀찮고 오늘 밤 배달 음식은 좀 비싸게 느껴지네."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's come up with something quick and easy using what's in the fridge.",
+          "meaning": "냉장고에 있는 재료로 빠르고 간단하게 만들 수 있는 걸 생각해 보자."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "발표 도입부 문구 구상하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How should I open the talk so people pay attention right away?",
+          "meaning": "사람들이 곧바로 집중하도록 발표를 어떻게 시작하는 게 좋을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Try to come up with a short story or a surprising stat from the data.",
+          "meaning": "짧은 일화나 데이터에서 나온 놀라운 통계를 떠올려 봐."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "일정 충돌 시 대안 일정 잡기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Thursday afternoon is completely booked with back-to-back calls.",
+          "meaning": "목요일 오후는 연달아 통화가 잡혀 있어서 꽉 찼어요."
+        },
+        {
+          "speaker": "B",
+          "text": "No problem—we'll come up with another time slot that works for both of us.",
+          "meaning": "문제없어요. 우리 둘 다 되는 다른 시간대를 찾아볼게요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "테스트 시나리오 구성하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We've checked the happy path, what else should we test?",
+          "meaning": "정상 흐름은 확인했으니 또 어떤 걸 테스트해야 할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let's come up with a few edge cases like weak Wi-Fi or low battery.",
+          "meaning": "약한 와이파이나 배터리 부족 같은 예외 상황 몇 가지를 생각해 봅시다."
+        }
+      ]
+    }
+  ]
+}

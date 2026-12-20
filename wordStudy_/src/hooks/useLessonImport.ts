@@ -5,12 +5,15 @@ import type { ImportResponse } from '../../shared/import';
 import type { ImportUpdatePrompt } from '../components/ImportUpdateDialog';
 
 const emptyImport = (): ImportResult => ({ added: [], updated: [], unchanged: [], skipped: [], failed: [] });
-export function useLessonImport({ reload, pending, setStatus }: {
+export function useLessonImport({ reload, pending, setStatus, owner }: {
+  owner?: string;
   reload: () => Promise<number>; pending: RefObject<Promise<unknown>>; setStatus: (status: string) => void;
 }) {
   const [busy, setBusy] = useState(false);
   const [importResult, setImportResult] = useState<ImportResult | null>(null);
   const [updatePrompt, setUpdatePrompt] = useState<ImportUpdatePrompt | null>(null);
+  const activeOwner = useRef(owner); activeOwner.current = owner;
+  useEffect(() => { answer.current?.(false); answer.current = null; setUpdatePrompt(null); setImportResult(null); setBusy(false); }, [owner]);
   const answer = useRef<((update: boolean) => void) | null>(null);
   useEffect(() => () => { answer.current?.(false); answer.current = null; }, []);
   function resolveUpdate(update: boolean) {
@@ -21,7 +24,8 @@ export function useLessonImport({ reload, pending, setStatus }: {
   function askUpdate(prompt: ImportUpdatePrompt) {
     return new Promise<boolean>(resolve => { answer.current = resolve; setUpdatePrompt(prompt); });
   }
-  async function importFiles(files: FileList | null, folder = false) {
+  async function importFiles(files: FileList | File[] | null, folder = false) {
+    if (!owner || activeOwner.current !== owner) return;
     const json = Array.from(files ?? []).filter(file => /\.json$/i.test(file.name));
     if (!json.length) {
       if (folder && files?.length) setImportResult(emptyImport());
@@ -33,21 +37,25 @@ export function useLessonImport({ reload, pending, setStatus }: {
     const duplicates = new Set(json.filter((file, i) => json.some((other, j) => i !== j && file.name === other.name)).map(file => file.name));
     await pending.current;
     for (const file of json) {
+      if (activeOwner.current !== owner) return;
       const label = folder ? file.webkitRelativePath || file.name : file.name;
       if (duplicates.has(file.name)) {
         result.failed.push(`${label} · 같은 파일명 충돌`);
         continue;
       }
       try {
+        if (file.size > 3 * 1024 * 1024) throw new Error('JSON은 3MB 이하로 등록하세요.');
         const data = JSON.parse((await file.text()).replace(/^\uFEFF/, ''));
+        if (activeOwner.current !== owner) return;
         const payload = { name: file.name, modified: file.lastModified, data, policy: 'update' };
-        let response = await api<ImportResponse>('import', 'POST', payload);
+        let response = await api<ImportResponse>('my-lessons', 'POST', payload, owner);
         if (response.status === 'confirmation_required') {
           const update = await askUpdate({ fileName: label, title: response.existing.title, existingId: response.id });
+          if (activeOwner.current !== owner) return;
           if (!update) { result.skipped.push(label); continue; }
-          response = await api<ImportResponse>('import', 'POST', {
+          response = await api<ImportResponse>('my-lessons', 'POST', {
             ...payload, confirmation: { id: response.existing.id, revision: response.existing.revision },
-          });
+          }, owner);
           if (response.status === 'confirmation_required') throw new Error('자료가 변경되었습니다. 파일을 다시 등록해 확인하세요.');
         }
         result[response.status].push(label);
@@ -56,6 +64,7 @@ export function useLessonImport({ reload, pending, setStatus }: {
         result.failed.push(`${label} · ${error instanceof Error ? error.message : '등록 실패'}`);
       }
     }
+    if (activeOwner.current !== owner) return;
     try {
       if (result.added.length || result.updated.length) await reload();
       setStatus(result.failed.length ? `가져오지 못한 파일 · ${result.failed.join(', ')}`
@@ -64,7 +73,7 @@ export function useLessonImport({ reload, pending, setStatus }: {
       setStatus('가져온 뒤 목록을 다시 읽지 못했습니다. 페이지를 새로고침하세요.');
     } finally {
       setBusy(false);
-      setImportResult(result);
+      if (activeOwner.current === owner) setImportResult(result);
     }
   }
 
