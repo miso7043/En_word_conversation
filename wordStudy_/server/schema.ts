@@ -1,5 +1,5 @@
 import { sql } from 'drizzle-orm';
-import { check, uniqueIndex, index, uuid, jsonb, boolean, foreignKey, integer, pgTable, primaryKey, text, timestamp } from 'drizzle-orm/pg-core';
+import { date, check, uniqueIndex, index, uuid, jsonb, boolean, foreignKey, integer, pgTable, primaryKey, text, timestamp } from 'drizzle-orm/pg-core';
 
 export const lessons = pgTable('lessons', {
   id: text().primaryKey(),
@@ -90,3 +90,17 @@ export const expressionMemory = pgTable('expression_memory', {
  checkedAt:timestamp('checked_at',{withTimezone:true}), nextReviewAt:timestamp('next_review_at',{withTimezone:true}),
  reviewedAt:timestamp('reviewed_at',{withTimezone:true}),
 },table=>[primaryKey({columns:[table.userId,table.expressionId]})]);
+
+// 삭제와 무관하게 한국 날짜별 등록 사용량과 차단 단계별 시도 횟수를 보존한다.
+export const dialogueRegistrationUsage = pgTable('dialogue_registration_usage', {
+  userId: text('user_id').notNull(),
+  usageDate: date('usage_date').notNull(),
+  registrations: integer().notNull().default(0),
+  apiRejections: integer('api_rejections').notNull().default(0),
+  storageRejections: integer('storage_rejections').notNull().default(0),
+}, table => [
+  primaryKey({ columns: [table.userId, table.usageDate] }),
+  check('dialogue_registration_usage_registrations_check', sql`${table.registrations} BETWEEN 0 AND 15`),
+  check('dialogue_registration_usage_api_rejections_check', sql`${table.apiRejections} >= 0`),
+  check('dialogue_registration_usage_storage_rejections_check', sql`${table.storageRejections} >= 0`),
+]);

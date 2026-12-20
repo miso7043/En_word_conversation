@@ -20,6 +20,18 @@ export function AdministrationPage({ user, authReady, authEnabled, lessons, canI
   const [tab, setTab] = useState<'dialogues' | 'news'>('dialogues');
   const [name, setName] = useState('my-dialogue.json');
   const [text, setText] = useState('');
+  const [quota, setQuota] = useState<{ used: number; limit: number; remaining: number } | null>(null);
+  useEffect(() => {
+    let active = true;
+    const owner = user?.sub;
+    if (!owner) { setQuota(null); return; }
+    const refresh = () => { void api<{ used: number; limit: number; remaining: number }>('my-lessons/quota', 'GET', undefined, owner)
+      .then(value => { if (active) setQuota(value); }).catch(() => { if (active) setQuota(null); }); };
+    refresh();
+    window.addEventListener('focus', refresh);
+    const timer = setInterval(refresh, 60000);
+    return () => { active = false; clearInterval(timer); window.removeEventListener('focus', refresh); };
+  }, [user?.sub, lessons.length, importResult]);
   const dirty = newsDirty || !!text.trim();
   const canLeave = () => !busy && (!dirty || window.confirm('저장하지 않은 내용이 있습니다. 저장하지 않고 이동할까요?'));
   useEffect(() => {
@@ -56,6 +68,7 @@ export function AdministrationPage({ user, authReady, authEnabled, lessons, canI
         <section className="space-y-3" aria-label="내 대화 자료 등록">
           <h2 className="text-lg font-semibold">내 대화 자료 등록</h2>
           <p className="text-sm">JSON 파일을 선택하거나 텍스트를 붙여넣으세요. 등록한 자료는 본인에게만 보입니다.</p>
+          <p className="text-sm" role="status">신규 등록은 관리자도 계정당 하루 15개입니다. 한국 시간 자정에 초기화하며 수정은 제외합니다.{quota && ` 오늘 ${quota.used}/${quota.limit}개 등록 · ${quota.remaining}개 남음`}</p>
           <div className="flex flex-wrap gap-3">
             <label className="control cursor-pointer border border-edge px-3">파일 등록<input aria-label="파일 등록" className="sr-only" type="file" accept=".json" multiple disabled={busy || !canImport} onChange={event => { void onImportFiles(event.target.files); event.target.value = ''; }} /></label>
             <label className="control cursor-pointer border border-edge px-3">폴더 등록<input aria-label="폴더 등록" className="sr-only" type="file" {...{ webkitdirectory: '' }} multiple disabled={busy || !canImport} onChange={event => { void onImportFiles(event.target.files, true); event.target.value = ''; }} /></label>

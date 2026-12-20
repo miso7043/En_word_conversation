@@ -123,9 +123,18 @@ try {
   assert(!JSON.stringify(anonymousNews).includes(addedB.data.id));assert.equal((await request('study-dashboard')).status,401);
   assert.equal((await request('auth/logout','POST',{},'b')).status,200);assert.equal((await request('auth/session','GET',undefined,'b')).data.user,null);
   console.log('PASS: 뉴스 관리자 권한·개인 대화 링크·공개 SSR 비노출·대시보드 인증·로그아웃');
+  if(process.env.PERSONAL_QUOTA_VERIFY==='1'){
+    const {verifyRegistrationQuota}=await import('./verify-registration-quota.mjs');await verifyRegistrationQuota({pool,request,owner});
+  }
   if(process.env.PERSONAL_BROWSER_VERIFY==='1'){
     const {verifyPersonalBrowser}=await import('./verify-personal-browser.mjs');await verifyPersonalBrowser({databaseUrl:url.href,config,users:{owner,a,b,source},pool});
   }
 }finally{
-  if(pool)await pool.end();await admin.query(`DROP DATABASE ${database} WITH (FORCE)`);await admin.end();await rm(temp,{recursive:true,force:true});
+  if(pool)await pool.end();
+  // 닫히는 연결을 강제로 끊지 않고 실제 연결 종료를 기다린다.
+  for(let attempt=0;;attempt++){
+    try{await admin.query(`DROP DATABASE ${database}`);break;}
+    catch(error){if(error.code!=='55006'||attempt>=50)throw error;await new Promise(resolve=>setTimeout(resolve,100));}
+  }
+  await admin.end();await rm(temp,{recursive:true,force:true});
 }

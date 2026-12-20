@@ -52,6 +52,8 @@ export async function verifyPersonalBrowser({ databaseUrl, config, users, pool }
     await page.getByText('대화연습 자료를 JSON 파일이나 텍스트로 등록하고, 내 자료를 수정·삭제합니다.', { exact: true }).waitFor();
     await manage.click(); await page.getByRole('heading', { name: '내 대화 자료 등록', exact: true }).waitFor();
     assert.equal(await page.getByRole('navigation', { name: '자료 관리 메뉴' }).count(), 0);
+    await page.getByText(/신규 등록은 관리자도 계정당 하루 15개입니다/).waitFor();
+    await page.getByText(/오늘 .*15개 등록/).waitFor();
     assert.equal(await page.getByRole('button', { name: '영어뉴스', exact: true }).count(), 0);
     const defaultIds = (await pool.query('SELECT title FROM lessons WHERE is_default ORDER BY id')).rows.map(row => row.title);
     for (const title of defaultIds) {

@@ -2,11 +2,29 @@ import { randomUUID } from 'node:crypto';
 import type { PoolClient } from 'pg';
 import { pool, contentHash, ImportConflictError } from './store.ts';
 import { parseLesson, remapPosition, type Lesson } from '../shared/lesson.ts';
+import { registrationQuota, RegistrationQuotaError, recordQuotaRejection, consumeRegistration } from './registration-quota.ts';
 import type { ImportConfirmation, ImportResponse } from '../shared/import.ts';
 
 export class LessonAccessError extends Error {}
 export async function canReadLesson(user: string, id: string, client: Pick<PoolClient, 'query'> = pool) {
   return !!(await client.query('SELECT id FROM lessons WHERE id=$1 AND (is_default OR owner_user_id=$2) FOR SHARE', [id, user])).rowCount;
+}
+
+const personalTargetSql = `SELECT * FROM lessons WHERE owner_user_id=$1 AND NOT is_default AND
+  (source_name=$2 OR (title=$3 AND COALESCE((SELECT jsonb_agg(c.title ORDER BY ordinal) FROM conversations c WHERE c.lesson_id=lessons.id),'[]')=$4::jsonb))
+  ORDER BY (source_name=$2) DESC,id LIMIT 1`;
+function targetValues(user: string, lesson: Lesson) {
+  return [user, lesson.id, lesson.title, JSON.stringify(lesson.conversations.map(c => c.title ?? null))];
+}
+// API 우회·과다 요청의 1차 검사. 기존 자료 업데이트는 신규 등록 한도를 소비하지 않는다.
+export async function checkRegistrationAtApi(user: string, lesson: Lesson) {
+  const quota = await registrationQuota(user);
+  const existing = (await pool.query(personalTargetSql, targetValues(user, lesson))).rowCount;
+  if (!existing && !quota.remaining) {
+    const error = new RegistrationQuotaError(quota, 'api');
+    await recordQuotaRejection(user, error);
+    throw error;
+  }
 }
 
 // 같은 파일명·제목의 중복 판정은 한 소유자의 개인 자료 안에서만 수행한다.
@@ -17,9 +35,7 @@ export async function importPersonalLesson(user: string, lesson: Lesson, policy:
     await client.query("SELECT pg_advisory_xact_lock(hashtext('wordstudy-import'))");
     const result = editing
       ? await client.query('SELECT * FROM lessons WHERE id=$1 AND owner_user_id=$2 AND NOT is_default FOR UPDATE', [lesson.id, user])
-      : await client.query(`SELECT * FROM lessons WHERE owner_user_id=$1 AND NOT is_default AND
-          (source_name=$2 OR (title=$3 AND COALESCE((SELECT jsonb_agg(c.title ORDER BY ordinal) FROM conversations c WHERE c.lesson_id=lessons.id),'[]')=$4::jsonb))
-          ORDER BY (source_name=$2) DESC,id LIMIT 1 FOR UPDATE`, [user, lesson.id, lesson.title, JSON.stringify(lesson.conversations.map(c => c.title ?? null))]);
+      : await client.query(personalTargetSql + ' FOR UPDATE', targetValues(user, lesson));
     const existing = result.rows[0];
     if (editing && !existing) throw new LessonAccessError('수정할 수 없는 자료입니다. 기본 제공 자료는 수정할 수 없습니다.');
     const id = existing?.id ?? `personal-${randomUUID()}.json`;
@@ -36,7 +52,10 @@ export async function importPersonalLesson(user: string, lesson: Lesson, policy:
       if (existing) {
         await client.query('UPDATE lessons SET title=$2,description=$3,date=$4,revision=$5 WHERE id=$1', [id, lesson.title, lesson.description, lesson.date ?? existing.date, revision]);
         await client.query('DELETE FROM conversations WHERE lesson_id=$1', [id]);
-      } else await client.query('INSERT INTO lessons(id,title,description,date,revision,owner_user_id,source_name) VALUES($1,$2,$3,$4,$5,$6,$7)', [id, lesson.title, lesson.description, lesson.date, revision, user, lesson.id]);
+      } else {
+        await consumeRegistration(user, client);
+        await client.query('INSERT INTO lessons(id,title,description,date,revision,owner_user_id,source_name) VALUES($1,$2,$3,$4,$5,$6,$7)', [id, lesson.title, lesson.description, lesson.date, revision, user, lesson.id]);
+      }
       for (const [ordinal, dialogue] of lesson.conversations.entries()) {
         await client.query('INSERT INTO conversations(lesson_id,ordinal,title,description) VALUES($1,$2,$3,$4)', [id, ordinal, dialogue.title, dialogue.description]);
         for (const [index, line] of dialogue.lines.entries()) await client.query('INSERT INTO lines(lesson_id,conversation_ordinal,ordinal,speaker,text,meaning,key_phrase) VALUES($1,$2,$3,$4,$5,$6,$7)', [id, ordinal, index, line.speaker, line.text, line.meaning, line.keyPhrase ?? []]);
@@ -46,7 +65,11 @@ export async function importPersonalLesson(user: string, lesson: Lesson, policy:
     }
     await client.query('COMMIT');
     return response;
-  } catch (error) { await client.query('ROLLBACK'); throw error; }
+  } catch (error) {
+    await client.query('ROLLBACK');
+    if (error instanceof RegistrationQuotaError) await recordQuotaRejection(user, error, client);
+    throw error;
+  }
   finally { client.release(); }
 }
 

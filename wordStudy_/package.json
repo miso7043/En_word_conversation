@@ -28,7 +28,8 @@
     "verify:dashboard": "node --experimental-transform-types scripts/verify-dashboard.mjs",
     "verify:dashboard:browser": "node --experimental-transform-types scripts/verify-dashboard-browser.mjs",
     "verify:personal": "node --experimental-transform-types scripts/verify-personal-lessons.mjs",
-    "verify:personal:browser": "PERSONAL_BROWSER_VERIFY=1 node --experimental-transform-types scripts/verify-personal-lessons.mjs"
+    "verify:personal:browser": "PERSONAL_BROWSER_VERIFY=1 node --experimental-transform-types scripts/verify-personal-lessons.mjs",
+    "verify:quota": "PERSONAL_QUOTA_VERIFY=1 node --experimental-transform-types scripts/verify-personal-lessons.mjs"
   },
   "dependencies": {
     "drizzle-orm": "0.45.4",

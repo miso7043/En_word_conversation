@@ -99,6 +99,13 @@
       "when": 1797724800000,
       "tag": "0013_personal_lessons",
       "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1797724800001,
+      "tag": "0014_dialogue_registration_quota",
+      "breakpoints": true
     }
   ]
 }
