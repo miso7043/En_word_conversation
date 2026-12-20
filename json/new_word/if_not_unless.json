@@ -1,0 +1,101 @@
+{
+  "title": "if not / unless",
+  "description": [
+    "\"~하지 않으면\", \"~가 아니라면\", \"~하지 않는 한\"이라는 뜻의 조건 표현입니다.",
+    "어떤 일이 일어나지 않거나 조건이 충족되지 않을 때의 결과를 말할 때 씁니다.",
+    "unless는 if ... not과 거의 같은 뜻이지만, 'unless'는 '~하는 경우를 제외하고'라는 예외의 느낌이 강하고, if not은 질문이나 반문, 문장 끝에 단독으로 쓰기 좋습니다. 또한 unless 절에는 보통 not을 따로 쓰지 않습니다.",
+    "예: \"We’ll be late unless we leave now.\" = \"We’ll be late if we don’t leave now.\" (지금 출발하지 않으면 우리는 늦을 거야.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "약속 시간에 늦을 것 같을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are we going to make the movie?", "meaning": "우리 영화 시간에 맞출 수 있을까?" },
+        { "speaker": "B", "text": "We’ll be late unless we leave right now.", "meaning": "지금 당장 출발하지 않으면 늦을 거야." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "회의 참석 여부를 확인할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Do I have to attend tomorrow’s meeting?", "meaning": "내일 회의에 꼭 참석해야 해요?" },
+        { "speaker": "B", "text": "Not unless you’re presenting. If not, you can skip it.", "meaning": "발표하는 게 아니라면 안 가도 돼요. 아니라면 빠져도 됩니다." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "날씨 때문에 야외 계획을 정할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Should we still have the picnic?", "meaning": "그래도 소풍 갈까?" },
+        { "speaker": "B", "text": "Sure, unless it rains. If it does, we’ll move it indoors.", "meaning": "그래, 비만 안 오면. 비가 오면 실내로 옮기자." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "마감 기한을 협상할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Can you send the report by Friday?", "meaning": "금요일까지 보고서 보내줄 수 있어요?" },
+        { "speaker": "B", "text": "I can, unless the client changes the requirements again.", "meaning": "고객이 또 요구사항을 바꾸지 않는다면 가능해요." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "식당 예약을 확인할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Do we need a reservation for Saturday?", "meaning": "토요일에 예약이 필요할까?" },
+        { "speaker": "B", "text": "Yes. We won’t get a table unless we book ahead.", "meaning": "응. 미리 예약하지 않으면 자리가 없을 거야." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "친구에게 비밀을 부탁할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Please don’t tell anyone about the surprise party.", "meaning": "깜짝 파티 얘기는 아무한테도 하지 마." },
+        { "speaker": "B", "text": "I won’t, unless someone asks me directly. And if not, my lips are sealed.", "meaning": "누가 직접 물어보지 않는 한 말 안 할게. 안 물어보면 입 꾹 다물고 있을게." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "공부 계획을 세울 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Do you think I’ll pass the exam?", "meaning": "내가 시험에 합격할 수 있을까?" },
+        { "speaker": "B", "text": "You will, unless you stop studying now. If not, you’ll be fine.", "meaning": "지금 공부를 그만두지 않는 한 합격할 거야. 그렇지 않으면 문제없을 거야." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "여행 중 교통편을 걱정할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Will the last train still be running?", "meaning": "막차가 아직 다닐까?" },
+        { "speaker": "B", "text": "Yes, unless there’s a delay. If not, we’ll take a taxi.", "meaning": "응, 지연만 없다면. 안 다니면 택시 타자." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "건강 관리 조언을 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "My back hurts every morning.", "meaning": "아침마다 허리가 아파요." },
+        { "speaker": "B", "text": "It won’t get better unless you change how you sleep. If not, see a doctor.", "meaning": "잠자는 자세를 바꾸지 않으면 나아지지 않을 거예요. 그래도 안 되면 병원에 가 보세요." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "아이에게 규칙을 설명할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Can I watch TV now?", "meaning": "지금 TV 봐도 돼요?" },
+        { "speaker": "B", "text": "Not unless you’ve finished your homework. If not, it’s no TV tonight.", "meaning": "숙제를 다 끝냈을 때만 돼. 아니면 오늘 밤엔 TV 못 봐." }
+      ]
+    }
+  ]
+}

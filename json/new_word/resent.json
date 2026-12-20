@@ -1,0 +1,181 @@
+{
+  "title": "resent",
+  "description": [
+    "분개하다, 원망하다, 화가 나다 (타동사)",
+    "부당하거나 불공평하다고 느끼는 일, 혹은 타인의 태도·행동·처우 등에 대해 속으로 억울함이나 불쾌함, 원한을 품는 뉘앙스입니다. 대놓고 폭발하기보다는 마음속에 쌓아두며 불만을 가지는 감정에 가깝습니다.",
+    "유사 표현인 'hate'나 'dislike'보다 '부당함에 대한 억울함과 분노'의 느낌이 훨씬 강합니다. 문법적으로는 타동사로 쓰여 뒤에 명사나 동명사(-ing)를 목적어로 취합니다 (예: resent being treated like a child).",
+    "She bitterly resented the way her boss took credit for her work. (그녀는 상사가 자신의 공을 가로챈 방식에 대해 몹시 분개했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "공을 가로챈 상사에 대한 불만",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you hear? Mark got praised for the presentation you stayed up all night making.",
+          "meaning": "들었어? 네가 밤새워 만든 발표 자료로 마크가 칭찬받았대."
+        },
+        {
+          "speaker": "B",
+          "text": "I know. I really resent him for taking all the credit without even mentioning my name.",
+          "meaning": "알아. 내 이름은 언급조차 안 하고 공을 다 가로챈 것에 정말 분개해."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "지나친 간섭을 싫어하는 상황",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do you get so defensive whenever your mom gives you advice?",
+          "meaning": "엄마가 조언하실 때마다 왜 그렇게 방어적으로 굴어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I just resent being treated like a little kid. I'm almost thirty!",
+          "meaning": "그냥 어린애 취급받는 게 싫고 억울해서 그래. 나도 거의 서른이라고!"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "불공평한 업무 분배",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You've been working overtime every single day this week.",
+          "meaning": "너 이번 주에 하루도 안 빠지고 매일 야근하네."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I'm starting to resent the fact that everyone else gets to leave on time while I pick up the slack.",
+          "meaning": "응, 내가 남들 몫까지 떠안는 동안 다른 사람들은 제때 퇴근한다는 사실에 점점 화가 나기 시작했어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "사생활 침해에 대한 반발",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you going to post the photos from our trip on social media?",
+          "meaning": "우리 여행 사진 소셜 미디어에 올릴 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I deeply resent the intrusion into my private life. Let's keep them to ourselves.",
+          "meaning": "아니, 내 사생활이 침해되는 게 정말 싫거든. 우리끼리만 간직하자."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "형제 사이의 차별에 대한 감정",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You and your brother seem really distant these days.",
+          "meaning": "너랑 네 형 요즘 되게 서먹해 보인다."
+        },
+        {
+          "speaker": "B",
+          "text": "Honestly, I still resent him a bit for getting all our parents' attention when we were growing up.",
+          "meaning": "솔직히 어릴 때 부모님 관심을 형이 독차지했던 것에 대해 아직도 조금 원망스러워."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "부당한 비난에 대한 반응",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The manager hinted that the delay might be your fault.",
+          "meaning": "매니저님이 지연된 게 네 잘못일 수도 있다고 넌지시 말했어."
+        },
+        {
+          "speaker": "B",
+          "text": "I strongly resent that implication! I submitted my part two days ahead of schedule.",
+          "meaning": "그런 식으로 몰아가는 거 정말 불쾌해! 난 내 파트를 일정보다 이틀이나 일찍 제출했다고."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "기대에 부응해야 하는 부담감",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I thought you wanted to take over the family business.",
+          "meaning": "네가 가업을 물려받고 싶어 하는 줄 알았어."
+        },
+        {
+          "speaker": "B",
+          "text": "Not really. I've always resented having my future decided for me without asking what I want.",
+          "meaning": "그렇지 않아. 내가 원하는 게 뭔지 물어보지도 않고 내 미래를 정해버린 게 항상 억울하고 싫었어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "규칙 변경에 대한 불만",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How are employees reacting to the new return-to-office policy?",
+          "meaning": "새로운 사무실 복귀 정책에 대해 직원들 반응이 어때?"
+        },
+        {
+          "speaker": "B",
+          "text": "Most of them resent having to commute again after working effectively from home for years.",
+          "meaning": "대부분이 몇 년 동안 재택근무를 효율적으로 해왔는데 다시 출퇴근해야 한다는 걸 못마땅해해."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "과거의 실수를 계속 들추는 경우",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did you walk out of the meeting so abruptly?",
+          "meaning": "왜 그렇게 갑자기 회의실에서 나가버렸어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I resent being reminded of a mistake I made three years ago every time we have a discussion.",
+          "meaning": "우리가 토론할 때마다 3년 전에 내가 한 실수를 계속 상기시키는 게 너무 화가 나."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "호의를 당연하게 여기는 태도",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Didn't you offer to help Sarah move this weekend?",
+          "meaning": "이번 주말에 사라 이사하는 거 도와주겠다고 하지 않았어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I did, but I'm starting to resent how she just expects me to drop everything and do it for free.",
+          "meaning": "그랬지, 그런데 걔가 내가 모든 걸 다 제쳐두고 공짜로 도와주는 걸 당연히 여기는 태도에 점점 화가 나."
+        }
+      ]
+    }
+  ]
+}

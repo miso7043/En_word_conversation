@@ -1,0 +1,181 @@
+{
+  "title": "liability",
+  "description": [
+    "[명사] (법적) 책임, 배상 책임; (회계) 부채, 채무; 골칫거리, 부담이 되는 사람[것]",
+    "법률에서는 사고나 손해에 대해 책임을 지는 의무를 뜻하며, 회계/재무에서는 자산(asset)의 반대 개념으로 갚아야 할 빚(부채)을 의미합니다. 일상에서는 팀이나 상황에 도움이 안 되고 오히려 발목을 잡는 '골칫거리'라는 비유적 의미로도 자주 쓰입니다.",
+    "유사 표현인 'responsibility'는 도덕적·직무적 책임을 폭넓게 의미하는 반면, 'liability'는 주로 법적·금전적 배상 책임이 따르는 무거운 의무에 쓰입니다. 회계 용어로 쓸 때는 보통 복수형 'liabilities'로 사용합니다.",
+    "The company denied any legal liability for the accident. (그 회사는 그 사고에 대한 어떠한 법적 책임도 부인했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "계약서 책임 조항 검토",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you check the limitation of liability clause in the contract?",
+          "meaning": "계약서에 있는 책임 제한 조항 확인해 봤어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it clearly states we're not responsible for indirect damages.",
+          "meaning": "네, 간접 손해에 대해서는 우리가 책임지지 않는다고 명확히 나와 있더라고요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "재무제표 부채 항목 논의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our total liabilities went up significantly this quarter.",
+          "meaning": "이번 분기에 우리 총부채가 크게 늘어났네요."
+        },
+        {
+          "speaker": "B",
+          "text": "That's mostly because of the new equipment loan we took out.",
+          "meaning": "대부분 새로 받은 설비 대출 때문이에요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "자동차 보험 배상 책임",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What kind of car insurance should I get for my first car?",
+          "meaning": "첫 차에 어떤 자동차 보험을 드는 게 좋을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "At the very least, make sure you have solid liability coverage.",
+          "meaning": "최소한 탄탄한 배상 책임 보장은 꼭 포함하세요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "팀의 골칫거리가 된 선수",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think the coach will keep him in the starting lineup?",
+          "meaning": "감독님이 그를 계속 선발 명단에 넣을 것 같아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Doubt it. Lately, he's been more of a liability than an asset on defense.",
+          "meaning": "글쎄. 요즘 수비에서 도움이 되기보다 오히려 구멍(부담)이 되고 있거든."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "사고 발생 후 책임 인정 거부",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Has the construction firm apologized for the damage to the road?",
+          "meaning": "그 건설 회사가 도로 파손에 대해 사과했나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, they are still refusing to admit any liability.",
+          "meaning": "아니요, 아직도 어떤 책임도 인정하기를 거부하고 있어요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "오래된 기계의 유지보수 부담",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we repair the old printer one more time?",
+          "meaning": "오래된 프린터를 한 번 더 수리할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it's becoming a liability. Let's just buy a new one.",
+          "meaning": "아니요, 이제 완전 골칫거리가 됐어요. 그냥 새 걸로 삽시다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "세금 미납과 납세 의무",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I thought I didn't have to pay taxes on my freelance income.",
+          "meaning": "프리랜서 소득에는 세금을 안 내도 되는 줄 알았어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Actually, once you earn over a certain amount, you have a tax liability.",
+          "meaning": "사실 일정 금액 이상을 벌면 납세 의무가 생깁니다."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "행사 진행 중 안전 문제",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did we have to cancel the outdoor concert?",
+          "meaning": "야외 콘서트를 왜 취소해야 했던 거예요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The storm made it a huge liability risk for the organizers.",
+          "meaning": "폭풍 때문에 주최 측 입장에서는 엄청난 법적 책임 위험이 따랐거든요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "비밀유지 및 정보 보안",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I share this draft with my friend for feedback?",
+          "meaning": "피드백 좀 받게 이 초안을 친구한테 공유해도 될까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Definitely not. That could create a major legal liability for the company.",
+          "meaning": "절대 안 됩니다. 회사에 큰 법적 책임을 초래할 수 있어요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "부동산 매매 시 부채 확인",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We're ready to sign the lease for the new cafe space.",
+          "meaning": "새 카페 공간 임대 계약서에 서명할 준비가 됐어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Hold on, let's double-check that there are no hidden liabilities tied to the property.",
+          "meaning": "잠깐만요, 그 부동산에 얽힌 숨겨진 부채가 없는지 한 번 더 확인해 봅시다."
+        }
+      ]
+    }
+  ]
+}

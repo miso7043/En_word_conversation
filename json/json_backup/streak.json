@@ -1,0 +1,101 @@
+{
+  "title": "streak",
+  "description": [
+    "\"연속\", \"줄무늬\", \"기질\"이라는 뜻의 명사이고, 동사로는 \"줄을 긋다\", \"쏜살같이 달리다\"라는 뜻도 있습니다.",
+    "승리나 연패, 행운 같은 일이 끊기지 않고 이어질 때, 또는 머리카락이나 얼룩 등에 가늘게 난 줄을 묘사할 때 쓰입니다.",
+    "a winning streak(연승), a losing streak(연패), a streak of bad luck(불운의 연속)처럼 쓰이고, a stubborn streak(고집스러운 면)처럼 성격의 한 면을 나타내기도 합니다. 앱에서 말하는 '연속 출석 일수'도 streak이라고 합니다.",
+    "예: \"Our team is on a winning streak.\" (우리 팀은 연승을 달리고 있어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "스포츠팀의 연승을 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How’s your favorite baseball team doing this season?", "meaning": "네가 좋아하는 야구팀은 이번 시즌 어때?" },
+        { "speaker": "B", "text": "They’re on a ten-game winning streak!", "meaning": "10연승을 달리고 있어!" }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "연패에 빠졌을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You look pretty down. What’s wrong?", "meaning": "꽤 풀이 죽어 보이네. 무슨 일 있어?" },
+        { "speaker": "B", "text": "I’m on a losing streak at poker, and I can’t seem to turn it around.", "meaning": "포커에서 연패 중인데 도저히 흐름을 못 바꾸겠어." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "불운이 계속될 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did you get your car fixed yet?", "meaning": "차는 아직 수리했어?" },
+        { "speaker": "B", "text": "Not yet. I’ve had a streak of bad luck this month.", "meaning": "아직. 이번 달에는 불운이 계속되고 있어." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "학습 앱의 연속 출석을 자랑할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are you still using that language app?", "meaning": "그 언어 학습 앱 아직도 쓰고 있어?" },
+        { "speaker": "B", "text": "Yes, I’ve kept my streak going for 200 days.", "meaning": "응, 200일째 연속 출석을 이어 가고 있어." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "성격의 한 면을 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why won’t your brother just apologize?", "meaning": "네 동생은 왜 사과를 안 하려는 거야?" },
+        { "speaker": "B", "text": "He has a stubborn streak, and he hates admitting he’s wrong.", "meaning": "걔는 고집스러운 면이 있어서 자기가 틀렸다고 인정하는 걸 싫어해." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "미용실에서 머리 색을 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What kind of color would you like today?", "meaning": "오늘은 어떤 색으로 하시겠어요?" },
+        { "speaker": "B", "text": "I’d like a few blonde streaks in my dark hair.", "meaning": "검은 머리에 금발 브릿지를 몇 줄 넣고 싶어요." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "창문 청소 후 얼룩이 남았을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I just cleaned the windows. Do they look okay?", "meaning": "방금 창문 청소했는데, 괜찮아 보여?" },
+        { "speaker": "B", "text": "There are still streaks on the glass. Try a dry cloth.", "meaning": "유리에 아직 얼룩 자국이 남아 있어. 마른 천으로 닦아 봐." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "하늘에 지나가는 것을 봤을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did you see that light in the sky just now?", "meaning": "방금 하늘에 저 빛 봤어?" },
+        { "speaker": "B", "text": "Yes! A shooting star streaked across the sky.", "meaning": "응! 별똥별이 하늘을 가로질러 쏜살같이 지나갔어." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "일이 잘 풀리는 시기를 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You closed three deals this week. How did you do it?", "meaning": "이번 주에 계약을 세 건이나 따냈네요. 어떻게 한 거예요?" },
+        { "speaker": "B", "text": "I’m just on a lucky streak right now.", "meaning": "지금은 그냥 운이 연달아 따르는 시기인가 봐요." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "연속 기록이 끊겼을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I heard you missed a day at the gym. What a shame!", "meaning": "헬스장에 하루 빠졌다며? 아깝다!" },
+        { "speaker": "B", "text": "Yeah, my 60-day streak finally ended.", "meaning": "응, 60일 연속 기록이 결국 끊겼어." }
+      ]
+    }
+  ]
+}

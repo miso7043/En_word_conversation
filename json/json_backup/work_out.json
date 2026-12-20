@@ -1,0 +1,181 @@
+{
+  "title": "work out",
+  "description": [
+    "[구동사] (문제·계획 등을) 해결하다, 풀어내다; 운동하다; (일이) 잘 풀리다, 결과가 나오다; (수치·금액을) 계산해 내다",
+    "문맥에 따라 쓰임이 뚜렷하게 달라지는 다의어 구동사입니다. 협상이나 갈등을 조율해 해결할 때, 헬스장 등에서 운동할 때, 상황이나 관계가 기대대로 흘러갈 때, 그리고 비용·시간을 산출할 때 모두 자연스럽게 쓰입니다.",
+    "목적어가 있는 타동사(문제·계산·계획을 해결/산출하다)로 쓸 때는 'work the problem out'처럼 분리할 수 있지만, 대명사일 때는 반드시 'work it out'처럼 사이에 넣습니다. 운동이나 '잘 풀리다'의 뜻일 때는 자동사로 쓰며, 명사형은 'workout'으로 붙여 씁니다.",
+    "We finally worked out a compromise that both sides accepted. (우리는 양측이 모두 받아들일 수 있는 타협안을 마침내 마련했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "갈등이나 오해 해결하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm still upset about the miscommunication during the meeting.",
+          "meaning": "회의 때 의사소통이 잘못된 것 때문에 아직도 기분이 좀 그래요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's talk to him calmly today—I'm sure you can work it out.",
+          "meaning": "오늘 차분히 얘기해 봐요. 분명 잘 풀 수 있을 거예요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "헬스장 운동 루틴 이야기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How often do you work out at the gym?",
+          "meaning": "헬스장에서 얼마나 자주 운동해요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Usually four times a week, mostly strength training.",
+          "meaning": "보통 일주일에 네 번 가고, 주로 근력 운동을 해요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "일정이나 계획이 잘 풀리는지 확인",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the trip to Busan work out the way you hoped?",
+          "meaning": "부산 여행은 바라던 대로 잘 됐나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Even better! The weather held up and the restaurants were great.",
+          "meaning": "기대 이상이었어요! 날씨도 좋았고 식당들도 훌륭했거든요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "예산과 비용 계산하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you worked out how much the renovation will cost?",
+          "meaning": "리모델링 비용이 얼마나 들지 계산해 봤어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Roughly fifteen million won, including materials and labor.",
+          "meaning": "자재비랑 인건비 포함해서 대략 1,500만 원 정도예요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "계약 조건 조율하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The client isn't happy with the original delivery timeline.",
+          "meaning": "클라이언트가 원래 납품 일정에 만족하지 않네요."
+        },
+        {
+          "speaker": "B",
+          "text": "We can work out a phased schedule so they get the core features first.",
+          "meaning": "핵심 기능부터 먼저 받아볼 수 있게 단계별 일정을 조율해 봅시다."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "이직이나 진로 고민",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you still thinking about switching teams?",
+          "meaning": "아직 팀을 옮길지 고민 중이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I'm not sure if the commute will work out in the winter.",
+          "meaning": "응, 겨울에 출퇴근길이 괜찮을지 아직 확신이 안 서."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "수학 문제나 로직 풀어보기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I've been staring at this formula for twenty minutes.",
+          "meaning": "이 공식을 20분째 뚫어지게 보고 있어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's work it out step by step on the whiteboard.",
+          "meaning": "화이트보드에 한 단계씩 차근차근 풀어 봅시다."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "업무 분담 정리하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who is handling the slides for tomorrow's pitch?",
+          "meaning": "내일 발표 자료 슬라이드는 누가 맡아요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Minho and I worked that out earlier—he's doing charts and I'm writing copy.",
+          "meaning": "민호랑 아까 정리했어요. 민호가 차트를 만들고 제가 카피를 쓰기로 했어요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "시간표 맞추기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we meet at 3 p.m. to review the draft?",
+          "meaning": "초안 검토하려고 오후 3시에 만날 수 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "That works out for me. See you in the conference room.",
+          "meaning": "저도 그 시간 괜찮아요. 회의실에서 봬요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "결과가 기대에 못 미칠 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did you scrap the first campaign idea?",
+          "meaning": "첫 번째 캠페인 아이디어는 왜 접었어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The numbers just didn't work out after we ran the pilot test.",
+          "meaning": "파일럿 테스트를 돌려 보니 수치가 도저히 안 맞더라고요."
+        }
+      ]
+    }
+  ]
+}

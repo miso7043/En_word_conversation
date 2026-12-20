@@ -1,0 +1,408 @@
+{
+  "title": "at, on, in (time)",
+  "description": [
+    "시간 전치사의 기본 규칙은 at(시각·시점), on(요일·날짜·특정한 날), in(월·계절·연도·긴 기간 및 하루의 일부)입니다. 다만 at night처럼 관용적으로 정해진 표현도 있습니다.",
+    "- at은 정확한 시각이나 특정 시점(at 7 o’clock, at noon, at midnight, at the moment)에 쓰고, 일반적인 밤 시간대는 at night라고 합니다.",
+    "- on은 요일과 날짜, 특정한 날(on Monday, on May 5th, on Christmas Day, on my birthday)에 씁니다.",
+    "- in은 월·계절·연도·세기와 하루의 일부(in July, in winter, in 2026, in the 21st century, in the morning)에 씁니다.",
+    "- noon은 정오(낮 12시), midnight은 자정(밤 12시)이므로 at noon, at midnight이라고 합니다.",
+    "- 주말은 영국 영어에서 주로 at the weekend, 미국·캐나다 영어에서 주로 on the weekend 또는 on weekends라고 합니다.",
+    "\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 예: \"The meeting starts at 3 p.m. on Friday in March.\" (회의는 3월의 어느 금요일 오후 3시에 시작해요.)",
+    "[헷갈리기 쉬운 표현 1] in the morning vs on Monday morning: in the morning은 아침이라는 시간대 안에서 일어나는 일을 말하며,",
+    "\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 습관(I jog in the morning.)에도 특정한 다음 날 아침(I’ll call you in the morning.)에도 쓸 수 있습니다.",
+    "\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 요일이나 날짜 등으로 어느 날의 아침을 지정하면 on Monday morning, on the morning of May 5th처럼 on을 씁니다.",
+    "\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 밤도 on Monday night, on the night of May 5th처럼 on을 씁니다.",
+    "[헷갈리기 쉬운 표현 2] at night vs in the night vs on Friday night: at night는 일반적으로 밤에 일어나는 일(I work at night.)을 말합니다.",
+    "\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 in the night는 특정한 밤의 도중에 일어난 일(I woke up twice in the night.)을 말하며 during the night라고도 할 수 있습니다.",
+    "\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 on Friday night는 금요일 밤이라는 특정 요일의 밤을 가리킵니다.",
+    "[헷갈리기 쉬운 표현 3] in two days vs on two days vs for two days: in two days는 미래 문맥에서 \"이틀 후에\"(I’ll return in two days.),",
+    "\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 완료에 걸린 시간을 말할 때는 \"이틀 만에\"(I finished it in two days.)의 의미가 됩니다.",
+    "\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 in two hours도 마찬가지입니다. on two days는 \"이틀 후\"가 아니라 일주일 중 이틀 같은 날들을 가리킬 때(on two days of the week) 쓰며,",
+    "\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 for two days는 \"이틀 동안\"입니다. at 7 p.m.은 7시라는 시점입니다.",
+    "[헷갈리기 쉬운 표현 4] in time vs on time vs at the time: in time은 \"늦지 않게, 제시간에 맞춰서\"(We arrived in time for the train.),",
+    "\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 on time은 \"예정된 시각에 맞춰, 정시에\"(The train left on time.),",
+    "\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 at the time은 \"그때, 당시에\"(I was young at the time.)라는 뜻입니다.",
+    "\u00A0\u00A0\u00A0\u00A0\u00A0\u00A0 in time이 반드시 여유 있게 일찍 도착했다는 의미는 아닙니다."
+  ],
+  "conversations": [
+    {
+      "title": "at: 정확한 시각을 말할 때",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What time does the movie start?",
+          "meaning": "영화 몇 시에 시작해?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "It starts at 7:30, so let’s meet at 7.",
+          "meaning": "7시 30분에 시작하니까 7시에 만나자.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "at: noon과 midnight",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What time did you go to bed last night?",
+          "meaning": "어젯밤 몇 시에 잤어?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "At midnight. I didn’t even have lunch until noon today.",
+          "meaning": "자정에. 오늘은 정오가 돼서야 점심을 먹었어.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "on: 요일을 말할 때",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When is the team meeting?",
+          "meaning": "팀 회의가 언제죠?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "It’s on Monday, and the report is due on Wednesday.",
+          "meaning": "월요일이고, 보고서 마감은 수요일이에요.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "on: 날짜와 특정한 날을 말할 때",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When is your birthday?",
+          "meaning": "생일이 언제야?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "It’s on May 5th, which is also Children’s Day in Korea.",
+          "meaning": "5월 5일이야. 한국에서는 어린이날이기도 해.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "in: 월과 계절을 말할 때",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When is the best time to visit Jeonju?",
+          "meaning": "전주는 언제 가는 게 가장 좋아요?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "I like it in October, but it’s also beautiful in spring.",
+          "meaning": "저는 10월을 좋아하지만 봄에도 아름다워요.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "in: 연도와 세기를 말할 때",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When did you move to Seoul?",
+          "meaning": "서울로 언제 이사 왔어요?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "In 2019. Things have changed a lot in the 21st century.",
+          "meaning": "2019년에요. 21세기 들어 많은 게 변했죠.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "헷갈림 in the morning: 평소 아침에",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When do you usually go jogging?",
+          "meaning": "보통 언제 조깅해요?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "In the morning. I’m too tired in the evening.",
+          "meaning": "아침에요. 저녁에는 너무 피곤해서요.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "헷갈림 in the morning: 특정한 아침에도",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you call me tomorrow?",
+          "meaning": "내일 전화해 줄 수 있어?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. I’ll call you in the morning.",
+          "meaning": "물론이지. 아침에 전화할게.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "헷갈림 on Friday morning / on Friday night: 요일을 지정한 아침과 밤",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you free on Friday morning?",
+          "meaning": "금요일 아침에 시간 있어?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "No, but I’m free on Friday night.",
+          "meaning": "아니, 하지만 금요일 밤에는 시간 있어.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "헷갈림 on the morning of May 5th: 날짜를 지정한 아침",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When did the event begin?",
+          "meaning": "행사는 언제 시작했어?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "It began on the morning of May 5th.",
+          "meaning": "5월 5일 아침에 시작했어.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "헷갈림 at night: 일반적인 밤 시간대",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you usually read during the day?",
+          "meaning": "보통 낮에 책을 읽어?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "Not really. I prefer reading at night.",
+          "meaning": "별로. 나는 밤에 책 읽는 걸 더 좋아해.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "헷갈림 in the night: 특정한 밤 도중에",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You look exhausted. Did you sleep okay?",
+          "meaning": "엄청 피곤해 보이네. 잘 잤어?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "Not really. I woke up twice in the night because of the storm.",
+          "meaning": "별로. 폭풍 때문에 밤중에 두 번이나 깼어.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "헷갈림 in two days: 이틀 후에",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When will the package arrive?",
+          "meaning": "택배는 언제 도착해요?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "In two days, so it should be here on Thursday at noon.",
+          "meaning": "이틀 후에요. 그러니까 목요일 정오에는 도착할 거예요.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "헷갈림 on two days: 일주일 중 이틀에",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the café open every day?",
+          "meaning": "그 카페는 매일 열어요?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "No, it’s closed on two days of the week: Sunday and Monday.",
+          "meaning": "아니요, 일주일 중 일요일과 월요일, 이틀은 문을 닫아요.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "헷갈림 in two hours: 두 시간 후에",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When will you call me?",
+          "meaning": "언제 전화할 거야?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "I’ll call you in two hours.",
+          "meaning": "두 시간 후에 전화할게.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "헷갈림 in two hours: 두 시간 만에",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How long did it take you to finish the report?",
+          "meaning": "보고서를 완성하는 데 얼마나 걸렸어?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "I finished it in two hours.",
+          "meaning": "두 시간 만에 완성했어.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "헷갈림 in seven hours: 지금부터 7시간 후에",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When will the download finish?",
+          "meaning": "다운로드는 언제 끝나요?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "In seven hours. Let’s check it again tonight.",
+          "meaning": "7시간 후에요. 오늘 밤에 다시 확인해 봐요.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "헷갈림 for seven hours: 7시간 동안",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you sleep last night?",
+          "meaning": "어젯밤에 잘 잤어요?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "Great. I slept for seven hours without waking up.",
+          "meaning": "아주 잘 잤어요. 한 번도 안 깨고 7시간 동안 잤어요.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "헷갈림 in time: 늦지 않게",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think we’ll catch the train?",
+          "meaning": "우리 그 기차 탈 수 있을까?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "If we hurry, we’ll get there in time.",
+          "meaning": "서두르면 늦지 않게 도착할 수 있을 거야.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "헷갈림 on time: 정시에",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Was your flight delayed?",
+          "meaning": "비행기 지연됐어요?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "No, it left right on time.",
+          "meaning": "아니요, 정시에 딱 출발했어요.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "헷갈림 at the time: 그때, 당시에",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did you accept that offer?",
+          "meaning": "그 제안은 왜 받아들였어요?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "I needed money at the time, so I didn’t think twice.",
+          "meaning": "그때는 돈이 필요해서 두 번 생각하지 않았어요.",
+          "keyPhrase": []
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-19T01:01:40.827Z"
+}

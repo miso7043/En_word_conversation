@@ -1,0 +1,101 @@
+{
+  "title": "raffle",
+  "description": [
+    "\"경품 추첨\", \"추첨 행사\", \"추첨으로 나눠 주다\"라는 뜻의 명사 및 동사입니다.",
+    "번호표나 응모권을 모아 무작위로 당첨자를 뽑아 상품을 줄 때, 특히 행사나 자선 모금에서 자주 쓰입니다.",
+    "명사로는 a raffle, a raffle ticket, win a raffle처럼 쓰고, 동사로는 raffle off(추첨으로 상품을 내놓다) 형태가 흔합니다. 주로 응모권을 사거나 받아서 참여하는 방식이라 단순한 lottery(복권)보다 소규모 행사 느낌이 강합니다.",
+    "예: \"I won a prize in the raffle.\" (나는 경품 추첨에서 상품에 당첨됐어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "학교 축제에서 추첨권을 살 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What’s that table over there?", "meaning": "저기 저 테이블은 뭐야?" },
+        { "speaker": "B", "text": "They’re selling raffle tickets for the school festival.", "meaning": "학교 축제 경품 추첨권을 팔고 있어." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "경품 추첨에 당첨됐을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You look so happy today. What happened?", "meaning": "오늘 엄청 기분 좋아 보인다. 무슨 일 있었어?" },
+        { "speaker": "B", "text": "I won a new tablet in the raffle!", "meaning": "경품 추첨에서 새 태블릿에 당첨됐어!" }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "자선 모금 행사를 준비할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How can we raise more money for the shelter?", "meaning": "보호소를 위한 모금을 어떻게 더 할 수 있을까요?" },
+        { "speaker": "B", "text": "Let’s hold a raffle at the charity dinner.", "meaning": "자선 만찬에서 경품 추첨을 열어 봐요." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "회사 송년회에서 상품을 내놓을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What should we do with the extra gift cards?", "meaning": "남은 상품권은 어떻게 할까요?" },
+        { "speaker": "B", "text": "We can raffle them off at the year-end party.", "meaning": "송년회에서 추첨으로 나눠 주면 되죠." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "당첨 번호를 확인할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did they announce the winner yet?", "meaning": "당첨자 벌써 발표했어?" },
+        { "speaker": "B", "text": "Not yet. They’re drawing the raffle at six o’clock.", "meaning": "아직. 여섯 시에 경품 추첨을 한대." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "여행지 호텔 이벤트를 알릴 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is there anything fun happening at the hotel tonight?", "meaning": "오늘 밤 호텔에서 재미있는 행사 있어요?" },
+        { "speaker": "B", "text": "Yes, guests can enter a raffle for a free dinner for two.", "meaning": "네, 투숙객은 2인 무료 식사권 추첨에 응모하실 수 있어요." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "동아리 모임에서 운을 시험할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I never win anything. Should I even try?", "meaning": "난 뭐든 당첨된 적이 없는데. 그래도 해 볼까?" },
+        { "speaker": "B", "text": "Come on, it’s just a small raffle. It’s worth a shot!", "meaning": "에이, 그냥 작은 추첨인데 뭐. 한번 해 볼 만해!" }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "가게 개업 이벤트를 소개할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is there such a long line outside the new café?", "meaning": "새로 생긴 카페 앞에 왜 이렇게 줄이 길어?" },
+        { "speaker": "B", "text": "They’re raffling off free coffee for a year to celebrate the opening.", "meaning": "개업 기념으로 1년 무료 커피를 추첨으로 준대." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "아이가 추첨에서 떨어져 속상할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Mom, I didn’t win the raffle again.", "meaning": "엄마, 나 또 경품 추첨에 안 뽑혔어." },
+        { "speaker": "B", "text": "That’s okay, sweetheart. There’ll be another raffle next month.", "meaning": "괜찮아, 얘야. 다음 달에 또 추첨이 있을 거야." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "온라인 이벤트에 참여할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How do I enter the giveaway?", "meaning": "그 증정 이벤트에는 어떻게 참여해요?" },
+        { "speaker": "B", "text": "Just fill out the form, and you’ll be automatically entered into the raffle.", "meaning": "양식만 작성하면 자동으로 추첨에 응모돼요." }
+      ]
+    }
+  ]
+}
