@@ -1,3 +1,4 @@
+import { restoreLessonSelection, saveLessonSelection } from '../lesson-navigation';
 import { orderMemoryGroups } from '../../shared/dashboard';
 import { useLearningRecords } from './useLearningRecords';
 import { useAdminConfig } from './useAdminConfig';
@@ -38,7 +39,10 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   const scope = user?.sub ?? 'anonymous';
   const [page, setPage] = useState<StudyPage>(initial.page ?? 'dialogues');
   useEffect(() => {
-    const changed = () => { setAutoPlay(false); setPage(pageFromAddress()); setSelectedId(new URL(location.href).searchParams.get('lesson') ?? ''); };
+    if (administration) return;
+    setSelectedId(restoreLessonSelection(initial.lessonId));
+    setNavigationReady(true);
+    const changed = () => { setAutoPlay(false); playlistSnapshot.current = null; setPage(pageFromAddress()); setSelectedId(restoreLessonSelection('', true)); };
     window.addEventListener('popstate', changed);
     return () => window.removeEventListener('popstate', changed);
   }, []);
@@ -50,7 +54,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     url.searchParams.delete('article');
     url.searchParams.delete('material');
     url.searchParams.delete('lesson');
-    history.pushState(null, '', url);
+    saveLessonSelection(selectedId, true, url);
     playlistSnapshot.current=null;
     setAutoPlay(false);
     setPage(value);
@@ -62,6 +66,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   const searchTerm = lessonSearch.trim().toLocaleLowerCase();
   const visibleLessons = orderedLessons.filter(lesson => lesson.title.toLocaleLowerCase().includes(searchTerm));
   const [memorizedPending, setMemorizedPending] = useState<Set<string>>(new Set());
+  const [navigationReady, setNavigationReady] = useState(false);
   const [selectedId, setSelectedId] = useState(initial.lessonId ?? '');
   const [session, setSession] = useState(0);
   const [autoPlay, setAutoPlay] = useState(false);
@@ -75,6 +80,14 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   const positions = useRef(new Map<string, number>());
   const currentScope = useRef(scope); currentScope.current = scope;
   const selected = selectedId ? lessons.find(lesson => lesson.id === selectedId) : lessons[0];
+  useEffect(() => {
+    if (!navigationReady || administration) return;
+    saveLessonSelection(selectedId);
+  }, [selectedId, navigationReady, administration]);
+  useEffect(() => {
+    if (administration || page !== 'dialogues') return;
+    document.title = navigationReady && selected ? `${selected.title} · 영어 학습` : '영어 학습';
+  }, [selected?.title, selected?.id, navigationReady, administration, page]);
   const playlist = selectedPlaylist(orderedLessons, checkedIds, order);
   const playlistSnapshot=useRef<Lesson[]|null>(null);
   const allChecked = visibleLessons.length > 0 && visibleLessons.every(lesson => checkedIds.has(lesson.id));
@@ -94,9 +107,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     playlistSnapshot.current=null;
     setAutoPlay(false);
     setSelectedId(id); changeSettings({ ...settings, role: '' });
-    const url = new URL(location.href);
-    url.searchParams.set('lesson', id);
-    history.pushState(null, '', url);
+    saveLessonSelection(id, true);
   }
 
   function startSelected() {

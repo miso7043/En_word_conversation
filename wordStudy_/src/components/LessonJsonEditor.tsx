@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import type { Lesson } from '../../shared/lesson';
 import { lessonEditData, parseLessonEdit } from '../../shared/lesson-edit';
 import { api } from '../api';
-import { appBaseUrl } from '../basePath';
+import { LessonOpenButton } from './LessonOpenButton';
 
 export function LessonJsonEditor({ lesson, canEdit, onSaved, onBack, onDirtyChange, userId }: {
   userId: string;
@@ -47,7 +47,7 @@ export function LessonJsonEditor({ lesson, canEdit, onSaved, onBack, onDirtyChan
     <div className="flex flex-wrap gap-2">
       <button type="button" className="control border border-edge" disabled={saving} onClick={back}>목록으로</button>
       <button type="submit" className="control border border-edge" disabled={!canEdit || saving}>{saving ? '저장 중…' : '저장'}</button>
-      <a className="control underline" href={`${appBaseUrl}?lesson=${encodeURIComponent(lesson.id)}`} target="_blank" rel="noopener noreferrer">학습 화면 보기</a>
+      <LessonOpenButton className="control underline" id={lesson.id}>학습 화면 보기</LessonOpenButton>
     </div>
     {error && <p role="alert" className="whitespace-pre-wrap break-words">{error}</p>}
     {message && <p role="status">{message}</p>}

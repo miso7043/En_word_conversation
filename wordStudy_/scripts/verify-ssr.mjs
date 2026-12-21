@@ -30,7 +30,7 @@ try {
       { speaker: 'B', text: `SSR ${id} dialogue sentence two.`, meaning: '둘째 대사 해석.' },
     ] }],
   }, 0), 'skip');
-  await pool.query('UPDATE lessons SET study_count=9,memorized=true');
+  await pool.query("UPDATE lessons SET study_count=9,memorized=true,is_default=true,owner_user_id=NULL,date='2100-01-01' WHERE id IN ('ssr-a.json','ssr-b.json')");
   await pool.query("INSERT INTO progress(user_id,lesson_id,position) VALUES ('private-user','ssr-b.json',1)");
   await (await import('../server/news.ts')).importNews(['a', 'b'].map(id => ({
     id: `ssr-news-${id}`, title: `SSR news ${id}`,
@@ -53,12 +53,14 @@ try {
   }
   assert(ready, output);
   const root = await html();
+  assert(root.includes('<title>영어 학습</title>'));
   assert(stripScripts(root).includes('SSR a dialogue sentence one.'));
   const dialogue = await html('/?lesson=ssr-b.json');
   assert(stripScripts(dialogue).includes('SSR b dialogue sentence one.'));
   assert(stripScripts(dialogue).includes('둘째 대사 해석.'));
   assert.equal((dialogue.match(/class="dialogue-line /g) ?? []).length, 2);
   assert(dialogue.includes('<title>SSR dialogue b · 영어 학습</title>'));
+  assert((await html('/?lesson=missing-private.json')).includes('<title>영어 학습</title>'));
   assert(!dialogue.includes('studyCount') && !dialogue.includes('memorized'));
   assert(!dialogue.includes('private-user'));
   const news = await html('/?tab=news&article=ssr-news-b');
@@ -80,8 +82,8 @@ try {
     await reader.goto(base + '/?lesson=ssr-b.json');
     assert.equal(await reader.locator('#lesson-title').textContent(), 'SSR dialogue b');
     assert.equal(await reader.locator('.dialogue-line').count(), 2);
-    await reader.getByRole('navigation', { name: 'JavaScript 없이 학습 이동' }).getByRole('link', { name: 'SSR dialogue a', exact: true }).click();
-    assert.equal(await reader.locator('#lesson-title').textContent(), 'SSR dialogue a');
+    assert.equal(await reader.locator('a[href*="lesson="]').count(), 0);
+    await reader.getByText('자료 선택과 새 탭 학습에는 JavaScript가 필요합니다.', { exact: true }).waitFor();
     await reader.goto(base + '/?tab=news&article=ssr-news-b');
     assert.equal(await reader.locator('#news-title').textContent(), 'SSR news b');
     assert.equal(await reader.locator('.news-sentence').count(), 2);
