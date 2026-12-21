@@ -315,9 +315,9 @@ const afterLoopStop=spoken.length;spoken.at(-1).onend();render();flush();assert.
 // 일반 화자 버튼은 반복을 해제하고, 다음 버튼은 반복을 유지한다.
 descriptionCase();player.toggleLineRepeat(0);render();flush();player.playLine(1);render();flush();assert.equal(player.loopLine,null);assert.equal(spoken.at(-1).text,'Second sentence.');
 descriptionCase();player.toggleLineRepeat(0);render();flush();player.nextLine();render();flush();assert.equal(player.loopLine,1);assert.equal(spoken.at(-1).text,'Second sentence.');
-// 음성 없음·음성 오류도 반복 상태를 남기지 않는다.
+// 음성 없음은 진입을 막고, 복구 불가 음성 오류는 반복 위치를 유지해 일시정지한다.
 synth.getVoices=()=>[];descriptionCase();player.toggleLineRepeat(0);render();flush();assert.equal(player.loopLine,null);assert.equal(player.mode,'idle');
-synth.getVoices=()=>[voice];descriptionCase();player.toggleLineRepeat(1);render();flush();spoken.at(-1).onerror({error:'synthesis-failed'});render();assert.equal(player.loopLine,null);assert.equal(player.mode,'idle');
+synth.getVoices=()=>[voice];descriptionCase();player.toggleLineRepeat(1);render();flush();spoken.at(-1).onerror({error:'language-unavailable'});render();assert.equal(player.loopLine,1);assert.equal(player.mode,'paused');assert.match(player.status,/한 문장 반복 위치/);
 console.log('PASS: 대사 한 문장 반복·해제 후 진행·내 역할 음성·일시정지·전환/정지·완료 누적·늦은 이벤트·음성 없음/오류');
 
 // 한 문장 반복의 자연 종료마다 직전 음성과 다른 사용 가능한 성인 영어 음성을 고른다.
@@ -485,3 +485,41 @@ for(let i=0;i<30;i++){
 }
 press('Space',true);assert.equal(player.mode,'paused');press('Space',true);assert.equal(player.mode,'playing');
 console.log('PASS: Ctrl+Space 기존 반복 연결·30회 좌우 이동 후 유성 발화·매회 음성 교체·일시정지/재개');
+
+// 다음 문장으로 이동한 직후 활성 발화가 중단돼도 문장 반복을 해제하면 안 된다.
+synth.getVoices=()=>[voice,selectedVoice];descriptionCase({settings:{readDescription:false}});
+player.toggleLineRepeat(0);render();flush();player.moveLine(1);render();flush();
+const beforeInterruptedRepeat=spoken.length;
+spoken.at(-1).onerror({error:'canceled'});render();
+assert.equal(player.loopLine,1,'활성 발화 취소가 다음 문장의 한 문장 반복을 해제하면 안 됨');
+advance(420);
+assert.equal(spoken.length,beforeInterruptedRepeat+1);
+assert.equal(spoken.at(-1).text,'Second sentence.');assert.equal(player.mode,'playing');
+for (const error of ['canceled','interrupted','synthesis-failed','network']) {
+ let heard=0;
+ descriptionCase({settings:{readDescription:false},onSentenceHeard:()=>heard++});
+ player.toggleLineRepeat(0);render();flush();player.moveLine(1);render();flush();
+ const failed=spoken.at(-1),count=spoken.length;
+ failed.onerror({error});render();assert.equal(player.loopLine,1);assert.equal(player.mode,'playing');
+ advance(420);assert.equal(spoken.length,count+1);assert.equal(spoken.at(-1).text,'Second sentence.');
+ const retry=spoken.at(-1);failed.onend();failed.onerror({error});render();advance(500);
+ assert.equal(spoken.at(-1),retry);assert.equal(heard,0,'실패/취소된 발화는 학습 완료가 아님');
+ for(let attempt=1;attempt<=5;attempt++){
+  spoken.at(-1).onerror({error});render();
+  if(attempt<5){assert.equal(player.mode,'playing');assert.equal(player.loopLine,1);advance(420);}
+ }
+ assert.equal(player.mode,'paused');assert.equal(player.loopLine,1);assert.match(player.status,/반복 위치/);
+ advance(5000);assert.equal(spoken.length,count+5,'자동 재시도는 최초 시도 외에 5번으로 제한');
+ player.moveLine(1);render();flush();assert.equal(player.mode,'playing');assert.equal(player.loopLine,2);
+ assert.equal(spoken.at(-1).text,lesson.conversations.flatMap(c=>c.lines)[2].text);
+ spoken.at(-1).onend();render();flush();assert.equal(player.loopLine,2);assert.equal(heard,1);
+}
+for (const action of ['stop','pause','move']) {
+ descriptionCase({settings:{readDescription:false}});player.toggleLineRepeat(0);render();flush();
+ spoken.at(-1).onerror({error:'interrupted'});render();const count=spoken.length;
+ if(action==='stop')player.stop();else if(action==='pause')player.toggle();else player.moveLine(1);
+ render();advance(1000);
+ if(action==='move'){assert.equal(spoken.length,count+1);assert.equal(spoken.at(-1).text,'Second sentence.');assert.equal(player.loopLine,1);}
+ else {assert.equal(spoken.length,count);assert.equal(player.mode,action==='stop'?'idle':'paused');}
+}
+console.log('PASS: 이동 직후 활성 발화 취소/중단/합성/네트워크 오류 재현·반복 유지·최대 5번 재시도·지속 오류 반복 위치 보존·정지/일시정지/추가 이동 취소·실패 발화 집계 제외');

@@ -7,6 +7,8 @@ import { availableVoices, assignVoices, voiceKey, changeConversationVoices, chan
 import { useRoleTurn } from './playback/useRoleTurn';
 import { useIntroduction } from './playback/useIntroduction';
 
+const maxLineSpeechRetries = 5;
+
 export function usePlayback(lesson: Lesson, save: (position: number) => void,
   options: { autoPlay?: boolean; onComplete?: () => void; onSentenceHeard?: (index: number, method: 'single' | 'continuous') => void; settings?: Settings } = {}) {
   const settings = useRef(options.settings);
@@ -179,7 +181,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     }, 300);
   }
 
-  function speak(index: number, assignments: typeof cast) {
+  function speak(index: number, assignments: typeof cast, retry = 0) {
     const line = flat[index];
     if (!line) {
       stop('재생이 끝났습니다.');
@@ -205,12 +207,28 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     };
     utterance.onerror = (event) => {
       if (active.current !== utterance) return;
-      clearConversationRepeat();
-      clearLineRepeat();
+      const repeatingLine = loopTarget.current !== null;
       cancelSpeech();
-      changeMode('idle');
       console.warn('[영어 대화 연습] 음성 재생 오류:', event.error);
-      setMessage('음성 재생 중 오류가 발생했습니다.');
+      // 취소 직후 다음 발화까지 중단되는 경우에도 사용자가 선택한 반복 모드는 유지한다.
+      // 새 사용자 동작은 cancelSpeech로 이 대기를 취소하고, 같은 발화는 최초 시도 외에 최대 5번 재시도한다.
+      if (repeatingLine && retry < maxLineSpeechRetries && state.current === 'playing'
+        && ['canceled', 'interrupted', 'synthesis-failed', 'network'].includes(event.error)) {
+        pending.current = setTimeout(() => {
+          pending.current = null;
+          if (state.current === 'playing') speak(index, assignments, retry + 1);
+        }, 300);
+        return;
+      }
+      if (repeatingLine) {
+        changeMode('paused');
+        setMessage('음성을 재생하지 못했습니다. 한 문장 반복 위치를 유지했습니다. 재개하거나 다른 문장으로 이동해 주세요.');
+      } else {
+        clearConversationRepeat();
+        clearLineRepeat();
+        changeMode('idle');
+        setMessage('음성 재생 중 오류가 발생했습니다.');
+      }
     };
     // Let cancellation settle and coalesce rapid clicks before calling the engine.
     pending.current = setTimeout(() => {
@@ -253,6 +271,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   function toggle() {
     if (state.current === 'playing') {
       const preserveTurn = pauseTurn();
+      setMessage('');
       changeMode('paused');
       // Native pause/resume can leave the speech engine stuck after rapid toggles.
       // Keep the sentence position and restart it when playback resumes.
@@ -354,6 +373,6 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
       else start(index);
     },
     status: mode === 'playing' ? introPhase ? introPhase === 'title' ? '영어 단어를 읽는 중' : '한국어 설명을 읽는 중' : turnProgress ? (turnProgress.phase === 'speech' ? '내 차례 · 음소거로 연습 중' : '내 차례 · 추가 3초 연습 중') : `${loopConversation !== null ? '대화 반복 · ' : ''}읽는 중 · ${position + 1} / ${flat.length}`
-      : mode === 'paused' ? '일시정지됨' : message || voiceStatus,
+      : mode === 'paused' ? message || '일시정지됨' : message || voiceStatus,
   };
 }
