@@ -1,3 +1,4 @@
+import { isLessonAdmin, canonicalLessonId } from './lesson-policy.ts';
 import { nounForms } from '../shared/word-forms.ts';
 import type { ImportConfirmation, ImportResponse } from '../shared/import.ts';
 import { and, asc, eq, sql, or, inArray } from 'drizzle-orm';
@@ -11,7 +12,7 @@ import { conversations, lessons, lines, progress } from './schema.ts';
 export const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL });
 export const db = drizzle(pool);
 export function contentHash(lesson: Lesson) {
-  const { id, position, revision, date, sourceDate, studyCount, memorized, isDefault, canEdit, sourceName, ...content } = lesson;
+  const { id, position, revision, date, sourceDate, studyCount, memorized, isDefault, canEdit, sourceName, legacyIds, ...content } = lesson;
   return createHash('sha256').update(JSON.stringify({ ...content, sourceDate: sourceDate ?? null })).digest('hex');
 }
 export class ImportConflictError extends Error {}
@@ -73,21 +74,25 @@ export async function importLesson(lesson: Lesson, policy: 'skip' | 'update', co
 }
 
 export async function listLessons(userId = ''): Promise<Lesson[]> {
+  const admin = await isLessonAdmin(userId);
   return db.transaction(async tx => {
     const rows = await tx.select().from(lessons).leftJoin(progress, and(
       eq(progress.lessonId, lessons.id), eq(progress.userId, userId),
-    )).where(userId ? or(eq(lessons.isDefault, true), eq(lessons.ownerUserId, userId)) : eq(lessons.isDefault, true)).orderBy(sql`${lessons.date} DESC NULLS LAST`, asc(lessons.id));
+    )).where(userId ? or(eq(lessons.isDefault, true), and(eq(lessons.ownerUserId, userId), sql`NOT EXISTS (SELECT 1 FROM lessons shared WHERE shared.is_default AND wordstudy_lesson_title_key(shared.title)=wordstudy_lesson_title_key(${lessons.title}))`)) : eq(lessons.isDefault, true)).orderBy(sql`${lessons.date} DESC NULLS LAST`, asc(lessons.id));
     const ids = rows.map(row => row.lessons.id);
     if (!ids.length) return [];
     const dialogueRows = await tx.select().from(conversations).where(inArray(conversations.lessonId, ids)).orderBy(asc(conversations.ordinal));
     const lineRows = await tx.select().from(lines).where(inArray(lines.lessonId, ids)).orderBy(asc(lines.ordinal));
     const counts = userId ? await tx.execute<{ material_id: string; count: number }>(sql`SELECT material_id,count(*)::integer AS count FROM learning_events WHERE user_id=${userId} AND kind='dialogue' GROUP BY material_id`) : { rows: [] };
     const personalCounts = new Map(counts.rows.map(row => [row.material_id,row.count]));
+    const aliases = (await tx.execute<{ old_id: string; lesson_id: string }>(sql`SELECT old_id,lesson_id FROM lesson_redirects UNION ALL
+      SELECT personal.id,shared.id FROM lessons personal JOIN lessons shared ON shared.is_default AND wordstudy_lesson_title_key(shared.title)=wordstudy_lesson_title_key(personal.title)
+      WHERE personal.owner_user_id=${userId} AND NOT personal.is_default`)).rows;
     const byId = new Map<string, Lesson>();
     for (const row of rows) {
       byId.set(row.lessons.id, {
         id: row.lessons.id, title: row.lessons.title, description: row.lessons.description, revision: row.lessons.revision,
-        isDefault: row.lessons.isDefault, canEdit: !!userId && row.lessons.ownerUserId === userId && !row.lessons.isDefault, sourceName: row.lessons.sourceName, ...(userId ? { studyCount: personalCounts.get(row.lessons.id) ?? 0 } : {}), date: row.lessons.date?.toISOString() ?? null, position: row.progress?.position ?? 0, conversations: [],
+        isDefault: row.lessons.isDefault, canEdit: !!userId && (row.lessons.isDefault ? admin : row.lessons.ownerUserId === userId), legacyIds: aliases.filter(a => a.lesson_id === row.lessons.id).map(a => a.old_id), sourceName: row.lessons.sourceName, ...(userId ? { studyCount: personalCounts.get(row.lessons.id) ?? 0 } : {}), date: row.lessons.date?.toISOString() ?? null, position: row.progress?.position ?? 0, conversations: [],
       });
     }
     for (const row of dialogueRows) {
@@ -105,8 +110,9 @@ export async function listLessons(userId = ''): Promise<Lesson[]> {
 }
 
 export async function saveProgress(id: string, position: number, userId: string) {
+  id = await canonicalLessonId(pool, id);
   return db.transaction(async tx => {
-    const [lesson] = await tx.select({ id: lessons.id }).from(lessons).where(and(eq(lessons.id, id), or(eq(lessons.isDefault, true), eq(lessons.ownerUserId, userId)))).for('update');
+    const [lesson] = await tx.select({ id: lessons.id }).from(lessons).where(and(eq(lessons.id, id), or(eq(lessons.isDefault, true), and(eq(lessons.ownerUserId, userId), sql`NOT EXISTS (SELECT 1 FROM lessons shared WHERE shared.is_default AND wordstudy_lesson_title_key(shared.title)=wordstudy_lesson_title_key(${lessons.title}))`)))).for('update');
     if (!lesson) return false;
     const count = await tx.$count(lines, eq(lines.lessonId, id));
     if (position >= count && position !== 0) return false;

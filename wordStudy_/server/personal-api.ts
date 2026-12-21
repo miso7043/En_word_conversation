@@ -1,11 +1,11 @@
 import type { ApiRouter, ApiReply } from './http.ts';
 import { route } from './paths.ts';
-import { requireUser, identity } from './auth.ts';
+import { requireUser, requireAdmin, identity } from './auth.ts';
 import { parseLessonEdit } from '../shared/lesson-edit.ts';
 import type { ImportConfirmation } from '../shared/import.ts';
 import { ImportConflictError } from './store.ts';
 import { registrationQuota, RegistrationQuotaError } from './registration-quota.ts';
-import { checkRegistrationAtApi, importPersonalLesson, deletePersonalLesson, LessonAccessError, parsePersonalInput } from './personal-lessons.ts';
+import { setDefaultLesson, checkRegistrationAtApi, importPersonalLesson, deletePersonalLesson, LessonAccessError, parsePersonalInput } from './personal-lessons.ts';
 
 function quotaReply(error: RegistrationQuotaError, reply: ApiReply) {
   return reply.code(429).header('retry-after', String(Math.max(1, Math.ceil((Date.parse(error.quota.resetAt) - Date.now()) / 1000))))
@@ -17,7 +17,19 @@ export function registerPersonalLessons(app: ApiRouter) {
     if (!user) return reply.code(401).send({ message: '로그인이 필요합니다.' });
     return registrationQuota(user.sub);
   });
-  // 구형 관리자 URL도 같은 소유권 검사로 처리한다. 기본 제공 자료를 우회 변경할 수 없다.
+  app.put<{ Params: { id: string }; Body: { isDefault: boolean; expectedRevision: string; expectedIsDefault: boolean } }>(route('/api/my-lessons/:id/default'), {
+    schema: { body: { type: 'object', required: ['isDefault', 'expectedRevision', 'expectedIsDefault'], additionalProperties: false,
+      properties: { isDefault: { type: 'boolean' }, expectedIsDefault: { type: 'boolean' }, expectedRevision: { type: 'string', pattern: '^(?:[a-f0-9]{64})?$' } } } },
+  }, async (request, reply) => {
+    const user = await requireAdmin(request, reply); if (!user) return;
+    try { return await setDefaultLesson(user.sub, request.params.id, request.body.isDefault, request.body.expectedRevision, request.body.expectedIsDefault); }
+    catch (error) {
+      if (error instanceof LessonAccessError) return reply.code(403).send({ message: error.message });
+      if (error instanceof ImportConflictError) return reply.code(409).send({ message: error.message });
+      throw error;
+    }
+  });
+  // 구형 URL에도 같은 소유권·관리자 검사를 적용한다.
   for (const prefix of ['/api/my-lessons', '/api/lessons']) {
     app.put<{ Params: { id: string }; Body: { text?: unknown; expectedRevision?: unknown } }>(route(`${prefix}/:id`), { bodyLimit: 4 * 1024 * 1024 }, async (request, reply) => {
       const user = await requireUser(request, reply); if (!user) return;
@@ -63,6 +75,7 @@ export function registerPersonalLessons(app: ApiRouter) {
       return await importPersonalLesson(user.sub, lesson, request.body.policy, request.body.confirmation);
     }
     catch (error) {
+      if (error instanceof LessonAccessError) return reply.code(403).send({ message: error.message });
       if (error instanceof RegistrationQuotaError) return quotaReply(error, reply);
       if (error instanceof ImportConflictError) return reply.code(409).send({ message: error.message });
       throw error;

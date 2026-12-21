@@ -1,3 +1,4 @@
+import { visibleLessonSql, canonicalLessonId } from './lesson-policy.ts';
 import { pool } from './store.ts';
 import { listExpressions } from './expressions.ts';
 import { nextMemory } from '../shared/dashboard.ts';
@@ -12,8 +13,9 @@ export async function changeMemory(user:string,id:string,action:'on'|'off'|'reme
  const column=kind==='expression'?'expression_id':'lesson_id';
  try {
   await client.query('BEGIN');
+  if(kind==='dialogue') id=await canonicalLessonId(client,id);
   await client.query('SELECT pg_advisory_xact_lock(hashtext($1))',[`memory:${user}:${kind}:${id}`]);
-  const exists=kind==='expression'?listExpressions().some(t=>t.items.some(i=>i.id===id)):(await client.query('SELECT id FROM lessons WHERE id=$1 AND (is_default OR owner_user_id=$2) FOR SHARE',[id,user])).rowCount;
+  const exists=kind==='expression'?listExpressions().some(t=>t.items.some(i=>i.id===id)):(await client.query(`SELECT l.id FROM lessons l WHERE id=$1 AND ${visibleLessonSql('l', '$2')} FOR SHARE`,[id,user])).rowCount;
   if(!exists){await client.query('ROLLBACK');return null;}
   const old=(await client.query(`SELECT * FROM ${table} WHERE user_id=$1 AND ${column}=$2`,[user,id])).rows[0];
   if(action==='remember'&&!old?.memorized){await client.query('ROLLBACK');return null;}
@@ -27,7 +29,7 @@ export async function dashboardEvents(user: string) {
     const expressions = new Set(listExpressions().flatMap(t => t.items.map(i => i.id)));
     const rows = (await pool.query(`SELECT e.kind,e.material_id AS id,e.material_title AS title,e.completed_at AS "completedAt",
   (e.source='live' AND e.completed_at IS NOT NULL) AS exact,
-  CASE e.kind WHEN 'dialogue' THEN NOT EXISTS(SELECT 1 FROM lessons WHERE id=e.material_id AND (is_default OR owner_user_id=$1))
+  CASE e.kind WHEN 'dialogue' THEN NOT EXISTS(SELECT 1 FROM lessons l WHERE id=e.material_id AND ${visibleLessonSql('l', '$1')})
   WHEN 'news' THEN NOT EXISTS(SELECT 1 FROM news_articles WHERE id=e.material_id)
   WHEN 'verb-pattern' THEN NOT EXISTS(SELECT 1 FROM verb_patterns WHERE id=e.material_id) ELSE false END AS deleted
   FROM learning_events e WHERE e.user_id=$1 ORDER BY e.completed_at DESC NULLS LAST,e.event_id`, [user])).rows;

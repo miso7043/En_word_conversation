@@ -15,8 +15,13 @@ export const lessons = pgTable('lessons', {
 }, table => [
   uniqueIndex('lessons_owner_source').on(table.ownerUserId, table.sourceName).where(sql`${table.ownerUserId} IS NOT NULL AND ${table.sourceName} IS NOT NULL`),
   index('lessons_visibility').on(table.ownerUserId, table.isDefault),
-  check('lessons_default_owner', sql`NOT ${table.isDefault} OR ${table.ownerUserId} IS NULL`),
+  uniqueIndex('lessons_default_title').on(sql`wordstudy_lesson_title_key(${table.title})`).where(sql`${table.isDefault}`),
 ]);
+
+export const lessonRedirects = pgTable('lesson_redirects', {
+  oldId: text('old_id').primaryKey(),
+  lessonId: text('lesson_id').notNull().references(() => lessons.id, { onDelete: 'cascade' }),
+});
 
 export const conversations = pgTable('conversations', {
   lessonId: text('lesson_id').notNull().references(() => lessons.id, { onDelete: 'cascade' }),

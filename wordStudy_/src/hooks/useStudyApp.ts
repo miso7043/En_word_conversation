@@ -79,7 +79,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   const pending = useRef<Promise<unknown>>(Promise.resolve());
   const positions = useRef(new Map<string, number>());
   const currentScope = useRef(scope); currentScope.current = scope;
-  const selected = selectedId ? lessons.find(lesson => lesson.id === selectedId) : lessons[0];
+  const selected = selectedId ? lessons.find(lesson => lesson.id === selectedId || lesson.legacyIds?.includes(selectedId)) : lessons[0];
   useEffect(() => {
     if (!navigationReady || administration) return;
     saveLessonSelection(selectedId);
@@ -88,6 +88,9 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     if (administration || page !== 'dialogues') return;
     document.title = navigationReady && selected ? `${selected.title} · 영어 학습` : '영어 학습';
   }, [selected?.title, selected?.id, navigationReady, administration, page]);
+  useEffect(() => {
+    if (navigationReady && selected && selectedId && selected.id !== selectedId) setSelectedId(selected.id);
+  }, [navigationReady, selected?.id, selectedId]);
   const playlist = selectedPlaylist(orderedLessons, checkedIds, order);
   const playlistSnapshot=useRef<Lesson[]|null>(null);
   const allChecked = visibleLessons.length > 0 && visibleLessons.every(lesson => checkedIds.has(lesson.id));

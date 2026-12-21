@@ -3,6 +3,7 @@ export type Dialogue = { title?: string; description: string[]; lines: Line[] };
 export type Lesson = {
   id: string;
   isDefault?: boolean;
+  legacyIds?: string[];
   canEdit?: boolean;
   sourceName?: string | null;
   title: string;

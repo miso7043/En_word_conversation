@@ -46,6 +46,18 @@ export function AdministrationPage({ user, authReady, authEnabled, lessons, canI
     catch (error) { setStatus(error instanceof Error ? error.message : '삭제하지 못했습니다.'); }
     finally { setBusy(false); }
   }
+  async function changeDefault(lesson: Lesson, isDefault: boolean) {
+    if (!user?.admin || !canLeave()) return;
+    setBusy(true); setStatus('');
+    try {
+      await api(`my-lessons/${encodeURIComponent(lesson.id)}/default`, 'PUT', {
+        isDefault, expectedRevision: lesson.revision ?? '', expectedIsDefault: !!lesson.isDefault,
+      }, user.sub);
+      await onReloadLessons();
+      setStatus(isDefault ? '기본 정보로 공개했습니다. 같은 이름의 개인 자료보다 우선 적용됩니다.' : '기본 정보 공개를 해제했습니다.');
+    } catch (error) { setStatus(error instanceof Error ? error.message : '공개 상태를 변경하지 못했습니다.'); }
+    finally { setBusy(false); }
+  }
   return <main className="mx-auto max-w-3xl space-y-5 p-4 sm:p-6">
     <div className="flex flex-wrap items-center justify-between gap-3"><h1 className="text-2xl font-bold">자료 관리</h1>
       <a className="control border border-edge px-3" href={`${appBaseUrl}?tab=dashboard`} onClick={event => { if (!canLeave()) event.preventDefault(); }}>대시보드로 돌아가기</a></div>
@@ -64,10 +76,10 @@ export function AdministrationPage({ user, authReady, authEnabled, lessons, canI
         }}>{label}</button>)}
       </nav>}
       {user.admin && tab === 'news' ? <NewsAdministration onImported={onReloadLessons} canImport={canManageNews} onDirtyChange={setNewsDirty} />
-        : editing ? <LessonJsonEditor userId={user.sub} key={editing.id} lesson={editing} canEdit={canImport && !!editing.canEdit && !editing.isDefault} onSaved={onReloadLessons} onDirtyChange={setNewsDirty} onBack={() => { setEditing(null); setNewsDirty(false); }} /> : <>
+        : editing ? <LessonJsonEditor userId={user.sub} key={editing.id} lesson={editing} canEdit={canImport && !!editing.canEdit} onSaved={onReloadLessons} onDirtyChange={setNewsDirty} onBack={() => { setEditing(null); setNewsDirty(false); }} /> : <>
         <section className="space-y-3" aria-label="내 대화 자료 등록">
           <h2 className="text-lg font-semibold">내 대화 자료 등록</h2>
-          <p className="text-sm">JSON 파일을 선택하거나 텍스트를 붙여넣으세요. 등록한 자료는 본인에게만 보입니다.</p>
+          <p className="text-sm">JSON 파일을 선택하거나 텍스트를 붙여넣으세요. 등록한 자료는 본인에게 보이며, 관리자가 기본 정보로 지정한 자료는 모두에게 공개됩니다.</p>
           <p className="text-sm" role="status">신규 등록은 관리자도 계정당 하루 15개입니다. 한국 시간 자정에 초기화하며 수정은 제외합니다.{quota && ` 오늘 ${quota.used}/${quota.limit}개 등록 · ${quota.remaining}개 남음`}</p>
           <div className="flex flex-wrap gap-3">
             <label className="control cursor-pointer border border-edge px-3">파일 등록<input aria-label="파일 등록" className="sr-only" type="file" accept=".json" multiple disabled={busy || !canImport} onChange={event => { void onImportFiles(event.target.files); event.target.value = ''; }} /></label>
@@ -84,15 +96,16 @@ export function AdministrationPage({ user, authReady, authEnabled, lessons, canI
           </form>
         </section>
         <section><h2 className="mb-2 text-lg">등록된 리스트 ({lessons.length})</h2>
-          <p className="mb-3 text-sm text-slate-400">기본 제공 자료는 수정·삭제할 수 없습니다. 같은 표현의 대화를 내 자료로 새로 등록할 수 있습니다.</p>
+          <p className="mb-3 text-sm text-slate-400">기본 정보는 관리자 원본을 공유합니다. 관리자의 수정은 모두에게 적용되며, 기본 정보와 같은 이름의 개인 자료는 표시하지 않습니다.</p>
           <ul className="space-y-2">{lessons.map(lesson => {
-            const disabled = busy || !canImport || !lesson.canEdit || !!lesson.isDefault;
+            const disabled = busy || !canImport || !lesson.canEdit;
             const disabledClass = ' disabled:cursor-not-allowed disabled:border-slate-300 disabled:bg-slate-200 disabled:text-slate-500 disabled:opacity-60';
             return <li className="rounded border border-edge p-3" key={lesson.id}>
               <span className="break-words">{lesson.title}</span><span className="ml-2 text-xs text-slate-400">{lesson.isDefault ? '기본 제공' : '내 자료'}</span>
-              <div className="mt-2 flex flex-wrap gap-2" title={lesson.isDefault ? '기본 제공 자료는 수정·삭제할 수 없습니다.' : undefined}>
+              {user.admin && lesson.canEdit && <label className="ml-3 inline-flex items-center gap-2"><input type="checkbox" aria-label={`${lesson.title} 기본 정보`} checked={!!lesson.isDefault} disabled={busy || !canImport} onChange={event => void changeDefault(lesson, event.target.checked)} />기본 정보</label>}
+              <div className="mt-2 flex flex-wrap gap-2" title={lesson.isDefault ? '삭제하려면 먼저 기본 정보 체크를 해제하세요.' : undefined}>
                 <button type="button" className={'control border border-edge px-3' + disabledClass} disabled={disabled} aria-label={`${lesson.title} JSON 수정`} onClick={() => { if (canLeave()) setEditing(lesson); }}>JSON 수정</button>
-                <button type="button" className={'control border border-edge px-3' + disabledClass} disabled={disabled} aria-label={`${lesson.title} 삭제`} onClick={() => void removeLesson(lesson)}>삭제</button>
+                <button type="button" className={'control border border-edge px-3' + disabledClass} disabled={disabled || !!lesson.isDefault} aria-label={`${lesson.title} 삭제`} onClick={() => void removeLesson(lesson)}>삭제</button>
               </div>
             </li>;
           })}</ul>

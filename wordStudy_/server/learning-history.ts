@@ -1,3 +1,4 @@
+import { visibleLessonSql, canonicalLessonId } from './lesson-policy.ts';
 import { listExpressions } from './expressions.ts';
 import { expressionSpeech } from '../shared/expression.ts';
 import { readFile } from 'node:fs/promises';
@@ -45,13 +46,14 @@ export async function recordLearning(userId: string, event: StudyEvent) {
   const client = await pool.connect();
   try {
     await client.query('BEGIN');
+    if (event.kind === 'dialogue') event = { ...event, id: await canonicalLessonId(client, event.id) };
     // 같은 사용자·이벤트의 재전송을 직렬화하고 다른 자료에 이벤트 ID를 재사용하지 못하게 한다.
     await client.query('SELECT pg_advisory_xact_lock(hashtext($1))',[`${userId}:${event.eventId}`]);
     const existing = (await client.query('SELECT kind,material_id FROM learning_events WHERE user_id=$1 AND event_id=$2',[userId,event.eventId])).rows[0];
     if (existing && (existing.kind !== event.kind || existing.material_id !== event.id)) throw new StudyConflictError('같은 완료 ID를 다른 자료에 사용할 수 없습니다.');
     if (!existing) {
       let material;
-      if (event.kind === 'dialogue') material = (await client.query(`SELECT id,title,revision AS version,(SELECT count(*)::integer FROM lines WHERE lesson_id=l.id) AS size FROM lessons l WHERE id=$1 AND (is_default OR owner_user_id=$2) FOR SHARE`,[event.id,userId])).rows[0];
+      if (event.kind === 'dialogue') material = (await client.query(`SELECT id,title,revision AS version,(SELECT count(*)::integer FROM lines WHERE lesson_id=l.id) AS size FROM lessons l WHERE id=$1 AND ${visibleLessonSql('l', '$2')} FOR SHARE`,[event.id,userId])).rows[0];
       if (event.kind === 'news') material = (await client.query(`SELECT id,title,(SELECT jsonb_agg(en ORDER BY position)::text FROM news_sentences WHERE article_id=a.id) AS content,(SELECT count(*)::integer FROM news_sentences WHERE article_id=a.id) AS size FROM news_articles a WHERE id=$1 FOR SHARE`,[event.id])).rows[0];
       if (event.kind === 'verb-pattern') material = (await client.query(`SELECT id,verb AS title,revision AS version,usages FROM verb_patterns WHERE id=$1 FOR SHARE`,[event.id])).rows[0];
       if (event.kind === 'expression') {

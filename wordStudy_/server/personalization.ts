@@ -1,3 +1,4 @@
+import { consolidateManagedDefaults, managedDefaultsMigration } from './managed-defaults.ts';
 import { readFile, readdir } from 'node:fs/promises';
 import { pool, contentHash } from './store.ts';
 import { parseLesson } from '../shared/lesson.ts';
@@ -39,8 +40,9 @@ export async function initializePersonalization({ migrateExisting = false } = {}
     if (unassigned && owner) await client.query(`UPDATE lessons l SET owner_user_id=$1,source_name=CASE
       WHEN EXISTS(SELECT 1 FROM lessons owned WHERE owned.owner_user_id=$1 AND owned.id<>l.id AND owned.source_name=COALESCE(l.source_name,l.id)) THEN NULL
       ELSE COALESCE(l.source_name,l.id) END WHERE NOT l.is_default AND l.owner_user_id IS NULL`, [owner]);
-    // 기본 사본은 별도 ID로 최초 1회만 삽입하며, 재시작·재배포로 덮어쓰지 않는다.
-    for (const file of (await readdir('default-lessons')).filter(file => file.endsWith('.json')).sort()) {
+    // 관리자 원본 통합 후에는 파일 기본 사본을 다시 만들지 않는다.
+    const managed = (await client.query('SELECT 1 FROM personalization_migrations WHERE id=$1', [managedDefaultsMigration])).rowCount;
+    if (!managed) for (const file of (await readdir('default-lessons')).filter(file => file.endsWith('.json')).sort()) {
       const lesson = parseLesson(`default-${file}`, JSON.parse(await readFile(`default-lessons/${file}`, 'utf8')), NaN);
       const added = await client.query('INSERT INTO lessons(id,title,description,date,revision,is_default,source_name) VALUES($1,$2,$3,$4,$5,true,$6) ON CONFLICT DO NOTHING RETURNING id', [lesson.id, lesson.title, lesson.description, lesson.date, contentHash(lesson), file]);
       if (!added.rowCount) continue;
@@ -49,6 +51,7 @@ export async function initializePersonalization({ migrateExisting = false } = {}
         for (const [index, line] of dialogue.lines.entries()) await client.query('INSERT INTO lines(lesson_id,conversation_ordinal,ordinal,speaker,text,meaning,key_phrase) VALUES($1,$2,$3,$4,$5,$6,$7)', [lesson.id, ordinal, index, line.speaker, line.text, line.meaning, line.keyPhrase ?? []]);
       }
     }
+    await consolidateManagedDefaults(client, owner, admins);
     await client.query('COMMIT');
     return { pendingOwner: unassigned > 0 && !owner };
   } catch (error) { await client.query('ROLLBACK'); throw error; }

@@ -1,3 +1,4 @@
+import { isLessonAdmin, canonicalLessonId, visibleLessonSql } from './lesson-policy.ts';
 import { randomUUID } from 'node:crypto';
 import type { PoolClient } from 'pg';
 import { pool, contentHash, ImportConflictError } from './store.ts';
@@ -7,14 +8,15 @@ import type { ImportConfirmation, ImportResponse } from '../shared/import.ts';
 
 export class LessonAccessError extends Error {}
 export async function canReadLesson(user: string, id: string, client: Pick<PoolClient, 'query'> = pool) {
-  return !!(await client.query('SELECT id FROM lessons WHERE id=$1 AND (is_default OR owner_user_id=$2) FOR SHARE', [id, user])).rowCount;
+  id = await canonicalLessonId(client, id);
+  return !!(await client.query(`SELECT l.id FROM lessons l WHERE id=$1 AND ${visibleLessonSql('l', '$2')} FOR SHARE`, [id, user])).rowCount;
 }
 
-const personalTargetSql = `SELECT * FROM lessons WHERE owner_user_id=$1 AND NOT is_default AND
-  (source_name=$2 OR (title=$3 AND COALESCE((SELECT jsonb_agg(c.title ORDER BY ordinal) FROM conversations c WHERE c.lesson_id=lessons.id),'[]')=$4::jsonb))
+const personalTargetSql = `SELECT * FROM lessons WHERE owner_user_id=$1 AND
+  (source_name=$2 OR wordstudy_lesson_title_key(title)=wordstudy_lesson_title_key($3))
   ORDER BY (source_name=$2) DESC,id LIMIT 1`;
 function targetValues(user: string, lesson: Lesson) {
-  return [user, lesson.id, lesson.title, JSON.stringify(lesson.conversations.map(c => c.title ?? null))];
+  return [user, lesson.id, lesson.title];
 }
 // API 우회·과다 요청의 1차 검사. 기존 자료 업데이트는 신규 등록 한도를 소비하지 않는다.
 export async function checkRegistrationAtApi(user: string, lesson: Lesson) {
@@ -27,17 +29,21 @@ export async function checkRegistrationAtApi(user: string, lesson: Lesson) {
   }
 }
 
-// 같은 파일명·제목의 중복 판정은 한 소유자의 개인 자료 안에서만 수행한다.
+// 다른 사용자의 개인 자료는 독립적이며 기본 이름과 본인 이름은 중복 등록하지 않는다.
 export async function importPersonalLesson(user: string, lesson: Lesson, policy: 'skip' | 'update' = 'update', confirmation?: ImportConfirmation, editing = false): Promise<ImportResponse & { revision?: string }> {
+  const admin = await isLessonAdmin(user);
   const client = await pool.connect();
   try {
     await client.query('BEGIN');
     await client.query("SELECT pg_advisory_xact_lock(hashtext('wordstudy-import'))");
     const result = editing
-      ? await client.query('SELECT * FROM lessons WHERE id=$1 AND owner_user_id=$2 AND NOT is_default FOR UPDATE', [lesson.id, user])
+      ? await client.query('SELECT * FROM lessons WHERE id=$1 AND ((owner_user_id=$2 AND NOT is_default) OR ($3 AND is_default)) FOR UPDATE', [lesson.id, user, admin])
       : await client.query(personalTargetSql + ' FOR UPDATE', targetValues(user, lesson));
     const existing = result.rows[0];
-    if (editing && !existing) throw new LessonAccessError('수정할 수 없는 자료입니다. 기본 제공 자료는 수정할 수 없습니다.');
+    if ((editing && !existing) || (!admin && existing?.is_default)) throw new LessonAccessError('수정할 수 없는 자료입니다. 기본 정보는 관리자만 수정할 수 있습니다.');
+    if (!admin && (await client.query('SELECT 1 FROM lessons WHERE is_default AND wordstudy_lesson_title_key(title)=wordstudy_lesson_title_key($1)', [lesson.title])).rowCount) throw new ImportConflictError('같은 이름의 기본 정보가 있습니다. 기본 자료를 이용해 주세요.');
+    if (!admin && !editing && existing && existing.source_name !== lesson.id) throw new ImportConflictError('같은 이름의 내 자료가 있습니다. 기존 자료를 수정해 주세요.');
+    if (existing?.is_default && (await client.query('SELECT 1 FROM lessons WHERE is_default AND id<>$1 AND wordstudy_lesson_title_key(title)=wordstudy_lesson_title_key($2)', [existing.id, lesson.title])).rowCount) throw new ImportConflictError('같은 이름의 기본 정보가 이미 있습니다.');
     const id = existing?.id ?? `personal-${randomUUID()}.json`;
     if (editing && confirmation?.revision !== existing.revision) throw new ImportConflictError('자료가 변경되었습니다. 목록을 새로고침해 주세요.');
     if (confirmation && (!existing || confirmation.id !== id || confirmation.revision !== existing.revision)) throw new ImportConflictError('확인하는 동안 자료가 변경되었습니다. 다시 확인해 주세요.');
@@ -91,4 +97,21 @@ export async function deletePersonalLesson(user: string, id: string, revision: s
 export function parsePersonalInput(name: string, data: unknown, modified: number) {
   if (new TextEncoder().encode(JSON.stringify(data)).length > 3 * 1024 * 1024) throw new Error('JSON은 3MB 이하로 등록하세요.');
   return parseLesson(name, data, modified);
+}
+
+export async function setDefaultLesson(user: string, id: string, isDefault: boolean, revision: string, expectedIsDefault: boolean) {
+  if (!await isLessonAdmin(user)) throw new LessonAccessError('기본 정보는 관리자만 지정할 수 있습니다.');
+  const client = await pool.connect();
+  try {
+    await client.query('BEGIN');
+    await client.query("SELECT pg_advisory_xact_lock(hashtext('wordstudy-import'))");
+    const row = (await client.query('SELECT * FROM lessons WHERE id=$1 AND (owner_user_id=$2 OR is_default) FOR UPDATE', [id, user])).rows[0];
+    if (!row) throw new LessonAccessError('내 자료만 기본 정보로 지정할 수 있습니다.');
+    if (row.revision !== revision || row.is_default !== expectedIsDefault) throw new ImportConflictError('자료가 변경되었습니다. 목록을 새로고침해 주세요.');
+    if (isDefault && (await client.query('SELECT 1 FROM lessons WHERE is_default AND id<>$1 AND wordstudy_lesson_title_key(title)=wordstudy_lesson_title_key($2)', [id, row.title])).rowCount) throw new ImportConflictError('같은 이름의 기본 정보가 이미 있습니다.');
+    await client.query('UPDATE lessons SET is_default=$2 WHERE id=$1', [id, isDefault]);
+    await client.query('COMMIT');
+    return { id, isDefault, revision };
+  } catch (error) { await client.query('ROLLBACK'); throw error; }
+  finally { client.release(); }
 }

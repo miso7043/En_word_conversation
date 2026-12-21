@@ -1,3 +1,4 @@
+import { visibleLessonSql } from './lesson-policy.ts';
 import { nounForms } from '../shared/word-forms.ts';
 import { createHash, randomUUID } from 'node:crypto';
 import type { PoolClient } from 'pg';
@@ -15,8 +16,8 @@ async function saveVocabulary(client: PoolClient, article: NewsArticle, owner?: 
   owner ||= (await client.query("SELECT owner_user_id FROM personalization_migrations WHERE id='google-personal-lessons-v1'")).rows[0]?.owner_user_id;
   for (const [position, item] of (article.vocabulary ?? []).entries()) {
     const existing = await client.query(`SELECT l.id FROM lessons l
-      WHERE wordstudy_word_key(l.title)=ANY($1::text[]) AND (l.is_default OR l.owner_user_id=$3)
-      ORDER BY EXISTS(SELECT 1 FROM lines WHERE lesson_id=l.id) DESC,(wordstudy_word_key(l.title)=wordstudy_word_key($2)) DESC,l.id LIMIT 1`, [nounForms(item.word), item.word, owner ?? null]);
+      WHERE wordstudy_word_key(l.title)=ANY($1::text[]) AND ${visibleLessonSql('l', '$3')}
+      ORDER BY l.is_default DESC,EXISTS(SELECT 1 FROM lines WHERE lesson_id=l.id) DESC,(wordstudy_word_key(l.title)=wordstudy_word_key($2)) DESC,l.id LIMIT 1`, [nounForms(item.word), item.word, owner ?? null]);
     let id = existing.rows[0]?.id;
     while (!id) {
       const hash = randomUUID();
@@ -31,9 +32,9 @@ async function saveVocabulary(client: PoolClient, article: NewsArticle, owner?: 
 }
 
 const visibleVocabularySelect = `COALESCE((SELECT json_agg(json_build_object('word',v.word,'description',v.description,'lesson_id',
-  (SELECT l.id FROM lessons l WHERE (l.is_default OR l.owner_user_id=$1) AND
+  (SELECT l.id FROM lessons l WHERE ${visibleLessonSql('l', '$1')} AND
     (l.id=v.lesson_id OR wordstudy_word_key(l.title)=wordstudy_word_key(v.word))
-    ORDER BY (l.id=v.lesson_id) DESC,(l.owner_user_id=$1) DESC NULLS LAST,l.id LIMIT 1)) ORDER BY v.position)
+    ORDER BY l.is_default DESC,(l.id=v.lesson_id) DESC,(l.owner_user_id=$1) DESC NULLS LAST,l.id LIMIT 1)) ORDER BY v.position)
   FROM news_vocabulary v WHERE v.article_id=a.id),'[]'::json) AS vocabulary`;
 
 export async function listNews(user = ''): Promise<NewsArticle[]> {

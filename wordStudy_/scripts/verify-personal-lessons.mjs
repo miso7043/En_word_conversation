@@ -94,12 +94,13 @@ try {
   assert.equal(privateA.canEdit,true);assert.equal(privateA.isDefault,false);assert.equal(basic.canEdit,false);
   const basicBefore=(await pool.query('SELECT * FROM lessons WHERE id=$1',[basic.id])).rows;
   for(const token of ['a','admin'])for(const prefix of ['my-lessons','lessons']){
-    assert.equal((await request(`${prefix}/${basic.id}`,'PUT',{text:JSON.stringify(payload.data),expectedRevision:basic.revision},token)).status,403);
+    const data=token==='admin'?{title:basic.title,description:basic.description,conversations:basic.conversations,...(basic.date?{date:basic.date}:{})}:payload.data;
+    assert.equal((await request(`${prefix}/${basic.id}`,'PUT',{text:JSON.stringify(data),expectedRevision:basic.revision},token)).status,token==='admin'?200:403);
     assert.equal((await request(`${prefix}/${basic.id}`,'DELETE',{expectedRevision:basic.revision},token)).status,403);
   }
   assert.deepEqual((await pool.query('SELECT * FROM lessons WHERE id=$1',[basic.id])).rows,basicBefore);
   const ownBasic=await request('my-lessons','POST',{name:basic.id,modified:0,data:{title:basic.title,conversations:[{lines:[{speaker:'A',text:'My version of the same word.'}]}]}},'a');
-  assert.equal(ownBasic.data.status,'added');assert.notEqual(ownBasic.data.id,basic.id);
+  assert.equal(ownBasic.status,409);
   assert.deepEqual((await pool.query('SELECT * FROM lessons WHERE id=$1',[basic.id])).rows,basicBefore);
   assert.equal((await request(`my-lessons/${privateA.id}`,'DELETE',{expectedRevision:privateA.revision},'b')).status,403);
   assert.equal((await request('progress','PUT',{id:privateA.id,position:0},'b')).status,404);
@@ -114,7 +115,7 @@ try {
   assert.equal((await request('my-lessons','POST',{...changed,confirmation:duplicate.data.existing},'a')).data.status,'updated');
   assert.equal((await request(`my-lessons/${privateA.id}`,'PUT',{text:JSON.stringify(payload.data),expectedRevision:privateA.revision},'a')).status,409);
   assert.equal((await request('my-lessons','POST',{...payload,name:'../bad.json'},'a')).status,400);assert.equal((await request('my-lessons','POST',payload)).status,401);
-  console.log('PASS: Google 전용 경로·복귀·사용자별 등록/중복/수정·기본 변경 차단·타인 진도/이력/기억 차단·동일 이벤트 사용자 격리');
+  console.log('PASS: Google 전용 경로·복귀·사용자별 등록/중복/수정·기본 관리자만 변경·기본 동명 등록 차단·타인 진도/이력/기억 차단·동일 이벤트 사용자 격리');
   const article={id:'personal-news',title:'Public news',kr_title:'',publisher:'',published_date:'',source_url:'',source_label:'',sentences:[{en:'Public sentence.',ko:'공개 문장'}],vocabulary:[{word:'Private same',description:'Public definition',lesson_id:null}]};
   assert.equal((await request('news/import','POST',[article],'a')).status,403);assert.equal((await request('news/import','POST',[article],'admin')).status,200);
   const anonymousNews=(await request('news/articles')).data;assert.equal(anonymousNews[0].vocabulary[0].lesson_id,null);
