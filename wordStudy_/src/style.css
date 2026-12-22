@@ -94,8 +94,8 @@ html { scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
 
 /* 화자 아래 반복 아이콘으로 선택한 대사만 강조한다. */
 .lesson-content[data-line-repeat] .dialogue-line:not([data-repeating]) { opacity:.35; filter:grayscale(1); }
-.dialogue-line[data-repeating] { border-color:#a07032; background:#f2e9d8; }
-.dialogue-line[data-repeating] p, .dialogue-line[data-repeating] mark, .dialogue-line[data-repeating] button { color:#8a5a24; }
+.dialogue-line[data-repeating], .expression-speech[aria-current=true][data-repeating], .reader-sentence[aria-current=true][data-repeating] { border-color:#a07032; background:#f2e9d8; }
+.dialogue-line[data-repeating] p, .dialogue-line[data-repeating] mark, .dialogue-line[data-repeating] button, .expression-speech[aria-current=true][data-repeating], .reader-sentence[aria-current=true][data-repeating] { color:#8a5a24; }
 
 /* 선택한 연결 대화 전체를 반복 구간으로 표시한다. */
 .conversation-card[data-conversation-repeat] { border-color:var(--color-accent); background:color-mix(in srgb,var(--color-accent) 16%,var(--color-panel)); }

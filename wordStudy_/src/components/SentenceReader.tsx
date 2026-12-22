@@ -39,7 +39,7 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
     const start = text.indexOf(sentence, cursor);
     const prefix = text.slice(cursor, start);
     cursor = start + sentence.length;
-    return <span key={index}>{prefix}<button type="button" className="reader-sentence" aria-current={playing && sentenceIndex === index ? 'true' : undefined}
+    return <span key={index}>{prefix}<button type="button" className="reader-sentence" data-repeating={singleRepeat && playing && sentenceIndex === index ? '' : undefined} aria-current={playing && sentenceIndex === index ? 'true' : undefined}
       aria-label={`${index + 1}번 문장 반복: ${sentence}`} onClick={() => reader.playSentence(index)}>{sentence}</button></span>;
   });
   return (

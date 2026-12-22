@@ -6,7 +6,8 @@ export class ExpressionPlayer extends VerbPatternPlayer {
     super(...args);
     this.dialogueVoices = new Map();
     this.engine.voiceForSentence = (sentence, voices) => {
-      if (!sentence.dialogueId || !sentence.speaker) return null;
+      // 한 문장 반복은 기존 엔진의 회차별 목소리 교체를 사용한다.
+      if (this.engine.mode === 'one' || !sentence.dialogueId || !sentence.speaker) return null;
       const id = voice => voice.voiceURI || `${voice.name}:${voice.lang}`;
       const pool = [...new Map(voices.map(voice => [id(voice), voice])).values()];
       let pair = this.dialogueVoices.get(sentence.dialogueId);

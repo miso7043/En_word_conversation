@@ -71,6 +71,7 @@ export function ExpressionReader({ initialTopics, user, learning, settings, chan
   function segmentButton(index: number, segments: typeof speech, text: string) {
     const segment = segments[index];
     return <button type="button" lang="en" className="expression-speech" aria-label={`영어 재생: ${text}`}
+      data-repeating={playback.singleRepeat && playback.key === segment.key ? '' : undefined}
       aria-current={playback.key === segment.key ? 'true' : undefined} onClick={() => playback.playExample(segment)}>{text}</button>;
   }
   return <Container ref={playback.readerRef} className={`expression-reader ${embedded?'dashboard-expression-reader':'lesson-content'} min-w-0 px-4 py-6 sm:px-8`}>
