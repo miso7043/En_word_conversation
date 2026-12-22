@@ -9,26 +9,27 @@ import { useSentenceReader } from '../hooks/useSentenceReader';
 export function SentenceReader({ settings, changeSettings }: { settings: Settings; changeSettings: (settings: Settings) => void }) {
   const reader = useSentenceReader(settings);
   const { text, sentences, singleRepeat, sentenceIndex, playing, paused, repeat, wakeStatus, status } = reader;
+  const reading = singleRepeat || playing;
   const passage = useRef<HTMLDivElement>(null);
   const input = useRef<HTMLTextAreaElement>(null);
   const focusEditor = useRef(false);
   useEffect(() => {
-    if (singleRepeat) passage.current?.focus();
+    if (reading) passage.current?.focus();
     else if (focusEditor.current) {
       focusEditor.current = false;
       input.current?.focus();
     }
-  }, [singleRepeat]);
+  }, [reading]);
   const changeKeyboardRate = useKeyboardRate(settings.rate, rate => changeSettings({ ...settings, rate }));
-  usePlayerKeyboard({ toggle: reader.toggle, stop: stopForEditing, move: reader.moveSentence,
+  usePlayerKeyboard({ toggle: reader.toggle, repeatLine: () => reader.changeSingleRepeat(true, sentenceIndex), stop: stopForEditing, move: reader.moveSentence,
     speed: changeKeyboardRate });
   useEffect(() => {
-    if (singleRepeat) passage.current?.querySelector('[aria-current="true"]')?.scrollIntoView({ block: 'nearest' });
-  }, [singleRepeat, sentenceIndex]);
+    if (reading) passage.current?.querySelector('[aria-current="true"]')?.scrollIntoView({ block: 'nearest' });
+  }, [reading, sentenceIndex]);
   function stopForEditing() {
     focusEditor.current = true;
     reader.changeSingleRepeat(false);
-    if (!singleRepeat) {
+    if (!reading) {
       focusEditor.current = false;
       input.current?.focus();
     }
@@ -51,9 +52,9 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
         </label>
         <button type="button" className="control shrink-0 whitespace-nowrap border border-edge" disabled={!singleRepeat || !playing} onClick={reader.deleteCurrentSentence}>한 문장 삭제</button>
       </div>
-      {singleRepeat ? (
+      {reading ? (
         <>
-          <p id="sentence-repeat-help" className="sr-only" title="문장 클릭·좌우 방향키로 반복할 문장을 바꿉니다. 처음과 마지막 문장은 서로 이어집니다.">문장 클릭·좌우 방향키로 반복할 문장을 바꿉니다. 처음과 마지막 문장은 서로 이어집니다.</p>
+          <p id="sentence-repeat-help" className="sr-only" title="문장 클릭·좌우 방향키로 읽을 문장을 바꿉니다. Ctrl+Space로 현재 문장을 반복합니다. 처음과 마지막 문장은 서로 이어집니다.">문장 클릭·좌우 방향키로 읽을 문장을 바꿉니다. Ctrl+Space로 현재 문장을 반복합니다. 처음과 마지막 문장은 서로 이어집니다.</p>
           <div ref={passage} tabIndex={-1} lang="en" className="sentence-passage" role="region" aria-label="문장별 반복 읽기" aria-describedby="sentence-repeat-help">
             {lines}{text.slice(cursor)}
           </div>

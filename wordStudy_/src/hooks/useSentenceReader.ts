@@ -115,7 +115,13 @@ export function useSentenceReader(settings: Settings) {
     : selectedVoiceCount ? `선택한 영어 목소리 ${selectedVoiceCount}개 · 재생할 때 무작위로 선택합니다.`
       : '사용 가능한 영어 목소리가 없습니다. 학습 설정에서 목소리를 선택해 주세요.');
 
-  function toggle() {
+  function toggle(keepSingleRepeat = false) {
+    if (!keepSingleRepeat && singleRepeating.current) {
+      singleRepeating.current = false;
+      setSingleRepeat(false);
+      playSentence(currentSentence.current);
+      return;
+    }
     if ((!playing || paused) && !(synth?.getVoices() ?? []).some(voice => /^en(?:[-_]|$)/i.test(voice.lang) && isVoiceSelected(voice, config.current.excludedVoiceKeys))) {
       window.alert('재생할 목소리가 없습니다.');
       return;
@@ -152,10 +158,11 @@ export function useSentenceReader(settings: Settings) {
     }
     speak(sentences[index]);
   }
-  function changeSingleRepeat(value: boolean) {
+  function changeSingleRepeat(value: boolean, index = 0) {
+    if (value && singleRepeating.current) { toggle(true); return; }
     singleRepeating.current = value;
     setSingleRepeat(value);
-    if (value) playSentence(0);
+    if (value) playSentence(index);
     else stop();
   }
   function deleteCurrentSentence() {

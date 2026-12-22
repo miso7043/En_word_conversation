@@ -29,6 +29,29 @@ try {
   const option = page.getByRole('checkbox', { name: '한 문장씩 반복', exact: true });
   const controls = page.getByRole('region', { name: '문장 읽기 제어', exact: true });
   await input.fill(sample);
+  await controls.getByRole('button', { name: '재생', exact: true }).focus();
+  await page.keyboard.press('Space');
+  const current = page.locator('[aria-current="true"]');
+  assert.equal(await current.textContent(), sample.split('\n')[0], '일반 재생도 현재 문장 표시');
+  await page.evaluate(() => window.spoken.at(-1).onend());
+  await page.waitForFunction(text => document.querySelector('[aria-current="true"]')?.textContent === text, sample.split('\n')[1]);
+  await page.keyboard.press('Control+Space');
+  assert.equal(await option.isChecked(), true, '현재 문장의 기존 반복 제어 연결');
+  assert.equal(await current.textContent(), sample.split('\n')[1], '반복 시작 시 현재 위치 유지');
+  await page.evaluate(() => window.spoken.at(-1).onend());
+  assert.equal(await page.evaluate(() => window.spoken.at(-1).text), sample.split('\n')[1]);
+  await page.keyboard.press('Control+Space');
+  assert.equal(await controls.getByRole('button', { name: '이어 듣기', exact: true }).count(), 1);
+  await page.keyboard.press('Control+Space');
+  assert.equal(await controls.getByRole('button', { name: '일시정지', exact: true }).count(), 1);
+  await page.keyboard.press('Space');
+  assert.equal(await option.isChecked(), false, 'Space로 기존 일반 재생 전환');
+  assert.equal(await current.textContent(), sample.split('\n')[1]);
+  await page.evaluate(() => window.spoken.at(-1).onend());
+  await page.waitForFunction(text => document.querySelector('[aria-current="true"]')?.textContent === text, 'The court dismissed the allegation as unfounded.');
+  await page.keyboard.press('Escape');
+  assert.equal(await input.inputValue(), sample);
+  await page.evaluate(() => { window.spoken = []; });
   await option.check();
   const passage = page.getByRole('region', { name: '문장별 반복 읽기', exact: true });
   const sentences = passage.getByRole('button');
@@ -57,5 +80,5 @@ try {
   assert.equal(await input.inputValue(), sample);
   assert.equal(await input.evaluate(el => el === document.activeElement), true);
   assert.deepEqual(errors, []);
-  console.log('PASS: Esc 반복 해제·재생 정지·내용 보존·편집 초점, 전체 재생 Esc, 정지 버튼 공유 동작');
+  console.log('PASS: 일반 재생 강조·자동 진행·Ctrl+Space 현재 문장 반복/일시정지/재개·Space 일반 재생 전환·Esc 반복 해제·재생 정지·내용 보존·편집 초점, 전체 재생 Esc, 정지 버튼 공유 동작');
 } finally { await browser.close(); }
