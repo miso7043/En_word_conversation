@@ -182,11 +182,14 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   useEffect(() => {
     let active = true;
     let generation = 0;
+    let signedIn = false;
     async function refreshAuth() {
       const request = ++generation;
       try {
         const data = await api<{ enabled: boolean; user: User | null }>('auth/session');
         if (!active || request !== generation) return;
+        const expired = signedIn && !data.user;
+        signedIn = !!data.user;
         const nextScope = data.user?.sub ?? 'anonymous';
         if (nextScope !== currentScope.current) {
           window.speechSynthesis?.cancel(); setAutoPlay(false); setLessons([]); setLessonsReady(false);
@@ -194,17 +197,40 @@ export function useStudyApp(initial: InitialStudyData = {}) {
           setProgressError(''); setStatus(''); setLessonSearch('');
           setSession(value => value + 1);
         }
+        if (expired) setStatus('로그인 세션이 만료되었습니다. 다시 로그인해 주세요.');
         if (data.user) adoptLegacyBrowserRecords(data.user);
         setCsrfToken(data.user?.csrf ?? '');
         setUser(previous => previous?.sub === data.user?.sub && previous?.csrf === data.user?.csrf && previous?.admin === data.user?.admin && previous?.legacySource === data.user?.legacySource ? previous : data.user);
         setAuthEnabled(data.enabled); setAuthReady(true);
       } catch { if (active) { setAuthReady(true); setStatus('인증 상태를 확인할 수 없습니다. 다시 접속해 주세요.'); } }
     }
+    let activityPending = false;
+    let lastSent = 0;
+    let sending = false;
+    const markActivity = (event: Event) => { if (event.isTrusted) activityPending = true; };
+    async function checkActivity() {
+      if (sending) return;
+      sending = true;
+      try {
+        // 상태 확인 자체는 서버의 활동 시간을 연장하지 않는다.
+        await refreshAuth();
+        const playing = window.speechSynthesis?.speaking && !window.speechSynthesis.paused;
+        if (signedIn && (activityPending || playing) && Date.now() - lastSent >= 60000) {
+          activityPending = false;
+          lastSent = Date.now();
+          try { await api('auth/activity', 'POST', {}); }
+          catch { await refreshAuth(); }
+        }
+      } finally { sending = false; }
+    }
+    const activityEvents = ['pointerdown', 'keydown', 'scroll', 'touchstart'];
+    activityEvents.forEach(name => window.addEventListener(name, markActivity, { passive: true, capture: true }));
+    const timer = window.setInterval(() => { void checkActivity(); }, 15000);
     const changed = (event: StorageEvent) => { if (event.key === 'auth-refresh-v1') void refreshAuth(); };
     const focus = () => { void refreshAuth(); };
     void refreshAuth();
     window.addEventListener('storage', changed); window.addEventListener('focus', focus);
-    return () => { active = false; window.removeEventListener('storage', changed); window.removeEventListener('focus', focus); };
+    return () => { active = false; window.clearInterval(timer); activityEvents.forEach(name => window.removeEventListener(name, markActivity, true)); window.removeEventListener('storage', changed); window.removeEventListener('focus', focus); };
   }, []);
   async function logout() {
     try {

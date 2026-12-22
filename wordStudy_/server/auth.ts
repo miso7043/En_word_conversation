@@ -27,7 +27,7 @@ function setCookie(reply: ApiReply, token: string, age: number) {
 }
 export async function identity(request: ApiRequest): Promise<Identity | null> {
   if (!authEnabled) return null;
-  const { rows } = await pool.query('SELECT user_id, csrf FROM auth_sessions WHERE id=$1 AND expires_at>now()', [digest(cookie(request))]);
+  const { rows } = await pool.query('SELECT user_id, csrf FROM auth_sessions WHERE id=$1 AND expires_at>now() AND last_activity_at>now()-interval \'2 hours\'', [digest(cookie(request))]);
   const session = rows[0];
   if (request.headers['x-study-user'] && request.headers['x-study-user'] !== session?.user_id) return null;
   return session?.user_id && session.user_id !== 'local' && !session.user_id.startsWith('local:') ? { sub: session.user_id, csrf: session.csrf, admin: (await admins()).includes(session.user_id) } : null;
@@ -75,6 +75,13 @@ export function safeReturnTo(value: unknown) {
   } catch { return fallback; }
 }
 export function registerAuth(app: ApiRouter) {
+  app.post(route('/api/auth/activity'), async (request, reply) => {
+    if (!await requireUser(request, reply)) return;
+    const result = await pool.query("UPDATE auth_sessions SET last_activity_at=now() WHERE id=$1 AND expires_at>now() AND last_activity_at>now()-interval '2 hours' AND last_activity_at<=now()-interval '1 minute' RETURNING id", [digest(cookie(request))]);
+    // 갱신이 불필요한 경우에도 동시 요청 중 만료되었는지 확인한다.
+    if (!result.rowCount && !await identity(request)) return reply.code(401).send({ message: '2시간 동안 사용하지 않아 자동 로그아웃되었습니다.' });
+    return { ok: true };
+  });
   app.get(route('/api/auth/session'), async request => {
     const user = await identity(request);
     const legacy = user ? (await pool.query("SELECT source_user_id FROM personalization_migrations WHERE owner_user_id=$1 AND id='google-personal-lessons-v1'", [user.sub])).rows[0]?.source_user_id : null;
@@ -102,7 +109,10 @@ export function registerAuth(app: ApiRouter) {
       const data = await response.json() as { id_token: string };
       const sub = await verifyGoogleToken(data.id_token, pending.nonce);
       const token = random();
-      await pool.query('INSERT INTO auth_sessions (id,user_id,csrf,expires_at) VALUES ($1,$2,$3,now()+interval \'7 days\')', [digest(token), sub, random()]);
+      await pool.query(`WITH session AS (
+        INSERT INTO auth_sessions (id,user_id,csrf,expires_at,last_activity_at)
+        VALUES ($1,$2,$3,now()+interval '7 days',now()) RETURNING user_id
+      ) INSERT INTO user_login_history(user_id) SELECT user_id FROM session`, [digest(token), sub, random()]);
       setCookie(reply, token, 604800);
       return reply.redirect(safeReturnTo(pending.return_to));
     } catch { return reply.code(400).send({ message: 'Google 로그인 검증에 실패했습니다. 다시 로그인하세요.' }); }

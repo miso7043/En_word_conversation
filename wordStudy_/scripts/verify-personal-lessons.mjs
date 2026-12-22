@@ -56,6 +56,22 @@ try {
     const response=await apiRouter.handle(new Request(`${process.env.PUBLIC_ORIGIN}/api/${path}`,{method,headers:{origin:process.env.PUBLIC_ORIGIN,...(body?{'content-type':'application/json'}:{}),...(token?{cookie:`ws_session=${token}`,'x-csrf-token':`csrf-${token}`} : {}),...(expectedUser?{'x-study-user':expectedUser}:{})},...(body===undefined?{}:{body:JSON.stringify(body)})}));
     return {status:response.status,headers:response.headers,data:response.headers.has('location')?null:await response.json()};
   }
+  const sessionDigest=createHash('sha256').update(process.env.SESSION_SECRET).update('a').digest('hex');
+  await pool.query("UPDATE auth_sessions SET last_activity_at=now()-interval '90 minutes' WHERE id=$1",[sessionDigest]);
+  const activityBefore=(await pool.query('SELECT last_activity_at FROM auth_sessions WHERE id=$1',[sessionDigest])).rows[0].last_activity_at;
+  assert.ok((await request('auth/session','GET',undefined,'a')).data.user);
+  assert.deepEqual((await pool.query('SELECT last_activity_at FROM auth_sessions WHERE id=$1',[sessionDigest])).rows[0].last_activity_at,activityBefore,'상태 확인은 활동을 연장하지 않는다');
+  assert.equal((await request('auth/activity','POST',{},'a')).status,200);
+  const activityAfter=(await pool.query('SELECT last_activity_at FROM auth_sessions WHERE id=$1',[sessionDigest])).rows[0].last_activity_at;
+  assert.ok(activityAfter>activityBefore);
+  await request('auth/activity','POST',{},'a');
+  assert.deepEqual((await pool.query('SELECT last_activity_at FROM auth_sessions WHERE id=$1',[sessionDigest])).rows[0].last_activity_at,activityAfter,'1분 내 중복 쓰기 없음');
+  await pool.query("UPDATE auth_sessions SET last_activity_at=now()-interval '2 hours' WHERE id=$1",[sessionDigest]);
+  assert.equal((await request('auth/session','GET',undefined,'a')).data.user,null);
+  assert.equal((await request('auth/activity','POST',{},'a')).status,401,'만료 세션 재활성화 차단');
+  assert.ok((await request('auth/session','GET',undefined,'b')).data.user,'다른 세션 보존');
+  await pool.query('UPDATE auth_sessions SET last_activity_at=now() WHERE id=$1',[sessionDigest]);
+  console.log('PASS: 2시간 만료·상태 확인 미연장·활동 갱신·1분 쓰기 제한·만료 복구 차단·세션 격리');
   assert.equal((await request('auth/login','POST',{username:'old',password:'old'})).status,404);
   assert.equal((await request('auth/session','GET',undefined,'old-local')).data.user,null);
   assert.equal((await request('auth/session','GET',undefined,'admin')).data.user.legacySource,source);
@@ -83,6 +99,7 @@ try {
     const callback=await apiRouter.handle(callbackRequest());assert.equal(callback.status,302);assert.equal(callback.headers.get('location'),'/administration');
     const session=await apiRouter.handle(new Request(process.env.PUBLIC_ORIGIN+'/api/auth/session',{headers:{cookie:callback.headers.get('set-cookie').split(';')[0]}}));
     assert.equal((await session.json()).user.sub,a);
+    assert.equal(Number((await pool.query('SELECT count(*) FROM user_login_history')).rows[0].count),1,'성공한 로그인만 별도 이력 저장');
     assert.equal((await apiRouter.handle(callbackRequest())).status,400,'소비한 Google 로그인 요청 재사용 차단');
   }finally{globalThis.fetch=originalFetch;}
   const payload={name:'same.json',modified:0,data:{title:'Private same',ownerUserId:owner,isDefault:true,conversations:[{title:'Own block',lines:[{speaker:'A',text:'Private line.'}]}]}};

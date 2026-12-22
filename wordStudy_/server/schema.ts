@@ -1,5 +1,5 @@
 import { sql } from 'drizzle-orm';
-import { date, check, uniqueIndex, index, uuid, jsonb, boolean, foreignKey, integer, pgTable, primaryKey, text, timestamp } from 'drizzle-orm/pg-core';
+import { bigint, date, check, uniqueIndex, index, uuid, jsonb, boolean, foreignKey, integer, pgTable, primaryKey, text, timestamp } from 'drizzle-orm/pg-core';
 
 export const lessons = pgTable('lessons', {
   id: text().primaryKey(),
@@ -109,3 +109,10 @@ export const dialogueRegistrationUsage = pgTable('dialogue_registration_usage', 
   check('dialogue_registration_usage_api_rejections_check', sql`${table.apiRejections} >= 0`),
   check('dialogue_registration_usage_storage_rejections_check', sql`${table.storageRejections} >= 0`),
 ]);
+
+// 세션 만료·삭제 후에도 성공한 로그인 시각은 사용자 이력으로 보존한다.
+export const userLoginHistory = pgTable('user_login_history', {
+  id: bigint({ mode: 'bigint' }).primaryKey().generatedAlwaysAsIdentity(),
+  userId: text('user_id').notNull(),
+  loggedInAt: timestamp('logged_in_at', { withTimezone: true }).notNull().defaultNow(),
+}, table => [index('user_login_history_user_time').on(table.userId, table.loggedInAt.desc())]);
