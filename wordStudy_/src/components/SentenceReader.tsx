@@ -20,7 +20,7 @@ export function SentenceReader({ settings, changeSettings }: { settings: Setting
     }
   }, [singleRepeat]);
   const changeKeyboardRate = useKeyboardRate(settings.rate, rate => changeSettings({ ...settings, rate }));
-  usePlayerKeyboard({ toggle: reader.toggle, stop: reader.stop, move: reader.moveSentence,
+  usePlayerKeyboard({ toggle: reader.toggle, stop: stopForEditing, move: reader.moveSentence,
     speed: changeKeyboardRate });
   useEffect(() => {
     if (singleRepeat) passage.current?.querySelector('[aria-current="true"]')?.scrollIntoView({ block: 'nearest' });
