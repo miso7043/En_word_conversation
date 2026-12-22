@@ -2,6 +2,11 @@
 set -eu
 cd "$(dirname "$0")"
 
+if [ -f compose.deploy.json ]; then
+  echo '운영 배포가 관리하는 설치입니다. 새 배포는 scripts/deploy.py를 사용하세요.' >&2
+  exit 1
+fi
+
 if [ ! -e .env ]; then
   password=$(openssl rand -hex 24)
   (umask 077; set -C; printf 'WORDSTUDY_DB_PASSWORD=%s\nWORDSTUDY_PORT=43871\n' "$password" > .env)
@@ -17,5 +22,5 @@ if grep -Eq '^GOOGLE_CLIENT_ID=.+$' .env && grep -Eq '^GOOGLE_CLIENT_SECRET=.+$'
   ENABLE_IMPORT=1
 fi
 export ENABLE_IMPORT
-podman compose -p wordstudy up -d --build --force-recreate
+sh ./compose.sh up -d --build --force-recreate
 podman port wordStudy_ 43871/tcp

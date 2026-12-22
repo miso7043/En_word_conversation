@@ -8,12 +8,14 @@ Node 24·Next.js 16.4.6·React·PostgreSQL 17 버전입니다. 화면과 API가 
 
 ```bash
 sh ./start.sh
-podman compose -p wordstudy ps
-podman compose -p wordstudy logs -f app
+sh ./compose.sh ps
+sh ./compose.sh logs -f app
 curl -fsS http://localhost:43871/api/health
 # 자료·진도 볼륨을 보존하며 중지
-podman compose -p wordstudy stop
+sh ./compose.sh stop
 ```
+
+운영 업데이트는 [배포 프로세스](../배포_프로세스.md)를 사용합니다. `start.sh`는 최초 설치·로컬 개발용이며, 운영 배포 상태 파일이 있으면 실행을 중단합니다.
 
 기존 `.env`의 DB 암호를 보존하세요. `start.sh`는 앱·DB 컨테이너를 재생성하고 마이그레이션을 적용하며 `wordstudy-data` 볼륨을 삭제하지 않습니다. `down -v`는 사용하지 마세요. DB 포트는 호스트에 공개하지 않습니다.
 

@@ -41,8 +41,8 @@ After=network-online.target
 Type=oneshot
 RemainAfterExit=yes
 WorkingDirectory=%h/apps/wordstudy/wordStudy_
-ExecStart=/usr/bin/podman compose -p wordstudy up -d
-ExecStop=/usr/bin/podman compose -p wordstudy stop
+ExecStart=/bin/sh %h/apps/wordstudy/wordStudy_/compose.sh up -d --no-build
+ExecStop=/bin/sh %h/apps/wordstudy/wordStudy_/compose.sh stop
 TimeoutStartSec=180
 TimeoutStopSec=120
 
@@ -56,7 +56,7 @@ systemctl --user enable --now wordstudy.service
 sudo loginctl enable-linger "$USER"
 ```
 
-이미지 빌드는 `start.sh`에서 수행합니다. 자동 시작은 만들어진 이미지와 기존 볼륨을 사용합니다. 관리자 설정을 바꿨다면 `sh ./start.sh`로 다시 적용하세요.
+최초 이미지 빌드는 `start.sh`에서 수행합니다. 운영 업데이트와 설정 변경은 [배포 프로세스](../../배포_프로세스.md)를 따릅니다. 자동 시작은 Compose 래퍼를 통해 고정 이미지와 기존 볼륨을 사용합니다.
 
 ```bash
 systemctl --user status wordstudy.service

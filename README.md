@@ -27,7 +27,7 @@ Next.js 서버 앱의 **영어 표현** 탭에서 7개 주제·30개 표현과 �
 
 ## 실행
 
-운영 서버의 접속 정보와 재배포 절차는 Git에서 제외한 로컬 전용 문서 `docs/deployment.md`에서 관리합니다. 기본 서버 운영 방법은 [서버 운영 안내](wordStudy_/README.md)를 참조하세요.
+운영 업데이트는 [배포 프로세스](배포_프로세스.md)의 앱 전용 배포·상태 확인·복구 절차를 사용합니다. 접속 정보는 Git에서 제외한 로컬 전용 문서 `docs/deployment.md`에서 관리합니다. 기본 서버 운영 방법은 [서버 운영 안내](wordStudy_/README.md)를 참조하세요.
 
 ### HTML 버전
 
@@ -55,7 +55,7 @@ sh ./start.sh
 - DB 볼륨: `wordstudy-data` 유지. **`down -v` 또는 볼륨 삭제 금지**
 - 같은 네트워크의 기본 재생: `http://PC_IP:43871`
 - 모바일 Google 로그인·화면 유지 기능은 HTTPS 운영 주소를 사용하세요.
-- 소스 변경을 적용하려면 `start.sh`로 다시 빌드합니다.
+- 최초 설치·로컬 개발은 `start.sh`, 운영 소스 업데이트는 [배포 프로세스](배포_프로세스.md)를 사용합니다.
 
 운영 서버의 영어 학습 주소는 [https://rp-yoon.duckdns.org/enWordStudy](https://rp-yoon.duckdns.org/enWordStudy)이며, 도메인 첫 화면에는 “태환 블로그”를 표시합니다. 하위 경로 설정은 [라즈베리파이 배포 안내](wordStudy_/docs/raspberry-pi.md)를 참조하세요.
 

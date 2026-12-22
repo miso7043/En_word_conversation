@@ -4,3 +4,10 @@ dist/
 config/access.json
 audio-cache/
 models/
+
+# 운영 배포의 비공개 상태·백업과 Python 캐시
+/compose.deploy.json
+/compose.deploy.tmp
+/.deploy.lock
+/deploy-backups/
+__pycache__/
