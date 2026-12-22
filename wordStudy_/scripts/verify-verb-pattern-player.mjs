@@ -23,3 +23,23 @@ p.stop();p.playCard(examples.slice(2,4));spoken.onend();spoken.onend();assert.eq
 p.load(examples.slice(4));p.playAll();assert.equal(spoken.text,'C1');p.cancel();const canceled=spoken;canceled.onend();assert.equal(spoken,canceled);
 assert(ended.some(e=>e.method==='single'));assert(ended.some(e=>e.method==='continuous'));
 console.log('PASS: 카드별 모든 예문, 전체 재생 현재 위치 유지·일시정지/재개, 선택 카드/예문부터 전체 이어 듣기, 완료 후 다음 위치, 중복/늦은 종료 무시, 반복 범위, 필터 초기화, 일시정지/종료 경합·문장별 이력 콜백');
+
+const {ExpressionPlayer}=await import('../src/expressions/player.mjs');
+for(const PlayerClass of [VerbPatternPlayer,ExpressionPlayer]) {
+ const reader=new PlayerClass(synth,text=>({text}),()=>{});
+ reader.load(examples);reader.playAll();reader.move(1);assert.equal(reader.key,'A2');
+ reader.readOne(true);assert.equal(reader.engine.mode,'one');assert.equal(reader.key,'A2');
+ spoken.onend();assert.equal(reader.key,'A2');assert.equal(spoken.text,'A2');
+ reader.readOne(true);assert.equal(reader.state,'paused');reader.readOne(true);assert.equal(reader.state,'playing');
+ reader.move(-1);assert.equal(reader.key,'A1');assert.equal(reader.engine.mode,'one');
+ reader.move(-1);assert.equal(reader.key,'C2');assert.equal(reader.engine.mode,'one');
+ reader.move(1);assert.equal(reader.key,'A1');assert.equal(reader.engine.mode,'one');
+ const repeating=spoken;reader.playAll();assert.equal(reader.scope,'all');assert.equal(reader.engine.mode,'none');
+ repeating.onend();assert.equal(reader.key,'A2');
+ reader.readOne();const once=spoken;once.onend();assert.equal(reader.state,'stopped');once.onend();assert.equal(reader.state,'stopped');
+ reader.move(1);assert.equal(reader.key,'B1');assert.equal(reader.engine.mode,'once');
+ reader.readOne();reader.move(-1);assert.equal(reader.engine.mode,'once');spoken.onend();assert.equal(reader.state,'stopped');
+ reader.load(examples.slice(0,1));reader.readOne(true);reader.move(1);assert.equal(reader.state,'playing');assert.equal(reader.key,'A1');assert.equal(reader.engine.mode,'one');
+ reader.readOne(true);const stopped=spoken;reader.stop();stopped.onend();assert.equal(reader.state,'stopped');assert.equal(reader.engine.mode,'none');
+}
+console.log('PASS: 동사패턴·영어표현 공통 엔진 현재 문장 반복/일시정지/재개·좌우 끝 순환·전체 전환·한 번 읽기 종료·정지');

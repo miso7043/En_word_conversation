@@ -14,7 +14,7 @@ export class VerbPatternPlayer {
       if (!example) return;
       const globalIndex = this.examples.findIndex(item => item.key === example.key);
       this.cursorKey = this.examples[globalIndex + 1]?.key ?? this.examples[0]?.key ?? '';
-      sentenceEnded(example.key, this.scope === 'all' ? 'continuous' : 'single');
+      sentenceEnded(example.key, this.scope === 'all' && this.engine.mode !== 'one' && this.engine.mode !== 'once' ? 'continuous' : 'single');
     };
   }
   get state() { return this.engine.state; }
@@ -28,10 +28,21 @@ export class VerbPatternPlayer {
   move(direction) {
     if (this.scope !== 'single') { this.engine.move(direction); return; }
     if (!this.examples.length) return;
-    const index = Math.max(0, this.examples.findIndex(item => item.key === (this.key || this.cursorKey)));
-    this.playExample(this.examples[(index + direction + this.examples.length) % this.examples.length]);
+    const key = this.key || (this.engine.mode === 'once' ? this.queue[this.engine.index]?.key : this.cursorKey);
+    const index = Math.max(0, this.examples.findIndex(item => item.key === key));
+    const next = this.examples[(index + direction + this.examples.length) % this.examples.length];
+    if (this.engine.mode === 'one' || this.engine.mode === 'once') this.readOne(this.engine.mode === 'one', next);
+    else this.playExample(next);
   }
   toggle() { this.engine.toggle(); }
+  readOne(repeat = false, example) {
+    const target = example ?? this.examples.find(item => item.key === (this.key || this.cursorKey)) ?? this.examples[0];
+    if (!target) return;
+    if (!example && repeat && this.engine.mode === 'one' && this.key === target.key && this.state !== 'stopped') { this.engine.readOne(this.engine.index, true); return; }
+    this.queue = [target]; this.scope = 'single'; this.cursorKey = target.key;
+    this.engine.load(this.queue);
+    this.engine.readOne(0, repeat);
+  }
   setRepeat(value) {
     this.repeat = value;
     if (this.scope === 'all') this.engine.mode = value ? 'all' : 'none';

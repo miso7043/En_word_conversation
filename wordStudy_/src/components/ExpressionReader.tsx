@@ -46,7 +46,7 @@ export function ExpressionReader({ initialTopics, user, learning, settings, chan
   }, ExpressionPlayer, counts.active);
   useEffect(()=>counts.sync(playback.state),[playback.state,learning.items,learning.memories]);
   const changeKeyboardRate = useKeyboardRate(settings.rate, rate => changeSettings({ ...settings, rate }));
-  usePlayerKeyboard({ toggle: playback.toggle, stop: playback.stop, move: playback.move,
+  usePlayerKeyboard({ toggle: playback.playAll, repeatLine: () => playback.readOne(true), stop: playback.stop, move: playback.move,
     speed: changeKeyboardRate });
   const wakeStatus = useWakeLock(settings.wake && playback.state === 'playing');
   useEffect(() => {
@@ -121,6 +121,8 @@ export function ExpressionReader({ initialTopics, user, learning, settings, chan
       <button className="control border border-edge" disabled={!speech.length} onClick={playback.playAll}>{playback.scope === 'all' && playback.state !== 'stopped' ? playback.state === 'paused' ? '주제 이어 듣기' : '주제 일시정지' : '주제 전체 재생'}</button>
       {playback.scope !== 'all' && playback.state !== 'stopped' && <button className="control border border-edge" onClick={playback.toggle}>{playback.state === 'paused' ? '이어 듣기' : '일시정지'}</button>}
       <button className="control border border-edge" disabled={playback.state === 'stopped'} onClick={playback.stop}>정지</button>
+      <button className="control border border-edge" disabled={!speech.length} onClick={() => playback.readOne()}>한 문장 읽기</button>
+      <button className="control border border-edge" disabled={!speech.length} aria-pressed={playback.singleRepeat} onClick={() => playback.readOne(true)}>한 문장 반복</button>
       <StudyControls settings={settings} change={changeSettings} />
     </div><p role="status" className="text-sm mt-2">{playback.message}</p>{wakeStatus && <p className="text-sm">{wakeStatus}</p>}</section>
   </Container>;

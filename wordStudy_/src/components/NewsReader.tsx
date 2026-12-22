@@ -49,7 +49,7 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
   heard.current = (index, method) => { const loaded = loadedArticle.current; if (loaded && index > 0) learning?.heard({ kind: 'news', id: loaded.id, version: JSON.stringify(loaded.sentences.map(s => s.en)), sentenceCount: loaded.sentences.length }, index - 1, method); };
   const articleContent = JSON.stringify(article && [article.id, article.title, article.sentences]);
   const changeKeyboardRate = useKeyboardRate(rate, setRate);
-  usePlayerKeyboard({ toggle: () => player.current?.toggle(), stop: () => player.current?.stop(),
+  usePlayerKeyboard({ toggle: () => player.current?.toggle(true), repeatLine: () => player.current?.readOne(undefined, true), stop: () => player.current?.stop(),
     move: direction => player.current?.move(direction, 1), speed: changeKeyboardRate });
   useWakeLock(settings.wake);
 
@@ -171,12 +171,13 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
 
       return <div key={index}><dt>{user && item.lesson_id && <>{learning?.memoryReady && learning.memories.some(m=>m.kind==='dialogue'&&m.id===item.lesson_id&&m.memorized) && <span role="img" aria-label="기억 중"><MemoryIcon active /></span>}{learning?.ready && <span className="mr-2" aria-label={`학습 ${learning.count('dialogue',item.lesson_id)}회`}>{learning.count('dialogue',item.lesson_id)}</span>}</>}{item.lesson_id ? <LessonOpenButton id={item.lesson_id}>{item.word}</LessonOpenButton> : item.word}</dt><dd>{item.description}</dd></div>;
     })}</dl></section>}
-    <footer ref={controls} className="news-controls" aria-label="뉴스 재생" aria-keyshortcuts="Space Escape ArrowUp ArrowDown ArrowLeft ArrowRight">
+    <footer ref={controls} className="news-controls" aria-label="뉴스 재생" aria-keyshortcuts="Space Control+Space Escape ArrowUp ArrowDown ArrowLeft ArrowRight">
       <div className="news-control-row">
         <button className="icon-button border border-edge" disabled={!article} aria-label={playback.state === 'playing' ? '일시정지' : playback.state === 'paused' ? '이어 듣기' : '재생'} onClick={() => player.current?.toggle()}><Icon name={playback.state === 'playing' ? 'pause' : 'play'} /></button>
         <button className="icon-button border border-edge" disabled={!article} aria-label="정지" onClick={() => player.current?.stop()}><Icon name="stop" /></button>
         <RepeatControl disabled={!article} checked={playback.mode === 'all'} onChange={() => player.current?.setMode('all')} />
-        <button className="control border border-edge" aria-label="한 문장 반복" title="한 문장 반복" aria-pressed={playback.mode === 'one'} onClick={() => player.current?.setMode('one')}>1</button>
+        <button className="control border border-edge" disabled={!article} onClick={() => player.current?.readOne()}>한 문장 읽기</button>
+        <button className="control border border-edge" aria-label="한 문장 반복" title="한 문장 반복" aria-pressed={playback.mode === 'one'} disabled={!article} onClick={() => player.current?.readOne(undefined, true)}>1</button>
         <button className="control border border-edge" aria-label="한국어 해석 표시" aria-pressed={visible} onClick={() => setVisible(value => !value)}>A가</button>
         <label className="news-rate">속도 <input type="range" aria-label="뉴스 재생 속도" min="0.5" max="1.5" step="0.05" value={rate} onChange={event => setRate(Number(event.target.value))} />{rate.toFixed(2)}×</label>
       </div>

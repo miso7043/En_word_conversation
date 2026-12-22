@@ -14,6 +14,7 @@ export class VerbPatternPlayer {
   cancel(): void;
   move(direction: -1 | 1): void;
   toggle(): void;
+  readOne(repeat?: boolean, example?: VerbExample): void;
   setRepeat(value: boolean): void;
   playAll(): void;
   playCard(examples: VerbExample[]): void;

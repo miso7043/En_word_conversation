@@ -7,7 +7,7 @@ export class Player {
   cancel() { this.pendingResume = false; this.run = (this.run || 0) + 1; this.charIndex = -1; this.token++; clearInterval(this.boundaryTimer); this.synth?.cancel(); }
   load(sentences) { this.stop(); this.manual = false; this.sentences = sentences; this.emit('재생할 문장을 선택하거나 재생 버튼을 누르세요.'); }
   setMode(mode) { this.mode = this.mode === mode ? 'none' : mode; this.emit(this.mode === 'all' ? '전체 반복 켜짐' : this.mode === 'one' ? '한 문장 반복 켜짐' : '반복 꺼짐 · 순차 재생'); }
-  stop() { this.cancel(); this.changeVoice(); this.index = 0; this.state = 'stopped'; this.emit('정지 · 첫 문장으로 돌아왔습니다.'); }
+  stop() { this.cancel(); this.changeVoice(); this.index = 0; if (this.mode === 'one' || this.mode === 'once') this.mode = 'none'; this.state = 'stopped'; this.emit('정지 · 첫 문장으로 돌아왔습니다.'); }
   click(index) { if (!this.sentences[index]) return; this.cancel(); this.index = index; this.manual = true; this.changeVoice(); this.speak(); }
   moveRepeated(direction, first = 0) {
     if (this.mode === 'one') this.move(direction, first);
@@ -19,7 +19,17 @@ export class Player {
       : first + ((this.index - first + direction) % count + count) % count;
     this.click(next);
   }
-  toggle() {
+  readOne(index = this.index, repeat = false) {
+    if (!this.sentences[index]) return;
+    if (repeat && this.mode === 'one' && this.index === index && this.state !== 'stopped') { this.toggle(); return; }
+    this.mode = repeat ? 'one' : 'once';
+    this.click(index);
+  }
+  toggle(whole = false) {
+    if (whole && (this.mode === 'one' || this.mode === 'once')) {
+      this.mode = 'none';
+      if (this.state === 'playing') { this.emit('현재 위치부터 순차 재생'); return; }
+    }
     if (this.state === 'playing') { this.synth.pause(); this.state = 'paused'; this.emit('일시정지'); }
     else if (this.state === 'paused') { if (this.pendingResume) { this.pendingResume = false; this.speak(); } else { this.synth.resume(); this.state = 'playing'; this.emit('이어 읽는 중'); } }
     else this.speak();
@@ -65,6 +75,7 @@ export class Player {
       this.token++;
       const wasPaused = this.state === 'paused';
       this.onSentenceEnd?.(spokenIndex, method, sentence);
+      if (this.mode === 'once') { this.state = 'stopped'; this.emit('한 문장 읽기 완료'); return; }
       if (this.mode === 'one') this.changeVoice();
       else {
         if (this.index + 1 < this.sentences.length) this.index++;

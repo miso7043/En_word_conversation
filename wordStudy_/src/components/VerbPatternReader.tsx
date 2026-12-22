@@ -28,7 +28,7 @@ export function VerbPatternReader({ initialItems = [], canManage, settings, chan
   const playback = useVerbPatternPlayback(examples, settings, (key,method) => { const found = exampleTargets.get(key); if (found) learning?.heard(found.target, found.index, method); }, undefined, counts.active);
   useEffect(()=>counts.sync(playback.state),[playback.state,learning?.items]);
   const changeKeyboardRate = useKeyboardRate(settings.rate, rate => changeSettings({ ...settings, rate }));
-  usePlayerKeyboard({ toggle: playback.toggle, stop: playback.stop, move: playback.move,
+  usePlayerKeyboard({ toggle: playback.playAll, repeatLine: () => playback.readOne(true), stop: playback.stop, move: playback.move,
     speed: changeKeyboardRate });
   const wakeStatus = useWakeLock(settings.wake);
   async function reload() {
@@ -94,6 +94,8 @@ export function VerbPatternReader({ initialItems = [], canManage, settings, chan
       {playback.scope !== 'all' && playback.state !== 'stopped' && <button className="control border border-edge" onClick={playback.toggle}>{playback.state === 'paused' ? '이어 듣기' : '일시정지'}</button>}
       <button className="control border border-edge" disabled={playback.state === 'stopped'} onClick={playback.stop}>정지</button>
       <label className="flex gap-2 items-center"><input type="checkbox" checked={playback.repeat} onChange={e => playback.changeRepeat(e.target.checked)} />전체 반복</label>
+      <button className="control border border-edge" disabled={!examples.length} onClick={() => playback.readOne()}>한 문장 읽기</button>
+      <button className="control border border-edge" disabled={!examples.length} aria-pressed={playback.singleRepeat} onClick={() => playback.readOne(true)}>한 문장 반복</button>
       <StudyControls settings={settings} change={changeSettings} />
     </div><p role="status" className="mt-2 text-sm">{playback.message}</p>{wakeStatus && <p className="text-sm">{wakeStatus}</p>}</section>
     {canManage && editor && <VerbPatternEditor initial={editor} onClose={() => setEditor(null)} onSave={async item => {

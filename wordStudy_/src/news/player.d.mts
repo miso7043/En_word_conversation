@@ -7,7 +7,7 @@ export class Player {
   index: number;
   charIndex: number;
   run: number;
-  mode: 'all' | 'one' | 'none';
+  mode: 'all' | 'one' | 'none' | 'once';
   state: 'playing' | 'paused' | 'stopped';
   rate: number;
   voiceAllowed: (voice: SpeechSynthesisVoice) => boolean;
@@ -15,7 +15,8 @@ export class Player {
   stop(): void;
   cancel(): void;
   click(index: number): void;
-  toggle(): void;
+  toggle(whole?: boolean): void;
+  readOne(index?: number, repeat?: boolean): void;
   move(direction: number, first?: number): void;
   moveRepeated(direction: number, first?: number): void;
   setMode(mode: 'all' | 'one'): void;
