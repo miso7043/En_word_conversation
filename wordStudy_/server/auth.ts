@@ -94,7 +94,8 @@ export function registerAuth(app: ApiRouter) {
     await pool.query('INSERT INTO auth_sessions (id, csrf, state, nonce, verifier, expires_at, return_to) VALUES ($1,$2,$3,$4,$5,now()+interval \'10 minutes\',$6)', [digest(token), random(), state, nonce, verifier, safeReturnTo(request.query.returnTo)]);
     setCookie(reply, token, 600);
     const url = new URL('https://accounts.google.com/o/oauth2/v2/auth');
-    url.search = new URLSearchParams({ client_id: process.env.GOOGLE_CLIENT_ID!, redirect_uri: callback, response_type: 'code', scope: 'openid', state, nonce,
+    // 앱 세션 만료 후에도 남아 있는 Google 세션이 계정 확인 화면을 생략하지 않게 한다.
+    url.search = new URLSearchParams({ client_id: process.env.GOOGLE_CLIENT_ID!, redirect_uri: callback, response_type: 'code', scope: 'openid', prompt: 'select_account', state, nonce,
       code_challenge: createHash('sha256').update(verifier).digest('base64url'), code_challenge_method: 'S256' }).toString();
     return reply.redirect(url.href);
   });
