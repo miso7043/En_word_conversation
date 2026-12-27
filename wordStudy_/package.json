@@ -11,6 +11,7 @@
     "start": "node --experimental-transform-types server/index.ts",
     "verify": "node scripts/verify-playback-keyboard.mjs && node scripts/verify-playback.mjs && node scripts/verify-playlist.mjs && node --experimental-transform-types scripts/verify-learning.mjs && node --experimental-transform-types scripts/verify-auth.mjs && node --experimental-transform-types scripts/verify-http.mjs",
     "verify:api": "node scripts/verify-api.mjs",
+    "verify:phonetics": "node scripts/verify-phonetic-stress.mjs",
     "verify:highlight": "node --experimental-transform-types scripts/verify-highlight.mjs",
     "verify:news": "node scripts/verify-news-player.mjs && node --experimental-transform-types scripts/verify-news.mjs",
     "verify:news:api": "node --experimental-transform-types scripts/verify-news-api.mjs",

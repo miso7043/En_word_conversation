@@ -287,12 +287,12 @@
       const article = add(content, 'article');
       const heading = add(article, 'h3');
       const title = conversation.title || `대화 ${conversation.id ?? index + 1}`;
-      for (const part of title.split(/(<strong>[^<>]+<\/strong>)/g)) {
-        if (part.startsWith('<strong>') && part.endsWith('</strong>')) {
-          const emphasis = add(heading, 'strong', part.slice(8, -9));
+      for (const part of window.phoneticParts(title)) {
+        if (part.stressed) {
+          const emphasis = add(heading, 'strong', part.text);
           emphasis.style.color = '#ef4444';
           emphasis.style.fontWeight = '700';
-        } else heading.append(document.createTextNode(part));
+        } else heading.append(document.createTextNode(part.text));
       }
       describe(article, conversation.description);
       const cast = add(article, 'p', '', 'cast muted');
