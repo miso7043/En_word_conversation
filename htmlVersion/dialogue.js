@@ -285,7 +285,15 @@
     describe(content, item.data.description);
     item.data.conversations.forEach((conversation, index) => {
       const article = add(content, 'article');
-      add(article, 'h3', conversation.title || `대화 ${conversation.id ?? index + 1}`);
+      const heading = add(article, 'h3');
+      const title = conversation.title || `대화 ${conversation.id ?? index + 1}`;
+      for (const part of title.split(/(<strong>[^<>]+<\/strong>)/g)) {
+        if (part.startsWith('<strong>') && part.endsWith('</strong>')) {
+          const emphasis = add(heading, 'strong', part.slice(8, -9));
+          emphasis.style.color = '#ef4444';
+          emphasis.style.fontWeight = '700';
+        } else heading.append(document.createTextNode(part));
+      }
       describe(article, conversation.description);
       const cast = add(article, 'p', '', 'cast muted');
       const entries = conversation.lines.map((line, lineIndex) => {

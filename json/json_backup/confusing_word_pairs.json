@@ -1,0 +1,191 @@
+{
+  "title": "confusing word pairs",
+  "description": [
+    "\"철자나 발음이 비슷해서 헷갈리는 단어 쌍\"을 모은 학습 자료입니다.",
+    "각 회화에서 A는 쌍의 첫 번째 단어를, B는 두 번째 단어를 씁니다.",
+    "affect는 주로 동사, effect는 주로 명사이며, advice[s]는 명사, advise[z]는 동사이고, desert(버리다)는 dessert(디저트)와 발음이 같습니다.",
+    "예: \"The effect didn't affect me.\" (그 결과는 나에게 영향을 주지 않았다.)"
+  ],
+  "conversations": [
+    {
+      "title": "affect(영향을 미치다)[əˈ<strong>fek</strong>t] / effect(영향, 결과)[ɪˈ<strong>fek</strong>t]",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does lack of sleep affect your work?",
+          "meaning": "잠이 부족하면 일에 영향이 있어?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the effect is obvious by the afternoon.",
+          "meaning": "응, 오후가 되면 그 영향이 확 나타나.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "accept(받아들이다)[əkˈ<strong>sep</strong>t] / except(~을 제외하고)[ɪkˈ<strong>sep</strong>t]",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did they accept all your ideas?",
+          "meaning": "그쪽에서 네 아이디어를 다 받아들였어?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "All of them except the last one.",
+          "meaning": "마지막 것만 빼고 전부.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "advice(조언)[ədˈ<strong>va</strong>ɪs] / advise(조언하다)[ədˈ<strong>va</strong>ɪz]",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you give me some advice about this job offer?",
+          "meaning": "이 일자리 제안에 대해 조언 좀 해 줄래?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "I’d advise you to read the terms carefully.",
+          "meaning": "조건을 꼼꼼히 읽어 보라고 말해 주고 싶어.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "lose(잃다)[luːz] / loose(헐거운)[luːs]",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did you lose your ring?",
+          "meaning": "반지를 왜 잃어버렸어?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "It was too loose and slipped off.",
+          "meaning": "너무 헐거워서 빠져 버렸어.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "quiet(조용한)[ˈ<strong>kwa</strong>ɪ.ət] / quite(꽤)[kwaɪt]",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This library is so quiet.",
+          "meaning": "이 도서관 정말 조용하다.",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it’s quite different from the café.",
+          "meaning": "응, 카페와는 꽤 다르네.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "desert(버리다, 사막)[dɪˈ<strong>zɝ</strong>ːt] / dessert(디저트)[dɪˈ<strong>zɝ</strong>ːt]",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Don’t desert me in the middle of dinner!",
+          "meaning": "저녁 먹다 말고 날 버리고 가지 마!",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "Relax, I’m just getting dessert.",
+          "meaning": "진정해, 디저트 가지러 가는 것뿐이야.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "personal(개인적인)[ˈ<strong>pɝ</strong>ː.sən.əl] / personnel(직원, 인사 담당)[ˌpɝː.səˈ<strong>nel</strong>]",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "May I ask you a personal question?",
+          "meaning": "개인적인 질문 하나 해도 돼?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, but if it’s about salaries, ask the personnel department.",
+          "meaning": "그럼. 그런데 급여 얘기라면 인사부에 물어봐.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "principal(교장, 주요한)[ˈ<strong>prɪn</strong>.sə.pəl] / principle(원칙)[ˈ<strong>prɪn</strong>.sə.pəl]",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did the principal refuse the request?",
+          "meaning": "교장 선생님은 왜 그 요청을 거절하셨어?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "He said it went against his principles.",
+          "meaning": "본인의 원칙에 어긋난다고 하셨어.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "compliment(칭찬)[ˈ<strong>kɑ</strong>ːm.plə.mənt] / complement(보완하다)[ˈ<strong>kɑ</strong>ːm.plə.mənt]",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I got a compliment on my new scarf.",
+          "meaning": "새 목도리 예쁘다는 칭찬을 받았어.",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "No wonder. The color really complements your coat.",
+          "meaning": "그럴 만해. 색이 네 코트랑 정말 잘 어울려.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "stationary(움직이지 않는)[ˈ<strong>ste</strong>ɪ.ʃə.ner.i] / stationery(문구류)[ˈ<strong>ste</strong>ɪ.ʃə.ner.i]",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the delivery truck still stationary?",
+          "meaning": "배송 트럭이 왜 아직 서 있지?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "The driver is unloading our stationery.",
+          "meaning": "기사님이 우리 문구류를 내리고 있어.",
+          "keyPhrase": []
+        }
+      ]
+    }
+  ]
+}

@@ -12,7 +12,11 @@ export function ConversationCard({ dialogue, group, start, player, playLabel, se
   return (
     <article data-conversation-repeat={player.loopConversation === group || undefined} className="conversation-card mb-4 rounded-2xl border border-edge bg-panel p-4 sm:p-6">
       <div className="mb-3 flex flex-col items-start gap-2 md:mb-2 md:flex-row md:justify-between md:gap-3">
-        <h3 className="min-w-0 break-words text-base font-semibold md:text-xl">{dialogue.title}</h3>
+        <h3 className="min-w-0 break-words text-base font-semibold md:text-xl">{dialogue.title.split(/(<strong>[^<>]+<\/strong>)/g).map((part, index) =>
+          part.startsWith('<strong>') && part.endsWith('</strong>')
+            ? <strong key={index} style={{ color: '#ef4444', fontWeight: 700 }}>{part.slice(8, -9)}</strong>
+            : part
+        )}</h3>
         <button type="button" className="control flex shrink-0 items-center gap-2 border border-edge bg-panel px-3 text-sm text-accent md:text-base"
           disabled={!player.canPlay || !dialogue.lines.length} aria-pressed={player.loopConversation === group}
           aria-label={`${group + 1}번째 대화 반복`} onClick={() => player.toggleConversationRepeat(group)}>
