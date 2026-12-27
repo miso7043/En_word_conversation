@@ -7,7 +7,8 @@ import { Paragraphs } from './Paragraphs';
 import { LessonPlaybackBar } from './LessonPlaybackBar';
 import { ConversationCard } from './ConversationCard';
 
-export function LessonView({ lesson, save, startSelected, autoPlay, onComplete, selectionCount, order, changeOrder, settings, changeSettings, repeat, changeRepeat, onSentenceHeard, showStudyCount }: {
+export function LessonView({ lesson, save, startSelected, autoPlay, onComplete, selectionCount, order, changeOrder, settings, changeSettings, repeat, changeRepeat, onSentenceHeard, showStudyCount, isSentenceHeard }: {
+  isSentenceHeard?: (index: number) => boolean;
   onSentenceHeard?: (index: number, method: 'single' | 'continuous') => void; showStudyCount: boolean;
   repeat: boolean; changeRepeat: (repeat: boolean) => void;
   lesson: Lesson; save: (position: number) => void;
@@ -43,7 +44,7 @@ export function LessonView({ lesson, save, startSelected, autoPlay, onComplete, 
         const start = offset;
         offset += dialogue.lines.length;
         return <ConversationCard key={group} dialogue={dialogue} group={group} start={start}
-          player={player} playLabel={playLabel} settings={settings} lessonTitle={lesson.title} />;
+          player={player} playLabel={playLabel} settings={settings} lessonTitle={lesson.title} isSentenceHeard={isSentenceHeard} />;
       })}
     </main>
   );

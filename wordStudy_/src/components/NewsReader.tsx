@@ -1,3 +1,4 @@
+import { StudyCheck } from './StudyCheck';
 import { MemoryIcon } from './MemoryIcon';
 import type { LearningRecords } from '../hooks/useLearningRecords';
 import type { User } from '../types';
@@ -47,6 +48,7 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
   const loadedArticle = useRef<NewsArticle | undefined>(undefined);
   const heard = useRef<(index: number, method: 'single' | 'continuous') => void>(() => {});
   heard.current = (index, method) => { const loaded = loadedArticle.current; if (loaded && index > 0) learning?.heard({ kind: 'news', id: loaded.id, version: JSON.stringify(loaded.sentences.map(s => s.en)), sentenceCount: loaded.sentences.length }, index - 1, method); };
+  const studyTarget = article ? {kind:'news' as const,id:article.id,version:JSON.stringify(article.sentences.map(s=>s.en)),sentenceCount:article.sentences.length} : undefined;
   const articleContent = JSON.stringify(article && [article.id, article.title, article.sentences]);
   const changeKeyboardRate = useKeyboardRate(rate, setRate);
   usePlayerKeyboard({ toggle: () => player.current?.toggle(true), repeatLine: () => player.current?.readOne(undefined, true), stop: () => player.current?.stop(),
@@ -162,6 +164,7 @@ export function NewsReader({ settings, initialArticles = [], initialArticleId = 
             {part.text}
           </span>;
         })}
+        <StudyCheck complete={!!studyTarget && !!learning?.isHeard(studyTarget, index)} />
       </span>{' '}
       {visible && <span lang="ko" className="news-inline-translation news-translation">{sentence.ko}</span>}
     </span>)}

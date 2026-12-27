@@ -1,3 +1,4 @@
+import { StudyCheck } from './StudyCheck';
 import { useIdleCounts } from '../hooks/useIdleCounts';
 import { usePlayerKeyboard } from '../hooks/usePlayerKeyboard';
 import { useKeyboardRate } from '../hooks/useKeyboardRate';
@@ -85,7 +86,7 @@ export function VerbPatternReader({ initialItems = [], canManage, settings, chan
         {canManage && <><button className="control border border-edge" onClick={() => edit(item)}>수정</button><button className="control border border-edge" onClick={() => { playback.stop(); setEditor(null); setError(''); setDeleteTarget(item); }}>삭제</button></>}</div>
       </header>{item.description && <p className="mt-3 whitespace-pre-wrap">{item.description}</p>}{item.enDescription && <p lang="en" className="verb-secondary mt-2">{item.enDescription}</p>}
         <div className="verb-usages">{item.usages.map((usage,ui) => <section key={ui} className="verb-usage"><h5 className="font-semibold">{usage.label}</h5>{usage.meaning && usage.meaning !== item.meaning && <p>{usage.meaning}</p>}{usage.enMeaning && usage.enMeaning !== item.enMeaning && <p lang="en" className="verb-secondary">{usage.enMeaning}</p>}{usage.description && <p className="whitespace-pre-wrap mt-2">{usage.description}</p>}{usage.enDescription && <p lang="en" className="verb-secondary mt-2">{usage.enDescription}</p>}
-          {usage.examples.map((en,ei) => { const key = `${item.id}:${item.revision}:${ui}:${ei}`; return <button key={ei} type="button" lang="en" className="verb-example" aria-label={`예문 재생: ${en}`} aria-current={playback.key === key ? 'true' : undefined} onClick={() => playback.playExample({ en, key })}>{en}<span aria-hidden="true"> ▶</span></button>; })}
+          {usage.examples.map((en,ei) => { const key = `${item.id}:${item.revision}:${ui}:${ei}`; const found = exampleTargets.get(key); const complete = !!found && !!learning?.isHeard(found.target, found.index); return <button key={ei} type="button" lang="en" className="verb-example" data-study-complete={complete || undefined} aria-label={`예문 재생: ${en}${complete ? ' · 이번 회차 학습 완료' : ''}`} aria-current={playback.key === key ? 'true' : undefined} onClick={() => playback.playExample({ en, key })}>{en}<span aria-hidden="true"> ▶</span><StudyCheck complete={complete} /></button>; })}
         </section>)}</div>
       </article>; })}
     </div></section>)}

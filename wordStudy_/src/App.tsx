@@ -76,6 +76,7 @@ export function App({ initial = {} }: { initial?: InitialStudyData }) {
             selectionCount={app.playlist.length} order={app.order} changeOrder={app.setOrder}
             settings={settings} changeSettings={changeSettings} autoPlay={app.autoPlay}
             onComplete={app.playPreviousLesson} showStudyCount={!!app.user && app.learning.ready}
+            isSentenceHeard={index => app.learning.isHeard({kind:'dialogue',id:selected.id,version:selected.revision??'',sentenceCount:selected.conversations.reduce((count,group)=>count+group.lines.length,0)},index)}
             onSentenceHeard={app.user ? (index, method) => app.learning.heard({ kind: 'dialogue', id: selected.id, version: selected.revision ?? '', sentenceCount: selected.conversations.reduce((count, group) => count + group.lines.length, 0) }, index, method) : undefined}
             save={position => app.save(selected.id, position)} /> : <main className="lesson-content min-w-0 px-4 py-6 sm:px-8"><h2 id="lesson-title" className="text-3xl font-bold">{selected.title}</h2></main>)}
         </div>

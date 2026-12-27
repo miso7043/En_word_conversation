@@ -28,3 +28,11 @@ export function restoreLearningState(raw: string | null): LearningState {
     return state;
   } catch{return emptyLearningState();}
 }
+
+// 현재 자료 버전과 이번 회차에 속한 완료 구간만 화면에 노출한다.
+export function sentenceWasHeard(coverage: LearningState['coverage'], target: StudyTarget, index: number): boolean {
+  const current = coverage[studyKey(target.kind, target.id)];
+  return Number.isSafeInteger(index) && index >= 0 && index < target.sentenceCount
+    && current?.version === target.version && current.sentenceCount === target.sentenceCount
+    && current.heard.includes(index);
+}

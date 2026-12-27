@@ -1,12 +1,16 @@
 import type { MemoryKind, MemoryRecord } from '../../shared/dashboard';
 import { useEffect, useRef, useState } from 'react';
-import { studyKey, type SentenceHeard, type StudySummary } from '../../shared/learning-record';
+import { studyKey, type SentenceHeard, type StudySummary, type StudyTarget } from '../../shared/learning-record';
 import type { User } from '../types';
 import { api, ApiError } from '../api';
-import { emptyLearningState, hearSentence, restoreLearningState, type LearningState } from '../learning-coverage';
-export type LearningRecords = { heard: SentenceHeard; count: (kind:StudySummary['kind'],id:string)=>number; error:string; ready:boolean; items:StudySummary[]; memories:MemoryRecord[]; memoryReady:boolean; memoryError:string; refreshMemory:()=>Promise<void>; changeMemory:(id:string,action:'on'|'off'|'remember',kind?:MemoryKind)=>Promise<void>; retry:()=>void };
+import { emptyLearningState, hearSentence, restoreLearningState, sentenceWasHeard, type LearningState } from '../learning-coverage';
+export type LearningRecords = { heard: SentenceHeard; isHeard: (target: StudyTarget, index: number) => boolean; count: (kind:StudySummary['kind'],id:string)=>number; error:string; ready:boolean; items:StudySummary[]; memories:MemoryRecord[]; memoryReady:boolean; memoryError:string; refreshMemory:()=>Promise<void>; changeMemory:(id:string,action:'on'|'off'|'remember',kind?:MemoryKind)=>Promise<void>; retry:()=>void };
 export function useLearningRecords(user: User|null): LearningRecords {
   const [records,setRecords]=useState<{owner:string;items:StudySummary[]}>({owner:'',items:[]});
+  const [progress,setProgress]=useState<{owner:string;coverage:LearningState['coverage']}>({owner:'',coverage:{}});
+  function publishProgress(id:string,state:LearningState){
+    setProgress({owner:id,coverage:Object.fromEntries(Object.entries(state.coverage).map(([key,value])=>[key,{...value,heard:[...value.heard],methods:[...value.methods]}]))});
+  }
   const [error,setError]=useState('');
   const [ready,setReady]=useState(false);
   const [memoryState,setMemoryState]=useState<{owner:string;items:MemoryRecord[]}>({owner:'',items:[]});
@@ -72,6 +76,7 @@ export function useLearningRecords(user: User|null): LearningRecords {
     let state=emptyLearningState();
     if(owner){try{state=restoreLearningState(localStorage.getItem(storageKey(owner)));}catch{/* 저장소 비활성 시 메모리 상태 사용 */}}
     scope.current={owner,state};
+    publishProgress(owner,state);
     void refresh();
     void flush();
     const online=()=>{void flush();};window.addEventListener('online',online);
@@ -87,7 +92,8 @@ export function useLearningRecords(user: User|null): LearningRecords {
       const bytes=crypto.getRandomValues(new Uint8Array(16));bytes[6]=(bytes[6]&15)|64;bytes[8]=(bytes[8]&63)|128;
       const hex=Array.from(bytes,v=>v.toString(16).padStart(2,'0')).join('');return `${hex.slice(0,8)}-${hex.slice(8,12)}-${hex.slice(12,16)}-${hex.slice(16,20)}-${hex.slice(20)}`;
     },()=>new Date().toISOString());
+    publishProgress(owner,scope.current.state);
     save(owner,scope.current.state);void flush();
   };
-  return {heard,ready:ready&&records.owner===owner,items:records.owner===owner?records.items:[],memories:memoryState.owner===owner?memoryState.items:[],memoryReady:memoryReady&&memoryState.owner===owner,memoryError,refreshMemory,changeMemory,count:(kind,id)=>records.owner===owner?records.items.find(r=>r.kind===kind&&r.id===id)?.studyCount??0:0,error,retry:()=>{setError('');void refresh();void refreshMemory();void flush();}};
+  return {heard,isHeard:(target,index)=>!!owner&&progress.owner===owner&&sentenceWasHeard(progress.coverage,target,index),ready:ready&&records.owner===owner,items:records.owner===owner?records.items:[],memories:memoryState.owner===owner?memoryState.items:[],memoryReady:memoryReady&&memoryState.owner===owner,memoryError,refreshMemory,changeMemory,count:(kind,id)=>records.owner===owner?records.items.find(r=>r.kind===kind&&r.id===id)?.studyCount??0:0,error,retry:()=>{setError('');void refresh();void refreshMemory();void flush();}};
 }

@@ -1,0 +1,36 @@
+import assert from 'node:assert/strict';
+import { emptyLearningState, hearSentence, restoreLearningState, sentenceWasHeard } from '../src/learning-coverage.ts';
+import { listExpressions } from '../server/expressions.ts';
+import { expressionSpeech } from '../shared/expression.ts';
+const item=listExpressions().flatMap(t=>t.items).find(i=>i.id==='expression-17');
+const target={kind:'expression',id:item.id,version:item.version,sentenceCount:expressionSpeech(item).length};
+let state=emptyLearningState(),events=0;
+const hear=index=>hearSentence(state,target,index,'single',()=>`event-${++events}`,()=>new Date().toISOString());
+for(let i=1;i<29;i++)hear(i);
+assert.equal(events,0);
+assert.equal(sentenceWasHeard(state.coverage,target,0),false,'제목은 미완료');
+for(let i=1;i<29;i++)assert(sentenceWasHeard(state.coverage,target,i));
+for(let i=0;i<3;i++)hear(1);
+assert.equal(events,0,'중복 재생으로 완료하지 않음');
+state=restoreLearningState(JSON.stringify(state));
+assert(sentenceWasHeard(state.coverage,target,28),'기존 저장 기록에서 체크 복원');
+assert(!sentenceWasHeard(state.coverage,{...target,version:'new'},28));
+assert(!sentenceWasHeard(state.coverage,{...target,sentenceCount:30},28));
+assert(!sentenceWasHeard(state.coverage,target,-1));
+assert(!sentenceWasHeard(state.coverage,target,29));
+hear(0);assert.equal(events,1);
+for(let i=0;i<29;i++)assert(!sentenceWasHeard(state.coverage,target,i),'완주 즉시 모든 체크 초기화');
+assert.equal(state.pending.length,1,'서버 응답 전에도 다음 회차 시작');
+hear(3);assert(sentenceWasHeard(state.coverage,target,3));
+state.pending=[];assert(sentenceWasHeard(state.coverage,target,3),'이전 회차 저장 응답이 새 회차 체크를 지우지 않음');
+for(let i=0;i<29;i++)if(i!==3)hear(i);
+assert.equal(events,2);
+assert.deepEqual(state.coverage,{});
+for(const kind of ['dialogue','news','verb-pattern']){
+ const t={...target,kind,id:'fixture',sentenceCount:2};
+ hearSentence(state,t,0,'continuous',()=>`event-${++events}`,()=>new Date().toISOString());
+ assert(sentenceWasHeard(state.coverage,t,0));assert(!sentenceWasHeard(state.coverage,t,1));
+ hearSentence(state,t,1,'continuous',()=>`event-${++events}`,()=>new Date().toISOString());
+ assert(!sentenceWasHeard(state.coverage,t,0));assert(!sentenceWasHeard(state.coverage,t,1));
+}
+console.log('PASS: 빠진 제목·중복 재생·저장 복원·버전 구분·4종 학습 회차 초기화·저장 응답 후 새 회차 보존');

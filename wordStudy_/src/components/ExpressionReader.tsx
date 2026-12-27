@@ -1,3 +1,4 @@
+import { StudyCheck } from './StudyCheck';
 import { MemoryIcon } from './MemoryIcon';
 import { orderMemoryGroups, topicMinimum } from '../../shared/dashboard';
 import { useIdleCounts } from '../hooks/useIdleCounts';
@@ -70,9 +71,11 @@ export function ExpressionReader({ initialTopics, user, learning, settings, chan
   const Heading=embedded?'h3':'h1';
   function segmentButton(index: number, segments: typeof speech, text: string) {
     const segment = segments[index];
-    return <button type="button" lang="en" className="expression-speech" aria-label={`영어 재생: ${text}`}
+    const found = targets.get(segment.key);
+    const complete = !!found && learning.isHeard(found.target, found.index);
+    return <button type="button" lang="en" className="expression-speech" data-study-complete={complete || undefined} aria-label={`영어 재생: ${text}${complete ? ' · 이번 회차 학습 완료' : ''}`}
       data-repeating={playback.singleRepeat && playback.key === segment.key ? '' : undefined}
-      aria-current={playback.key === segment.key ? 'true' : undefined} onClick={() => playback.playExample(segment)}>{text}</button>;
+      aria-current={playback.key === segment.key ? 'true' : undefined} onClick={() => playback.playExample(segment)}>{text}<StudyCheck complete={complete} /></button>;
   }
   return <Container ref={playback.readerRef} className={`expression-reader ${embedded?'dashboard-expression-reader':'lesson-content'} min-w-0 px-4 py-6 sm:px-8`}>
     <Heading className="text-2xl font-bold mb-4" lang="en">{embedded?cards[0]?.item.title:'Natural English Expressions'}</Heading>
