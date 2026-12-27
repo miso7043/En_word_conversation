@@ -29,7 +29,7 @@ Next.js 서버 앱의 **영어 표현** 탭에서 7개 주제·30개 표현과 �
 
 운영 업데이트는 [배포 프로세스](배포_프로세스.md)의 앱 전용 배포·상태 확인·복구 절차를 사용합니다. 접속 정보는 Git에서 제외한 로컬 전용 문서 `docs/deployment.md`에서 관리합니다. 기본 서버 운영 방법은 [서버 운영 안내](wordStudy_/README.md)를 참조하세요.
 
-빌드·배포 속도 개선은 [공통 가이드](docs/container-build-deploy-guide.md)와 배포 프로세스의 다음 배포 선행 조건을 따른다. 이 프로젝트의 상세 순서는 기존 로컬 문서 `docs/deployment.md`에 정리한다. 이 문서는 Git 제외 상태를 유지한다.
+빌드·배포 속도 개선은 [공통 가이드](docs/container-build-deploy-guide.md)와 배포 프로세스의 캐시 적용 상태·변경 시 검증 기준을 따른다. 이 프로젝트의 상세 순서는 기존 로컬 문서 `docs/deployment.md`에 정리한다. 이 문서는 Git 제외 상태를 유지한다.
 
 ### HTML 버전
 
