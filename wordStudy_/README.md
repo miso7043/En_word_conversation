@@ -49,6 +49,10 @@ node --experimental-transform-types scripts/migrate-personal-lessons.mjs
 
 `htmlVersion/`은 별도 정적 앱이며 이 서버 인증과 개인 자료 기능을 사용하지 않습니다. 전체 교체 도구 `scripts/replace-lessons.mjs`는 개인 자료 스키마가 적용된 DB에서 실행을 거절합니다. 되돌릴 때 개인 자료를 모두 공개하는 구버전 앱을 그대로 실행하지 마세요.
 
+## 빌드·배포 속도 개선
+
+다음 코드 배포는 [배포 프로세스 0절](../배포_프로세스.md#0-다음-코드-배포-전-빌드-최적화-적용)에 따라 의존성 레이어 분리·실행 이미지의 빌드 캐시 제외를 먼저 구현·검증한다. 상세 빌드·접속·운영 순서는 [로컬 배포 안내](../docs/deployment.md)(Git 제외), 다른 프로젝트에 적용할 기준은 [공통 개선 가이드](../docs/container-build-deploy-guide.md)를 참조한다. 현재 도구의 서버 빌드와 아직 구현되지 않은 ARM64 사전 빌드 이미지 배포를 구분한다. 문서만 바뀐 경우에는 운영 이미지를 다시 빌드하지 않는다.
+
 ## 개발
 
 ```bash
