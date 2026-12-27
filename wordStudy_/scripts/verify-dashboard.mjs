@@ -30,3 +30,30 @@ assert.equal(nextMemory('remember',0,now).reviewedAt,now.toISOString());
 assert.equal(nextMemory('on',0,now).reviewedAt,null);
 assert.equal(nextMemory('off',2,now).reviewedAt,null);
 console.log('PASS: 기억 그룹 하단 분리·양쪽 횟수/마지막 학습일 정렬, 한국 시간 당일 확인 숨김/다음날 복귀·최초 기억 구분');
+const {chartSeries,weeklyMaterials,dashboardKinds}=await import('../src/dashboard-data.ts');
+const fixture=(kind,id,completedAt,extra={})=>({kind,id,title:id,completedAt,exact:true,deleted:false,...extra});
+const graphEvents=[
+ fixture('dialogue','same','2026-12-20T14:59:59Z'),
+ fixture('dialogue','same','2026-12-20T15:00:00Z'),
+ fixture('news','same','2026-12-21T00:00:00Z'),
+ fixture('expression','removed','2026-12-22T00:00:00Z',{deleted:true}),
+ fixture('dialogue','same','2026-12-21T02:00:00Z',{title:'Latest title'}),
+ fixture('verb-pattern','legacy','2026-12-21T00:00:00Z',{exact:false}),
+ fixture('news','unknown',null),
+];
+assert.equal(new Set(dashboardKinds.map(k=>k.color)).size,4);
+const daily=chartSeries(['2026-12-20','2026-12-21','2026-12-22','2026-12-23'],graphEvents);
+assert.deepEqual(daily.find(s=>s.kind==='dialogue').values,[1,2,0,0]);
+assert.deepEqual(daily.find(s=>s.kind==='news').values,[0,1,0,0]);
+assert.deepEqual(daily.find(s=>s.kind==='expression').values,[0,0,1,0]);
+assert.deepEqual(daily.find(s=>s.kind==='verb-pattern').values,[0,0,0,0]);
+assert.deepEqual(chartSeries(['2026-12-14','2026-12-21'],graphEvents,true).find(s=>s.kind==='dialogue').values,[1,2]);
+const grouped=weeklyMaterials([...graphEvents].reverse(),'2026-12-21');
+assert.equal(grouped.length,3);
+assert.equal(grouped[0].event.kind,'expression');
+assert.equal(grouped.find(r=>r.event.kind==='dialogue').count,2);
+assert.equal(grouped.find(r=>r.event.kind==='dialogue').event.title,'Latest title');
+assert.equal(grouped.find(r=>r.event.kind==='news').count,1,'같은 ID라도 종류별로 구분');
+assert.deepEqual(weeklyMaterials([],'2026-12-21'),[]);
+assert(chartSeries(['2026-12-21'],[]).every(s=>s.values[0]===0));
+console.log('PASS: 4색 종류별 일간/주간 집계·0회 구간·복원 제외·삭제 이력 유지·같은 ID 분리·최신 시각 정렬');

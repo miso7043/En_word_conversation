@@ -29,6 +29,7 @@
     "verify:expressions:api": "node --experimental-transform-types scripts/verify-expressions-api.mjs",
     "verify:expressions:browser": "node --experimental-transform-types scripts/verify-expressions-browser.mjs",
     "verify:dashboard": "node --experimental-transform-types scripts/verify-dashboard.mjs",
+    "verify:dashboard:layout": "node scripts/verify-dashboard-layout-browser.cjs",
     "verify:dashboard:browser": "node --experimental-transform-types scripts/verify-dashboard-browser.mjs",
     "verify:personal": "node --experimental-transform-types scripts/verify-personal-lessons.mjs",
     "verify:personal:browser": "PERSONAL_BROWSER_VERIFY=1 node --experimental-transform-types scripts/verify-personal-lessons.mjs",

@@ -18,7 +18,7 @@ export function DashboardMemory({kind,user,materials,ready,error,retry,learning,
  const [today,setToday]=useState(()=>dayKey(new Date()));
  useEffect(()=>{const next=Date.parse(today+'T00:00:00+09:00')+86400000;const timer=setTimeout(()=>setToday(dayKey(new Date())),Math.max(100,next-Date.now()+50));return()=>clearTimeout(timer);},[today]);
  useEffect(()=>{if(expanded)panel.current?.scrollIntoView({block:'start',behavior:'smooth'});},[expanded]);
- if(!ready)return <section className="dashboard-panel"><h2>{kind==='dialogue'?'대화연습':'영어표현'} 복습</h2><p role="status">{error||'자료를 불러오는 중입니다.'}</p>{error&&<button className="control border border-edge" onClick={retry}>자료 다시 불러오기</button>}</section>;
+ if(!ready)return <section className="dashboard-panel"><h2>학습과 복습</h2><p role="status">{error||'자료를 불러오는 중입니다.'}</p>{error&&<button className="control border border-edge" onClick={retry}>자료 다시 불러오기</button>}</section>;
  if(!learning.memoryReady)return <section className="dashboard-panel"><p role="status">{learning.memoryError||'기억 상태를 불러오는 중입니다.'}</p>{learning.memoryError&&<button className="control border border-edge" onClick={()=>void learning.refreshMemory()}>기억 상태 재시도</button>}</section>;
  const memory=(id:string)=>learning.memories.find(m=>m.kind===kind&&m.id===id);
  const count=(id:string)=>learning.count(kind,id);
@@ -46,7 +46,7 @@ export function DashboardMemory({kind,user,materials,ready,error,retry,learning,
   </li>
  </Fragment>)}</ul></section>;}
  return <section aria-label={`${kind==='dialogue'?'대화연습':'영어표현'} 학습과 복습`}>
-  <h2 className="text-xl font-bold mt-6">{kind==='dialogue'?'대화연습':'영어표현'} 학습과 복습</h2>
+  <h2 className="text-xl font-bold mt-6">학습과 복습</h2>
   {failure&&<p role="alert">{failure}</p>}
   <div className="dashboard-summary"><p>미학습 {unlearned.length}개</p><p>기억 중 {allRemembered.length}개</p><p>재확인 예정 {allRemembered.length-overdue.length}개</p><p>기한 경과 {overdue.length}개</p></div>
   {list('미학습',unlearned)}{list('기억하지 못한 자료 · 오래된 학습순',older)}
