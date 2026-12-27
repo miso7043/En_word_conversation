@@ -21,6 +21,9 @@ class DeploymentTest(unittest.TestCase):
             directory.mkdir()
             (directory / 'seed').mkdir()
             (directory / 'drizzle').mkdir()
+        (self.source / 'package.json').write_text('{"name":"fixture","scripts":{"build":"fixture"}}')
+        (self.source / 'dependency-package.json').write_text('{"name":"fixture"}')
+        (self.source / 'package-lock.json').write_text('{}')
         (self.app / 'config').mkdir()
         (self.app / '.env').write_text('PRIVATE=value')
         (self.app / 'compose.yaml').write_text('services: {}')
@@ -100,6 +103,24 @@ class DeploymentTest(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, '마이그레이션'):
             m.deploy(self.args)
         self.assertFalse((self.app / 'compose.deploy.json').exists())
+
+    def test_stale_dependency_manifest_blocks_before_backup(self):
+        (self.source / 'dependency-package.json').write_text('{"name":"stale"}')
+        with self.assertRaisesRegex(RuntimeError, '매니페스트'):
+            m.deploy(self.args)
+        m.subprocess.run.assert_not_called()
+        m.run.assert_not_called()
+
+    def test_install_script_and_npmrc_require_review(self):
+        (self.source / 'package.json').write_text('{"name":"fixture","scripts":{"prepare":"node helper.mjs"}}')
+        with self.assertRaisesRegex(RuntimeError, 'lifecycle'):
+            m.deploy(self.args)
+        (self.source / 'package.json').write_text('{"name":"fixture","scripts":{"test":"changed"}}')
+        m.validate_dependencies(self.source)
+        (self.source / '.npmrc').write_text('ignore-scripts=true')
+        with self.assertRaisesRegex(RuntimeError, 'npm'):
+            m.deploy(self.args)
+
 
     def test_existing_override_restored_on_failure(self):
         old = b'{"services":{"app":{"image":"previous-tag"}}}\n'

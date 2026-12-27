@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """기존 Compose 설치의 앱만 갱신한다. 커밋에서 추출한 소스에서 실행한다."""
 import argparse
+import hashlib
 import fcntl
 import json
 import os
@@ -47,6 +48,34 @@ def atomic_json(path, value):
     temporary.replace(path)
 
 
+def validate_dependencies(source):
+    package = json.loads((source / 'package.json').read_text())
+    scripts = package.pop('scripts', {})
+    lifecycle = ('preinstall', 'install', 'postinstall', 'prepublish', 'preprepare', 'prepare', 'postprepare')
+    if any(scripts.get(name) for name in lifecycle) or package.get('workspaces'):
+        raise RuntimeError('루트 설치 lifecycle/workspaces의 캐시 범위를 먼저 검토하세요.')
+    if any((source / name).exists() for name in ('.npmrc', 'npm-shrinkwrap.json')):
+        raise RuntimeError('추가 npm 설치 설정의 캐시 범위를 먼저 검토하세요.')
+    if json.loads((source / 'dependency-package.json').read_text()) != package:
+        raise RuntimeError('dependency-package.json 불일치: 의존성 매니페스트를 갱신하세요.')
+
+
+def prepare_context(source, app, context):
+    shutil.copytree(source, context, ignore=shutil.ignore_patterns(
+        '.git', '.env', '.env.*', 'node_modules', '.next', '__pycache__',
+        'deploy-backups', 'compose.deploy.json', '.deploy.lock'))
+    shutil.rmtree(context / 'seed', ignore_errors=True)
+    shutil.copytree(app / 'seed', context / 'seed')
+    return context
+
+
+def build_command(source, context, image, revision, base):
+    cache_key = hashlib.sha256((source / 'dependency-package.json').read_bytes() + (source / 'package-lock.json').read_bytes() + base.encode()).hexdigest()[:20]
+    return ['podman', 'build', '--layers', '--build-arg', 'BUILD_CACHE_KEY=' + cache_key,
+            '--build-arg', 'APP_BASE_PATH=' + base,
+            '--label', 'org.opencontainers.image.revision=' + revision, '-t', image, str(context)]
+
+
 def deploy(args):
     os.umask(0o077)
     app = Path(args.app_dir).resolve()
@@ -64,6 +93,7 @@ def deploy(args):
 
 
 def deploy_locked(args, app, source):
+    validate_dependencies(source)
     previous = inspect('wordStudy_')
     db_before = inspect('wordstudy-db')['Id']
     if not previous['State']['Running']:
@@ -85,6 +115,7 @@ def deploy_locked(args, app, source):
         (backup / active.name).write_bytes(old_override)
     (backup / 'previous-image.txt').write_text(previous['Image'] + '\n')
     run('podman', 'tag', previous['Image'], f'localhost/wordstudy-rollback:{stamp}')
+    backup_start = time.monotonic()
     with (backup / 'database.dump').open('wb') as output:
         subprocess.run(['podman', 'exec', 'wordstudy-db', 'pg_dump', '-U', 'wordstudy', '-d', 'wordstudy', '-Fc'], stdout=output, check=True)
     with (backup / 'database.dump').open('rb') as data:
@@ -97,21 +128,20 @@ def deploy_locked(args, app, source):
         candidate = source / 'drizzle' / old.relative_to(app / 'drizzle')
         if not candidate.is_file() or old.read_bytes() != candidate.read_bytes():
             raise RuntimeError('기존 마이그레이션 파일 변경/누락: 배포 중단')
+    backup_seconds = round(time.monotonic() - backup_start, 2)
+    build_start = time.monotonic()
     # 입력 소스를 수정하지 않고 운영 seed를 임시 빌드 컨텍스트에 복사한다.
     with tempfile.TemporaryDirectory(prefix='wordstudy-build-') as temporary:
-        context = Path(temporary) / 'source'
-        shutil.copytree(source, context, ignore=shutil.ignore_patterns(
-            '.git', '.env', '.env.*', 'node_modules', '.next', '__pycache__',
-            'deploy-backups', 'compose.deploy.json', '.deploy.lock'))
-        shutil.rmtree(context / 'seed', ignore_errors=True)
-        shutil.copytree(app / 'seed', context / 'seed')
-        run('podman', 'build', '--build-arg', 'APP_BASE_PATH=' + environment.get('APP_BASE_PATH', ''),
-            '--label', 'org.opencontainers.image.revision=' + args.revision, '-t', image, str(context))
+        context = prepare_context(source, app, Path(temporary) / 'source')
+        run(*build_command(source, context, image, args.revision, base))
+    build_seconds = round(time.monotonic() - build_start, 2)
+    print(f'백업 {backup_seconds}초 · 이미지 빌드 {build_seconds}초', flush=True)
     compose = ['podman', 'compose', '-p', 'wordstudy', '-f', str(app / 'compose.yaml'), '-f', str(active)]
     def replace_app(override):
         atomic_json(active, override)
         run(*compose, 'up', '-d', '--no-deps', '--no-build', '--force-recreate', 'app', cwd=app)
     override = {'services': {'app': {'image': image, 'environment': environment}}}
+    switch_start = time.monotonic()
     try:
         replace_app(override)
         wait_health(urls)
@@ -135,7 +165,7 @@ def deploy_locked(args, app, source):
             print('이전 앱 복구 실패: 백업과 컨테이너 로그를 확인하세요. DB 자동 복원은 하지 않았습니다.', file=sys.stderr)
             raise
         raise
-    atomic_json(backup / 'result.json', {'revision': args.revision, 'image': image, 'previous_image': previous['Image'], 'status': 'healthy'})
+    atomic_json(backup / 'result.json', {'revision': args.revision, 'image': image, 'previous_image': previous['Image'], 'status': 'healthy', 'backup_seconds': backup_seconds, 'build_seconds': build_seconds, 'switch_seconds': round(time.monotonic() - switch_start, 2)})
     print(f'배포 완료: {image}\n백업: {backup}')
 
 

@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { dependencyManifest } from './dependency-manifest.mjs';
+const pkg=JSON.parse(readFileSync(new URL('../package.json',import.meta.url),'utf8'));
+const expected=dependencyManifest(pkg);
+assert.deepEqual(expected,JSON.parse(readFileSync(new URL('../dependency-package.json',import.meta.url),'utf8')));
+assert.deepEqual(dependencyManifest({...pkg,scripts:{...pkg.scripts,'verify:new':'node test.mjs'}}),expected);
+assert.deepEqual(dependencyManifest(Object.fromEntries(Object.entries(pkg).reverse())),expected);
+assert.notDeepEqual(dependencyManifest({...pkg,dependencies:{...pkg.dependencies,fixture:'1.0.0'}}),expected);
+assert.notDeepEqual(dependencyManifest({...pkg,engines:{node:'>=26'}}),expected);
+assert.throws(()=>dependencyManifest({...pkg,scripts:{prepare:'node install.mjs'}}),/lifecycle/);
+assert.throws(()=>dependencyManifest({...pkg,workspaces:['packages/*']}),/workspaces/);
+console.log('PASS: 검사 명령·키 순서 변경은 재설치 없음, 의존성·런타임 조건 변경은 갱신, 설치 lifecycle/workspaces 검토 강제');
