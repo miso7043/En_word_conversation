@@ -1,6 +1,5 @@
 import { StudyDashboard } from './components/StudyDashboard';
-import { useEffect, useState } from 'react';
-import type { StudyKind } from '../shared/learning-record';
+import { useAddressParameter } from './hooks/useAddressParameter';
 import { ExpressionReader } from './components/ExpressionReader';
 import { VerbPatternReader } from './components/VerbPatternReader';
 import { AdminConfigNotice } from './components/AdminConfigNotice';
@@ -21,14 +20,10 @@ import { ImportSummary } from './components/ImportSummary';
 
 export function App({ initial = {} }: { initial?: InitialStudyData }) {
   const app = useStudyApp(initial);
-  const [dashboard,setDashboard]=useState(false);
-  useEffect(()=>setDashboard(false),[app.page]);
+  const [view, setView] = useAddressParameter('view', ['', 'dashboard']);
+  const dashboard = view === 'dashboard';
+  const setDashboard = (visible: boolean) => setView(visible ? 'dashboard' : '');
   const kind=({dialogues:'dialogue',news:'news','verb-patterns':'verb-pattern',expressions:'expression'} as const)[app.page as 'dialogues'|'news'|'verb-patterns'|'expressions'];
-  function openMaterial(kind:StudyKind,id:string){
-    if(kind==='dialogue'){app.setPage('dialogues');app.selectLesson(id);setDashboard(false);return;}
-    const tab=kind==='verb-pattern'?'verb-patterns':kind==='expression'?'expressions':'news';
-    const url=new URL(location.href);url.search='';url.searchParams.set('tab',tab);if(kind==='news')url.searchParams.set('article',id);else url.searchParams.set('material',id);location.assign(url);
-  }
   const picker = useRef<HTMLDialogElement>(null);
   const { page, selected, settings, changeSettings } = app;
   const listProps: LessonListProps = {
@@ -51,12 +46,12 @@ export function App({ initial = {} }: { initial?: InitialStudyData }) {
       {app.learning.memoryError && <div role="alert" className="p-4">{app.learning.memoryError}<button className="control border border-edge ml-2" onClick={()=>void app.learning.refreshMemory()}>기억 상태 재시도</button></div>}
       <StudyHeader page={page} user={app.user} authReady={app.authReady} authEnabled={app.authEnabled} onLogout={() => void app.logout()}
         onOpenPicker={() => picker.current?.showModal()} onChangePage={value => {
-          setDashboard(false); app.setAutoPlay(false); app.setPage(value); window.scrollTo(0, 0);
+          app.setAutoPlay(false); app.setPage(value); window.scrollTo(0, 0);
         }} />
       {kind && app.user && <nav aria-label="표시 방식" className="flex gap-2 p-4"><button className="control border border-edge" aria-pressed={!dashboard} onClick={()=>setDashboard(false)}>학습</button><button className="control border border-edge" aria-pressed={dashboard} onClick={()=>{app.setAutoPlay(false);setDashboard(true);}}>대시보드</button></nav>}
-      {page==='dashboard'&&app.user&&<section className="m-4 rounded-xl border border-edge p-4 sm:mx-8"><a className="control border border-edge px-3 text-accent" href={`${appBaseUrl}administration`}>자료 관리</a><p className="mt-2 text-sm">대화연습 자료를 JSON 파일이나 텍스트로 등록하고, 내 자료를 수정·삭제합니다.</p>{app.user.admin&&<p className="mt-1 text-sm text-slate-400">관리자는 이곳에서 영어뉴스도 관리할 수 있습니다.</p>}</section>}
+      {page==='dashboard'&&app.user&&<section className="m-4 rounded-xl border border-edge p-4 sm:mx-8"><a className="control border border-edge px-3 text-accent" href={`${appBaseUrl}administration`} target="_blank" rel="noopener noreferrer">자료 관리</a><p className="mt-2 text-sm">대화연습 자료를 JSON 파일이나 텍스트로 등록하고, 내 자료를 수정·삭제합니다.</p>{app.user.admin&&<p className="mt-1 text-sm text-slate-400">관리자는 이곳에서 영어뉴스도 관리할 수 있습니다.</p>}</section>}
       {(page==='dashboard'||dashboard)&&!app.user&&<p role="status" className="p-6">{app.authReady?'Google 로그인 후 대시보드를 이용할 수 있습니다.':'로그인 상태를 확인하고 있습니다.'}</p>}
-      {(page==='dashboard'||dashboard)&&app.user&&<StudyDashboard key={`${app.user?.sub}:${page}`} userId={app.user?.sub} user={app.user} settings={settings} changeSettings={changeSettings} kind={page==='dashboard'?undefined:kind} learning={app.learning} lessons={app.lessons} lessonsReady={app.lessonsReady} lessonError={app.status.includes('불러올 수 없습니다')?app.status:''} retryLessons={()=>void app.reload().catch(()=>app.setStatus('대화 목록을 불러올 수 없습니다. 다시 시도해 주세요.'))} onOpen={openMaterial}/>}
+      {(page==='dashboard'||dashboard)&&app.user&&<StudyDashboard key={`${app.user?.sub}:${page}`} userId={app.user?.sub} user={app.user} kind={page==='dashboard'?undefined:kind} learning={app.learning} lessons={app.lessons} lessonsReady={app.lessonsReady} lessonError={app.status.includes('불러올 수 없습니다')?app.status:''} retryLessons={()=>void app.reload().catch(()=>app.setStatus('대화 목록을 불러올 수 없습니다. 다시 시도해 주세요.'))}/>}
       {page === 'dialogues' && app.user && <div className="px-4 pt-3"><a className="control border border-edge px-3" href={`${appBaseUrl}administration`}>내 자료 등록</a></div>}
       {page === 'dialogues' && !selected && app.lessonsReady && <p role="status" className="p-6">자료를 찾을 수 없습니다. 내 자료 또는 기본 제공 자료를 선택해 주세요.</p>}
       {page === 'dialogues' && (app.status || app.progressError) && <p role="status" className="mobile-message px-4 text-sm text-slate-300">{app.progressError || app.status}</p>}

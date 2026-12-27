@@ -54,7 +54,10 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     url.searchParams.delete('article');
     url.searchParams.delete('material');
     url.searchParams.delete('lesson');
+    url.searchParams.delete('view');
+    url.searchParams.delete('dashboardKind');
     saveLessonSelection(selectedId, true, url);
+    window.dispatchEvent(new Event('study-navigation'));
     playlistSnapshot.current=null;
     setAutoPlay(false);
     setPage(value);

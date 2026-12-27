@@ -1,3 +1,5 @@
+import { materialUrl } from '../materialUrl';
+import { useAddressParameter } from '../hooks/useAddressParameter';
 import { DashboardGraph } from './DashboardGraph';
 import { dashboardKinds, weeklyMaterials } from '../dashboard-data';
 import { useEffect, useState } from 'react';
@@ -10,11 +12,10 @@ import { api } from '../api';
 import { DashboardMemory } from './DashboardMemory';
 import type { ExpressionTopic } from '../../shared/expression';
 import type { User } from '../types';
-import type { Settings } from '../study';
 const labels: Record<StudyKind, string> = { dialogue: '대화연습', news: '영어뉴스', 'verb-pattern': '동사패턴', expression: '영어표현' };
 const date = (s: string) => new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', dateStyle: 'medium', timeStyle: 'short' }).format(new Date(s));
-export function StudyDashboard({ kind, userId, learning, lessons, lessonsReady, lessonError, retryLessons, onOpen, user, settings, changeSettings }: {
-    user:User|null;settings:Settings;changeSettings:(settings:Settings)=>void;
+export function StudyDashboard({ kind, userId, learning, lessons, lessonsReady, lessonError, retryLessons, user }: {
+    user:User|null;
     kind?: StudyKind;
     userId?: string;
     learning: LearningRecords;
@@ -22,9 +23,8 @@ export function StudyDashboard({ kind, userId, learning, lessons, lessonsReady, 
     lessonsReady: boolean;
     lessonError: string;
     retryLessons: () => void;
-    onOpen: (kind: StudyKind, id: string) => void;
 }) {
-    const [filter, setFilter] = useState<StudyKind | ''>('');
+    const [filter, setFilter] = useAddressParameter('dashboardKind', ['', 'dialogue', 'news', 'verb-pattern', 'expression'] as const);
     const [state, setState] = useState<{
         owner: string;
         events: DashboardEvent[];
@@ -93,14 +93,14 @@ export function StudyDashboard({ kind, userId, learning, lessons, lessonsReady, 
       <h3><span style={{ backgroundColor: item.color }} aria-hidden="true" />{item.label}<small>{rows.length}개 · {rows.reduce((sum, row) => sum + row.count, 0)}회</small></h3>
       {!rows.length && <p className="dashboard-weekly-empty">이번 주 완료한 학습이 없습니다.</p>}
       <ul className="dashboard-list">{rows.map(({ event: e, count }) => <li key={`${e.kind}:${e.id}`}>
-        {e.deleted ? <span>{e.title} (삭제된 자료)</span> : <button className="text-accent text-left" onClick={() => onOpen(e.kind, e.id)}>{e.title}</button>}
+        {e.deleted ? <span>{e.title} (삭제된 자료)</span> : <a className="text-accent text-left underline" href={materialUrl(e.kind, e.id)} target="_blank" rel="noopener noreferrer" title="새 탭에서 학습">{e.title}<span aria-hidden="true"> ↗</span></a>}
         <span>{count}회</span><small>{date(e.completedAt!)}</small>
       </li>)}</ul>
     </section>;
   })}</div>
  </section>
- {user&&selected==='dialogue'&&<DashboardMemory kind="dialogue" user={user} materials={lessons} ready={lessonsReady} error={lessonError} retry={retryLessons} learning={learning} settings={settings} changeSettings={changeSettings}/>}
- {user&&selected==='expression'&&<DashboardMemory kind="expression" user={user} materials={topics.flatMap(t=>t.items)} topics={topics} ready={topicsReady} error={topicsError} retry={()=>setTopicAttempt(n=>n+1)} learning={learning} settings={settings} changeSettings={changeSettings}/>}
+ {user&&selected==='dialogue'&&<DashboardMemory kind="dialogue" materials={lessons} ready={lessonsReady} error={lessonError} retry={retryLessons} learning={learning}/>}
+ {user&&selected==='expression'&&<DashboardMemory kind="expression" materials={topics.flatMap(t=>t.items)} ready={topicsReady} error={topicsError} retry={()=>setTopicAttempt(n=>n+1)} learning={learning}/>}
  </div>
  </main>;
 }
