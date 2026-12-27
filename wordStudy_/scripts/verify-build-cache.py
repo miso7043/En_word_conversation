@@ -54,7 +54,7 @@ def main():
             raise RuntimeError('소스 변경으로 공통 운영 의존성 레이어가 바뀌었습니다.')
         # DB 초기화 없이 실제 Next production 준비와 필수 파일/권한을 확인한다.
         script = """import fs from 'node:fs'; import next from 'next';
-for (const p of ['server/index.ts','shared/lesson.ts','data/expressions.json','default-lessons','drizzle','seed','scripts/migrate-personal-lessons.mjs']) if (!fs.existsSync(p)) throw Error('missing '+p);
+for (const p of ['server/index.ts','shared/lesson.ts','data/expressions.json','default-lessons','drizzle','seed','scripts/migrate-personal-lessons.mjs','scripts/import-news.mjs','scripts/replace-lessons.mjs']) if (!fs.existsSync(p)) throw Error('missing '+p);
 for (const p of ['tests','docs','node_modules/typescript','node_modules/@tailwindcss/postcss']) if (fs.existsSync(p)) throw Error('unexpected '+p);
 if (fs.existsSync('.next/cache') && fs.readdirSync('.next/cache').length) throw Error('build cache leaked');
 fs.mkdirSync('.next/cache',{recursive:true});fs.writeFileSync('.next/cache/write-check','ok');

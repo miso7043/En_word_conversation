@@ -16,7 +16,7 @@ ARG BUILD_CACHE_KEY=local-node24
 ENV APP_BASE_PATH=$APP_BASE_PATH NEXT_TELEMETRY_DISABLED=1
 RUN --mount=type=cache,id=wordstudy-next-${BUILD_CACHE_KEY},target=/app/.next/cache,sharing=locked npm run build
 # cache mount는 이 단계에 남지 않는다. custom server의 필수 파일만 패키징한다.
-RUN mkdir -p /runtime/config /runtime/scripts && cp scripts/migrate-personal-lessons.mjs /runtime/scripts/ && cp -a .next package.json next.config.mjs server shared drizzle data default-lessons app src /runtime/ && rm -rf /runtime/.next/cache
+RUN mkdir -p /runtime/config /runtime/scripts && cp scripts/migrate-personal-lessons.mjs scripts/import-news.mjs scripts/replace-lessons.mjs /runtime/scripts/ && cp -a .next package.json next.config.mjs server shared drizzle data default-lessons app src /runtime/ && rm -rf /runtime/.next/cache
 
 FROM docker.io/library/node:24-bookworm-slim
 WORKDIR /app
