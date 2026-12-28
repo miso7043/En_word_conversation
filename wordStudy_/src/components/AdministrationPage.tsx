@@ -18,8 +18,9 @@ export function AdministrationPage({ user, authReady, authEnabled, lessons, canI
   const [editing, setEditing] = useState<Lesson | null>(null);
   const [newsDirty, setNewsDirty] = useState(false);
   const [tab, setTab] = useState<'dialogues' | 'news'>('dialogues');
-  const [name, setName] = useState('my-dialogue.json');
-  const [text, setText] = useState('');
+  const [search, setSearch] = useState('');
+  const searchTerm = search.trim().toLocaleLowerCase();
+  const visibleLessons = lessons.filter(lesson => lesson.title.toLocaleLowerCase().includes(searchTerm));
   const [quota, setQuota] = useState<{ used: number; limit: number; remaining: number } | null>(null);
   useEffect(() => {
     let active = true;
@@ -32,7 +33,7 @@ export function AdministrationPage({ user, authReady, authEnabled, lessons, canI
     const timer = setInterval(refresh, 60000);
     return () => { active = false; clearInterval(timer); window.removeEventListener('focus', refresh); };
   }, [user?.sub, lessons.length, importResult]);
-  const dirty = newsDirty || !!text.trim();
+  const dirty = newsDirty;
   const canLeave = () => !busy && (!dirty || window.confirm('저장하지 않은 내용이 있습니다. 저장하지 않고 이동할까요?'));
   useEffect(() => {
     const leaving = (event: BeforeUnloadEvent) => { if (dirty || busy) { event.preventDefault(); event.returnValue = ''; } };
@@ -79,25 +80,23 @@ export function AdministrationPage({ user, authReady, authEnabled, lessons, canI
         : editing ? <LessonJsonEditor userId={user.sub} key={editing.id} lesson={editing} canEdit={canImport && !!editing.canEdit} onSaved={onReloadLessons} onDirtyChange={setNewsDirty} onBack={() => { setEditing(null); setNewsDirty(false); }} /> : <>
         <section className="space-y-3" aria-label="내 대화 자료 등록">
           <h2 className="text-lg font-semibold">내 대화 자료 등록</h2>
-          <p className="text-sm">JSON 파일을 선택하거나 텍스트를 붙여넣으세요. 등록한 자료는 본인에게 보이며, 관리자가 기본 정보로 지정한 자료는 모두에게 공개됩니다.</p>
+          <p className="text-sm">JSON 파일이나 폴더를 선택하세요. 등록한 자료는 본인에게 보이며, 관리자가 기본 정보로 지정한 자료는 모두에게 공개됩니다.</p>
           <p className="text-sm" role="status">신규 등록은 관리자도 계정당 하루 15개입니다. 한국 시간 자정에 초기화하며 수정은 제외합니다.{quota && ` 오늘 ${quota.used}/${quota.limit}개 등록 · ${quota.remaining}개 남음`}</p>
           <div className="flex flex-wrap gap-3">
             <label className="control cursor-pointer border border-edge px-3">파일 등록<input aria-label="파일 등록" className="sr-only" type="file" accept=".json" multiple disabled={busy || !canImport} onChange={event => { void onImportFiles(event.target.files); event.target.value = ''; }} /></label>
             <label className="control cursor-pointer border border-edge px-3">폴더 등록<input aria-label="폴더 등록" className="sr-only" type="file" {...{ webkitdirectory: '' }} multiple disabled={busy || !canImport} onChange={event => { void onImportFiles(event.target.files, true); event.target.value = ''; }} /></label>
           </div>
-          <form className="space-y-3" onSubmit={event => {
-            event.preventDefault(); if (busy || !canImport) return;
-            void onImportFiles([new File([text], name, { type: 'application/json' })]);
-          }}>
-            <label className="block">파일 이름<input className="mt-1 block w-full rounded border border-edge bg-panel p-2" aria-label="등록 파일 이름" value={name} maxLength={220} required disabled={busy} onChange={event => setName(event.target.value)} /></label>
-            <label className="block">대화 자료 JSON<textarea className="mt-1 block w-full rounded border border-edge bg-panel p-2 font-mono text-sm" aria-label="등록할 대화 JSON" value={text} rows={8} required disabled={busy} placeholder={'{"title":"나의 대화","conversations":[{"lines":[{"speaker":"A","text":"Hello!"}]}]}'} onChange={event => setText(event.target.value)} /></label>
-            <button type="submit" className="control border border-edge px-3" disabled={busy || !canImport || !text.trim()}>JSON 등록</button>
-            {!!text && <button type="button" className="control ml-2 border border-edge px-3" disabled={busy} onClick={() => { if (window.confirm('입력한 JSON을 비울까요?')) setText(''); }}>입력 비우기</button>}
-          </form>
+          <label className="block text-sm">
+            단어 검색
+            <input type="search" value={search} onChange={event => setSearch(event.target.value)}
+              placeholder="단어·표현 제목 검색" className="mt-1 min-h-11 w-full rounded-xl border border-edge bg-panel px-3 text-slate-100" />
+          </label>
         </section>
         <section><h2 className="mb-2 text-lg">등록된 리스트 ({lessons.length})</h2>
           <p className="mb-3 text-sm text-slate-400">기본 정보는 관리자 원본을 공유합니다. 관리자의 수정은 모두에게 적용되며, 기본 정보와 같은 이름의 개인 자료는 표시하지 않습니다.</p>
-          <ul className="space-y-2">{lessons.map(lesson => {
+          {searchTerm && <p role="status" className="mb-2 text-xs text-slate-400">검색 결과 {visibleLessons.length}개 / 전체 {lessons.length}개</p>}
+          {searchTerm && !visibleLessons.length && <p className="py-3 text-sm text-slate-300">검색 결과가 없습니다.</p>}
+          <ul className="space-y-2">{visibleLessons.map(lesson => {
             const disabled = busy || !canImport || !lesson.canEdit;
             const disabledClass = ' disabled:cursor-not-allowed disabled:border-slate-300 disabled:bg-slate-200 disabled:text-slate-500 disabled:opacity-60';
             return <li className="rounded border border-edge p-3" key={lesson.id}>
