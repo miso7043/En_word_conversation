@@ -30,7 +30,7 @@ const irregular = [
 const possessives = new Set(['my', 'your', 'his', 'her', 'its', 'our', 'their', "one's"]);
 // PP는 임의의 단어가 아니라 과거분사만 허용한다. 규칙형은 -ed로 판단한다.
 const participles = new Set(('been had done gone come got gotten taken given made said seen known thought found left felt kept held brought bought caught taught told sold sent spent built lost met paid run sat stood begun drunk sung sunk spoken broken chosen written driven eaten fallen risen grown thrown drawn worn cut put set hit read let hurt become cost shut won understood meant heard led slept frozen forgotten forgiven hidden ridden shaken stolen swum torn woken blown flown shown lain lit fed fought sought bound laid hung stuck struck swept wept dealt dug sworn').split(' '));
-// 기능어는 그대로 비교해 다른 구문까지 일치하는 것을 막는다.
+// 기능어는 a/an 교체를 제외하고 그대로 비교해 다른 구문까지 일치하는 것을 막는다.
 const fixed = new Set('a an the in on at to into of for from with by as and or but if than then it this that these those i you he she we they me him us them can could will would shall should may might must not out up down off over under after before through about'.split(' '));
 
 // 문법 자리표시자는 문맥 분석기가 아닌, 범위가 제한된 문형 규칙으로 처리한다.
@@ -195,6 +195,8 @@ function slotAccepts(slot: string, words: string[], allowCoordinatedObject = fal
 }
 
 function forms(word: string): Set<string> {
+  // 형용사 삽입에 따른 관사 변화도 같은 부정관사로 인식한다.
+  if (word === 'a' || word === 'an') return new Set(['a', 'an']);
   const group = irregular.find(group => group.includes(word));
   if (group) return new Set(group);
   if (fixed.has(word) || word.includes("'")) return new Set([word]);

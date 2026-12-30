@@ -241,3 +241,20 @@ for (const [text, phrase, expected] of [
   ['They chose plan B.', 'plan B', ['plan B']],
 ]) assert.deepEqual(highlighted(text, phrase), expected, `${phrase}: ${text}`);
 console.log('PASS: someone·A/B 문형·목적어 생략 수동태·두 자료 23개 대사·구두점/접속사 오탐 방지');
+
+
+const impactPattern = 'have an impact on / have an effect on';
+for (const [text, phrase, expected] of [
+  ['It will have a significant impact on sales.', impactPattern, ['have a significant impact on']],
+  ['It has a significant effect on sleep.', impactPattern, ['has a significant effect on']],
+  ['It had an enormous impact on us.', impactPattern, ['had an enormous impact on']],
+  ['It has an effect on sleep.', 'have a effect on', ['has an effect on']],
+  ['An apple fell.', 'a apple', ['An apple']],
+  ['A book fell.', 'an book', ['A book']],
+  ['It has the impact on sales.', impactPattern, []],
+  ['It has impact on sales.', impactPattern, []],
+  ['It has a significant impact. On sales we disagree.', impactPattern, []],
+  ['It has a significant impact and effect on sales.', impactPattern, []],
+  ['Another book fell.', 'a book', []],
+]) assert.deepEqual(highlighted(text, phrase), expected, `${phrase}: ${text}`);
+console.log('PASS: a/an 양방향 교체·수식어 삽입·동사 변화·대소문자·관사 및 문장 경계 오탐 방지');

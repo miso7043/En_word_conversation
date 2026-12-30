@@ -139,7 +139,7 @@ Python `browser-preview.py`는 정적 HTML 검증용 보조 서버입니다. `ht
 
 `dismiss someone from one's post`, `criticize A for B`처럼 `someone`·`somebody`·`something`과 문형의 대문자 A/B도 자리표시자로 처리합니다. A는 대상, B는 이유·내용의 범위를 찾습니다. `dismissed from her post`, `blamed for the crash`처럼 과거분사 뒤에 목적어가 생략된 수동태도 지원합니다. 문두의 관사 A와 A가 없는 `plan B`의 B는 기존처럼 실제 단어로 비교합니다. 문장부호·절 경계와 기존 길이 제한을 지키는 오프라인 규칙이므로 복잡한 표현은 문장별 `keyPhrase`로 보완할 수 있습니다. 이 자동 문형 강조는 React 버전에 적용되며, HTML 정적 버전은 기존 `keyPhrase` 기반 강조를 사용합니다.
 
-일반 숙어는 핵심 단어의 순서를 유지하면서 내용어 앞에 삽입된 관사·정도 표현·내장 목록의 수식어를 최대 6단어까지 허용합니다. `put pressure on`은 `put a lot of pressure on`, `put so much pressure on`, `put extra pressure on`을, `a punch in the gut`은 `a total/real/huge/tough punch in the gut`을 강조합니다. 삽입된 수식어까지 함께 강조하며 문장부호나 별도 절을 건너뛰지는 않습니다. 모든 임의의 삽입을 허용하는 것은 아니며, 목록에 없는 수식어는 `keyPhrase`로 지정해 보완할 수 있습니다.
+일반 숙어는 핵심 단어의 순서를 유지하면서 내용어 앞에 삽입된 관사·정도 표현·내장 목록의 수식어를 최대 6단어까지 허용합니다. `put pressure on`은 `put a lot of pressure on`, `put so much pressure on`, `put extra pressure on`을, `a punch in the gut`은 `a total/real/huge/tough punch in the gut`을 강조합니다. `a`와 `an`은 같은 부정관사로 인식하므로 `have an impact on / have an effect on`은 `have a significant impact on`도 강조합니다. 삽입된 수식어까지 함께 강조하며 문장부호나 별도 절을 건너뛰지는 않습니다. 모든 임의의 삽입을 허용하는 것은 아니며, 목록에 없는 수식어는 `keyPhrase`로 지정해 보완할 수 있습니다.
 
 `npm run build`는 TypeScript의 미사용 선언·매개변수 검사도 실행합니다. 현재 직접 의존성은 React·Next.js·PostgreSQL 접근과 프런트 빌드에 필요한 패키지로 구성됩니다.
 
