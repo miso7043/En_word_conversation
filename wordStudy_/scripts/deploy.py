@@ -139,7 +139,8 @@ def build_release(source, app, revision, stamp, base, key, builder):
                 if (workspace / name).exists():
                     if name == '.next':
                         shutil.copytree(workspace / name, release / name,
-                                        ignore=shutil.ignore_patterns('cache'))
+                                        ignore=lambda directory, names: ['cache']
+                                        if Path(directory) == workspace / '.next' else [])
                     else:
                         copy_entry(workspace / name, release / name)
             (release / 'scripts').mkdir()
@@ -170,7 +171,7 @@ def release_override(app, release, image, environment, revision):
             {'type': 'bind', 'source': str(app / 'config'), 'target': '/app/config', 'read_only': True},
             {'type': 'bind', 'source': str(app / 'seed'), 'target': '/app/seed', 'read_only': True},
         ],
-        'tmpfs': ['/app/.next/cache:uid=1000,gid=1000,mode=0755'],
+        'tmpfs': ['/app/.next/cache:rw,mode=1777'],
     }}}
 
 
@@ -179,7 +180,7 @@ def verify_release(app, release, image, base):
     run('podman', 'run', '--rm', '--network', 'none', '--security-opt', 'label=disable',
         '-e', 'APP_BASE_PATH=' + base, '-v', f'{release}:/app:ro',
         '-v', f'{app / "config"}:/app/config:ro', '-v', f'{app / "seed"}:/app/seed:ro',
-        '--tmpfs', '/app/.next/cache:uid=1000,gid=1000,mode=0755',
+        '--tmpfs', '/app/.next/cache:rw,mode=1777',
         image, 'node', '--experimental-transform-types', '--input-type=module', '-e',
         "import next from 'next'; import fs from 'node:fs'; "
         "await import('./server/initialize.ts'); "

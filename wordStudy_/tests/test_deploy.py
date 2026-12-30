@@ -161,7 +161,7 @@ class DeploymentTest(unittest.TestCase):
     def test_existing_file_release_mounts_restored_before_rollback_starts(self):
         old = json.dumps({'services': {'app': {'image': 'old-tag', 'environment': {'SECRET': 'a=b'},
             'volumes': [{'source': '/previous/release', 'target': '/app', 'read_only': True}],
-            'tmpfs': ['/app/.next/cache:uid=1000,gid=1000,mode=0755'],
+            'tmpfs': ['/app/.next/cache:rw,mode=1777'],
             'labels': {'org.opencontainers.image.revision': 'old'}}}}).encode()
         (self.app / 'compose.deploy.json').write_bytes(old)
         observed = []
@@ -258,10 +258,13 @@ class FileReleaseTest(unittest.TestCase):
                 self.assertTrue((workspace / 'node_modules').is_symlink())
                 (workspace / '.next/BUILD_ID').write_text('fixture')
                 (workspace / '.next/cache/large-cache').write_text('exclude')
+                (workspace / '.next/server/app/cache').mkdir(parents=True)
+                (workspace / '.next/server/app/cache/page.js').write_text('keep route')
             with patch.object(m, 'run', side_effect=build):
                 release = m.build_release(source, app, 'abc123', 'stamp', '', 'key', 'sha256:builder')
             self.assertTrue((release / '.next/BUILD_ID').is_file())
             self.assertFalse((release / '.next/cache/large-cache').exists())
+            self.assertTrue((release / '.next/server/app/cache/page.js').is_file())
             self.assertFalse((release / '.env').exists())
             self.assertFalse((release / 'scripts/deploy.py').exists())
             self.assertEqual(list((release / 'seed').iterdir()), [])

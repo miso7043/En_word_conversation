@@ -13,3 +13,7 @@ __pycache__
 
 backup
 .next
+
+# 파일 릴리스와 빌드 캐시는 커밋/이미지 컨텍스트에서 제외
+file-releases/
+build-cache/
