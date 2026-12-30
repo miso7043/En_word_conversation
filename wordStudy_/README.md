@@ -51,7 +51,7 @@ node --experimental-transform-types scripts/migrate-personal-lessons.mjs
 
 ## 빌드·배포 속도 개선
 
-코드 배포는 [배포 프로세스 0절](../배포_프로세스.md#0-빌드-캐시-적용-상태와-변경-시-검증)의 검증된 의존성 레이어·Next 빌드 캐시를 재사용한다. 설치 조건이 바뀌면 dependency-package.json을 갱신하고 관련 캐시 검사를 수행한다. 상세 빌드·접속·운영 순서는 [로컬 배포 안내](../docs/deployment.md)(Git 제외), 다른 프로젝트에 적용할 기준은 [공통 개선 가이드](../docs/container-build-deploy-guide.md)를 참조한다. 현재 도구의 서버 빌드와 아직 구현되지 않은 ARM64 사전 빌드 이미지 배포를 구분한다. 문서만 바뀐 경우에는 운영 이미지를 다시 빌드하지 않는다.
+운영 업데이트는 [고정 이미지 + 파일 릴리스 배포](../배포_프로세스.md)를 사용한다. Node·빌드/운영 의존성은 `Containerfile.environment` 이미지로 고정하고, 변경되는 앱 코드·Next.js 빌드 결과는 `file-releases/`에 저장해 읽기 전용으로 연결한다. 일반 코드 배포에는 이미지를 만들지 않으며 기존 Next 빌드 캐시를 재사용한다. 최초 전환·의존성·실행 환경 변경 때만 고정 이미지를 만든다. 설치 조건이 바뀌면 dependency-package.json을 갱신한다. 컴파일·필수 검증·백업·앱 교체는 유지한다. 상세 접속값은 [로컬 배포 안내](../docs/deployment.md)(Git 제외), 일반 개선 기준은 [공통 가이드](../docs/container-build-deploy-guide.md)를 참조한다. `Containerfile`은 최초 설치용으로 남아 있고 `htmlVersion/`은 별도 정적 실행 방식이다.
 
 ## 개발
 

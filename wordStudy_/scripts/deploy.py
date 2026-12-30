@@ -60,20 +60,145 @@ def validate_dependencies(source):
         raise RuntimeError('dependency-package.json 불일치: 의존성 매니페스트를 갱신하세요.')
 
 
-def prepare_context(source, app, context):
-    shutil.copytree(source, context, ignore=shutil.ignore_patterns(
-        '.git', '.env', '.env.*', 'node_modules', '.next', '__pycache__',
-        'deploy-backups', 'compose.deploy.json', '.deploy.lock'))
-    shutil.rmtree(context / 'seed', ignore_errors=True)
-    shutil.copytree(app / 'seed', context / 'seed')
-    return context
+ENVIRONMENT_FILES = ('Containerfile.environment', 'dependency-package.json', 'package-lock.json')
+RUNTIME_FILES = ('.next', 'package.json', 'next.config.mjs', 'server', 'shared', 'drizzle',
+                 'data', 'default-lessons', 'app', 'src', 'public')
+ADMIN_SCRIPTS = ('migrate-personal-lessons.mjs', 'import-news.mjs', 'replace-lessons.mjs')
 
 
-def build_command(source, context, image, revision, base):
-    cache_key = hashlib.sha256((source / 'dependency-package.json').read_bytes() + (source / 'package-lock.json').read_bytes() + base.encode()).hexdigest()[:20]
-    return ['podman', 'build', '--layers', '--build-arg', 'BUILD_CACHE_KEY=' + cache_key,
-            '--build-arg', 'APP_BASE_PATH=' + base,
-            '--label', 'org.opencontainers.image.revision=' + revision, '-t', image, str(context)]
+def environment_key(source):
+    digest = hashlib.sha256(os.uname().machine.encode())
+    for name in ENVIRONMENT_FILES:
+        digest.update(name.encode() + b'\0' + (source / name).read_bytes())
+    return digest.hexdigest()[:24]
+
+
+def image_exists(image):
+    return subprocess.run(['podman', 'image', 'exists', image], check=False).returncode == 0
+
+
+def ensure_environments(source):
+    key = environment_key(source)
+    images, created = {}, []
+    # 소스가 없는 작은 컨텍스트만 사용한다. 일반 코드 배포에서는 build 호출이 없다.
+    with tempfile.TemporaryDirectory(prefix='wordstudy-environment-') as temporary:
+        context = Path(temporary)
+        for name in ENVIRONMENT_FILES:
+            shutil.copy2(source / name, context / name)
+        for target, kind in [('build-environment', 'builder'), ('runtime-environment', 'runtime')]:
+            tag = f'localhost/wordstudy-{kind}:{key}'
+            if not image_exists(tag):
+                run('podman', 'build', '--layers', '-f', str(context / 'Containerfile.environment'),
+                    '--target', target, '--label', 'io.wordstudy.environment=' + key,
+                    '-t', tag, str(context))
+                created.append(kind)
+            metadata = json.loads(run('podman', 'image', 'inspect', tag, capture=True))[0]
+            if metadata.get('Config', {}).get('Labels', {}).get('io.wordstudy.environment') != key:
+                raise RuntimeError('고정 실행 환경 이미지의 식별자가 다릅니다.')
+            images[kind] = metadata['Id']
+    return key, images, created
+
+
+def copy_entry(source, destination):
+    if source.is_dir():
+        shutil.copytree(source, destination)
+    else:
+        shutil.copy2(source, destination)
+
+
+def build_release(source, app, revision, stamp, base, key, builder):
+    releases = app / 'file-releases'
+    releases.mkdir(exist_ok=True)
+    release = releases / f'{revision}-{stamp}'
+    if release.exists():
+        raise RuntimeError('릴리스 경로가 이미 존재합니다.')
+    cache = app / 'build-cache' / (key + '-' + hashlib.sha256(base.encode()).hexdigest()[:12])
+    cache.mkdir(parents=True, exist_ok=True)
+    # 운영 앱에는 영향을 주지 않는 독립된 작업 디렉터리에서 컴파일한다.
+    with tempfile.TemporaryDirectory(prefix='wordstudy-files-') as temporary:
+        workspace = Path(temporary)
+        for name in ('app', 'src', 'server', 'shared', 'drizzle', 'data', 'default-lessons',
+                     'scripts', 'tests', 'public', 'package.json', 'package-lock.json',
+                     'dependency-package.json', 'next.config.mjs', 'postcss.config.mjs', 'tsconfig.json'):
+            if (source / name).exists():
+                copy_entry(source / name, workspace / name)
+        (workspace / 'node_modules').symlink_to('/opt/wordstudy/node_modules')
+        (workspace / '.next').mkdir()
+        (workspace / '.next/cache').mkdir()
+        run('podman', 'run', '--rm', '--user', '0', '--security-opt', 'label=disable',
+            '--network', 'none', '-e', 'APP_BASE_PATH=' + base,
+            '-v', f'{workspace}:/app:rw', '-v', f'{cache}:/app/.next/cache:rw',
+            builder, 'sh', '-ec',
+            'node scripts/dependency-manifest.mjs --check && npm run verify && '
+            'npm run verify:highlight && npm run build')
+        if not (workspace / '.next/BUILD_ID').is_file():
+            raise RuntimeError('Next.js 빌드 산출물이 없습니다.')
+        release.mkdir(mode=0o755)
+        try:
+            for name in RUNTIME_FILES:
+                if (workspace / name).exists():
+                    if name == '.next':
+                        shutil.copytree(workspace / name, release / name,
+                                        ignore=shutil.ignore_patterns('cache'))
+                    else:
+                        copy_entry(workspace / name, release / name)
+            (release / 'scripts').mkdir()
+            for name in ADMIN_SCRIPTS:
+                shutil.copy2(source / 'scripts' / name, release / 'scripts' / name)
+            for name in ('config', 'seed'):
+                (release / name).mkdir()
+            (release / '.next/cache').mkdir()
+            (release / 'node_modules').symlink_to('/opt/wordstudy/node_modules')
+            (release / 'release.json').write_text(json.dumps({'revision': revision, 'environment': key}) + '\n')
+            # 컨테이너의 비특권 node 사용자가 읽을 수 있게 하고 호스트만 수정한다.
+            for entry in [release, *release.rglob('*')]:
+                if not entry.is_symlink():
+                    entry.chmod(0o755 if entry.is_dir() else 0o644)
+        except BaseException:
+            shutil.rmtree(release)
+            raise
+    return release
+
+
+def release_override(app, release, image, environment, revision):
+    return {'services': {'app': {
+        'image': image, 'environment': environment,
+        'labels': {'org.opencontainers.image.revision': revision,
+                   'io.wordstudy.deployment': 'files'},
+        'volumes': [
+            {'type': 'bind', 'source': str(release), 'target': '/app', 'read_only': True},
+            {'type': 'bind', 'source': str(app / 'config'), 'target': '/app/config', 'read_only': True},
+            {'type': 'bind', 'source': str(app / 'seed'), 'target': '/app/seed', 'read_only': True},
+        ],
+        'tmpfs': ['/app/.next/cache:uid=1000,gid=1000,mode=0755'],
+    }}}
+
+
+def verify_release(app, release, image, base):
+    # DB에 연결하거나 초기화하지 않고 비특권/읽기 전용 환경의 준비 상태를 검사한다.
+    run('podman', 'run', '--rm', '--network', 'none', '--security-opt', 'label=disable',
+        '-e', 'APP_BASE_PATH=' + base, '-v', f'{release}:/app:ro',
+        '-v', f'{app / "config"}:/app/config:ro', '-v', f'{app / "seed"}:/app/seed:ro',
+        '--tmpfs', '/app/.next/cache:uid=1000,gid=1000,mode=0755',
+        image, 'node', '--experimental-transform-types', '--input-type=module', '-e',
+        "import next from 'next'; import fs from 'node:fs'; "
+        "await import('./server/initialize.ts'); "
+        "fs.writeFileSync('.next/cache/readiness', 'ok'); "
+        "let readonly=false; try { fs.writeFileSync('.write-probe','test'); } "
+        "catch(e) { readonly=e.code==='EROFS'||e.code==='EACCES'; } "
+        "if(!readonly) throw new Error('release must be read-only'); "
+        "const app=next({dev:false}); await app.prepare(); await app.close(); "
+        "console.log('PASS: fixed runtime + read-only release + writable cache');")
+
+
+def previous_override(previous, old_override):
+    if old_override is not None:
+        override = json.loads(old_override)
+        # 이전 파일 릴리스의 마운트/라벨/캐시 설정까지 그대로 복구한다.
+        override['services']['app']['image'] = previous['Image']
+        return override
+    return {'services': {'app': {'image': previous['Image'], 'environment':
+            dict(item.split('=', 1) for item in previous['Config']['Env'] if '=' in item)}}}
 
 
 def deploy(args):
@@ -82,7 +207,7 @@ def deploy(args):
     source = Path(__file__).resolve().parents[1]
     if app == source or app in source.parents:
         raise RuntimeError('배포 소스는 기존 앱 디렉터리 밖의 별도 릴리스에 두세요.')
-    for name in ('.env', 'compose.yaml', 'config', 'seed'):
+    for name in ('.env', 'compose.yaml', 'compose.sh', 'config', 'seed'):
         if not (app / name).exists():
             raise RuntimeError(f'기존 운영 파일/디렉터리 누락: {name}')
     if not args.db_compatible:
@@ -106,7 +231,6 @@ def deploy_locked(args, app, source):
         raise RuntimeError('공개 HTTPS 상태 API를 --public-health로 지정하세요.')
     wait_health(urls, 1)
     stamp = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
-    image = f'localhost/wordstudy-release:{args.revision}-{stamp}'
     backup = app / 'deploy-backups' / f'{args.revision}-{stamp}'
     backup.mkdir(parents=True)
     active = app / 'compose.deploy.json'
@@ -124,35 +248,47 @@ def deploy_locked(args, app, source):
         for name in ('.env', 'compose.yaml', 'config', 'seed'):
             archive.add(app / name, arcname=name)
     # 시작 시 마이그레이션을 누락시키지 않도록 기존 SQL의 보존을 검사한다.
-    for old in (app / 'drizzle').rglob('*.sql'):
-        candidate = source / 'drizzle' / old.relative_to(app / 'drizzle')
+    running_root = next((Path(mount['Source']) for mount in previous.get('Mounts', [])
+                         if mount.get('Destination') == '/app'), app)
+    for old in (running_root / 'drizzle').rglob('*.sql'):
+        candidate = source / 'drizzle' / old.relative_to(running_root / 'drizzle')
         if not candidate.is_file() or old.read_bytes() != candidate.read_bytes():
             raise RuntimeError('기존 마이그레이션 파일 변경/누락: 배포 중단')
     backup_seconds = round(time.monotonic() - backup_start, 2)
     build_start = time.monotonic()
-    # 입력 소스를 수정하지 않고 운영 seed를 임시 빌드 컨텍스트에 복사한다.
-    with tempfile.TemporaryDirectory(prefix='wordstudy-build-') as temporary:
-        context = prepare_context(source, app, Path(temporary) / 'source')
-        run(*build_command(source, context, image, args.revision, base))
+    key, images, created = ensure_environments(source)
+    environment_seconds = round(time.monotonic() - build_start, 2)
+    build_start = time.monotonic()
+    release = build_release(source, app, args.revision, stamp, base, key, images['builder'])
     build_seconds = round(time.monotonic() - build_start, 2)
-    print(f'백업 {backup_seconds}초 · 이미지 빌드 {build_seconds}초', flush=True)
-    compose = ['podman', 'compose', '-p', 'wordstudy', '-f', str(app / 'compose.yaml'), '-f', str(active)]
+    image = images['runtime']
+    readiness_start = time.monotonic()
+    verify_release(app, release, image, base)
+    readiness_seconds = round(time.monotonic() - readiness_start, 2)
+    print(f'백업 {backup_seconds}초 · 고정 환경 {environment_seconds}초 · 파일 빌드 {build_seconds}초', flush=True)
+    compose = ['sh', './compose.sh']
     def replace_app(override):
         atomic_json(active, override)
         run(*compose, 'up', '-d', '--no-deps', '--no-build', '--force-recreate', 'app', cwd=app)
-    override = {'services': {'app': {'image': image, 'environment': environment}}}
+    override = release_override(app, release, image, environment, args.revision)
     switch_start = time.monotonic()
     try:
         replace_app(override)
         wait_health(urls)
         if inspect('wordstudy-db')['Id'] != db_before:
             raise RuntimeError('DB 컨테이너 식별자가 변경되었습니다.')
-        if inspect('wordStudy_')['Image'] != inspect_image(image):
+        running = inspect('wordStudy_')
+        if running['Image'] != inspect_image(image):
             raise RuntimeError('실행 이미지가 배포 이미지와 다릅니다.')
+        if running['Config'].get('Labels', {}).get('org.opencontainers.image.revision') != args.revision:
+            raise RuntimeError('실행 릴리스의 커밋이 다릅니다.')
+        if not any(mount.get('Destination') == '/app' and mount.get('Source') == str(release)
+                   and mount.get('RW') is False for mount in running.get('Mounts', [])):
+            raise RuntimeError('실행 릴리스의 읽기 전용 마운트가 다릅니다.')
     except BaseException:
         # DB는 복구하지 않는다. 새 스키마와 이전 앱의 호환성이 전제다.
         try:
-            rollback = {'services': {'app': {'image': previous['Image'], 'environment': environment}}}
+            rollback = previous_override(previous, old_override)
             replace_app(rollback)
             wait_health(urls)
             if old_override is not None:
@@ -165,8 +301,17 @@ def deploy_locked(args, app, source):
             print('이전 앱 복구 실패: 백업과 컨테이너 로그를 확인하세요. DB 자동 복원은 하지 않았습니다.', file=sys.stderr)
             raise
         raise
-    atomic_json(backup / 'result.json', {'revision': args.revision, 'image': image, 'previous_image': previous['Image'], 'status': 'healthy', 'backup_seconds': backup_seconds, 'build_seconds': build_seconds, 'switch_seconds': round(time.monotonic() - switch_start, 2)})
-    print(f'배포 완료: {image}\n백업: {backup}')
+    atomic_json(backup / 'result.json', {
+        'revision': args.revision, 'image': image, 'previous_image': previous['Image'],
+        'status': 'healthy', 'deployment': 'files', 'release': str(release),
+        'environment_key': key, 'images_created': created,
+        'environment_seconds': environment_seconds, 'readiness_seconds': readiness_seconds,
+        'backup_seconds': backup_seconds, 'build_seconds': build_seconds,
+        'switch_seconds': round(time.monotonic() - switch_start, 2),
+    })
+    created_display = created or '없음 (기존 이미지 재사용)'
+    print(f'배포 완료: {image}\n파일 릴리스: {release}\n이미지 생성: {created_display}\n백업: {backup}')
+
 
 
 def inspect_image(image):

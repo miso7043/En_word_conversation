@@ -1,0 +1,20 @@
+# 앱 소스를 포함하지 않는다. 이 파일·의존성·잠금 파일 변경 시에만 다시 만든다.
+FROM docker.io/library/node:24-bookworm-slim AS build-environment
+WORKDIR /opt/wordstudy
+COPY dependency-package.json package.json
+COPY package-lock.json ./
+RUN --mount=type=cache,id=wordstudy-npm-node24,target=/root/.npm,sharing=locked npm ci --no-audit --no-fund
+WORKDIR /app
+ENV NEXT_TELEMETRY_DISABLED=1
+
+FROM build-environment AS production-dependencies
+WORKDIR /opt/wordstudy
+RUN npm prune --omit=dev --no-audit --no-fund
+
+FROM docker.io/library/node:24-bookworm-slim AS runtime-environment
+COPY --from=production-dependencies /opt/wordstudy/node_modules /opt/wordstudy/node_modules
+WORKDIR /app
+ENV NODE_ENV=production PORT=43871 NEXT_TELEMETRY_DISABLED=1
+USER node
+EXPOSE 43871
+CMD ["node", "--experimental-transform-types", "server/index.ts"]
