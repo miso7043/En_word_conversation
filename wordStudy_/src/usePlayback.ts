@@ -26,6 +26,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   settings.current = options.settings;
   const repeats = useRef(0);
   const manualSentence = useRef(false);
+  const repeatedHeard = useRef(new Set<number>());
   const sentenceHeard = useRef(options.onSentenceHeard);
   sentenceHeard.current = options.onSentenceHeard;
   const synth = typeof window === 'undefined' ? undefined : window.speechSynthesis;
@@ -151,7 +152,12 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
   }
 
   function finishLine(index: number, assignments: typeof cast) {
-    sentenceHeard.current?.(index, manualSentence.current || loopTarget.current !== null || conversationTarget.current !== null ? 'single' : 'continuous');
+    const repeating = loopTarget.current !== null || conversationTarget.current !== null;
+    // 완료 시 학습 회차가 초기화되어도 같은 반복의 재청취를 다음 회차에 넣지 않는다.
+    if (repeating ? !repeatedHeard.current.has(index) : repeats.current === 0) {
+      if (repeating) repeatedHeard.current.add(index);
+      sentenceHeard.current?.(index, manualSentence.current || repeating ? 'single' : 'continuous');
+    }
     manualSentence.current = false;
     const step = repeatStep(index, loopTarget.current, conversationTarget.current);
     if (step) {
@@ -330,6 +336,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
       return;
     }
     if (!flat[index] || !checkVoices()) return;
+    if (loopTarget.current === null && conversationTarget.current === null) repeatedHeard.current.clear();
     clearConversationRepeat();
     loopTarget.current = index;
     setLoopLine(index);
@@ -349,6 +356,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     const dialogue = lesson.conversations[group];
     if (!dialogue?.lines.length || !checkVoices()) return;
     const startIndex = lesson.conversations.slice(0, group).reduce((sum, item) => sum + item.lines.length, 0);
+    if (loopTarget.current === null && conversationTarget.current === null) repeatedHeard.current.clear();
     clearLineRepeat();
     conversationTarget.current = { group, start: startIndex, end: startIndex + dialogue.lines.length };
     setLoopConversation(group);

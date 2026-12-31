@@ -523,3 +523,35 @@ for (const action of ['stop','pause','move']) {
  else {assert.equal(spoken.length,count);assert.equal(player.mode,action==='stop'?'idle':'paused');}
 }
 console.log('PASS: 이동 직후 활성 발화 취소/중단/합성/네트워크 오류 재현·반복 유지·최대 5번 재시도·지속 오류 반복 위치 보존·정지/일시정지/추가 이동 취소·실패 발화 집계 제외');
+
+// 회차 완료 직후에도 같은 반복 재생이 다음 회차의 체크를 만들지 않는다.
+const savedConversations = lesson.conversations;
+lesson.conversations = [
+ {lines:[{speaker:'A',text:'One.'},{speaker:'B',text:'Two.'}]},
+ {lines:[{speaker:'A',text:'Three.'},{speaker:'B',text:'Four.'}]},
+];
+for (const repeatMode of ['line','conversation','automatic']) {
+ const coverageState=emptyLearningState();let eventSequence=0;
+ const target={kind:'dialogue',id:'repeat-completion',version:'1',sentenceCount:4};
+ const heard=(index,method)=>hearSentence(coverageState,target,index,method,()=>`repeat-${++eventSequence}`,()=>new Date().toISOString());
+ for(let index=0;index<3;index++)heard(index,'continuous');
+ descriptionCase({settings:{repeat:repeatMode==='automatic'?3:1,role:''},onSentenceHeard:heard});
+ if(repeatMode==='line')player.toggleLineRepeat(3);
+ else if(repeatMode==='conversation')player.toggleConversationRepeat(1);
+ else player.playLine(3);
+ render();flush();
+ const finishes=repeatMode==='conversation'?8:3;
+ for(let i=0;i<finishes;i++){spoken.at(-1).onend();render();flush();}
+ assert.equal(coverageState.pending.length,1,`${repeatMode}: 완료는 한 번만 집계`);
+ assert.deepEqual(coverageState.coverage,{},`${repeatMode}: 같은 반복으로 다음 회차 체크 금지`);
+ if(repeatMode!=='automatic'){
+  player.toggle();render();player.toggle();render();flush();spoken.at(-1).onend();render();flush();
+  assert.deepEqual(coverageState.coverage,{},`${repeatMode}: 일시정지 재개 후에도 중복 체크 금지`);
+ }
+ player.stop();render();player.playLine(0);render();flush();
+ spoken.at(-1).onend();render();flush();
+ assert.equal(Object.values(coverageState.coverage)[0].heard[0],0,'새 재생은 다음 회차에 정상 집계');
+ player.stop();render();
+}
+lesson.conversations=savedConversations;
+console.log('PASS: 마지막 문장·대화·설정 반복 완료 후 다음 회차 중복 체크 방지·재개 유지·새 재생 집계');
