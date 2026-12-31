@@ -9,7 +9,6 @@ from pathlib import Path
 import shutil
 import subprocess
 import sys
-import tarfile
 import time
 import tempfile
 import urllib.request
@@ -99,6 +98,39 @@ def ensure_environments(source):
     return key, images, created
 
 
+def build_command(full_verify):
+    checks = 'npm run verify && npm run verify:highlight && npm run verify:dashboard && ' if full_verify else ''
+    return 'node scripts/dependency-manifest.mjs --check && ' + checks + 'npm run build'
+
+
+def next_deployment_number(app):
+    # 새 정책 도입 이후 성공한 배포만 센다. 실패·재시도는 주기를 소비하지 않는다.
+    numbers = [0]
+    for path in (app / 'deploy-records').glob('*/result.json'):
+        number = json.loads(path.read_text())['deployment_number']
+        if type(number) is not int or number < 1:
+            raise RuntimeError('배포 순번 기록이 올바르지 않습니다.')
+        numbers.append(number)
+    return max(numbers) + 1
+
+
+def preservation_snapshot(app):
+    files = {}
+    for name in ('.env', 'compose.yaml', 'config', 'seed'):
+        path = app / name
+        for entry in ([path] if path.is_file() else sorted(path.rglob('*'))):
+            if entry.is_file():
+                files[str(entry.relative_to(app))] = hashlib.sha256(entry.read_bytes()).hexdigest()
+    database = inspect('wordstudy-db')
+    command = ['podman', 'exec', 'wordstudy-db', 'psql', '-U', 'wordstudy', '-d', 'wordstudy', '-At', '-c']
+    queries = run(*command, "SELECT format('SELECT %L, count(*) FROM %I.%I;', "
+                  "schemaname||'.'||tablename, schemaname, tablename) FROM pg_tables "
+                  "WHERE schemaname='public' ORDER BY tablename;", capture=True)
+    counts = run(*command, queries, capture=True)
+    return {'files': files, 'database_id': database['Id'],
+            'database_mounts': database.get('Mounts', []), 'table_counts': counts}
+
+
 def copy_entry(source, destination):
     if source.is_dir():
         shutil.copytree(source, destination)
@@ -106,7 +138,7 @@ def copy_entry(source, destination):
         shutil.copy2(source, destination)
 
 
-def build_release(source, app, revision, stamp, base, key, builder):
+def build_release(source, app, revision, stamp, base, key, builder, full_verify=True):
     releases = app / 'file-releases'
     releases.mkdir(exist_ok=True)
     release = releases / f'{revision}-{stamp}'
@@ -129,8 +161,7 @@ def build_release(source, app, revision, stamp, base, key, builder):
             '--network', 'none', '-e', 'APP_BASE_PATH=' + base,
             '-v', f'{workspace}:/app:rw', '-v', f'{cache}:/app/.next/cache:rw',
             builder, 'sh', '-ec',
-            'node scripts/dependency-manifest.mjs --check && npm run verify && '
-            'npm run verify:highlight && npm run build')
+            build_command(full_verify))
         if not (workspace / '.next/BUILD_ID').is_file():
             raise RuntimeError('Next.js 빌드 산출물이 없습니다.')
         release.mkdir(mode=0o755)
@@ -232,22 +263,19 @@ def deploy_locked(args, app, source):
         raise RuntimeError('공개 HTTPS 상태 API를 --public-health로 지정하세요.')
     wait_health(urls, 1)
     stamp = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
-    backup = app / 'deploy-backups' / f'{args.revision}-{stamp}'
-    backup.mkdir(parents=True)
+    deployment_number = next_deployment_number(app)
+    full_verify = deployment_number % 5 == 0
+    print(f'배포 {deployment_number}회차 · 상세 검증: {full_verify} · 데이터 백업: 생략', flush=True)
+    record = app / 'deploy-records' / f'{args.revision}-{stamp}'
+    record.mkdir(parents=True)
     active = app / 'compose.deploy.json'
     old_override = active.read_bytes() if active.exists() else None
     if old_override is not None:
-        (backup / active.name).write_bytes(old_override)
-    (backup / 'previous-image.txt').write_text(previous['Image'] + '\n')
+        (record / active.name).write_bytes(old_override)
+    (record / 'previous-image.txt').write_text(previous['Image'] + '\n')
     run('podman', 'tag', previous['Image'], f'localhost/wordstudy-rollback:{stamp}')
-    backup_start = time.monotonic()
-    with (backup / 'database.dump').open('wb') as output:
-        subprocess.run(['podman', 'exec', 'wordstudy-db', 'pg_dump', '-U', 'wordstudy', '-d', 'wordstudy', '-Fc'], stdout=output, check=True)
-    with (backup / 'database.dump').open('rb') as data:
-        subprocess.run(['podman', 'exec', '-i', 'wordstudy-db', 'pg_restore', '--list'], stdin=data, stdout=subprocess.DEVNULL, check=True)
-    with tarfile.open(backup / 'settings.tar.gz', 'w:gz') as archive:
-        for name in ('.env', 'compose.yaml', 'config', 'seed'):
-            archive.add(app / name, arcname=name)
+    preservation_start = time.monotonic()
+    before = preservation_snapshot(app) if full_verify else None
     # 시작 시 마이그레이션을 누락시키지 않도록 기존 SQL의 보존을 검사한다.
     running_root = next((Path(mount['Source']) for mount in previous.get('Mounts', [])
                          if mount.get('Destination') == '/app'), app)
@@ -255,18 +283,19 @@ def deploy_locked(args, app, source):
         candidate = source / 'drizzle' / old.relative_to(running_root / 'drizzle')
         if not candidate.is_file() or old.read_bytes() != candidate.read_bytes():
             raise RuntimeError('기존 마이그레이션 파일 변경/누락: 배포 중단')
-    backup_seconds = round(time.monotonic() - backup_start, 2)
+    preservation_seconds = round(time.monotonic() - preservation_start, 2)
     build_start = time.monotonic()
     key, images, created = ensure_environments(source)
     environment_seconds = round(time.monotonic() - build_start, 2)
     build_start = time.monotonic()
-    release = build_release(source, app, args.revision, stamp, base, key, images['builder'])
+    release = build_release(source, app, args.revision, stamp, base, key, images['builder'], full_verify=full_verify)
     build_seconds = round(time.monotonic() - build_start, 2)
     image = images['runtime']
     readiness_start = time.monotonic()
-    verify_release(app, release, image, base)
+    if full_verify:
+        verify_release(app, release, image, base)
     readiness_seconds = round(time.monotonic() - readiness_start, 2)
-    print(f'백업 {backup_seconds}초 · 고정 환경 {environment_seconds}초 · 파일 빌드 {build_seconds}초', flush=True)
+    print(f'고정 환경 {environment_seconds}초 · 파일 빌드 {build_seconds}초', flush=True)
     compose = ['sh', './compose.sh']
     def replace_app(override):
         atomic_json(active, override)
@@ -286,6 +315,8 @@ def deploy_locked(args, app, source):
         if not any(mount.get('Destination') == '/app' and mount.get('Source') == str(release)
                    and mount.get('RW') is False for mount in running.get('Mounts', [])):
             raise RuntimeError('실행 릴리스의 읽기 전용 마운트가 다릅니다.')
+        if full_verify and preservation_snapshot(app) != before:
+            raise RuntimeError('설정·학습 원본 또는 DB 보존 검사 불일치')
     except BaseException:
         # DB는 복구하지 않는다. 새 스키마와 이전 앱의 호환성이 전제다.
         try:
@@ -299,19 +330,20 @@ def deploy_locked(args, app, source):
                 atomic_json(active, rollback)
             print('배포 실패: 이전 이미지 복구와 상태 확인 완료', file=sys.stderr)
         except BaseException:
-            print('이전 앱 복구 실패: 백업과 컨테이너 로그를 확인하세요. DB 자동 복원은 하지 않았습니다.', file=sys.stderr)
+            print('이전 앱 복구 실패: 배포 기록과 컨테이너 로그를 확인하세요. DB 자동 복원은 하지 않았습니다.', file=sys.stderr)
             raise
         raise
-    atomic_json(backup / 'result.json', {
+    atomic_json(record / 'result.json', {
+        'deployment_number': deployment_number, 'full_verification': full_verify, 'data_backup': False,
         'revision': args.revision, 'image': image, 'previous_image': previous['Image'],
         'status': 'healthy', 'deployment': 'files', 'release': str(release),
         'environment_key': key, 'images_created': created,
         'environment_seconds': environment_seconds, 'readiness_seconds': readiness_seconds,
-        'backup_seconds': backup_seconds, 'build_seconds': build_seconds,
+        'preservation_seconds': preservation_seconds, 'build_seconds': build_seconds,
         'switch_seconds': round(time.monotonic() - switch_start, 2),
     })
     created_display = created or '없음 (기존 이미지 재사용)'
-    print(f'배포 완료: {image}\n파일 릴리스: {release}\n이미지 생성: {created_display}\n백업: {backup}')
+    print(f'배포 완료: {image}\n파일 릴리스: {release}\n이미지 생성: {created_display}\n배포 기록: {record}')
 
 
 

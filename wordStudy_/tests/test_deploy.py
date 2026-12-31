@@ -54,6 +54,7 @@ class DeploymentTest(unittest.TestCase):
             ('ensure_environments', Mock(return_value=('key', {'builder': 'sha256:builder', 'runtime': 'sha256:runtime'}, []))),
             ('build_release', Mock(return_value=self.release)),
             ('verify_release', Mock()),
+            ('preservation_snapshot', Mock(return_value={'fixture': 'same'})),
         ):
             context = patch.object(m, name, replacement)
             context.start()
@@ -77,7 +78,7 @@ class DeploymentTest(unittest.TestCase):
         self.assertTrue(any(command[:2] == ('sh', './compose.sh') and '--no-deps' in command and command[-1] == 'app' for command in commands))
         self.assertFalse(any('down' in command or 'build' in command for command in commands))
         self.assertEqual((self.app / 'compose.deploy.json').stat().st_mode & 0o777, 0o600)
-        result = json.loads(next((self.app / 'deploy-backups').glob('*/result.json')).read_text())
+        result = json.loads(next((self.app / 'deploy-records').glob('*/result.json')).read_text())
         self.assertEqual(result['images_created'], [])
         self.assertEqual(result['release'], str(self.release))
 
@@ -97,19 +98,58 @@ class DeploymentTest(unittest.TestCase):
         self.assertFalse((self.app / 'compose.deploy.json').exists())
         self.assertFalse(any('up' in call.args for call in m.run.call_args_list))
 
+    def seed_four_deployments(self):
+        record = self.app / 'deploy-records/prior'
+        record.mkdir(parents=True)
+        (record / 'result.json').write_text(json.dumps({'deployment_number': 4}))
+
     def test_runtime_readiness_failure_keeps_previous_app(self):
+        self.seed_four_deployments()
         m.verify_release.side_effect = RuntimeError('readiness failed')
         with self.assertRaisesRegex(RuntimeError, 'readiness failed'):
             m.deploy(self.args)
         self.assertFalse((self.app / 'compose.deploy.json').exists())
         self.assertFalse(any('up' in call.args for call in m.run.call_args_list))
 
-    def test_backup_failure_does_not_build_or_replace_app(self):
-        m.subprocess.run.side_effect = RuntimeError('backup failed')
-        with self.assertRaisesRegex(RuntimeError, 'backup failed'):
+    def test_no_data_backup_and_normal_deployment_skips_full_checks(self):
+        m.deploy(self.args)
+        m.subprocess.run.assert_not_called()
+        m.verify_release.assert_not_called()
+        m.preservation_snapshot.assert_not_called()
+        self.assertFalse(m.build_release.call_args.kwargs['full_verify'])
+        record = next((self.app / 'deploy-records').glob('*/result.json'))
+        result = json.loads(record.read_text())
+        self.assertEqual(result['deployment_number'], 1)
+        self.assertFalse(result['data_backup'])
+        self.assertFalse(result['full_verification'])
+        self.assertFalse(list(self.app.rglob('database.dump')))
+        self.assertFalse(list(self.app.rglob('settings.tar.gz')))
+
+    def test_fifth_and_tenth_successful_deployments_run_full_checks(self):
+        for number in range(1, 11):
+            self.args.revision = f'revision-{number}'
+            self.running['Config']['Labels']['org.opencontainers.image.revision'] = self.args.revision
+            self.app_inspections = 0
             m.deploy(self.args)
-        self.assertFalse((self.app / 'compose.deploy.json').exists())
-        m.ensure_environments.assert_not_called()
+            self.assertEqual(m.build_release.call_args.kwargs['full_verify'], number % 5 == 0)
+            self.assertEqual(m.verify_release.call_count, number // 5)
+            self.assertEqual(m.preservation_snapshot.call_count, (number // 5) * 2)
+        m.subprocess.run.assert_not_called()
+
+    def test_failed_fifth_verification_rolls_back_and_keeps_number(self):
+        self.seed_four_deployments()
+        m.preservation_snapshot.side_effect = [{'fixture': 'before'}, {'fixture': 'after'}]
+        with self.assertRaisesRegex(RuntimeError, '보존 검사'):
+            m.deploy(self.args)
+        self.assertEqual(m.next_deployment_number(self.app), 5)
+        self.assertIn('sha256:previous', (self.app / 'compose.deploy.json').read_text())
+
+    def test_corrupt_sequence_does_not_reset_cadence(self):
+        self.seed_four_deployments()
+        record = self.app / 'deploy-records/prior/result.json'
+        record.write_text('{invalid')
+        with self.assertRaises(json.JSONDecodeError):
+            m.deploy(self.args)
         m.build_release.assert_not_called()
 
     def test_failed_rollback_reports_error(self):
@@ -285,6 +325,32 @@ class FileReleaseTest(unittest.TestCase):
                 with self.assertRaisesRegex(RuntimeError, 'compile failed'):
                     m.build_release(source, app, 'abc123', 'stamp', '', 'key', 'builder')
             self.assertEqual(list((app / 'file-releases').iterdir()), [])
+
+
+
+class VerificationPolicyTest(unittest.TestCase):
+    def test_compile_always_runs_but_regressions_only_on_full_verification(self):
+        normal = m.build_command(False)
+        full = m.build_command(True)
+        for command in (normal, full):
+            self.assertIn('dependency-manifest.mjs --check', command)
+            self.assertTrue(command.endswith('npm run build'))
+        self.assertNotIn('npm run verify', normal)
+        for check in ('npm run verify &&', 'npm run verify:highlight', 'npm run verify:dashboard'):
+            self.assertIn(check, full)
+
+    def test_preservation_snapshot_detects_files_counts_and_db_mounts(self):
+        with TemporaryDirectory() as temporary:
+            app = Path(temporary)
+            (app / 'seed').mkdir()
+            (app / 'seed/fixture.json').write_text('original')
+            database = {'Id': 'db', 'Mounts': [{'Name': 'volume'}]}
+            with patch.object(m, 'inspect', return_value=database), patch.object(m, 'run', side_effect=['query', 'table|1'] * 3):
+                first = m.preservation_snapshot(app)
+                (app / 'seed/fixture.json').write_text('changed')
+                self.assertNotEqual(first, m.preservation_snapshot(app))
+                database['Mounts'] = [{'Name': 'other-volume'}]
+                self.assertNotEqual(first['database_mounts'], m.preservation_snapshot(app)['database_mounts'])
 
 
 if __name__ == '__main__':
