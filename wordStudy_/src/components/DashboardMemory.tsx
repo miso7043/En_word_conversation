@@ -19,7 +19,7 @@ export function DashboardMemory({kind,materials,ready,error,retry,learning}:{
  const remembered=(id:string)=>!!memory(id)?.memorized;
  const ordered=orderMemoryGroups(materials,count,last,remembered);
  const unlearned=ordered.filter(m=>count(m.id)===0);
- const older=materials.filter(m=>!remembered(m.id)).sort((a,b)=>Number(count(a.id)>0)-Number(count(b.id)>0)||(last(a.id)??'').localeCompare(last(b.id)??''));
+ const older=materials.filter(m=>count(m.id)>0&&!remembered(m.id)).sort((a,b)=>(last(a.id)??'').localeCompare(last(b.id)??''));
  const allRemembered=materials.filter(m=>remembered(m.id));
  const scheduled=allRemembered.filter(m=>visibleReview(memory(m.id)!)).sort((a,b)=>(memory(a.id)?.nextReviewAt??'').localeCompare(memory(b.id)?.nextReviewAt??'')||count(a.id)-count(b.id));
  const overdue=allRemembered.filter(m=>memory(m.id)?.nextReviewAt&&Date.parse(memory(m.id)!.nextReviewAt!)<=Date.now());
@@ -41,7 +41,7 @@ export function DashboardMemory({kind,materials,ready,error,retry,learning}:{
   <h2 className="text-xl font-bold mt-6">학습과 복습</h2>
   {failure&&<p role="alert">{failure}</p>}
   <div className="dashboard-summary"><p>미학습 {unlearned.length}개</p><p>기억 중 {allRemembered.length}개</p><p>재확인 예정 {allRemembered.length-overdue.length}개</p><p>기한 경과 {overdue.length}개</p></div>
-  {list('미학습',unlearned)}{list('기억하지 못한 자료 · 오래된 학습순',older)}
+  {list('미학습',unlearned)}{list('학습 · 기억하지 못한 자료',older)}
   {hiddenToday>0&&<p className="mt-4 text-sm" role="status">오늘 기억 확인을 마친 자료 {hiddenToday}개는 오늘 재확인 목록에서 제외됩니다.</p>}
   {list('기억 재확인 · 빠른 예정일순',scheduled,true)}
  </section>;
