@@ -258,3 +258,18 @@ for (const [text, phrase, expected] of [
   ['Another book fell.', 'a book', []],
 ]) assert.deepEqual(highlighted(text, phrase), expected, `${phrase}: ${text}`);
 console.log('PASS: a/an 양방향 교체·수식어 삽입·동사 변화·대소문자·관사 및 문장 경계 오탐 방지');
+
+const contributionPattern = 'make a contribution to';
+for (const [text, expected] of [
+  ['The goalkeeper. He made a huge contribution to our victory.', ['made a huge contribution to']],
+  ['Yes, even small actions can make a positive contribution to a cleaner planet.', ['make a positive contribution to']],
+  ['Dr. Lee made a substantial contribution to the data analysis.', ['made a substantial contribution to']],
+  ['True, but she’s already made a valuable contribution to the team.', ['made a valuable contribution to']],
+  ['We make a contribution to the project.', ['make a contribution to']],
+  ['We make a positive. Contribution to the project matters.', []],
+  ['We make a positive, contribution to the project.', []],
+  ['We make a positive contribution. To the project we go.', []],
+  ['We make a positive decision about a contribution to the project.', []],
+  ['We make a positive contribution for the project.', []],
+]) assert.deepEqual(highlighted(text, contributionPattern), expected, text);
+console.log('PASS: contribution 수식어·동사 변화·원문 보존·문장 경계 및 다른 구문 오탐 방지');

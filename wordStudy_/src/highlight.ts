@@ -55,7 +55,8 @@ const nounStops = new Set([...conjunctions, ...[...prepositions].filter(word => 
 // 숙어의 핵심 단어 앞에 들어가는 관사·정도 표현·흔한 수식어만 허용한다.
 const modifiers = new Set([...determiners, 'total', 'real', 'huge', 'tough', 'extra', 'additional',
   'great', 'enormous', 'immense', 'intense', 'severe', 'serious', 'strong', 'heavy', 'constant',
-  'considerable', 'significant', 'tremendous', 'unexpected', 'sudden', 'major', 'minor',
+  'considerable', 'significant', 'substantial', 'valuable', 'positive',
+  'tremendous', 'unexpected', 'sudden', 'major', 'minor',
   'big', 'small', 'little', 'much', 'more', 'less', 'many', 'very', 'really', 'extremely', 'so', 'too']);
 const modifierPhrases = ['a lot of', 'lots of', 'a great deal of', 'a good deal of',
   'a bit of', 'a little bit of', 'plenty of', 'a large amount of', 'a great amount of']
