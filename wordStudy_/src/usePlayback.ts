@@ -9,6 +9,17 @@ import { useIntroduction } from './playback/useIntroduction';
 
 const maxLineSpeechRetries = 5;
 
+function scrollPlaybackTargetIntoView(target: HTMLElement | null) {
+  if (!target) return;
+  const bounds = target.getBoundingClientRect();
+  const margin = window.innerHeight * 0.05;
+  if (bounds.top >= margin && bounds.bottom <= window.innerHeight - margin) return;
+  target.scrollIntoView({
+    block: 'center',
+    behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+  });
+}
+
 export function usePlayback(lesson: Lesson, save: (position: number) => void,
   options: { autoPlay?: boolean; onComplete?: () => void; onSentenceHeard?: (index: number, method: 'single' | 'continuous') => void; settings?: Settings } = {}) {
   const settings = useRef(options.settings);
@@ -50,8 +61,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
     if (!options.autoPlay || autoStarted.current || !voices.length || !flat.length) return;
     autoStarted.current = true;
     const line = document.getElementById(settings.current?.readDescription !== false && (title || description) ? 'lesson-title' : 'line-0');
-    line?.scrollIntoView({ block: 'center',
-      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    scrollPlaybackTargetIntoView(line);
     // Wait until the viewport has settled, then leave a quiet gap before speech.
     let previousTop = line?.getBoundingClientRect().top;
     let stableSince = performance.now();
@@ -107,10 +117,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
 
   useEffect(() => {
     if (mode !== 'playing') return;
-    document.getElementById(introPhase ? 'lesson-title' : `line-${position}`)?.scrollIntoView({
-      block: 'center',
-      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
-    });
+    scrollPlaybackTargetIntoView(document.getElementById(introPhase ? 'lesson-title' : `line-${position}`));
   }, [mode, position, introPhase]);
 
   function changeMode(next: Mode) {
