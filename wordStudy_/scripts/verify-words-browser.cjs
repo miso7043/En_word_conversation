@@ -22,7 +22,7 @@ async function main() {
   const css = await postcss([tailwind({ base: project })]).process(fs.readFileSync(path.join(project, 'src/style.css'), 'utf8'), { from: path.join(project, 'src/style.css') });
   fs.writeFileSync(path.join(output, 'style.css'), css.css);
   fs.writeFileSync(path.join(output, 'index.html'), '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><div id="root"></div><pre id="result">RUNNING</pre><script src="bundle.js"></script>');
-  for (const [name, size] of [['desktop', '1280,900'], ['mobile', '390,844']]) {
+  for (const [name, size] of [['desktop', '1280,900'], ['tablet', '820,1180'], ['mobile', '390,844']]) {
     const result = spawnSync(process.env.CHROME_PATH || '/opt/google/chrome/chrome', [
       '--headless', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage',
       `--user-data-dir=${path.join(output, name)}`, `--window-size=${size}`,

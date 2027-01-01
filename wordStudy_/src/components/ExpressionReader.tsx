@@ -121,7 +121,7 @@ export function ExpressionReader({ initialTopics, user, learning, settings, chan
         </section>)}</div>
       </article></Fragment>;
     })}
-    <section aria-label="영어 표현 재생 제어" className="verb-player mt-4"><div className="flex flex-wrap items-center gap-3">
+    <section aria-label="Natural English 재생 제어" className="verb-player mt-4"><div className="flex flex-wrap items-center gap-3">
       <button className="control border border-edge" disabled={!speech.length} onClick={playback.playAll}>{playback.scope === 'all' && playback.state !== 'stopped' ? playback.state === 'paused' ? '주제 이어 듣기' : '주제 일시정지' : '주제 전체 재생'}</button>
       {playback.scope !== 'all' && playback.state !== 'stopped' && <button className="control border border-edge" onClick={playback.toggle}>{playback.state === 'paused' ? '이어 듣기' : '일시정지'}</button>}
       <button className="control border border-edge" disabled={playback.state === 'stopped'} onClick={playback.stop}>정지</button>

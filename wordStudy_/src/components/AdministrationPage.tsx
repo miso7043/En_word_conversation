@@ -1,5 +1,5 @@
 import { LessonCategorySelect } from './LessonCategorySelect';
-import { lessonCategories, lessonCategoryOf, type LessonCategory } from '../../shared/lesson-category';
+import { expressionLessonCategories, isExpressionLessonCategory, lessonCategoryLabels, lessonCategoryOf, type LessonCategory } from '../../shared/lesson-category';
 import { LessonJsonEditor } from './LessonJsonEditor';
 import { useEffect, useState } from 'react';
 import { NewsAdministration } from './NewsAdministration';
@@ -92,20 +92,21 @@ export function AdministrationPage({ user, authReady, authEnabled, lessons, canI
         if (!canLeave()) return;
         void api('auth/logout', 'POST', {}).then(() => { window.speechSynthesis?.cancel(); try { localStorage.setItem('auth-refresh-v1', String(Date.now())); } catch { /* 저장소 사용 불가 시에도 로그아웃한다. */ } location.assign(appBaseUrl); }).catch(error => setStatus(error.message));
       }}>로그아웃</button>
-      <nav aria-label="자료 관리 메뉴" className="flex flex-wrap gap-2">
-        {[...lessonCategories.map(value => ({value,label:value})), {value:'news' as const,label:'영어뉴스'}].map(({value,label}) => <button key={value}
-          className={`control border px-3 ${tab === value ? 'border-accent text-accent' : 'border-edge'}`}
-          aria-current={tab === value ? 'page' : undefined} disabled={busy || (value === 'news' && !user.admin)}
-          title={value === 'news' && !user.admin ? '영어뉴스 관리는 관리자만 이용할 수 있습니다.' : undefined}
-          onClick={() => changeTab(value)}>{label}</button>)}
+      <nav aria-label="자료 관리 메뉴" className="admin-navigation">
+        {(['word','collocation'] as const).map(value => <button key={value} className="control border border-edge px-3" aria-current={tab === value ? 'page' : undefined} disabled={busy} onClick={() => changeTab(value)}>{lessonCategoryLabels[value]}</button>)}
+        <details open className="admin-expression-group"><summary>Expressions</summary><div className="navigation-children">
+          <a className="control border border-edge px-3" href={`${appBaseUrl}?tab=expressions`} onClick={event => { if (!canLeave()) event.preventDefault(); }} title="기존 제공 콘텐츠 학습">Natural English ↗</a>
+          {expressionLessonCategories.map(value => <button key={value} className="control border border-edge px-3" aria-current={tab === value ? 'page' : undefined} disabled={busy} onClick={() => changeTab(value)}>{lessonCategoryLabels[value]}</button>)}
+        </div><p className="px-2 text-xs">Natural English는 기존 제공 콘텐츠를 사용합니다.</p></details>
+        <button className="control border border-edge px-3" aria-current={tab === 'news' ? 'page' : undefined} disabled={busy || !user.admin} title={!user.admin ? '영어뉴스 관리는 관리자만 이용할 수 있습니다.' : undefined} onClick={() => changeTab('news')}>영어뉴스</button>
       </nav>
       {user.admin && tab === 'news' ? <NewsAdministration onImported={onReloadLessons} canImport={canManageNews} onDirtyChange={setNewsDirty} />
         : editing ? <LessonJsonEditor userId={user.sub} key={editing.id} lesson={editing} canEdit={canImport && !!editing.canEdit} onSaved={onReloadLessons} onDirtyChange={setNewsDirty} onBack={() => { setEditing(null); setNewsDirty(false); }} /> : <>
         <section className="space-y-3" aria-label="내 학습 자료 등록">
           <h2 className="text-lg font-semibold">내 학습 자료 등록</h2>
-          <p className="text-sm">JSON 파일이나 폴더를 선택하세요. 선택한 분류를 이번에 등록하는 모든 파일에 적용합니다. 처음에는 word로 시작하며 선택한 탭의 분류를 사용합니다. /로 연결한 항목이 모두 단일 단어면 word, 구가 하나라도 있으면 collocation으로 처리합니다. 직접 선택한 idiom/proverb는 유지합니다. 등록한 자료는 본인에게 보이며, 관리자가 기본 정보로 지정한 자료는 모두에게 공개됩니다.</p>
+          <p className="text-sm">JSON 파일이나 폴더를 선택하세요. 선택한 분류를 이번에 등록하는 모든 파일에 적용합니다. 처음에는 Word로 시작하며 선택한 메뉴의 분류를 사용합니다. /로 연결한 항목이 모두 단일 단어면 word, 구가 하나라도 있으면 collocation으로 처리합니다. 직접 선택한 Expressions 하위 분류는 유지합니다. 등록한 자료는 본인에게 보이며, 관리자가 기본 정보로 지정한 자료는 모두에게 공개됩니다.</p>
           <p className="text-sm" role="status">신규 등록은 관리자도 계정당 하루 30개입니다. 한국 시간 자정에 초기화하며 수정은 제외합니다.{quota && ` 오늘 ${quota.used}/${quota.limit}개 등록 · ${quota.remaining}개 남음`}</p>
-          {user.admin && (category === 'idiom' || category === 'proverb') && <p className="text-sm">관리자가 등록하는 idiom·proverb는 기본 자료로 공개됩니다.</p>}
+          {user.admin && isExpressionLessonCategory(category) && <p className="text-sm">관리자가 등록하는 Proverb·Metaphor·Idiom·Simile는 기본 자료로 공개됩니다.</p>}
           <LessonCategorySelect value={category} onChange={changeTab} disabled={busy || !canImport} />
           <div className="flex flex-wrap gap-3">
             <label className="control cursor-pointer border border-edge px-3">파일 등록<input aria-label="파일 등록" className="sr-only" type="file" accept=".json" multiple disabled={busy || !canImport} onChange={event => { void onImportFiles(event.target.files, false, category); event.target.value = ''; }} /></label>
@@ -127,9 +128,9 @@ export function AdministrationPage({ user, authReady, authEnabled, lessons, canI
             const disabledClass = ' disabled:cursor-not-allowed disabled:border-slate-300 disabled:bg-slate-200 disabled:text-slate-500 disabled:opacity-60';
             return <li className="rounded border border-edge p-3" key={lesson.id}>
               <span className="break-words">{lesson.title}</span><span className="ml-2 text-xs">{lessonCategoryOf(lesson)}</span><span className="ml-2 text-xs text-slate-400">{lesson.isDefault ? '기본 제공' : '내 자료'}</span>
-              {user.admin && lesson.canEdit && <label className="ml-3 inline-flex items-center gap-2"><input type="checkbox" aria-label={`${lesson.title} 기본 정보`} checked={!!lesson.isDefault} disabled={busy || !canImport || ['idiom','proverb'].includes(lessonCategoryOf(lesson))} onChange={event => void changeDefault(lesson, event.target.checked)} />기본 정보</label>}
+              {user.admin && lesson.canEdit && <label className="ml-3 inline-flex items-center gap-2"><input type="checkbox" aria-label={`${lesson.title} 기본 정보`} checked={!!lesson.isDefault} disabled={busy || !canImport || isExpressionLessonCategory(lessonCategoryOf(lesson))} onChange={event => void changeDefault(lesson, event.target.checked)} />기본 정보</label>}
               <LessonCategorySelect value={lessonCategoryOf(lesson)} onChange={value => void changeCategory(lesson,value)} label="분류" ariaLabel={`${lesson.title} 분류 변경`} disabled={disabled} />
-              <div className="mt-2 flex flex-wrap gap-2" title={lesson.isDefault ? (['idiom','proverb'].includes(lessonCategoryOf(lesson)) ? '다른 분류로 변경한 뒤 기본 공개를 해제할 수 있습니다.' : '삭제하려면 먼저 기본 정보 체크를 해제하세요.') : undefined}>
+              <div className="mt-2 flex flex-wrap gap-2" title={lesson.isDefault ? (isExpressionLessonCategory(lessonCategoryOf(lesson)) ? '다른 분류로 변경한 뒤 기본 공개를 해제할 수 있습니다.' : '삭제하려면 먼저 기본 정보 체크를 해제하세요.') : undefined}>
                 <button type="button" className={'control border border-edge px-3' + disabledClass} disabled={disabled} aria-label={`${lesson.title} JSON 수정`} onClick={() => { if (canLeave()) setEditing(lesson); }}>JSON 수정</button>
                 <button type="button" className={'control border border-edge px-3' + disabledClass} disabled={disabled || !!lesson.isDefault} aria-label={`${lesson.title} 삭제`} onClick={() => void removeLesson(lesson)}>삭제</button>
               </div>

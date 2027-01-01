@@ -17,7 +17,7 @@ import { useLessonImport } from './useLessonImport';
 
 function pageFromAddress(): StudyPage {
   const tab = new URL(location.href).searchParams.get('tab');
-  return tab === 'idioms' || tab === 'proverbs' || tab === 'collocations' || tab === 'dashboard' || tab === 'news' || tab === 'sentences' || tab === 'verb-patterns' || tab === 'expressions' ? tab : 'dialogues';
+  return tab === 'metaphors' || tab === 'similes' || tab === 'idioms' || tab === 'proverbs' || tab === 'collocations' || tab === 'dashboard' || tab === 'news' || tab === 'sentences' || tab === 'verb-patterns' || tab === 'expressions' ? tab : 'dialogues';
 }
 
 export function useStudyApp(initial: InitialStudyData = {}) {

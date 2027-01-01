@@ -1,4 +1,4 @@
-import { resolveSlashCategory, type LessonCategory } from '../shared/lesson-category.ts';
+import { resolveSlashCategory, isExpressionLessonCategory, type LessonCategory } from '../shared/lesson-category.ts';
 import { isLessonAdmin, canonicalLessonId, visibleLessonSql } from './lesson-policy.ts';
 import { randomUUID } from 'node:crypto';
 import type { PoolClient } from 'pg';
@@ -50,7 +50,7 @@ export async function importPersonalLesson(user: string, lesson: Lesson, policy:
     if (confirmation && (!existing || confirmation.id !== id || confirmation.revision !== existing.revision || (confirmation.category !== undefined && confirmation.category !== existing.category))) throw new ImportConflictError('확인하는 동안 자료가 변경되었습니다. 다시 확인해 주세요.');
     const revision = contentHash(lesson);
     const category = resolveSlashCategory(lesson.title, lesson.category ?? existing?.category ?? 'word');
-    const isDefault = !!existing?.is_default || (admin && (category === 'idiom' || category === 'proverb'));
+    const isDefault = !!existing?.is_default || (admin && isExpressionLessonCategory(category));
     if (isDefault && (await client.query('SELECT 1 FROM lessons WHERE is_default AND id<>$1 AND wordstudy_lesson_title_key(title)=wordstudy_lesson_title_key($2)', [id, lesson.title])).rowCount) throw new ImportConflictError('같은 이름의 기본 자료가 이미 있습니다. 기존 기본 자료를 수정해 주세요.');
     let response: ImportResponse & { revision?: string };
     if (existing && policy === 'skip') response = { id, status: 'skipped' };
@@ -111,7 +111,7 @@ export async function setDefaultLesson(user: string, id: string, isDefault: bool
     await client.query("SELECT pg_advisory_xact_lock(hashtext('wordstudy-import'))");
     const row = (await client.query('SELECT * FROM lessons WHERE id=$1 AND (owner_user_id=$2 OR is_default)', [id, user])).rows[0];
     if (!row) throw new LessonAccessError('내 자료만 기본 정보로 지정할 수 있습니다.');
-    if (!isDefault && (row.category === 'idiom' || row.category === 'proverb')) throw new LessonAccessError('관리자가 등록한 idiom과 proverb는 기본 자료로 공개합니다.');
+    if (!isDefault && isExpressionLessonCategory(row.category)) throw new LessonAccessError('관리자가 등록한 Expressions 분류 자료는 기본 자료로 공개합니다.');
     if (row.revision !== revision || row.is_default !== expectedIsDefault) throw new ImportConflictError('자료가 변경되었습니다. 목록을 새로고침해 주세요.');
     if (isDefault && (await client.query('SELECT 1 FROM lessons WHERE is_default AND id<>$1 AND wordstudy_lesson_title_key(title)=wordstudy_lesson_title_key($2)', [id, row.title])).rowCount) throw new ImportConflictError('같은 이름의 기본 정보가 이미 있습니다.');
     await client.query('UPDATE lessons SET is_default=$2 WHERE id=$1', [id, isDefault]);
@@ -133,7 +133,7 @@ export async function changeLessonCategory(user: string, id: string, category: L
     if (!row) throw new LessonAccessError('수정할 수 없는 자료입니다.');
     if (row.revision !== expectedRevision || row.category !== expectedCategory) throw new ImportConflictError('자료 또는 분류가 변경되었습니다. 목록을 새로고침해 주세요.');
     const actualCategory = resolveSlashCategory(row.title, category);
-    const isDefault = row.is_default || (admin && (actualCategory === 'idiom' || actualCategory === 'proverb'));
+    const isDefault = row.is_default || (admin && isExpressionLessonCategory(actualCategory));
     if (isDefault && (await client.query('SELECT 1 FROM lessons WHERE is_default AND id<>$1 AND wordstudy_lesson_title_key(title)=wordstudy_lesson_title_key($2)', [id,row.title])).rowCount) throw new ImportConflictError('같은 이름의 기본 자료가 이미 있습니다.');
     await client.query('UPDATE lessons SET category=$2,is_default=$3 WHERE id=$1', [id,actualCategory,isDefault]);
     await client.query('COMMIT');

@@ -37,7 +37,7 @@ export function App({ initial = {} }: { initial?: InitialStudyData }) {
     importResult={app.importResult} onCloseImport={() => app.setImportResult(null)} onImportFiles={app.importFiles} onDeleteLesson={app.deleteLesson} onReloadLessons={app.reload} /><ImportUpdateDialog prompt={app.updatePrompt} resolve={app.resolveUpdate} /></>;
 
   return (
-    <div className={`mx-auto max-w-6xl ${page === 'news' ? 'news-layout' : ''}`}>
+    <div className="application-shell"><div className={`mx-auto max-w-6xl ${page === 'news' ? 'news-layout' : ''}`}>
       {configNotice}
       {app.learning.error && <div role="alert" className="p-4">{app.learning.error}<button className="control border border-edge ml-2" onClick={app.learning.retry}>학습 기록 재시도</button></div>}
       {app.learning.memoryError && <div role="alert" className="p-4">{app.learning.memoryError}<button className="control border border-edge ml-2" onClick={()=>void app.learning.refreshMemory()}>기억 상태 재시도</button></div>}
@@ -45,10 +45,9 @@ export function App({ initial = {} }: { initial?: InitialStudyData }) {
         onOpenPicker={() => picker.current?.showModal()} onChangePage={value => {
           app.setAutoPlay(false); app.setPage(value); window.scrollTo(0, 0);
         }} />
-      {page==='dashboard'&&app.user&&<section className="m-4 rounded-xl border border-edge p-4 sm:mx-8"><a className="control border border-edge px-3 text-accent" href={`${appBaseUrl}administration`} target="_blank" rel="noopener noreferrer">자료 관리</a><p className="mt-2 text-sm">word·collocation·idiom·proverb 자료를 JSON 파일이나 텍스트로 등록하고, 내 자료를 수정·삭제합니다.</p>{app.user.admin&&<p className="mt-1 text-sm text-slate-400">관리자는 이곳에서 영어뉴스도 관리할 수 있습니다.</p>}</section>}
+      {page==='dashboard'&&app.user&&<section className="m-4 rounded-xl border border-edge p-4 sm:mx-8"><a className="control border border-edge px-3 text-accent" href={`${appBaseUrl}administration`} target="_blank" rel="noopener noreferrer">자료 관리</a><p className="mt-2 text-sm">Word·Collocation·Expressions 분류 자료를 JSON 파일로 등록하고, 내 자료를 수정·삭제합니다.</p>{app.user.admin&&<p className="mt-1 text-sm text-slate-400">관리자는 이곳에서 영어뉴스도 관리할 수 있습니다.</p>}</section>}
       {page==='dashboard'&&!app.user&&<p role="status" className="p-6">{app.authReady?'Google 로그인 후 대시보드를 이용할 수 있습니다.':'로그인 상태를 확인하고 있습니다.'}</p>}
       {page==='dashboard'&&app.user&&<StudyDashboard key={`${app.user?.sub}:${page}`} userId={app.user?.sub} user={app.user} learning={app.learning} lessons={app.lessons} lessonsReady={app.lessonsReady} lessonError={app.status.includes('불러올 수 없습니다')?app.status:''} retryLessons={()=>void app.reload().catch(()=>app.setStatus('자료 목록을 불러올 수 없습니다. 다시 시도해 주세요.'))}/>}
-      {vocabularyPage && app.user && <div className="px-4 pt-3"><a className="control border border-edge px-3" href={`${appBaseUrl}administration`}>내 자료 등록</a></div>}
       {vocabularyPage && !selected && app.lessonsReady && <p role="status" className="p-6">자료를 찾을 수 없습니다. 내 자료 또는 기본 제공 자료를 선택해 주세요.</p>}
       {vocabularyPage && (app.status || app.progressError) && <p role="status" className="mobile-message px-4 text-sm text-slate-300">{app.progressError || app.status}</p>}
       {page!=='dashboard' && <div className={`study-layout ${vocabularyPage ? `has-lessons ${app.sidebarCollapsed ? 'sidebar-collapsed' : ''}` : 'reader-layout'}`}>
@@ -72,6 +71,6 @@ export function App({ initial = {} }: { initial?: InitialStudyData }) {
             save={position => app.save(selected.id, position)} /> : <main className="lesson-content min-w-0 px-4 py-6 sm:px-8"><h2 id="lesson-title" className="text-3xl font-bold">{selected.title}</h2></main>)}
         </div>
       </div>}
-    </div>
+    </div></div>
   );
 }

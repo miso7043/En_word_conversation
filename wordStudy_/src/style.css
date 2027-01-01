@@ -306,3 +306,45 @@ html { scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
 /* 기본 글자색과 구분되는 제목·설명 재생 표시 */
 .lesson-title { border-radius:.4rem; padding:.1em .2em; margin:-.1em -.2em; }
 .lesson-title[aria-current="true"] { color:#8a5a24; background:#f2e9d8; box-shadow:0 0 0 2px #a07032; }
+
+/* 전체 이동 메뉴와 각 페이지의 자료 목록은 별도 영역으로 둔다. */
+.navigation-tree { display:flex; flex-direction:column; gap:4px; padding:12px; }
+.navigation-item { width:100%; min-height:44px; padding:10px 12px; text-align:left; border-radius:8px; overflow-wrap:anywhere; }
+.navigation-item:hover { background:var(--color-panel); }
+.navigation-item[aria-current="page"] { color:var(--color-accent); background:var(--color-panel); box-shadow:inset 3px 0 var(--color-accent); font-weight:700; }
+.navigation-group { display:flex; justify-content:space-between; gap:8px; }
+.navigation-children { margin-left:16px; border-left:1px solid var(--color-edge); padding-left:6px; }
+.navigation-children[hidden] { display:none; }
+.navigation-brand { padding:24px 24px 8px; font-weight:700; }
+.navigation-location { flex:1; min-width:0; font-size:.9rem; overflow-wrap:anywhere; }
+.navigation-location > span { display:block; font-size:.75rem; opacity:.8; }
+.navigation-trigger { width:44px; flex-shrink:0; }
+.desktop-navigation, .desktop-navigation-toggle { display:none; }
+.navigation-drawer { position:fixed; inset:0 auto 0 0; margin:0; padding:0; width:min(300px,85vw); max-width:85vw; height:100dvh; max-height:100dvh; border:0; border-right:1px solid var(--color-edge); color:var(--color-accent); background:var(--color-canvas); overflow-y:auto; }
+.navigation-drawer::backdrop { background:rgb(0 0 0 / .6); }
+.admin-navigation { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+.admin-navigation .admin-expression-group { grid-column:1/-1; border:1px solid var(--color-edge); border-radius:8px; padding:8px; }
+.admin-expression-group summary { cursor:pointer; padding:8px; font-weight:600; }
+.admin-expression-group .navigation-children { display:flex; flex-wrap:wrap; gap:8px; padding:8px; }
+@media (min-width:768px) {
+  .application-shell { padding-left:224px; }
+  .application-shell:has(.study-header[data-navigation-collapsed="true"]) { padding-left:0; }
+  .desktop-navigation { display:block; position:fixed; inset:0 auto 0 0; width:224px; overflow-y:auto; z-index:30; border-right:1px solid var(--color-edge); background:var(--color-canvas); }
+  .desktop-navigation[hidden] { display:none; }
+  .desktop-navigation-toggle { display:inline-flex; width:44px; flex-shrink:0; }
+  .navigation-trigger { display:none; }
+  .navigation-location { font-size:1rem; }
+  .navigation-location > span { display:inline; font-size:inherit; }
+}
+
+@media (min-width:768px) {
+  .application-shell { --navigation-width:224px; }
+  .application-shell:has(.study-header[data-navigation-collapsed="true"]) { --navigation-width:0px; }
+  .application-shell .study-layout { --layout-margin:max(0px,calc((100vw - var(--navigation-width) - 72rem)/2)); }
+  .application-shell .study-layout.has-lessons { --sidebar-width:clamp(180px,22vw,260px); }
+  .application-shell .study-layout.has-lessons.sidebar-collapsed { --sidebar-width:64px; }
+  .application-shell .playback-panel { left:calc(var(--navigation-width) + var(--layout-margin) + var(--sidebar-width)); }
+  .application-shell .news-controls { left:var(--navigation-width); }
+}
+
+html:has(.navigation-drawer[open]) { overflow:hidden; }

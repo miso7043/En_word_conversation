@@ -41,7 +41,7 @@ const graphEvents=[
  fixture('verb-pattern','legacy','2026-12-21T00:00:00Z',{exact:false}),
  fixture('news','unknown',null),
 ];
-assert.equal(new Set(dashboardKinds.map(k=>k.color)).size,7);
+assert.equal(new Set(dashboardKinds.map(k=>k.color)).size,9);
 const daily=chartSeries(['2026-12-20','2026-12-21','2026-12-22','2026-12-23'],graphEvents);
 assert.deepEqual(daily.find(s=>s.kind==='dialogue').values,[1,2,0,0]);
 assert.deepEqual(daily.find(s=>s.kind==='news').values,[0,1,0,0]);
@@ -56,4 +56,4 @@ assert.equal(grouped.find(r=>r.event.kind==='dialogue').event.title,'Latest titl
 assert.equal(grouped.find(r=>r.event.kind==='news').count,1,'같은 ID라도 종류별로 구분');
 assert.deepEqual(weeklyMaterials([],'2026-12-21'),[]);
 assert(chartSeries(['2026-12-21'],[]).every(s=>s.values[0]===0));
-console.log('PASS: 7색 종류별 일간/주간 집계·0회 구간·복원 제외·삭제 이력 유지·같은 ID 분리·최신 시각 정렬');
+console.log('PASS: 9색 종류별 일간/주간 집계·0회 구간·복원 제외·삭제 이력 유지·같은 ID 분리·최신 시각 정렬');

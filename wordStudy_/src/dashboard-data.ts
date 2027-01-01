@@ -2,13 +2,15 @@ import { dayKey, weekKey, type DashboardEvent } from '../shared/dashboard.ts';
 import type { DashboardKind } from '../shared/dashboard.ts';
 
 export const dashboardKinds: { kind: DashboardKind; label: string; color: string }[] = [
-  { kind: 'dialogue', label: '단어', color: '#2563eb' },
-  { kind: 'collocation', label: 'collocation', color: '#0891b2' },
-  { kind: 'idiom', label: 'idiom', color: '#c026d3' },
-  { kind: 'proverb', label: 'proverb', color: '#dc2626' },
+  { kind: 'dialogue', label: 'Word', color: '#2563eb' },
+  { kind: 'collocation', label: 'Collocation', color: '#0891b2' },
+  { kind: 'idiom', label: 'Idiom', color: '#c026d3' },
+  { kind: 'proverb', label: 'Proverb', color: '#dc2626' },
+  { kind: 'metaphor', label: 'Metaphor', color: '#4f46e5' },
+  { kind: 'simile', label: 'Simile', color: '#0f766e' },
   { kind: 'news', label: '영어뉴스', color: '#15803d' },
   { kind: 'verb-pattern', label: '동사패턴', color: '#b45309' },
-  { kind: 'expression', label: '영어표현', color: '#9333ea' },
+  { kind: 'expression', label: 'Natural English', color: '#9333ea' },
 ];
 
 export function chartSeries(keys: string[], events: DashboardEvent[], weekly = false) {

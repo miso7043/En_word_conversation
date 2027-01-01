@@ -81,8 +81,7 @@ try{
  for(const category of lessonCategories){
   const source=base(`new-${category}.json`,`Manual ${category}`,category);
   const added=await personal.importPersonalLesson('learner',source);assert.equal(added.status,'added');
-  const table=category==='word'?'words':category;
-  assert.equal((await pool.query(`SELECT count(*)::int AS n FROM ${table} WHERE id=$1`,[added.id])).rows[0].n,1);
+  assert.equal((await pool.query('SELECT count(*)::int AS n FROM materials WHERE id=$1 AND category=$2',[added.id,category])).rows[0].n,1);
  }
  // 분류만 바꾸면 버전·진도·기억·횟수는 유지한다.
  const id='old-collocation';await changeMemory('learner',id,'on');
@@ -170,8 +169,30 @@ try{
  for(const title of slashCases)for(const selected of lessonCategories){const sql=(await pool.query('SELECT wordstudy_slash_category($1,$2) AS category',[title,selected])).rows[0].category;assert.equal(sql,resolveSlashCategory(title,selected));}
  const slash=await personal.importPersonalLesson('learner',base('mixed-slash.json','holistic / keep track of','word'));
  assert.equal((await store.listLessons('learner')).find(x=>x.id===slash.id).category,'collocation');
+
+ // 새 분류도 기존 ID/버전과 학습 상태를 유지하며 이동·집계·삭제 이력을 지원한다.
+ for(const category of ['metaphor','simile']){
+  const user=`new-${category}`,added=await personal.importPersonalLesson(user,base(`private-${category}.json`,`Private ${category}`,category));
+  let item=(await store.listLessons(user)).find(x=>x.id===added.id);
+  const revision=item.revision,eventId=crypto.randomUUID();
+  await recordLearning(user,{kind:'dialogue',id:added.id,version:revision,sentenceCount:1,eventId,completedAt:new Date().toISOString(),method:'single'});
+  await changeMemory(user,added.id,'on');await store.saveProgress(added.id,0,user);
+  const memory=(await pool.query('SELECT * FROM personal_memory WHERE lesson_id=$1',[added.id])).rows;
+  await personal.changeLessonCategory(user,added.id,'word',revision,category);
+  await personal.changeLessonCategory(user,added.id,category,revision,'word');
+  item=(await store.listLessons(user)).find(x=>x.id===added.id);assert.equal(item.revision,revision);assert.equal(item.studyCount,1);
+  assert.deepEqual((await pool.query('SELECT * FROM personal_memory WHERE lesson_id=$1',[added.id])).rows,memory);
+  assert.equal((await dashboardEvents(user)).find(x=>x.id===added.id).kind,category);
+  const shared=await personal.importPersonalLesson('admin',base(`shared-${category}.json`,`Private ${category}`,category));
+  assert((await store.listLessons(user)).some(x=>x.id===added.id));assert(!(await store.listLessons(user)).some(x=>x.id===shared.id));
+  const adminFirst=await personal.importPersonalLesson('admin',base(`admin-first-${category}.json`,`First shared ${category}`,category));
+  await assert.rejects(personal.importPersonalLesson(user,base(`late-${category}.json`,`First shared ${category}`,category)),/기본 자료가 먼저/);
+  await personal.deletePersonalLesson(user,added.id,revision);
+  assert.equal((await dashboardEvents(user)).find(x=>x.id===added.id).kind,category);
+  assert.equal((await dashboardEvents(user)).find(x=>x.id===added.id).deleted,true);
+ }
  // 관리자 idiom/proverb는 원자적으로 기본 자료로 등록된다.
- for(const category of ['idiom','proverb']){
+ for(const category of ['idiom','proverb','metaphor','simile']){
   const added=await personal.importPersonalLesson('admin',base(`admin-${category}.json`,`Shared ${category}`,category));
   assert.equal((await store.listLessons()).find(x=>x.id===added.id).isDefault,true);
   await assert.rejects(personal.setDefaultLesson('admin',added.id,false,(await store.listLessons()).find(x=>x.id===added.id).revision,true),personal.LessonAccessError);

@@ -1,6 +1,6 @@
 import {createRoot} from 'react-dom/client';
 import {App} from '../src/App';
-import type {LessonCategory} from '../shared/lesson-category';
+import {lessonCategories, lessonCategoryLabels, type LessonCategory} from '../shared/lesson-category';
 const noop=()=>{};
 Object.defineProperty(window,'speechSynthesis',{value:{getVoices:()=>[],cancel:noop,addEventListener:noop,removeEventListener:noop}});
 const lesson=(id:string,title:string,category:LessonCategory='word')=>({id,title,category,date:null,position:0,description:['숙어: 제목으로 자동 분류하지 않음'],revision:'a'.repeat(64),isDefault:false,canEdit:true,conversations:[{description:[],lines:[{speaker:'A',text:'Fixture sentence.'}]}]});
@@ -15,7 +15,7 @@ let fixtureAdmin=false;
  else if(path==='lessons')data=lessons;
  else if(path==='study-records')data=[{kind:'dialogue',id:'phrase.json',studyCount:7,lastStudiedAt:null}];
  else if(path==='memory')data=[];
- else if(path==='my-lessons/quota')data={used:0,limit:15,remaining:15};
+ else if(path==='my-lessons/quota')data={used:0,limit:30,remaining:30};
  else if(path==='my-lessons'&&options.method==='POST'){
   imports.push(body);const item=lesson(`upload-${imports.length}.json`,body.data.title,body.category);lessons=[...lessons,item];data={id:item.id,status:'added'};
  }else if(path?.startsWith('my-lessons/')&&options.method==='PUT'){
@@ -26,7 +26,14 @@ let fixtureAdmin=false;
 const tick=()=>new Promise(r=>setTimeout(r,20));
 function check(ok:unknown,label:string){if(!ok)throw Error(label);}
 async function until(test:()=>boolean){for(let i=0;i<250;i++){if(test())return;await tick();}throw Error('timeout: '+test);}
-function menu(label:string){document.querySelector<HTMLButtonElement>(`header button[aria-label="${label}"]`)!.click();}
+function menu(label:string){
+ const mobile=innerWidth<768;
+ if(mobile)document.querySelector<HTMLButtonElement>('button[aria-label="메뉴 열기"]')!.click();
+ const nav=document.querySelector(mobile?'dialog[open] nav':'aside nav')!;
+ const button=nav.querySelector<HTMLButtonElement>(`button[aria-label="${label}"]`)!;
+ if(button.closest('[hidden]'))nav.querySelector<HTMLButtonElement>('button[aria-expanded]')!.click();
+ button.click();
+}
 function choose(value:LessonCategory){const input=document.querySelector<HTMLSelectElement>('select[aria-label="자료 분류"]')!;input.value=value;input.dispatchEvent(new Event('change',{bubbles:true}));}
 function upload(names:string[],folder=false){
  const input=document.querySelector<HTMLInputElement>(`input[aria-label="${folder?'폴더 등록':'파일 등록'}"]`)!;
@@ -38,18 +45,19 @@ async function run(){
  localStorage.clear();sessionStorage.clear();
  root.render(<App key="study" initial={{lessons}}/>);
  await until(()=>document.getElementById('lesson-title')?.textContent==='holistic');await tick();
- check(document.querySelectorAll('header button[aria-label="idiom"]').length===1,'idiom 메뉴');
- check(document.querySelectorAll('header button[aria-label="proverb"]').length===1,'proverb 메뉴');
+ check(document.querySelectorAll('aside button[aria-label="Idiom"]').length===1,'idiom 메뉴');
+ check(document.querySelectorAll('aside button[aria-label="Proverb"]').length===1,'proverb 메뉴');
  await until(()=>document.body.textContent?.includes('give or take')===true);
- menu('collocation');await until(()=>document.getElementById('lesson-title')?.textContent==='in exchange for');
+ check(document.documentElement.scrollWidth<=innerWidth,'학습 화면 가로 넘침 없음');
+ menu('Collocation');await until(()=>document.getElementById('lesson-title')?.textContent==='in exchange for');
  await until(()=>document.body.textContent?.includes('학습 7회')===true);
- for(const category of ['idiom','proverb']){
-  menu(category);await until(()=>!document.getElementById('lesson-title')&&document.body.textContent?.includes('자료를 찾을 수 없습니다.')===true);
-  check(document.querySelector(`header button[aria-label="${category}"]`)?.getAttribute('aria-current')==='page','빈 분류 선택 유지');
+ for(const category of ['idiom','proverb','metaphor','simile'] as const){
+  menu(lessonCategoryLabels[category]);await until(()=>!document.getElementById('lesson-title')&&document.body.textContent?.includes('자료를 찾을 수 없습니다.')===true);
+  check(document.querySelector(`aside button[aria-label="${lessonCategoryLabels[category]}"]`)?.getAttribute('aria-current')==='page','빈 분류 선택 유지');
  }
- menu('단어');await until(()=>document.getElementById('lesson-title')?.textContent==='holistic');
+ menu('Word');await until(()=>document.getElementById('lesson-title')?.textContent==='holistic');
  check(document.body.textContent?.includes('vacate / vacant / vacancy'),'기존 단어 유지');
- menu('collocation');await until(()=>document.getElementById('lesson-title')?.textContent==='in exchange for');
+ menu('Collocation');await until(()=>document.getElementById('lesson-title')?.textContent==='in exchange for');
  history.back();await until(()=>document.getElementById('lesson-title')?.textContent==='holistic');
  history.pushState({},'', '?lesson=phrase.json');window.dispatchEvent(new PopStateEvent('popstate'));
  await until(()=>document.getElementById('lesson-title')?.textContent==='in exchange for');
@@ -60,17 +68,17 @@ async function run(){
  const select=()=>document.querySelector<HTMLSelectElement>('select[aria-label="자료 분류"]')!;
  check(select().value==='word','등록 기본 word');
  const tabs=()=>[...document.querySelectorAll<HTMLButtonElement>('nav[aria-label="자료 관리 메뉴"] button')];
- check(tabs().map(x=>x.textContent).join(',')==='word,collocation,idiom,proverb,영어뉴스','자료관리 다섯 탭');
+ check(tabs().map(x=>x.textContent).join(',')==='Word,Collocation,Proverb,Metaphor,Idiom,Simile,영어뉴스','자료관리 계층형 분류');
  check(tabs().find(x=>x.textContent==='영어뉴스')!.disabled,'일반 사용자 뉴스 관리 차단');
  check(!document.querySelector('section[aria-label="word 자료 목록"]')?.textContent?.includes('in exchange for'),'분류별 목록 필터');
- check([...select().options].map(o=>o.value).join(',')==='word,collocation,idiom,proverb','네 종류 선택');
+ check([...select().options].map(o=>o.value).join(',')===lessonCategories.join(','),'네 종류 선택');
  upload(['default import']);await until(()=>imports.length===1);await until(()=>!select().disabled);
  check(imports[0].category==='word','JSON 자체 분류보다 등록 선택 word 우선');
  choose('idiom');await tick();upload(['idiom import']);await until(()=>imports.length===2);await until(()=>!select().disabled);check(imports[1].category==='idiom','idiom 선택 전달');
  choose('proverb');await tick();upload(['folder one','folder two'],true);await until(()=>imports.length===4);await until(()=>!select().disabled);check(imports.slice(2).every(x=>x.category==='proverb'),'폴더 모든 파일 분류 고정');
  choose('collocation');await tick();upload(['collocation import']);await until(()=>imports.length===5);await until(()=>!select().disabled);check(imports[4].category==='collocation','collocation 선택 전달');
  // 목록에서 네 분류를 순환 이동할 수 있고 이동 직후 기존 탭에서는 사라진다.
- for(const [from,to] of [['word','idiom'],['idiom','proverb'],['proverb','collocation'],['collocation','word']] as [LessonCategory,LessonCategory][]){
+ for(const [from,to] of [['word','idiom'],['idiom','metaphor'],['metaphor','simile'],['simile','proverb'],['proverb','collocation'],['collocation','word']] as [LessonCategory,LessonCategory][]){
   choose(from);await until(()=>document.querySelector(`section[aria-label="${from} 자료 목록"]`)?.textContent?.includes('holistic')===true);
   const index=edits.length,move=document.querySelector<HTMLSelectElement>('select[aria-label="holistic 분류 변경"]')!;
   move.value=to;move.dispatchEvent(new Event('change',{bubbles:true}));await until(()=>edits.length===index+1);
@@ -93,6 +101,6 @@ async function run(){
  tabs().find(x=>x.textContent==='영어뉴스')!.click();await until(()=>!!document.getElementById('news-management-title'));
  check(!document.querySelector('input[aria-label="파일 등록"]'),'뉴스 관리 화면 분리');
  check(document.documentElement.scrollWidth<=window.innerWidth,'뉴스 탭 모바일 너비');
- document.getElementById('result')!.textContent='PASS: 네 메뉴·빈 idiom/proverb·일반 제목 자동 분류 없음·기존 횟수/링크 유지·기본 word·파일/폴더 네 분류 전달·자료관리 다섯 탭·목록 분류 순환 이동·뉴스 권한·분류만 수정 저장';
+ document.getElementById('result')!.textContent='PASS: 계층형 메뉴·빈 네 Expressions 분류·일반 제목 자동 분류 없음·기존 횟수/링크 유지·기본 word·파일/폴더 분류 전달·자료관리 계층형 분류·목록 분류 순환 이동·뉴스 권한·분류만 수정 저장';
 }
 run().catch(e=>{document.getElementById('result')!.textContent='FAIL: '+e.stack;});

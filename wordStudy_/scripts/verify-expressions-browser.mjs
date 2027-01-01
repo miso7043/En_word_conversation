@@ -18,7 +18,7 @@ try {
   let ready=false;for(let i=0;i<100;i++){if(child.exitCode!==null)throw Error(output);try{if((await fetch(base+'/api/health')).ok){ready=true;break;}}catch{}await new Promise(r=>setTimeout(r,500));}assert(ready,'검증 서버 기동 시간 초과');
   process.env.DATABASE_URL=connection.href;pool=(await import('../server/store.ts')).pool;
   for(const token of ['a','b']) await pool.query("INSERT INTO auth_sessions(id,user_id,csrf,expires_at)VALUES($1,$2,'fixture-csrf',now()+interval '1 hour')",[createHash('sha256').update(secret).update(token).digest('hex'),`learner-${token}`]);
-  const html=await(await fetch(base+'/?tab=expressions')).text();assert(html.includes('Describing an Accident'));assert(html.includes('영어 표현 · 영어 학습'));
+  const html=await(await fetch(base+'/?tab=expressions')).text();assert(html.includes('Describing an Accident'));assert(html.includes('Natural English · 영어 학습'));
   browser=await chromium.launch({executablePath:process.env.CHROME_PATH??'/opt/google/chrome/chrome',headless:true,args:['--no-sandbox']});
   const context=await browser.newContext({viewport:{width:1280,height:900}});
   await context.addInitScript(()=>{
@@ -71,7 +71,7 @@ try {
   assert.equal(await page.locator('.expression-speech[aria-current="true"]').count(),0);assert.equal(await events('learner-a','expression-1'),2);
   await page.getByRole('button',{name:'주제 전체 재생',exact:true}).click();await page.evaluate(()=>window.oldSpeech=window.spoken.at(-1));
   await page.getByRole('button',{name:'문장읽기',exact:true}).click();const length=await page.evaluate(()=>window.spoken.length);await page.evaluate(()=>window.oldSpeech.onend());assert.equal(await page.evaluate(()=>window.spoken.length),length);
-  await page.getByRole('button',{name:'영어 표현',exact:true}).click();await page.waitForLoadState('networkidle');await card(1).getByText('학습 2회',{exact:true}).waitFor();
+  await page.getByRole('button',{name:'Natural English',exact:true}).click();await page.waitForLoadState('networkidle');await card(1).getByText('학습 2회',{exact:true}).waitFor();
   await login('b');await card(1).getByText('학습 0회',{exact:true}).waitFor();
   await card(1).getByRole('button',{name:'Describing an Accident 재생',exact:true}).click();await finish(29);await card(1).getByText('학습 1회',{exact:true}).waitFor();
   assert.equal(await events('learner-a','expression-1'),2);

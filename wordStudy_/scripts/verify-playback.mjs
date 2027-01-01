@@ -35,7 +35,7 @@ const synth = {
 };
 const context = vm.createContext({
   console: { info() {}, table() {}, warn() {} },
-  window: { alert(message) { alerts.push(message); }, speechSynthesis: synth, addEventListener() {}, removeEventListener() {} },
+  window: { innerHeight: 900, scrollY: 0, scrollTo() {}, alert(message) { alerts.push(message); }, speechSynthesis: synth, addEventListener() {}, removeEventListener() {} },
   document: { getElementById: () => null },
   matchMedia: () => ({ matches: true }),
   SpeechSynthesisUtterance: class { constructor(text) { this.text = text; } },
