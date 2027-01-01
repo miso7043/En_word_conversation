@@ -9,7 +9,7 @@
     "dev": "NODE_ENV=development node --experimental-transform-types server/index.ts",
     "build": "next build --webpack",
     "start": "node --experimental-transform-types server/index.ts",
-    "verify": "node scripts/verify-playback-keyboard.mjs && node scripts/verify-playback.mjs && node scripts/verify-playlist.mjs && node --experimental-transform-types scripts/verify-learning.mjs && node --experimental-transform-types scripts/verify-auth.mjs && node --experimental-transform-types scripts/verify-http.mjs",
+    "verify": "node --experimental-transform-types scripts/verify-lesson-category.mjs && node scripts/verify-playback-keyboard.mjs && node scripts/verify-playback.mjs && node scripts/verify-playlist.mjs && node --experimental-transform-types scripts/verify-learning.mjs && node --experimental-transform-types scripts/verify-auth.mjs && node --experimental-transform-types scripts/verify-http.mjs",
     "verify:api": "node scripts/verify-api.mjs",
     "verify:study-checks": "node --experimental-transform-types scripts/verify-study-checks.mjs",
     "verify:study-checks:browser": "node scripts/verify-study-checks-browser.cjs",
@@ -35,7 +35,8 @@
     "verify:personal:browser": "PERSONAL_BROWSER_VERIFY=1 node --experimental-transform-types scripts/verify-personal-lessons.mjs",
     "verify:quota": "PERSONAL_QUOTA_VERIFY=1 node --experimental-transform-types scripts/verify-personal-lessons.mjs",
     "verify:words": "node --experimental-transform-types scripts/verify-lesson-category.mjs",
-    "verify:words:browser": "node scripts/verify-words-browser.cjs"
+    "verify:words:browser": "node scripts/verify-words-browser.cjs",
+    "verify:words:db": "node --experimental-transform-types scripts/verify-words-db.mjs"
   },
   "dependencies": {
     "drizzle-orm": "0.45.4",
