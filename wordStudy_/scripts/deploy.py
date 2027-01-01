@@ -125,14 +125,16 @@ def preservation_snapshot(app):
     command = ['podman', 'exec', 'wordstudy-db', 'psql', '-U', 'wordstudy', '-d', 'wordstudy', '-At', '-c']
     queries = run(*command, "SELECT format('SELECT %L, count(*) FROM %I.%I;', "
                   "schemaname||'.'||tablename, schemaname, tablename) FROM pg_tables "
-                  "WHERE schemaname='public' ORDER BY tablename;", capture=True)
+                  "WHERE schemaname='public' AND tablename NOT IN ('words','collocation','idiom','proverb','lesson_ids','materials','lessons') ORDER BY tablename;", capture=True)
+    # 분류 저장소의 물리 통합 전후 모두 같은 논리 자료/ID 수를 대조한다.
+    queries += "\nSELECT 'public.lessons',count(*) FROM public.lessons;\nSELECT 'public.lesson_ids',count(*) FROM public.lesson_ids;"
     counts = run(*command, queries, capture=True)
     return {'files': files, 'database_id': database['Id'],
             'database_mounts': database.get('Mounts', []), 'table_counts': counts}
 
 
 
-def preservation_matches(before, after, allowed_empty_tables=()):
+def preservation_matches(before, after):
     if before == after:
         return True
     if set(before) != set(after) or 'table_counts' not in before:
@@ -153,9 +155,8 @@ def preservation_matches(before, after, allowed_empty_tables=()):
         old, new = parse_counts(before['table_counts']), parse_counts(after['table_counts'])
     except (ValueError, TypeError, AttributeError):
         return False
-    # 기존 테이블은 삭제·행 수 변경을 허용하지 않는다. 이번 마이그레이션의 빈 테이블만 추가 허용.
-    return (all(new.get(name) == count for name, count in old.items())
-            and all(name in allowed_empty_tables and count == 0 for name, count in new.items() if name not in old))
+    # 자료 저장소는 snapshot에서 논리 이름으로 정규화한다. 그 외 추가/삭제/행 수 변경은 허용하지 않는다.
+    return old == new
 
 
 def copy_entry(source, destination):
@@ -342,7 +343,7 @@ def deploy_locked(args, app, source):
         if not any(mount.get('Destination') == '/app' and mount.get('Source') == str(release)
                    and mount.get('RW') is False for mount in running.get('Mounts', [])):
             raise RuntimeError('실행 릴리스의 읽기 전용 마운트가 다릅니다.')
-        if full_verify and not preservation_matches(before, preservation_snapshot(app), ('public.idiom', 'public.proverb')):
+        if full_verify and not preservation_matches(before, preservation_snapshot(app)):
             raise RuntimeError('설정·학습 원본 또는 DB 보존 검사 불일치')
     except BaseException:
         # DB는 복구하지 않는다. 새 스키마와 이전 앱의 호환성이 전제다.

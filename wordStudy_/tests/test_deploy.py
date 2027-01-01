@@ -347,32 +347,31 @@ class VerificationPolicyTest(unittest.TestCase):
             database = {'Id': 'db', 'Mounts': [{'Name': 'volume'}]}
             with patch.object(m, 'inspect', return_value=database), patch.object(m, 'run', side_effect=['query', 'table|1'] * 3):
                 first = m.preservation_snapshot(app)
+                self.assertIn("tablename NOT IN ('words','collocation','idiom','proverb','lesson_ids','materials','lessons')",m.run.call_args_list[0].args[-1])
+                self.assertIn("SELECT 'public.lessons',count(*)",m.run.call_args_list[1].args[-1])
+                self.assertIn("SELECT 'public.lesson_ids',count(*)",m.run.call_args_list[1].args[-1])
                 (app / 'seed/fixture.json').write_text('changed')
                 self.assertNotEqual(first, m.preservation_snapshot(app))
                 database['Mounts'] = [{'Name': 'other-volume'}]
                 self.assertNotEqual(first['database_mounts'], m.preservation_snapshot(app)['database_mounts'])
 
 
-class PlannedEmptyTablesTest(unittest.TestCase):
+class LogicalStoragePreservationTest(unittest.TestCase):
     def snapshot(self, counts):
         return {'files': {'seed': 'same'}, 'database_id': 'same', 'database_mounts': ['same'], 'table_counts': counts}
 
-    def test_only_known_new_empty_tables_are_accepted(self):
-        before = self.snapshot('public.words|211\npublic.collocation|78\n')
-        allowed = ('public.idiom', 'public.proverb')
-        after = self.snapshot('public.collocation|78\npublic.idiom|0\npublic.proverb|0\npublic.words|211\n')
-        self.assertTrue(m.preservation_matches(before, after, allowed))
-        for counts in ('public.words|210\npublic.collocation|78\n',
-                       'public.words|211\n',
-                       'public.words|211\npublic.collocation|78\npublic.idiom|1\n',
-                       'public.words|211\npublic.collocation|78\npublic.unexpected|0\n',
-                       'public.words|211\npublic.collocation|78\npublic.idiom|invalid\n'):
-            self.assertFalse(m.preservation_matches(before, self.snapshot(counts), allowed))
+    def test_logical_rows_and_all_other_protected_state_must_match(self):
+        before = self.snapshot('public.lessons|289\npublic.lesson_ids|289\npublic.learning_events|1462\n')
+        after = self.snapshot('public.learning_events|1462\npublic.lesson_ids|289\npublic.lessons|289\n')
+        self.assertTrue(m.preservation_matches(before, after))
+        for counts in ('public.lessons|288\npublic.lesson_ids|289\npublic.learning_events|1462\n',
+                       'public.lessons|289\npublic.lesson_ids|289\n',
+                       'public.lessons|289\npublic.lesson_ids|289\npublic.learning_events|1461\n',
+                       'public.lessons|289\npublic.lesson_ids|289\npublic.learning_events|1462\npublic.unexpected|0\n',
+                       'public.lessons|289\npublic.lesson_ids|invalid\npublic.learning_events|1462\n'):
+            self.assertFalse(m.preservation_matches(before, self.snapshot(counts)))
         for key in ('files', 'database_id', 'database_mounts'):
-            changed = {**after, key: 'changed'}
-            self.assertFalse(m.preservation_matches(before, changed, allowed))
-        populated = self.snapshot('public.words|211\npublic.collocation|78\npublic.idiom|5\n')
-        self.assertFalse(m.preservation_matches(populated, after, allowed), '기존 idiom 자료 감소 차단')
+            self.assertFalse(m.preservation_matches(before, {**after, key: 'changed'}))
 
 
 if __name__ == '__main__':
