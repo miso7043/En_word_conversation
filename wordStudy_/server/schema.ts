@@ -128,7 +128,7 @@ export const dialogueRegistrationUsage = pgTable('dialogue_registration_usage', 
   storageRejections: integer('storage_rejections').notNull().default(0),
 }, table => [
   primaryKey({ columns: [table.userId, table.usageDate] }),
-  check('dialogue_registration_usage_registrations_check', sql`${table.registrations} BETWEEN 0 AND 15`),
+  check('dialogue_registration_usage_registrations_check', sql`${table.registrations} BETWEEN 0 AND 30`),
   check('dialogue_registration_usage_api_rejections_check', sql`${table.apiRejections} >= 0`),
   check('dialogue_registration_usage_storage_rejections_check', sql`${table.storageRejections} >= 0`),
 ]);

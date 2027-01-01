@@ -1,11 +1,11 @@
 import type { PoolClient } from 'pg';
 import { pool } from './store.ts';
 
-export const DAILY_DIALOGUE_LIMIT = 15;
+export const DAILY_DIALOGUE_LIMIT = 30;
 export type RegistrationQuota = { day: string; used: number; limit: number; remaining: number; resetAt: string };
 export class RegistrationQuotaError extends Error {
   constructor(public quota: RegistrationQuota, public stage: 'api' | 'storage') {
-    super('대화연습 신규 등록은 계정당 하루 15개까지 가능합니다. 한국 시간 자정 이후 다시 등록해 주세요. 기존 자료는 수정할 수 있습니다.');
+    super(`자료 신규 등록은 계정당 하루 ${DAILY_DIALOGUE_LIMIT}개까지 가능합니다. 한국 시간 자정 이후 다시 등록해 주세요. 기존 자료는 수정할 수 있습니다.`);
   }
 }
 const daySql = "(clock_timestamp() AT TIME ZONE 'Asia/Seoul')::date";

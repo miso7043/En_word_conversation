@@ -104,7 +104,7 @@ export function AdministrationPage({ user, authReady, authEnabled, lessons, canI
         <section className="space-y-3" aria-label="내 학습 자료 등록">
           <h2 className="text-lg font-semibold">내 학습 자료 등록</h2>
           <p className="text-sm">JSON 파일이나 폴더를 선택하세요. 선택한 분류를 이번에 등록하는 모든 파일에 적용합니다. 처음에는 word로 시작하며 선택한 탭의 분류를 사용합니다. /로 연결한 항목이 모두 단일 단어면 word, 구가 하나라도 있으면 collocation으로 처리합니다. 직접 선택한 idiom/proverb는 유지합니다. 등록한 자료는 본인에게 보이며, 관리자가 기본 정보로 지정한 자료는 모두에게 공개됩니다.</p>
-          <p className="text-sm" role="status">신규 등록은 관리자도 계정당 하루 15개입니다. 한국 시간 자정에 초기화하며 수정은 제외합니다.{quota && ` 오늘 ${quota.used}/${quota.limit}개 등록 · ${quota.remaining}개 남음`}</p>
+          <p className="text-sm" role="status">신규 등록은 관리자도 계정당 하루 30개입니다. 한국 시간 자정에 초기화하며 수정은 제외합니다.{quota && ` 오늘 ${quota.used}/${quota.limit}개 등록 · ${quota.remaining}개 남음`}</p>
           {user.admin && (category === 'idiom' || category === 'proverb') && <p className="text-sm">관리자가 등록하는 idiom·proverb는 기본 자료로 공개됩니다.</p>}
           <LessonCategorySelect value={category} onChange={changeTab} disabled={busy || !canImport} />
           <div className="flex flex-wrap gap-3">

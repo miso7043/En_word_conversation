@@ -141,6 +141,13 @@
       "when": 1798800000001,
       "tag": "0019_unified_materials",
       "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "7",
+      "when": 1798800000002,
+      "tag": "0020_registration_quota_30",
+      "breakpoints": true
     }
   ]
 }
