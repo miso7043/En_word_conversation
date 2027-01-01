@@ -1,3 +1,4 @@
+import type { LessonCategory } from '../../shared/lesson-category';
 import { useEffect, useRef, useState, type RefObject } from 'react';
 import { api } from '../api';
 import type { ImportResult } from '../types';
@@ -24,7 +25,7 @@ export function useLessonImport({ reload, pending, setStatus, owner }: {
   function askUpdate(prompt: ImportUpdatePrompt) {
     return new Promise<boolean>(resolve => { answer.current = resolve; setUpdatePrompt(prompt); });
   }
-  async function importFiles(files: FileList | File[] | null, folder = false) {
+  async function importFiles(files: FileList | File[] | null, folder = false, category: LessonCategory = 'word') {
     if (!owner || activeOwner.current !== owner) return;
     const json = Array.from(files ?? []).filter(file => /\.json$/i.test(file.name));
     if (!json.length) {
@@ -47,14 +48,14 @@ export function useLessonImport({ reload, pending, setStatus, owner }: {
         if (file.size > 3 * 1024 * 1024) throw new Error('JSON은 3MB 이하로 등록하세요.');
         const data = JSON.parse((await file.text()).replace(/^\uFEFF/, ''));
         if (activeOwner.current !== owner) return;
-        const payload = { name: file.name, modified: file.lastModified, data, policy: 'update' };
+        const payload = { name: file.name, modified: file.lastModified, data, category, policy: 'update' };
         let response = await api<ImportResponse>('my-lessons', 'POST', payload, owner);
         if (response.status === 'confirmation_required') {
           const update = await askUpdate({ fileName: label, title: response.existing.title, existingId: response.id });
           if (activeOwner.current !== owner) return;
           if (!update) { result.skipped.push(label); continue; }
           response = await api<ImportResponse>('my-lessons', 'POST', {
-            ...payload, confirmation: { id: response.existing.id, revision: response.existing.revision },
+            ...payload, confirmation: { id: response.existing.id, revision: response.existing.revision, category: response.existing.category },
           }, owner);
           if (response.status === 'confirmation_required') throw new Error('자료가 변경되었습니다. 파일을 다시 등록해 확인하세요.');
         }

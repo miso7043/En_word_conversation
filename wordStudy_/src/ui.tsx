@@ -1,7 +1,7 @@
 import { createPortal } from 'react-dom';
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react';
 
-export type IconName = 'login' | 'logout' | 'brain' | 'chart' | 'repeat' | 'play' | 'pause' | 'stop' | 'next' | 'up' | 'down' | 'settings' | 'list' | 'news' | 'link' | 'chat' | 'read' | 'patterns' | 'close' | 'collapse' | 'expand';
+export type IconName = 'login' | 'logout' | 'brain' | 'chart' | 'repeat' | 'play' | 'pause' | 'stop' | 'next' | 'up' | 'down' | 'settings' | 'list' | 'news' | 'quote' | 'link' | 'chat' | 'read' | 'patterns' | 'close' | 'collapse' | 'expand';
 export function Icon({ name }: { name: IconName }) {
   const paths: Record<IconName, ReactNode> = {
     login: <path d="M14 3h6v18h-6M3 12h12m-5-5 5 5-5 5" />,
@@ -18,6 +18,7 @@ export function Icon({ name }: { name: IconName }) {
     settings: <><path d="m9 3-1 3-3 1-2 3 2 2-1 3 3 2 3-1 2 3 3-1 1-3 3-1 1-3-3-2V6l-3-2-2 2Z" /><circle cx="11" cy="11" r="3" /></>,
     list: <><path d="M9 6h12M9 12h12M9 18h12M3 6h1M3 12h1M3 18h1" /></>,
     news: <><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M7 8h4v4H7zM15 8h2M15 12h2M7 16h10" /></>,
+    quote: <><path d="M4 7h6v6H4zM14 7h6v6h-6zM10 13c0 4-2 5-5 5M20 13c0 4-2 5-5 5" /></>,
     link: <><path d="m10 13 4-4M8 15l-1 1a4 4 0 0 1-6-6l4-4a4 4 0 0 1 6 0M13 18a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-1 1" /></>,
     chat: <><path d="M21 11a8 8 0 0 1-8 8H8l-5 3V11a9 9 0 0 1 18 0Z" /><path d="M7 9h10M7 13h7" /></>,
     read: <><path d="M12 5v16M12 5C9 3 5 3 2 5v15c3-2 7-2 10 1 3-3 7-3 10-1V5c-3-2-7-2-10 0Z" /></>,

@@ -1,4 +1,4 @@
-import { classifyLesson } from '../shared/lesson-category.ts';
+
 import { isLessonAdmin, canonicalLessonId } from './lesson-policy.ts';
 import { nounForms } from '../shared/word-forms.ts';
 import type { ImportConfirmation, ImportResponse } from '../shared/import.ts';
@@ -43,18 +43,19 @@ export async function importLesson(lesson: Lesson, policy: 'skip' | 'update', co
     const [existing] = targetId ? await tx.select().from(lessons).where(eq(lessons.id, targetId)) : [];
     const id = existing?.id ?? lesson.id;
     if (existing && policy === 'skip') return { id, status: 'skipped' };
-    if (existing?.revision === revision) return { id, status: 'unchanged', ...(editing ? { revision } : {}) };
-    if (confirmation && (!existing || confirmation.id !== id || confirmation.revision !== existing.revision)) {
+    const category = lesson.category ?? existing?.category ?? 'word';
+    if (existing?.revision === revision && existing.category === category) return { id, status: 'unchanged', ...(editing ? { revision } : {}) };
+    if (confirmation && (!existing || confirmation.id !== id || confirmation.revision !== existing.revision || (confirmation.category !== undefined && confirmation.category !== existing.category))) {
       throw new ImportConflictError('확인하는 동안 기존 자료가 변경되었습니다. 파일을 다시 등록해 최신 내용을 확인하세요.');
     }
     if (existing && !confirmation) return {
-      id, status: 'confirmation_required', existing: { id, title: existing.title, revision: existing.revision },
+      id, status: 'confirmation_required', existing: { id, title: existing.title, revision: existing.revision, category: existing.category },
     };
     const oldLines = existing ? await tx.select().from(lines).where(eq(lines.lessonId, id))
       .orderBy(asc(lines.conversationOrdinal), asc(lines.ordinal)) : [];
     const oldProgress = existing ? await tx.select().from(progress).where(eq(progress.lessonId, id)) : [];
     await tx.execute(sql`DELETE FROM deleted_lessons WHERE id = ${id}`);
-    const values = { id, title, description, date: lesson.date ? new Date(lesson.date) : editing ? existing?.date ?? null : null, revision };
+    const values = { id, title, description, category, date: lesson.date ? new Date(lesson.date) : editing ? existing?.date ?? null : null, revision };
     // 가져오기 잠금으로 등록·수정·삭제를 직렬화한다. 호환 뷰에서도 쓸 수 있게 UPSERT를 분리한다.
     if (existing) await tx.update(lessons).set(values).where(eq(lessons.id, id));
     else await tx.insert(lessons).values(values);
@@ -94,7 +95,7 @@ export async function listLessons(userId = ''): Promise<Lesson[]> {
     const byId = new Map<string, Lesson>();
     for (const row of rows) {
       byId.set(row.lessons.id, {
-        category: classifyLesson(row.lessons.title, row.lessons.description),
+        category: row.lessons.category,
         id: row.lessons.id, title: row.lessons.title, description: row.lessons.description, revision: row.lessons.revision,
         isDefault: row.lessons.isDefault, canEdit: !!userId && (row.lessons.isDefault ? admin : row.lessons.ownerUserId === userId), legacyIds: aliases.filter(a => a.lesson_id === row.lessons.id).map(a => a.old_id), sourceName: row.lessons.sourceName, ...(userId ? { studyCount: personalCounts.get(row.lessons.id) ?? 0 } : {}), date: row.lessons.date?.toISOString() ?? null, position: row.progress?.position ?? 0, conversations: [],
       });

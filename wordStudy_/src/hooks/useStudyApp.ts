@@ -1,4 +1,4 @@
-import { classifyLesson } from '../../shared/lesson-category';
+import { lessonCategoryOf, categoryFromPage, isLessonPage, lessonCategoryPages } from '../../shared/lesson-category';
 import { restoreLessonSelection, saveLessonSelection } from '../lesson-navigation';
 import { orderMemoryGroups } from '../../shared/dashboard';
 import { useLearningRecords } from './useLearningRecords';
@@ -17,7 +17,7 @@ import { useLessonImport } from './useLessonImport';
 
 function pageFromAddress(): StudyPage {
   const tab = new URL(location.href).searchParams.get('tab');
-  return tab === 'collocations' || tab === 'dashboard' || tab === 'news' || tab === 'sentences' || tab === 'verb-patterns' || tab === 'expressions' ? tab : 'dialogues';
+  return tab === 'idioms' || tab === 'proverbs' || tab === 'collocations' || tab === 'dashboard' || tab === 'news' || tab === 'sentences' || tab === 'verb-patterns' || tab === 'expressions' ? tab : 'dialogues';
 }
 
 export function useStudyApp(initial: InitialStudyData = {}) {
@@ -43,7 +43,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   useEffect(() => {
     if (administration) return;
     const explicitLesson = new URL(location.href).searchParams.has('lesson') || !!initial.lessonId;
-    const restored = restoreLessonSelection(initial.lessonId); lessonNavigation.current = page === 'collocations' && !explicitLesson ? '' : restored; setSelectedId(restored);
+    const restored = restoreLessonSelection(initial.lessonId); lessonNavigation.current = isLessonPage(page) && page !== 'dialogues' && !explicitLesson ? '' : restored; setSelectedId(restored);
     setNavigationReady(true);
     const changed = () => { setAutoPlay(false); playlistSnapshot.current = null; setPage(pageFromAddress()); const restored = restoreLessonSelection('', true); lessonNavigation.current = restored; setSelectedId(restored); };
     window.addEventListener('popstate', changed);
@@ -68,7 +68,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   }
   const [lessonsReady,setLessonsReady]=useState(false);
   const [lessons, setLessons] = useState<Lesson[]>(initial.lessons ?? []);
-  const categoryLessons = lessons.filter(lesson => administration || (page !== 'dialogues' && page !== 'collocations') || (lesson.category ?? classifyLesson(lesson.title, lesson.description)) === (page === 'collocations' ? 'collocation' : 'word'));
+  const categoryLessons = lessons.filter(lesson => administration || !isLessonPage(page) || lessonCategoryOf(lesson) === categoryFromPage(page));
   const orderedLessons = orderMemoryGroups(categoryLessons.map(lesson=>({...lesson,memorized:learning.memories.find(m=>m.kind==='dialogue'&&m.id===lesson.id)?.memorized??false})),id=>learning.count('dialogue',id),id=>learning.items.find(s=>s.kind==='dialogue'&&s.id===id)?.lastStudiedAt??null,id=>learning.memories.some(m=>m.kind==='dialogue'&&m.id===id&&m.memorized));
   const [lessonSearch, setLessonSearch] = useState('');
   const searchTerm = lessonSearch.trim().toLocaleLowerCase();
@@ -92,9 +92,9 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     if (!navigationReady || !lessonsReady || administration) return;
     const requested = lessonNavigation.current;
     const item = lessons.find(item => item.id === requested || item.legacyIds?.includes(requested ?? ''));
-    if (!item || (page !== 'dialogues' && page !== 'collocations')) return;
+    if (!item || !isLessonPage(page)) return;
     lessonNavigation.current = ''; setSelectedId(item.id);
-    const target = (item.category ?? classifyLesson(item.title, item.description)) === 'collocation' ? 'collocations' : 'dialogues';
+    const target = lessonCategoryPages[lessonCategoryOf(item)];
     if (page !== target) { const url = new URL(location.href); if (target === 'dialogues') url.searchParams.delete('tab'); else url.searchParams.set('tab', target); history.replaceState(null, '', url); setPage(target); }
   }, [navigationReady, lessonsReady, lessons, page, administration, selectedId]);
   useEffect(() => {
@@ -102,7 +102,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     saveLessonSelection(selectedId);
   }, [selectedId, navigationReady, administration]);
   useEffect(() => {
-    if (administration || (page !== 'dialogues' && page !== 'collocations')) return;
+    if (administration || !isLessonPage(page)) return;
     document.title = navigationReady && selected ? `${selected.title} · 영어 학습` : '영어 학습';
   }, [selected?.title, selected?.id, navigationReady, administration, page]);
   useEffect(() => {

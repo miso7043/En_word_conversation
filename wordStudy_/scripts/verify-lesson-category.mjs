@@ -1,10 +1,17 @@
 import assert from 'node:assert/strict';
-import { classifyLesson } from '../shared/lesson-category.ts';
-for (const title of ['holistic','hands-on','preposition','vacate / vacant / vacancy','follow up with someone / on something','word／phrase','at, on, in (time)','those + 복수명사 + when ~','That\'s a great way to put it.','confusing word pairs','singular vs. plural','noun-verb stress shift','be ready']) assert.equal(classifyLesson(title),'word',title);
-for (const title of ['in exchange for','be associated with','strong wind','material weaknesses','stark setback','camera ready','lead time','end up','come up with','be up for + noun','happy birthday','friendly service','camera digital','give or take','foot the bill','address a concern','you are in for a treat']) assert.equal(classifyLesson(title),'collocation',title);
-assert.equal(classifyLesson('unlisted pair',['형용사 + 명사 조합']),'collocation');
-assert.equal(classifyLesson('give or take',['관용구: 예시']),'collocation');
-assert.equal(classifyLesson('long unseen phrase',['관용구: 예시']),'collocation');
-assert.equal(classifyLesson('you know the ropes.',['숙어: 요령을 알다']),'collocation');
-assert.equal(classifyLesson('alone',['숙어 설명을 포함한 단어']),'word');
-console.log('PASS: 단일·하이픈 단어, /·전각 / 나열 우선, 문장·문법 제외, 전치사·구동사·연어·형용사/명사 결합 자동 분류');
+import { lessonCategories, parseLessonCategory, lessonCategoryOf, categoryFromPage, lessonCategoryPages } from '../shared/lesson-category.ts';
+import { parseLesson } from '../shared/lesson.ts';
+assert.deepEqual(lessonCategories,['word','collocation','idiom','proverb']);
+assert.equal(parseLessonCategory(undefined),'word');
+for(const category of lessonCategories){
+ assert.equal(parseLessonCategory(category),category);
+ assert.equal(categoryFromPage(lessonCategoryPages[category]),category);
+ assert.equal(lessonCategoryOf({category}),category);
+}
+for(const value of ['phrase','WORD','',null,0,{},[]])assert.throws(()=>parseLessonCategory(value));
+for(const title of ['holistic','end up','give or take','A stitch in time saves nine.','word / idiom']){
+ assert.equal(lessonCategoryOf(parseLesson('fixture.json',{title,description:['숙어: 자동 분류 금지']},0)),'word',title);
+ for(const category of lessonCategories)assert.equal(lessonCategoryOf(parseLesson('fixture.json',{title,category},0)),'word');
+}
+assert.equal(lessonCategoryOf(parseLesson('fixture.json',{title:'Title',category:'legacy-value'},0)),'word');
+console.log('PASS: 명시적 4종 분류·기본 word·제목/설명 자동 분류 없음·잘못된 종류 거절·메뉴 연결');

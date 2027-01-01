@@ -1,3 +1,4 @@
+import type { LessonCategory } from '../shared/lesson-category.ts';
 import { isLessonAdmin, canonicalLessonId, visibleLessonSql } from './lesson-policy.ts';
 import { randomUUID } from 'node:crypto';
 import type { PoolClient } from 'pg';
@@ -45,22 +46,23 @@ export async function importPersonalLesson(user: string, lesson: Lesson, policy:
     if (!admin && !editing && existing && existing.source_name !== lesson.id) throw new ImportConflictError('같은 이름의 내 자료가 있습니다. 기존 자료를 수정해 주세요.');
     if (existing?.is_default && (await client.query('SELECT 1 FROM lessons WHERE is_default AND id<>$1 AND wordstudy_lesson_title_key(title)=wordstudy_lesson_title_key($2)', [existing.id, lesson.title])).rowCount) throw new ImportConflictError('같은 이름의 기본 정보가 이미 있습니다.');
     const id = existing?.id ?? `personal-${randomUUID()}.json`;
-    if (editing && confirmation?.revision !== existing.revision) throw new ImportConflictError('자료가 변경되었습니다. 목록을 새로고침해 주세요.');
-    if (confirmation && (!existing || confirmation.id !== id || confirmation.revision !== existing.revision)) throw new ImportConflictError('확인하는 동안 자료가 변경되었습니다. 다시 확인해 주세요.');
+    if (editing && (confirmation?.revision !== existing.revision || (confirmation?.category !== undefined && confirmation.category !== existing.category))) throw new ImportConflictError('자료가 변경되었습니다. 목록을 새로고침해 주세요.');
+    if (confirmation && (!existing || confirmation.id !== id || confirmation.revision !== existing.revision || (confirmation.category !== undefined && confirmation.category !== existing.category))) throw new ImportConflictError('확인하는 동안 자료가 변경되었습니다. 다시 확인해 주세요.');
     const revision = contentHash(lesson);
+    const category = lesson.category ?? existing?.category ?? 'word';
     let response: ImportResponse & { revision?: string };
     if (existing && policy === 'skip') response = { id, status: 'skipped' };
-    else if (existing?.revision === revision) response = { id, status: 'unchanged', revision };
-    else if (existing && !confirmation) response = { id, status: 'confirmation_required', existing: { id, title: existing.title, revision: existing.revision } };
+    else if (existing?.revision === revision && existing.category === category) response = { id, status: 'unchanged', revision };
+    else if (existing && !confirmation) response = { id, status: 'confirmation_required', existing: { id, title: existing.title, revision: existing.revision, category: existing.category } };
     else {
       const oldLines = existing ? (await client.query('SELECT speaker,text FROM lines WHERE lesson_id=$1 ORDER BY conversation_ordinal,ordinal', [id])).rows : [];
       const positions = existing ? (await client.query('SELECT user_id,position FROM progress WHERE lesson_id=$1', [id])).rows : [];
       if (existing) {
-        await client.query('UPDATE lessons SET title=$2,description=$3,date=$4,revision=$5 WHERE id=$1', [id, lesson.title, lesson.description, lesson.date ?? existing.date, revision]);
+        await client.query('UPDATE lessons SET title=$2,description=$3,date=$4,revision=$5,category=$6 WHERE id=$1', [id, lesson.title, lesson.description, lesson.date ?? existing.date, revision, category]);
         await client.query('DELETE FROM conversations WHERE lesson_id=$1', [id]);
       } else {
         await consumeRegistration(user, client);
-        await client.query('INSERT INTO lessons(id,title,description,date,revision,owner_user_id,source_name) VALUES($1,$2,$3,$4,$5,$6,$7)', [id, lesson.title, lesson.description, lesson.date, revision, user, lesson.id]);
+        await client.query('INSERT INTO lessons(id,title,description,date,revision,owner_user_id,source_name,category) VALUES($1,$2,$3,$4,$5,$6,$7,$8)', [id, lesson.title, lesson.description, lesson.date, revision, user, lesson.id, category]);
       }
       for (const [ordinal, dialogue] of lesson.conversations.entries()) {
         await client.query('INSERT INTO conversations(lesson_id,ordinal,title,description) VALUES($1,$2,$3,$4)', [id, ordinal, dialogue.title, dialogue.description]);
@@ -112,6 +114,24 @@ export async function setDefaultLesson(user: string, id: string, isDefault: bool
     await client.query('UPDATE lessons SET is_default=$2 WHERE id=$1', [id, isDefault]);
     await client.query('COMMIT');
     return { id, isDefault, revision };
+  } catch (error) { await client.query('ROLLBACK'); throw error; }
+  finally { client.release(); }
+}
+
+
+// 분류만 바꿀 때 원문·날짜·학습 버전은 건드리지 않는다.
+export async function changeLessonCategory(user: string, id: string, category: LessonCategory, expectedRevision: string, expectedCategory: LessonCategory) {
+  const admin = await isLessonAdmin(user);
+  const client = await pool.connect();
+  try {
+    await client.query('BEGIN');
+    await client.query("SELECT pg_advisory_xact_lock(hashtext('wordstudy-import'))");
+    const row = (await client.query('SELECT revision,category FROM lessons WHERE id=$1 AND ((owner_user_id=$2 AND NOT is_default) OR ($3 AND is_default))', [id,user,admin])).rows[0];
+    if (!row) throw new LessonAccessError('수정할 수 없는 자료입니다.');
+    if (row.revision !== expectedRevision || row.category !== expectedCategory) throw new ImportConflictError('자료 또는 분류가 변경되었습니다. 목록을 새로고침해 주세요.');
+    await client.query('UPDATE lessons SET category=$2 WHERE id=$1', [id,category]);
+    await client.query('COMMIT');
+    return { id, revision: row.revision, status: row.category === category ? 'unchanged' : 'updated' };
   } catch (error) { await client.query('ROLLBACK'); throw error; }
   finally { client.release(); }
 }

@@ -25,10 +25,10 @@ export async function importLegacyLearning(owner?: string) {
     }
     if (!owner) throw new Error('기존 학습 이력의 관리자 귀속에 LEGACY_STUDY_USER_ID 또는 관리자 인증 설정이 필요합니다.');
     const result = await client.query(`INSERT INTO learning_events
-      (user_id,event_id,kind,material_id,material_title,material_version,sentence_count,method,completed_at,source,time_basis)
+      (user_id,event_id,kind,material_id,material_title,material_version,sentence_count,method,completed_at,source,time_basis,material_category)
       SELECT $1,gen_random_uuid(),'dialogue',l.id,l.title,l.revision,
         (SELECT count(*) FROM lines WHERE lesson_id=l.id),'legacy',COALESCE(c.last_at,g.last_at),'legacy',
-        CASE WHEN c.last_at IS NOT NULL THEN 'last_material_completion' WHEN g.last_at IS NOT NULL THEN 'latest_global_completion' ELSE 'unknown' END
+        CASE WHEN c.last_at IS NOT NULL THEN 'last_material_completion' WHEN g.last_at IS NOT NULL THEN 'latest_global_completion' ELSE 'unknown' END,l.category
       FROM lessons l LEFT JOIN LATERAL (SELECT max(completed_at) last_at FROM study_completions WHERE lesson_id=l.id) c ON true
       CROSS JOIN (SELECT max(completed_at) last_at FROM study_completions) g
       CROSS JOIN LATERAL generate_series(1,l.study_count) n
@@ -54,7 +54,7 @@ export async function recordLearning(userId: string, event: StudyEvent) {
     if (existing && (existing.kind !== event.kind || existing.material_id !== event.id)) throw new StudyConflictError('같은 완료 ID를 다른 자료에 사용할 수 없습니다.');
     if (!existing) {
       let material;
-      if (event.kind === 'dialogue') material = (await client.query(`SELECT id,title,revision AS version,(SELECT count(*)::integer FROM lines WHERE lesson_id=l.id) AS size FROM lessons l WHERE id=$1 AND ${visibleLessonSql('l', '$2')}`,[event.id,userId])).rows[0];
+      if (event.kind === 'dialogue') material = (await client.query(`SELECT id,title,category,revision AS version,(SELECT count(*)::integer FROM lines WHERE lesson_id=l.id) AS size FROM lessons l WHERE id=$1 AND ${visibleLessonSql('l', '$2')}`,[event.id,userId])).rows[0];
       if (event.kind === 'news') material = (await client.query(`SELECT id,title,(SELECT jsonb_agg(en ORDER BY position)::text FROM news_sentences WHERE article_id=a.id) AS content,(SELECT count(*)::integer FROM news_sentences WHERE article_id=a.id) AS size FROM news_articles a WHERE id=$1 FOR SHARE`,[event.id])).rows[0];
       if (event.kind === 'verb-pattern') material = (await client.query(`SELECT id,verb AS title,revision AS version,usages FROM verb_patterns WHERE id=$1 FOR SHARE`,[event.id])).rows[0];
       if (event.kind === 'expression') {
@@ -66,8 +66,8 @@ export async function recordLearning(userId: string, event: StudyEvent) {
       // 뉴스는 공개 revision이 없으므로 실제로 들은 영문 배열을 버전으로 대조한다.
       if (event.kind === 'news') material.version = JSON.stringify(JSON.parse(material.content ?? '[]'));
       if (!material.size || material.size !== event.sentenceCount || material.version !== event.version) throw new StudyMaterialChangedError('학습 중 자료가 변경되었습니다. 최신 자료를 열어 다시 학습해 주세요.');
-      await client.query(`INSERT INTO learning_events (user_id,event_id,kind,material_id,material_title,material_version,sentence_count,method,completed_at,source,time_basis)
-        VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,'live','client_completion')`,[userId,event.eventId,event.kind,event.id,material.title,event.version,event.sentenceCount,event.method,event.completedAt]);
+      await client.query(`INSERT INTO learning_events (user_id,event_id,kind,material_id,material_title,material_version,sentence_count,method,completed_at,source,time_basis,material_category)
+        VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,'live','client_completion',$10)`,[userId,event.eventId,event.kind,event.id,material.title,event.version,event.sentenceCount,event.method,event.completedAt,material.category ?? 'word']);
     }
     const row = (await client.query(`SELECT count(*)::integer AS "studyCount",max(completed_at) AS "lastStudiedAt" FROM learning_events WHERE user_id=$1 AND kind=$2 AND material_id=$3`,[userId,event.kind,event.id])).rows[0];
     await client.query('COMMIT');

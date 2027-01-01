@@ -5,6 +5,7 @@ import { bigint, date, check, uniqueIndex, index, uuid, jsonb, boolean, foreignK
 export const lessonIds = pgTable('lesson_ids', {
   id: text().primaryKey(), title: text().notNull(), ownerUserId: text('owner_user_id'),
   sourceName: text('source_name'), isDefault: boolean('is_default').notNull().default(false),
+  category: text().$type<import('../shared/lesson-category.ts').LessonCategory>().notNull().default('word'),
 }, table => [
   uniqueIndex('lesson_ids_owner_source').on(table.ownerUserId, table.sourceName).where(sql`${table.ownerUserId} IS NOT NULL AND ${table.sourceName} IS NOT NULL`),
   uniqueIndex('lesson_ids_default_title').on(sql`wordstudy_lesson_title_key(${table.title})`).where(sql`${table.isDefault}`),
@@ -23,11 +24,18 @@ const materialColumns = () => ({
 });
 // 기존 API를 유지하는 쓰기 가능한 통합 뷰. Drizzle의 INSERT/UPDATE 인터페이스를 사용한다.
 // 뷰에는 ON CONFLICT·FOR UPDATE를 사용하지 않는다. 실물 데이터는 아래 두 테이블에만 있다.
-export const lessons = pgTable('lessons', materialColumns());
+export const lessons = pgTable('lessons', { ...materialColumns(), category: text().$type<import('../shared/lesson-category.ts').LessonCategory>().notNull().default('word') });
 export const words = pgTable('words', {
   ...materialColumns(), id: text().primaryKey().references(() => lessonIds.id, { onDelete: 'cascade' }),
 });
 export const collocation = pgTable('collocation', {
+  ...materialColumns(), id: text().primaryKey().references(() => lessonIds.id, { onDelete: 'cascade' }),
+});
+
+export const idiom = pgTable('idiom', {
+  ...materialColumns(), id: text().primaryKey().references(() => lessonIds.id, { onDelete: 'cascade' }),
+});
+export const proverb = pgTable('proverb', {
   ...materialColumns(), id: text().primaryKey().references(() => lessonIds.id, { onDelete: 'cascade' }),
 });
 
@@ -80,6 +88,7 @@ export const verbPatternImports = pgTable('verb_pattern_imports', {
 // 이력은 자료 삭제 후에도 통계를 위해 유지한다. 계정 ID는 인증 주체(sub)와 동일하다.
 export const learningEvents = pgTable('learning_events', {
   userId: text('user_id').notNull(), eventId: uuid('event_id').notNull(), kind: text().notNull(),
+  materialCategory: text('material_category').$type<import('../shared/lesson-category.ts').LessonCategory>().notNull(),
   materialId: text('material_id').notNull(), materialTitle: text('material_title').notNull(), materialVersion: text('material_version').notNull().default(''),
   sentenceCount: integer('sentence_count').notNull(), method: text().notNull(),
   completedAt: timestamp('completed_at', {withTimezone:true}), recordedAt: timestamp('recorded_at', {withTimezone:true}).notNull().defaultNow(),

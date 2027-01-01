@@ -9,7 +9,7 @@ export type MemoryRecord = {
     nextReviewAt: string | null;
     stage: number;
 };
-export type DashboardKind = StudyKind | 'collocation';
+export type DashboardKind = StudyKind | 'collocation' | 'idiom' | 'proverb';
 export type DashboardEvent = {
     kind: DashboardKind;
     id: string;

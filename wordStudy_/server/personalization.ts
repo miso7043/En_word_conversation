@@ -29,8 +29,8 @@ export async function initializePersonalization({ migrateExisting = false } = {}
         const conflict = await client.query(`SELECT 1 FROM learning_events s JOIN learning_events t ON t.user_id=$2 AND t.event_id=s.event_id
           WHERE s.user_id=$1 AND (to_jsonb(s)-'user_id')<>(to_jsonb(t)-'user_id') LIMIT 1`, [source, owner]);
         if (conflict.rowCount) throw new Error('이전 대상에 다른 내용의 동일 학습 이벤트가 있습니다. 자동 이전을 중단합니다.');
-        await client.query(`INSERT INTO learning_events(user_id,event_id,kind,material_id,material_title,material_version,sentence_count,method,completed_at,recorded_at,source,time_basis)
-          SELECT $2,event_id,kind,material_id,material_title,material_version,sentence_count,method,completed_at,recorded_at,source,time_basis FROM learning_events WHERE user_id=$1 ON CONFLICT DO NOTHING`, [source, owner]);
+        await client.query(`INSERT INTO learning_events(user_id,event_id,kind,material_id,material_title,material_version,sentence_count,method,completed_at,recorded_at,source,time_basis,material_category)
+          SELECT $2,event_id,kind,material_id,material_title,material_version,sentence_count,method,completed_at,recorded_at,source,time_basis,material_category FROM learning_events WHERE user_id=$1 ON CONFLICT DO NOTHING`, [source, owner]);
         await client.query('INSERT INTO progress(user_id,lesson_id,position) SELECT $2,lesson_id,position FROM progress WHERE user_id=$1 ON CONFLICT DO NOTHING', [source, owner]);
         for (const [table, column] of [['personal_memory', 'lesson_id'], ['expression_memory', 'expression_id']]) await client.query(`INSERT INTO ${table}(user_id,${column},memorized,reviewed_at,checked_at,next_review_at,stage)
           SELECT $2,${column},memorized,reviewed_at,checked_at,next_review_at,stage FROM ${table} WHERE user_id=$1 ON CONFLICT DO NOTHING`, [source, owner]);

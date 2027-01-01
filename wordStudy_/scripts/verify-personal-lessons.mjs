@@ -29,7 +29,7 @@ try {
   await pool.query("INSERT INTO learning_events(user_id,event_id,kind,material_id,material_title,material_version,sentence_count,method,completed_at,source,time_basis) VALUES($1,$2,'dialogue','legacy-private.json','Legacy private','original',1,'single',now(),'live','client_completion')",[source,randomUUID()]);
   await pool.query("INSERT INTO progress VALUES($1,'legacy-private.json',0)",[source]);
   await pool.query("INSERT INTO personal_memory(user_id,lesson_id,memorized,stage) VALUES($1,'legacy-private.json',true,2)",[source]);
-  const before=(await pool.query('SELECT * FROM learning_events WHERE user_id=$1',[source])).rows;
+  const before=(await pool.query('SELECT * FROM learning_events WHERE user_id=$1',[source])).rows.map(row=>({...row,material_category:'word'}));
   await migrate(store.db,{migrationsFolder:'drizzle'});
   const {initializePersonalization}=await import('../server/personalization.ts');
   assert.equal((await initializePersonalization()).pendingOwner,true);assert.equal((await store.listLessons()).length,6);

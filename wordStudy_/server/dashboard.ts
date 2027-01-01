@@ -1,4 +1,3 @@
-import { classifyLesson } from '../shared/lesson-category.ts';
 import { visibleLessonSql, canonicalLessonId } from './lesson-policy.ts';
 import { pool } from './store.ts';
 import { listExpressions } from './expressions.ts';
@@ -29,11 +28,11 @@ export async function changeMemory(user:string,id:string,action:'on'|'off'|'reme
 }
 export async function dashboardEvents(user: string) {
     const expressions = new Set(listExpressions().flatMap(t => t.items.map(i => i.id)));
-    const rows = (await pool.query(`SELECT COALESCE(current_lesson.title,e.material_title) AS classification_title,current_lesson.description AS classification_description,e.kind,e.material_id AS id,e.material_title AS title,e.completed_at AS "completedAt",
+    const rows = (await pool.query(`SELECT COALESCE(current_lesson.category,e.material_category) AS material_category,e.kind,e.material_id AS id,e.material_title AS title,e.completed_at AS "completedAt",
   (e.source='live' AND e.completed_at IS NOT NULL) AS exact,
   CASE e.kind WHEN 'dialogue' THEN NOT EXISTS(SELECT 1 FROM lessons l WHERE id=e.material_id AND ${visibleLessonSql('l', '$1')})
   WHEN 'news' THEN NOT EXISTS(SELECT 1 FROM news_articles WHERE id=e.material_id)
   WHEN 'verb-pattern' THEN NOT EXISTS(SELECT 1 FROM verb_patterns WHERE id=e.material_id) ELSE false END AS deleted
   FROM learning_events e LEFT JOIN lessons current_lesson ON e.kind='dialogue' AND current_lesson.id=e.material_id WHERE e.user_id=$1 ORDER BY e.completed_at DESC NULLS LAST,e.event_id`, [user])).rows;
-    return rows.map(({ classification_title, classification_description, ...row }) => ({ ...row, kind: row.kind === 'dialogue' && classifyLesson(classification_title, classification_description ?? []) === 'collocation' ? 'collocation' : row.kind, deleted: row.kind === 'expression' ? !expressions.has(row.id) : row.deleted }));
+    return rows.map(({ material_category, ...row }) => ({ ...row, kind: row.kind === 'dialogue' && material_category !== 'word' ? material_category : row.kind, deleted: row.kind === 'expression' ? !expressions.has(row.id) : row.deleted }));
 }

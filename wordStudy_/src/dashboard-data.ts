@@ -4,6 +4,8 @@ import type { DashboardKind } from '../shared/dashboard.ts';
 export const dashboardKinds: { kind: DashboardKind; label: string; color: string }[] = [
   { kind: 'dialogue', label: '단어', color: '#2563eb' },
   { kind: 'collocation', label: 'collocation', color: '#0891b2' },
+  { kind: 'idiom', label: 'idiom', color: '#c026d3' },
+  { kind: 'proverb', label: 'proverb', color: '#dc2626' },
   { kind: 'news', label: '영어뉴스', color: '#15803d' },
   { kind: 'verb-pattern', label: '동사패턴', color: '#b45309' },
   { kind: 'expression', label: '영어표현', color: '#9333ea' },

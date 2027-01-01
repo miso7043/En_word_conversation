@@ -1,3 +1,4 @@
+import { isLessonPage } from '../shared/lesson-category.ts';
 import { listExpressions } from './expressions.ts';
 import { listVerbPatterns } from './verb-patterns.ts';
 import { cache } from 'react';
@@ -10,7 +11,7 @@ export const loadPublicStudy = cache(async (page: StudyPage, lessonId: string, a
   if (page === 'expressions') return { page, expressions: listExpressions() };
   if (page === 'verb-patterns') return { page, verbPatterns: await listVerbPatterns() };
   if (page === 'news') return { page, articles: await listNews(), articleId };
-  if ((page === 'dialogues' || page === 'collocations')) {
+  if (isLessonPage(page)) {
     const lessons = (await listLessons()).map(({ studyCount: _count, memorized: _memorized, ...lesson }) => ({ ...lesson, position: 0 }));
     return { page, lessons, lessonId };
   }

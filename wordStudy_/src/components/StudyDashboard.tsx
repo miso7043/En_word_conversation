@@ -1,4 +1,4 @@
-import { classifyLesson } from '../../shared/lesson-category';
+import { lessonCategoryOf } from '../../shared/lesson-category';
 import { materialUrl } from '../materialUrl';
 import { useAddressParameter } from '../hooks/useAddressParameter';
 import { DashboardGraph } from './DashboardGraph';
@@ -13,7 +13,7 @@ import { api } from '../api';
 import { DashboardMemory } from './DashboardMemory';
 import type { ExpressionTopic } from '../../shared/expression';
 import type { User } from '../types';
-const labels: Record<DashboardKind, string> = { dialogue: '단어', collocation: 'collocation', news: '영어뉴스', 'verb-pattern': '동사패턴', expression: '영어표현' };
+const labels: Record<DashboardKind, string> = { dialogue: '단어', collocation: 'collocation', idiom: 'idiom', proverb: 'proverb', news: '영어뉴스', 'verb-pattern': '동사패턴', expression: '영어표현' };
 const date = (s: string) => new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', dateStyle: 'medium', timeStyle: 'short' }).format(new Date(s));
 export function StudyDashboard({ kind, userId, learning, lessons, lessonsReady, lessonError, retryLessons, user }: {
     user:User|null;
@@ -25,7 +25,7 @@ export function StudyDashboard({ kind, userId, learning, lessons, lessonsReady, 
     lessonError: string;
     retryLessons: () => void;
 }) {
-    const [filter, setFilter] = useAddressParameter('dashboardKind', ['', 'dialogue', 'collocation', 'news', 'verb-pattern', 'expression'] as const);
+    const [filter, setFilter] = useAddressParameter('dashboardKind', ['', 'dialogue', 'collocation', 'idiom', 'proverb', 'news', 'verb-pattern', 'expression'] as const);
     const [state, setState] = useState<{
         owner: string;
         events: DashboardEvent[];
@@ -100,7 +100,7 @@ export function StudyDashboard({ kind, userId, learning, lessons, lessonsReady, 
     </section>;
   })}</div>
  </section>
- {user&&(selected==='dialogue'||selected==='collocation')&&<DashboardMemory label={selected==='collocation'?'collocation':'단어'} kind="dialogue" materials={lessons.filter(lesson => (lesson.category ?? classifyLesson(lesson.title, lesson.description)) === (selected==='collocation'?'collocation':'word'))} ready={lessonsReady} error={lessonError} retry={retryLessons} learning={learning}/>}
+ {user&&(['dialogue','collocation','idiom','proverb'].includes(selected))&&<DashboardMemory label={selected==='dialogue'?'단어':selected} kind="dialogue" materials={lessons.filter(lesson => lessonCategoryOf(lesson) === (selected==='dialogue'?'word':selected))} ready={lessonsReady} error={lessonError} retry={retryLessons} learning={learning}/>}
  {user&&selected==='expression'&&<DashboardMemory kind="expression" materials={topics.flatMap(t=>t.items)} ready={topicsReady} error={topicsError} retry={()=>setTopicAttempt(n=>n+1)} learning={learning}/>}
  </div>
  </main>;
