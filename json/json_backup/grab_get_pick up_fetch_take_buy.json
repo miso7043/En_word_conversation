@@ -1,0 +1,184 @@
+{
+  "title": "grab / get / pick up / fetch / take / buy",
+  "description": [
+    "grab은 기본적으로 움켜쥐다라는 뜻이지만 일상 회화에서는 가볍게 챙기다, 사다, 먹다라는 뜻으로도 쓰인다.",
+    "get: 가장 범위가 넓고 중립적이다. 획득, 수령, 구매, 가져오기 모두 가능하다.",
+    "pick up: 들러서 물건이나 사람을 찾아오거나 챙겨 오는 동작에 초점을 둔다. 구매 여부는 문맥에 달려 있다.",
+    "fetch: 다른 곳에 가서 가져오거나 데려오는 동작을 강조한다.",
+    "take: 가지고 가다, 옮기다처럼 이동과 방향에 초점을 둔다.",
+    "buy: 돈을 내고 구매한다는 사실을 명시한다.",
+    "grab: 빠르고 간편한 느낌의 구어체 표현이지만 언제나 서두른다는 뜻은 아니다."
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "[grab a coffee] 친구에게 커피를 제안할 때",
+      "description": "grab a coffee는 커피를 사거나 함께 마시자는 가벼운 제안이다. grab은 구어체로 부담 없는 행동을 나타낸다. buy a coffee는 구매 자체에, get a coffee는 커피를 구하는 행위에 초점이 있다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you free after work?",
+          "meaning": "퇴근 후에 시간 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, let’s grab a coffee.",
+          "meaning": "응, 커피 한잔하자."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "[grab a bite] 간단히 식사할 때",
+      "description": "grab a bite는 식사 종류보다 간단히 무언가 먹는다는 뜻이다. grab lunch는 점심이라는 식사 시간을 특정하지만 grab a bite는 시간대나 음식이 정해져 있지 않다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I’m getting hungry.",
+          "meaning": "배가 고파지네."
+        },
+        {
+          "speaker": "B",
+          "text": "Let’s grab a bite before the movie.",
+          "meaning": "영화 보기 전에 간단히 뭐 좀 먹자."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "[grab lunch] 동료와 점심 약속을 잡을 때",
+      "description": "grab lunch는 편하게 점심을 먹자는 구어체 표현이다. have lunch는 중립적이고 grab lunch는 비교적 가볍고 즉흥적인 느낌이 있다. 반드시 급히 먹는다는 뜻은 아니다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you have plans at noon?",
+          "meaning": "정오에 약속 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, let’s grab lunch together.",
+          "meaning": "아니, 같이 점심 먹자."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "[grab a seat] 자리를 권할 때",
+      "description": "grab a seat는 자리를 잡거나 앉으라는 친근한 표현이다. take a seat도 앉으라는 뜻이지만 안내나 정중한 상황에 더 잘 어울릴 수 있다. grab a seat가 실제로 의자를 움켜쥐라는 뜻은 아니다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is this seat available?",
+          "meaning": "이 자리 비어 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, go ahead and grab a seat.",
+          "meaning": "네, 편하게 앉으세요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "[grab something] 물건을 잠깐 챙길 때",
+      "description": "grab something은 문맥에 따라 물건을 집거나 챙기거나 구한다는 뜻이다. grab my keys처럼 가까운 물건을 재빨리 챙기는 상황에 자연스럽다. get something은 더 넓고 중립적이며 buy something은 구매를 명시한다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you ready to leave?",
+          "meaning": "출발할 준비됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Almost. Let me grab my keys.",
+          "meaning": "거의 다 됐어. 열쇠 좀 챙길게."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "[get] 물을 가져다줄 때",
+      "description": "get은 얻다, 구하다, 가져오다, 사다 등 의미가 넓은 중립적인 동사다. grab은 더 가볍고 구어적인 느낌을 줄 수 있지만 get은 속도나 방식이 정해져 있지 않다. buy는 돈을 내고 사는 행위를 명시한다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Could you get me some water?",
+          "meaning": "물 좀 가져다줄래?"
+        },
+        {
+          "speaker": "B",
+          "text": "Of course. I’ll get you a glass.",
+          "meaning": "물론이지. 한 잔 가져다줄게."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "[pick up] 퇴근길에 물건을 사 올 때",
+      "description": "pick up은 특정 장소에 들러 물건을 사 오거나 찾아오는 상황에 자연스럽다. get은 물건을 구한다는 결과에 초점을 두고, pick up은 들러서 수령하거나 챙겨 오는 동작을 암시한다. 반드시 구매하는 것은 아니며 소포를 찾아올 때도 쓴다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you pick up some milk on your way home?",
+          "meaning": "집에 오는 길에 우유 좀 사 올 수 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, I’ll stop by the store.",
+          "meaning": "물론이지, 가게에 들를게."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "[fetch] 다른 곳에 있는 물건을 가지러 갈 때",
+      "description": "fetch는 다른 곳으로 가서 물건이나 사람을 데려오거나 가져오는 왕복 동작을 강조한다. get보다 구체적이며 일상 미국 영어에서는 사람에게 부탁할 때 다소 격식 있거나 덜 흔하게 들릴 수 있다. 영국 영어에서는 일상적으로도 쓰인다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The documents are in the other room.",
+          "meaning": "서류가 다른 방에 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "I’ll fetch them for you.",
+          "meaning": "내가 가서 가져다줄게."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "[take] 물건을 가지고 이동할 때",
+      "description": "take는 물건을 집어 가지고 가거나 특정 장소로 옮기는 데 초점을 둔다. bring은 말하는 사람이나 기준 장소 쪽으로 가져오는 방향을 강조할 때가 많다. get은 구하는 것, fetch는 가서 가져오는 것에 초점이 있다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should I leave this umbrella here?",
+          "meaning": "이 우산 여기 두고 갈까?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, take it with you.",
+          "meaning": "아니, 가지고 가."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "[buy] 돈을 주고 물건을 살 때",
+      "description": "buy는 돈을 지불해 구매한다는 의미가 명확하다. get과 grab은 구매를 뜻할 수도 있지만 무료로 받거나 그냥 가져오는 상황에도 쓸 수 있다. pick up 역시 구매뿐 아니라 주문한 물건을 수령한다는 뜻으로도 쓰인다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where did you get that notebook?",
+          "meaning": "그 공책 어디서 구했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I bought it at the bookstore.",
+          "meaning": "서점에서 샀어."
+        }
+      ]
+    }
+  ]
+}

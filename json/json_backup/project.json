@@ -1,0 +1,181 @@
+{
+  "title": "project",
+  "description": [
+    "명사(Noun): 프로젝트, 계획, 사업 / 동사(Verb): 예상하다, 투사하다, (자신감·이미지 등을) 드러내다, (소리 등을) 멀리 전달하다",
+    "일상과 비즈니스에서는 '특정 목표를 위해 추진하는 작업이나 계획'이라는 명사로 가장 많이 쓰이지만, 동사로 쓰일 때는 '앞으로의 수치를 예측하다(forecast)'나 '목소리/감정/이미지를 밖으로 내보내다'라는 뜻으로 아주 유용하게 쓰입니다.",
+    "발음에 유의해야 합니다. 명사로 쓸 때는 첫 음절에 강세가 와서 [ˈprɑːdʒekt]로 발음하고, 동사로 쓸 때는 둘째 음절에 강세가 와서 [prəˈdʒekt]로 발음합니다.",
+    "We're working on a new project, and we project that it will launch next month. (우리는 새 프로젝트를 진행 중이며, 다음 달에 출시될 것으로 예상합니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "회사 프로젝트 일정 논의 (명사)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How is the website redesign project coming along?",
+          "meaning": "웹사이트 리디자인 프로젝트는 어떻게 진행되고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Pretty well. We're on track to finish the first phase by Friday.",
+          "meaning": "꽤 잘 되고 있어. 금요일까지 1단계를 끝낼 일정대로 가고 있어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "매출 예상치 보고 (동사: 예상하다)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are the sales expectations for the next quarter?",
+          "meaning": "다음 분기 매출 예상치가 어떻게 되나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We project a 15% increase in revenue compared to last year.",
+          "meaning": "작년 대비 매출이 15% 증가할 것으로 예상하고 있습니다."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "개인 DIY/취미 프로젝트 (명사)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you busy this weekend?",
+          "meaning": "이번 주말에 바빠?"
+        },
+        {
+          "speaker": "B",
+          "text": "A little. I'm starting a small woodworking project in the garage.",
+          "meaning": "조금 바빠. 차고에서 작은 목공 프로젝트를 시작하려거든."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "발표 시 목소리 크게 내기 (동사: 전달하다)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm really nervous about giving the presentation in that huge room.",
+          "meaning": "저 넓은 강당에서 발표하는 게 너무 떨려."
+        },
+        {
+          "speaker": "B",
+          "text": "Just take a deep breath and make sure to project your voice to the back row.",
+          "meaning": "심호흡 크게 하고 뒷줄까지 목소리가 잘 들리도록 또렷하게 전달해 봐."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "화면에 영상/슬라이드 투사하기 (동사: 투사하다)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we project the slides onto that white wall?",
+          "meaning": "저 흰 벽에 슬라이드를 띄울 수 있을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, let me grab the HDMI cable and dim the lights.",
+          "meaning": "응, 내가 HDMI 케이블 가져와서 조명 좀 어둡게 할게."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "자신감 있는 이미지 보여주기 (동사: 드러내다)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Any tips for my job interview tomorrow?",
+          "meaning": "내일 면접 볼 때 줄 만한 팁 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Keep eye contact and try to project confidence, even if you feel nervous.",
+          "meaning": "긴장되더라도 눈을 맞추고 자신감 있는 모습을 보여주려고 노력해 봐."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "팀 프로젝트 역할 분담 (명사)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who's taking the lead on the client project?",
+          "meaning": "이번 고객사 프로젝트는 누가 총괄해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Daniel is leading it, and I'm handling the data analysis.",
+          "meaning": "다니엘이 총괄하고, 나는 데이터 분석을 맡기로 했어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "프로젝트 예산 및 비용 예측 (동사: 예상하다)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much do we project the total renovation will cost?",
+          "meaning": "전체 리모델링 비용이 얼마나 들 것으로 예상하시나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Somewhere around fifty thousand dollars, give or take.",
+          "meaning": "대략 5만 달러 안팎으로 보고 있습니다."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "학교 과제 프로젝트 (명사)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you staying up so late?",
+          "meaning": "왜 이렇게 늦게까지 안 자?"
+        },
+        {
+          "speaker": "B",
+          "text": "I have to finish my history project before class tomorrow.",
+          "meaning": "내일 수업 전까지 역사 과제 프로젝트를 끝내야 해."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "일정 지연 예상 (동사: 예상하다)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When is the construction projected to wrap up?",
+          "meaning": "공사가 언제쯤 마무리될 예정인가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "They're projecting it will be done by early October.",
+          "meaning": "10월 초쯤 끝날 것으로 예상하고 있습니다."
+        }
+      ]
+    }
+  ]
+}

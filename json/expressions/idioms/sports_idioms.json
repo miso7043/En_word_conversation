@@ -1,0 +1,181 @@
+[
+    {
+        "question": "In a challenging situation, to be 'elbows up' means you are ready to ____________.",
+        "options": ["Give up", "Fight or defend yourself", "Relax"],
+        "type": "sports_idiom",
+        "answer": 2,
+        "explanation": "'Elbows up' is a hockey-derived idiom meaning to be ready to fight or defend oneself, especially when facing a challenge or aggression."
+    },
+    {
+        "question": "If you gain an early advantage or head start in a competition, you 'get a ____________ start.'",
+        "options": ["Running", "Jumping", "Flying"],
+        "type": "sports_idiom",
+        "answer": 2,
+        "explanation": "'Get a jumping start' means to gain an early advantage or head start in a competition or endeavor."
+    },
+    {
+        "question": "If something is easily achieved or won, it's 'a ____________ in the park.'",
+        "options": ["Walk", "Run", "Stroll"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'A walk in the park' means something that is very easy to do or achieve."
+    },
+    {
+        "question": "To start a project or activity with great enthusiasm and energy is to 'hit the ground ____________.'",
+        "options": ["Running", "Sprinting", "Leaping"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Hit the ground running' means to start a new activity quickly and effectively, without needing a period of adjustment."
+    },
+    {
+        "question": "If you are very successful and in a dominant position, you are 'on a ____________.'",
+        "options": ["Roll", "Streak", "Wave"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'On a roll' means experiencing a period of continuous success or good luck."
+    },
+    {
+        "question": "To succeed easily and without much effort, you 'sail ____________ it.'",
+        "options": ["Through", "Over", "Past"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Sail through' means to do something very easily and quickly."
+    },
+    {
+        "question": "If you do something with great force or enthusiasm, you 'go full ____________.'",
+        "options": ["Throttle", "Speed", "Power"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Go full throttle' means to do something with maximum energy, speed, or effort."
+    },
+    {
+        "question": "To acknowledge a mistake or accept defeat is to 'throw in the ____________.'",
+        "options": ["Towel", "Sponge", "Gloves"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Throw in the towel' means to give up or admit defeat (originally from boxing)."
+    },
+    {
+        "question": "If you are prepared for a challenging situation, you are 'up to the ____________.'",
+        "options": ["Task", "Challenge", "Mark"],
+        "type": "sports_idiom",
+        "answer": 3,
+        "explanation": "'Up to the mark' means good enough or of an acceptable standard."
+    },
+    {
+        "question": "To avoid or postpone making a difficult decision is to 'punt the ____________ down the road.'",
+        "options": ["Ball", "Can", "Problem"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Punt the can down the road' means to postpone dealing with a problem or decision."
+    },
+    {
+        "question": "To be caught completely unaware or unprepared is to be 'caught ____________-footed.'",
+        "options": ["Flat", "Off", "Wrong"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Caught flat-footed' means to be caught unprepared or at a disadvantage."
+    },
+    {
+        "question": "To have a backup plan or an alternative strategy is to have 'another ____________ in the hole.'",
+        "options": ["Card", "Trick", "Ace"],
+        "type": "sports_idiom",
+        "answer": 2,
+        "explanation": "'An ace in the hole' means a hidden advantage or resource that can be used if needed (from card games, but widely used in sports context)."
+    },
+    {
+        "question": "To achieve a significant victory or success is to 'score a ____________ run.'",
+        "options": ["Home", "Grand", "Big"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Score a home run' or simply 'hit a home run' means to achieve great success (from baseball)."
+    },
+    {
+        "question": "To take a risk in order to achieve a goal is to 'go for ____________.'",
+        "options": ["Broke", "It", "Gold"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Go for broke' means to risk everything in an attempt to achieve something."
+    },
+    {
+        "question": "If you are 'on the ball', you are...",
+        "options": ["alert", "tired", "confused"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'On the ball' means being alert and quick to understand."
+    },
+    {
+        "question": "To 'drop the ball' means to...",
+        "options": ["make a mistake", "win", "ignore"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Drop the ball' means to make a mistake or fail to do something."
+    },
+    {
+        "question": "To 'call the shots' means to...",
+        "options": ["make decisions", "follow orders", "watch"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Call the shots' means to be in charge or make decisions."
+    },
+    {
+        "question": "To 'get the ball rolling' means to...",
+        "options": ["start something", "stop something", "delay something"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Get the ball rolling' means to start an activity or process."
+    },
+    {
+        "question": "To 'keep your eye on the ball' means to...",
+        "options": ["stay focused", "relax", "give up"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Keep your eye on the ball' means to stay focused on the goal."
+    },
+    {
+        "question": "To 'throw a curveball' means to...",
+        "options": ["surprise someone", "lose", "win"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Throw a curveball' means to surprise or confuse someone."
+    },
+    {
+        "question": "To 'level the playing field' means to...",
+        "options": ["make conditions fair", "cheat", "win easily"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Level the playing field' means to make conditions fair for everyone."
+    },
+    {
+        "question": "To 'drop the gloves' means to...",
+        "options": ["start a fight", "stop a fight", "ignore"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Drop the gloves' means to start a fight, especially in hockey."
+    },
+    {
+        "question": "To 'hit below the belt' means to...",
+        "options": [
+            "act unfairly",
+            "hit someone physically",
+            "play by the rules"
+        ],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Hit below the belt' means to do or say something that is unfair or cruel, referencing an illegal move in boxing."
+    },
+    {
+        "question": "If something comes 'out of left field', it is...",
+        "options": ["unexpected", "common", "planned"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Out of left field' means something happens unexpectedly or without warning, from baseball where a ball hit far out of the normal playing area can be surprising."
+    },
+    {
+        "question": "To 'win hands down' means to...",
+        "options": ["win easily", "win with difficulty", "lose intentionally"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Win hands down' means to win very easily and decisively, from horse racing where a jockey can relax their hold on the reins because victory is certain."
+    }
+]

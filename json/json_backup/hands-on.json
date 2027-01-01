@@ -1,0 +1,181 @@
+{
+  "title": "hands-on",
+  "description": [
+    "\"직접 해 보는\", \"실무적인\", \"직접 챙기는\"이라는 뜻의 형용사입니다.",
+    "이론이나 구경에 그치지 않고 직접 몸으로 해 보거나, 관리자가 실무에 직접 관여할 때 씁니다.",
+    "hands-on experience(실무 경험), hands-on training(실습 교육)처럼 명사 앞에 자주 쓰며, '손을 떼라'는 뜻의 hands off와는 다릅니다.",
+    "예: \"I learn best through hands-on practice.\" (저는 직접 해 보면서 배울 때 가장 잘 배워요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "채용 면접에서 경력을 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you have any experience with this equipment?",
+          "meaning": "이 장비를 다뤄 본 경험이 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I have two years of hands-on experience.",
+          "meaning": "네, 2년간 직접 다뤄 본 경험이 있습니다."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "교육 과정을 고를 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the course mostly lectures?",
+          "meaning": "그 과정은 주로 강의야?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it’s very hands-on. You build something every class.",
+          "meaning": "아니, 실습 위주야. 수업마다 뭔가를 직접 만들어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "새 팀장에 대해 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What’s your new manager like?",
+          "meaning": "새 팀장님은 어때?"
+        },
+        {
+          "speaker": "B",
+          "text": "She’s really hands-on. She even reviews our code herself.",
+          "meaning": "실무를 직접 챙기는 분이야. 코드 리뷰도 직접 하셔."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "과학관에 갔을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the kids enjoy the science museum?",
+          "meaning": "아이들이 과학관 좋아했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "They loved it. All the exhibits were hands-on.",
+          "meaning": "정말 좋아했어. 전시가 전부 직접 만져 보는 것들이었거든."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "육아 방식을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does your husband help with the baby?",
+          "meaning": "남편이 아기 돌보는 거 도와줘?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, yes. He’s a very hands-on dad.",
+          "meaning": "그럼. 육아에 아주 적극적으로 참여하는 아빠야."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "업무 위임을 조언할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I check every email my team sends.",
+          "meaning": "난 팀원들이 보내는 메일을 전부 확인해."
+        },
+        {
+          "speaker": "B",
+          "text": "Maybe you’re being a little too hands-on.",
+          "meaning": "일일이 너무 간섭하는 것 같은데."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "요리를 배울 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did you sign up for another cooking class?",
+          "meaning": "요리 수업은 왜 또 등록했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "This one is hands-on. In the last one, we just watched.",
+          "meaning": "이번 건 직접 해 보는 수업이야. 지난번엔 구경만 했거든."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "인턴십을 소개할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What will I be doing as an intern?",
+          "meaning": "인턴으로 어떤 일을 하게 되나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "You’ll get hands-on training with real projects.",
+          "meaning": "실제 프로젝트로 실무 교육을 받게 될 거예요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "사장이 현장을 챙길 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I saw the owner cleaning tables today.",
+          "meaning": "오늘 사장님이 테이블을 닦고 계시던데."
+        },
+        {
+          "speaker": "B",
+          "text": "He likes to take a hands-on approach.",
+          "meaning": "현장에서 직접 챙기는 걸 좋아하셔."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "조립 방법을 익힐 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you read the manual?",
+          "meaning": "설명서 읽어 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not really. I’m more of a hands-on learner.",
+          "meaning": "별로. 난 직접 해 보면서 배우는 편이야."
+        }
+      ]
+    }
+  ]
+}

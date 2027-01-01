@@ -1,0 +1,181 @@
+{
+  "title": "executive",
+  "description": [
+    "\"임원\", \"경영진\", \"행정의\"라는 뜻의 명사 및 형용사입니다.",
+    "회사나 단체에서 중요한 결정을 내리는 사람이나 그와 관련된 것을 말할 때 씁니다.",
+    "형용사로 executive lounge, executive suite처럼 쓰면 \"고급의\"라는 느낌이 나고, the executive는 행정부를 뜻하기도 합니다.",
+    "예: \"She is a senior executive at a bank.\" (그녀는 은행의 고위 임원이에요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "직업을 물어볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What does your sister do?",
+          "meaning": "너희 언니는 무슨 일 해?"
+        },
+        {
+          "speaker": "B",
+          "text": "She’s an executive at a software company.",
+          "meaning": "소프트웨어 회사 임원이야."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "회의 참석자를 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who’s going to be at the meeting?",
+          "meaning": "회의에 누가 참석해요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Two senior executives from the head office.",
+          "meaning": "본사 고위 임원 두 분이요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "승진 소식을 전할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you hear about Mark?",
+          "meaning": "마크 소식 들었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, he was promoted to an executive position.",
+          "meaning": "응, 임원직으로 승진했대."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "결재를 기다릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we start the project now?",
+          "meaning": "이제 프로젝트를 시작해도 될까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet. We need executive approval first.",
+          "meaning": "아직요. 먼저 경영진 승인이 필요해요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "공항 라운지 앞에서",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can anyone use this lounge?",
+          "meaning": "이 라운지는 아무나 이용할 수 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it’s an executive lounge for business class passengers.",
+          "meaning": "아니요, 비즈니스석 승객용 고급 라운지입니다."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "호텔 객실을 고를 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Which room would you like?",
+          "meaning": "어떤 객실로 하시겠어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’ll take the executive suite, please.",
+          "meaning": "이그제큐티브 스위트로 할게요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "단체의 의사 결정을 설명할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who makes the final decision in your club?",
+          "meaning": "동아리에서 최종 결정은 누가 해?"
+        },
+        {
+          "speaker": "B",
+          "text": "The executive committee does.",
+          "meaning": "운영위원회에서 해."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "진로 목표를 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where do you see yourself in ten years?",
+          "meaning": "10년 뒤에는 어떤 모습일 것 같아요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’d like to be a marketing executive.",
+          "meaning": "마케팅 담당 임원이 되고 싶어요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "정치 수업에서",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Which branch of government enforces the laws?",
+          "meaning": "정부의 어느 부문이 법을 집행하지?"
+        },
+        {
+          "speaker": "B",
+          "text": "The executive branch.",
+          "meaning": "행정부야."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "옷차림을 칭찬할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How do I look in this suit?",
+          "meaning": "이 정장 입으니까 어때?"
+        },
+        {
+          "speaker": "B",
+          "text": "Like a top executive!",
+          "meaning": "대기업 고위 임원 같아!"
+        }
+      ]
+    }
+  ]
+}

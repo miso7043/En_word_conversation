@@ -1,0 +1,181 @@
+{
+  "title": "stick to / follow / keep / adhere",
+  "description": [
+    "[동사/구동사] (규칙·계획·약속·원칙 등을) 지키다, 따르다, 고수하다 — stick to(구어체·고수하다), follow(일반적·따르다), keep(일상적·지키다), adhere [to](격식체·고수하다/부착하다)",
+    "네 표현 모두 기준이나 흐름을 벗어나지 않는다는 공통점이 있지만, 격식 수준과 뉘앙스가 다릅니다. stick to는 유혹이나 변경 압력 속에서도 한 가지를 붙드는 구어체, follow는 지침·순서·선례를 따르는 가장 무난한 표현, keep은 약속·비밀·규칙을 이행하는 일상적 표현, adhere (to)는 법·규정·원칙·표준에 엄격히 준수하는 격식체입니다.",
+    "문법적 차이도 중요합니다. stick to와 follow(타동사)는 전치사 없이/있이 쓰이고, keep은 목적어를 바로 취하며, adhere는 반드시 전치사 to를 동반해야 규칙·원칙을 따른다는 뜻이 됩니다(adhere alone은 '달라붙다').",
+    "예문 비교 — stick to: Let's stick to the original budget. (원래 예산대로 갑시다.) / follow: Please follow the safety instructions. (안전 수칙을 따라 주세요.) / keep: She always keeps her promises. (그녀는 항상 약속을 지킵니다.) / adhere: All staff must adhere to the privacy policy. (모든 직원은 개인정보 보호정책을 준수해야 합니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "stick to 예문 1 — 회의 안건에서 벗어나지 않기 (구어·고수)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We're running out of time, so let's stick to the agenda.",
+          "meaning": "시간이 부족하니 원래 안건만 다룹시다."
+        },
+        {
+          "speaker": "B",
+          "text": "Agreed. We can save the new ideas for next week.",
+          "meaning": "동의합니다. 새 아이디어는 다음 주로 미루죠."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "stick to 예문 2 — 식단·루틴 유지하기 (유혹 극복)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How is your diet going with all these snacks around?",
+          "meaning": "주변에 간식이 이렇게 많은데 다이어트는 잘 돼 가?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's tough, but I'm trying to stick to my meal plan.",
+          "meaning": "힘들긴 한데 식단표를 끝까지 지키려고 노력 중이야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "follow 예문 1 — 조리법·절차 따르기 (일반적·순차적)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you measure the flour before mixing the dough?",
+          "meaning": "반죽을 섞기 전에 밀가루 계량은 했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I followed the recipe step by step.",
+          "meaning": "응, 레시피를 단계별로 그대로 따랐어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "follow 예문 2 — 조언·가이드라인 따르기 (수용·추종)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What did the doctor recommend for your shoulder?",
+          "meaning": "의사 선생님이 어깨 때문에 뭐래?"
+        },
+        {
+          "speaker": "B",
+          "text": "She told me to follow the physical therapy schedule.",
+          "meaning": "물리치료 일정을 따르라고 하셨어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "keep 예문 1 — 약속·기한 지키기 (일상적·의무 이행)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I count on you to send the report by Friday?",
+          "meaning": "금요일까지 보고서 보내는 거 믿어도 될까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Of course. I always keep my word.",
+          "meaning": "물론이지. 나는 언제나 약속을 지켜."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "keep 예문 2 — 규칙·비밀 유지하기 (상태 지속)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does anyone else know about the surprise party?",
+          "meaning": "서프라이즈 파티 아는 사람 또 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, everyone promised to keep the rules and stay quiet.",
+          "meaning": "아니, 다들 규칙을 지키고 조용히 있기로 약속했어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "adhere 예문 1 — 규정·표준 엄격 준수 (격식·공식)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Will the new software pass the security audit?",
+          "meaning": "새 소프트웨어가 보안 감사를 통과할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "It should, as long as it adheres to international standards.",
+          "meaning": "국제 표준을 준수하는 한 통과할 것입니다."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "adhere 예문 2 — 원칙·계약 고수 (법적·윤리적)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we skip the disclosure clause for this client?",
+          "meaning": "이 고객에겐 공시 조항을 빼도 될까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, the company must adhere to the contract strictly.",
+          "meaning": "안 됩니다. 회사는 계약을 엄격히 준수해야 합니다."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "뉘앙스 비교 — 회의 중 'stick to' vs 'follow'",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we follow the checklist or stick to our gut feeling?",
+          "meaning": "체크리스트를 따를까, 아니면 직감을 고수할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Follow the checklist first, then stick to whatever works best.",
+          "meaning": "먼저 체크리스트를 따르고, 그다음에 가장 잘 맞는 방식을 고수하자."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "뉘앙스 비교 — 규정 준수 'keep' vs 'adhere to'",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "In casual chat, people say 'keep the rules,' right?",
+          "meaning": "일상 대화에선 'keep the rules'라고 하지?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, while legal documents usually say 'adhere to the regulations.'",
+          "meaning": "맞아, 반면 법률 문서에선 보통 'adhere to the regulations'라고 해."
+        }
+      ]
+    }
+  ]
+}

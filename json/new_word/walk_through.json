@@ -1,0 +1,181 @@
+{
+  "title": "walk through",
+  "description": [
+    "\"차근차근 설명하다\", \"단계별로 안내하다\", \"걸어서 지나가다\"라는 뜻의 구동사입니다.",
+    "절차, 사용법, 계획, 사건 경위를 순서대로 설명하거나 함께 짚어 볼 때 씁니다.",
+    "설명한다는 뜻일 때는 walk someone through something 형태를 많이 쓰며, 예행연습을 한다는 뜻으로도 쓰입니다.",
+    "예: \"Let me walk you through the process.\" (절차를 차근차근 설명해 드릴게요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "새 업무를 배울 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I’ve never used this program before.",
+          "meaning": "이 프로그램은 처음 써 봐요."
+        },
+        {
+          "speaker": "B",
+          "text": "No problem. I’ll walk you through it.",
+          "meaning": "괜찮아요. 제가 차근차근 알려 드릴게요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "회의에서 계획을 설명할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you explain the new schedule?",
+          "meaning": "새 일정을 설명해 주시겠어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, let me walk you through the main changes.",
+          "meaning": "네, 주요 변경 사항을 하나씩 설명해 드릴게요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "설치를 도와줄 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you set up your new router?",
+          "meaning": "새 공유기는 어떻게 설치했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "A technician walked me through it over the phone.",
+          "meaning": "기사님이 전화로 하나하나 알려 주셨어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "수학 문제를 물어볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I don’t get question five.",
+          "meaning": "5번 문제가 이해가 안 돼."
+        },
+        {
+          "speaker": "B",
+          "text": "Okay, let’s walk through it together.",
+          "meaning": "좋아, 같이 단계별로 풀어 보자."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "사건 경위를 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I saw the whole accident.",
+          "meaning": "제가 사고를 처음부터 끝까지 봤어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Can you walk me through what happened?",
+          "meaning": "무슨 일이 있었는지 순서대로 말씀해 주시겠어요?"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "면접에서",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Could you walk me through your résumé?",
+          "meaning": "이력을 순서대로 설명해 주시겠어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Of course. I started as an intern five years ago.",
+          "meaning": "물론입니다. 5년 전에 인턴으로 시작했습니다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "요리를 가르쳐 줄 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you make this pasta yourself?",
+          "meaning": "이 파스타 직접 만든 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes! My roommate walked me through the recipe.",
+          "meaning": "응! 룸메이트가 조리법을 차근차근 알려 줬어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "서류 작성을 도울 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This application form is so confusing.",
+          "meaning": "이 신청서 너무 헷갈려."
+        },
+        {
+          "speaker": "B",
+          "text": "I can walk you through each section.",
+          "meaning": "내가 항목별로 하나씩 알려 줄게."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "리허설을 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you ready for the wedding ceremony?",
+          "meaning": "결혼식 준비 다 됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Almost. We’re walking through it one more time tonight.",
+          "meaning": "거의. 오늘 밤에 한 번 더 예행연습을 해."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "공원을 지나갈 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Which way should we go to the station?",
+          "meaning": "역까지 어느 길로 갈까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let’s walk through the park. It’s nicer.",
+          "meaning": "공원을 가로질러 걸어가자. 그게 더 좋아."
+        }
+      ]
+    }
+  ]
+}

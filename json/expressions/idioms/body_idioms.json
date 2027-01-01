@@ -1,0 +1,666 @@
+[
+  {
+    "question": "If you are very nervous just before a big event, you might have 'cold ____________.'",
+    "options": [
+      "hands",
+      "feet",
+      "sweat"
+    ],
+    "type": "body_idiom",
+    "answer": 2,
+    "explanation": "'Cold feet' means to become nervous or hesitant, often before a significant event like a wedding."
+  },
+  {
+    "question": "If something is very expensive, it 'costs an arm and a ____________.'",
+    "options": [
+      "leg",
+      "head",
+      "finger"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Cost an arm and a leg' describes something that is very expensive."
+  },
+  {
+    "question": "If you need to talk to someone about your problems or frustrations, you need to 'get something off your ____________.'",
+    "options": [
+      "chest",
+      "mind",
+      "shoulders"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Get something off your chest' means to tell someone your problems or frustrations."
+  },
+  {
+    "question": "If you are listening intently, you are 'all ____________.'",
+    "options": [
+      "eyes",
+      "ears",
+      "mouth"
+    ],
+    "type": "body_idiom",
+    "answer": 2,
+    "explanation": "'All ears' means to be listening very carefully and giving full attention."
+  },
+  {
+    "question": "If you tell someone to try and be happy despite feeling sad, you tell them to 'keep your chin ____________.'",
+    "options": [
+      "up",
+      "down",
+      "out"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Keep your chin up' means to stay positive when facing difficulties."
+  },
+  {
+    "question": "If you are happy to see someone or something, you might say it's 'a sight for sore ____________.'",
+    "options": [
+      "eyes",
+      "hearts",
+      "souls"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'A sight for sore eyes' is used to express happiness at seeing someone or something."
+  },
+  {
+    "question": "If you ignore someone, you 'give them the cold ____________.'",
+    "options": [
+      "hand",
+      "shoulder",
+      "foot"
+    ],
+    "type": "body_idiom",
+    "answer": 2,
+    "explanation": "'Give someone the cold shoulder' means to ignore someone."
+  },
+  {
+    "question": "If you want to watch or take care of something or somebody, you 'keep an ____________ on' them.",
+    "options": [
+      "eye",
+      "ear",
+      "hand"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Keep an eye on' means to watch or look after something or someone to prevent damage or trouble."
+  },
+  {
+    "question": "If you think you are better or more important than someone, you 'look down your ____________' at them.",
+    "options": [
+      "nose",
+      "eye",
+      "chin"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Look down your nose' means to act like you are superior to someone else."
+  },
+  {
+    "question": "To wish someone good luck, especially in a performance, you might say 'break a ____________!'",
+    "options": [
+      "leg",
+      "arm",
+      "neck"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Break a leg' is an idiom used to wish someone good luck."
+  },
+  {
+    "question": "If you cry a lot about something, you 'cry your ____________ out.'",
+    "options": [
+      "eyes",
+      "heart",
+      "lungs"
+    ],
+    "type": "body_idiom",
+    "answer": 2,
+    "explanation": "'Cry your heart out' means to cry very hard about something."
+  },
+  {
+    "question": "If you do something without someone knowing, in an unfair way, you do it 'behind someone's ____________.'",
+    "options": [
+      "back",
+      "face",
+      "head"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Behind someone's back' means doing something without the person knowing, in an unfair way."
+  },
+  {
+    "question": "If someone is criticizing you or telling you what to do constantly, you might tell them to 'get off my ____________.'",
+    "options": [
+      "back",
+      "case",
+      "head"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Get off my back' means to tell someone to stop criticizing or telling you what to do."
+  },
+  {
+    "question": "If you have taken on something that you can't handle, you are 'in over your ____________.'",
+    "options": [
+      "head",
+      "neck",
+      "mind"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'In over your head' means that you have taken on something that you cannot handle."
+  },
+  {
+    "question": "If you agree on something with someone, you 'see eye to ____________.'",
+    "options": [
+      "eye",
+      "face",
+      "head"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'See eye to eye' means to agree fully with someone."
+  },
+  {
+    "question": "If you do something very slowly because you don't want to do it, you 'drag your ____________.'",
+    "options": [
+      "feet",
+      "hands",
+      "legs"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Drag your feet' means to do something very slowly because you are reluctant."
+  },
+  {
+    "question": "If you say something without careful consideration, you say it 'off the top of my ____________.'",
+    "options": [
+      "head",
+      "tongue",
+      "mind"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Off the top of my head' refers to information offered quickly, without research or careful thought."
+  },
+  {
+    "question": "If someone is distracted and daydreaming, they have their 'head in the ____________.'",
+    "options": [
+      "clouds",
+      "sky",
+      "stars"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Head in the clouds' describes someone who is distracted and daydreaming."
+  },
+  {
+    "question": "To offer help or assistance to someone, you 'lend a ____________.'",
+    "options": [
+      "hand",
+      "shoulder",
+      "foot"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Lend a hand' means to offer help or assistance."
+  },
+  {
+    "question": "To do something without a plan, you 'play it by ____________.'",
+    "options": [
+      "ear",
+      "heart",
+      "nose"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Play it by ear' means to do something without a plan, reacting to circumstances as they arise."
+  },
+  {
+    "question": "A minor mistake in speaking is often called 'a slip of the ____________.'",
+    "options": [
+      "tongue",
+      "lip",
+      "mouth"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'A slip of the tongue' is a minor mistake in speaking."
+  },
+  {
+    "question": "If you have a love for sweet things, you have a 'sweet ____________.'",
+    "options": [
+      "tooth",
+      "tongue",
+      "mouth"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Sweet tooth' refers to a strong craving for sugary or sweet foods."
+  },
+  {
+    "question": "If you say something really inappropriate, you 'put your foot in your ____________.'",
+    "options": [
+      "mouth",
+      "hand",
+      "shoe"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'To put your foot in your mouth' means to say something really inappropriate or embarrassing."
+  },
+  {
+    "question": "If you ignore something or pretend you don't see it, you 'turn a blind ____________' to it.",
+    "options": [
+      "eye",
+      "ear",
+      "face"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Turn a blind eye to something' means to ignore it or pretend not to notice it."
+  },
+  {
+    "question": "If your hair stood on end, it means you were really ____________ or freaked out.",
+    "options": [
+      "scared",
+      "happy",
+      "angry"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Your hair stood on end' means you were really scared or freaked out."
+  },
+  {
+    "question": "If you can't quite remember something, but it's close, it's 'on the tip of my ____________.'",
+    "options": [
+      "tongue",
+      "mind",
+      "brain"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'On the tip of my tongue' means you are almost able to remember or express something."
+  },
+  {
+    "question": "To talk with someone to find out information from them, you 'pick someone's ____________.'",
+    "options": [
+      "brain",
+      "mind",
+      "head"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'To pick someone's brain' means to talk with someone to find out information from them."
+  },
+  {
+    "question": "To take a risk, you 'stick your ____________ out.'",
+    "options": [
+      "neck",
+      "chin",
+      "foot"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Stick your neck out' means to take a risk."
+  },
+  {
+    "question": "If something is a relief after a period of worrying, it's 'a weight off your ____________.'",
+    "options": [
+      "shoulders",
+      "chest",
+      "mind"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'A weight off your shoulders' means a relief after a period of worrying about something or dealing with something difficult."
+  },
+  {
+    "question": "If you are prevented from doing something because you don't have the power or authority, your 'hands are ____________.'",
+    "options": [
+      "tied",
+      "full",
+      "empty"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Hands are tied' means you are prevented from doing something because you don't have the power or authority."
+  },
+  {
+    "question": "If someone irritates you or makes your life difficult, they are a 'pain in the ____________.'",
+    "options": [
+      "neck",
+      "head",
+      "back"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Pain in the neck' describes someone or something that irritates you or makes life difficult."
+  },
+  {
+    "question": "If you are very angry about something, you are 'up in ____________.'",
+    "options": [
+      "arms",
+      "hands",
+      "fists"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Up in arms' means to be very angry about something."
+  },
+  {
+    "question": "To pressure someone to do something, you 'twist someone's ____________.'",
+    "options": [
+      "arm",
+      "leg",
+      "hand"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Twist someone's arm' means to pressure someone to do something."
+  },
+  {
+    "question": "To be very welcoming to someone, you 'welcome someone with open ____________.'",
+    "options": [
+      "arms",
+      "hands",
+      "hearts"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Welcome someone with open arms' means to be very welcoming."
+  },
+  {
+    "question": "To keep your distance from someone, you 'keep them at arm's ____________.'",
+    "options": [
+      "length",
+      "reach",
+      "end"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Keep someone at arm's length' means to maintain a distance from someone."
+  },
+  {
+    "question": "To socialize with important people, you 'rub ____________ with someone.'",
+    "options": [
+      "elbows",
+      "shoulders",
+      "hands"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Rub elbows with someone' means to socialize with important people."
+  },
+  {
+    "question": "If something is out of control, it is 'out of ____________.'",
+    "options": [
+      "hand",
+      "control",
+      "reach"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Out of hand' means out of control."
+  },
+  {
+    "question": "To blame someone, you 'point the ____________ at someone.'",
+    "options": [
+      "finger",
+      "hand",
+      "thumb"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Point the finger at someone' means to blame someone."
+  },
+  {
+    "question": "If you were very scared or freaked out, you might say you were 'weak at the ____________.'",
+    "options": [
+      "knees",
+      "feet",
+      "legs"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Weak at the knees' means to feel an emotion so strongly that it makes you feel unstable on your feet."
+  },
+  {
+    "question": "If you want to keep a secret, you can say 'my ____________ are sealed.'",
+    "options": [
+      "lips",
+      "mouth",
+      "tongue"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'My lips are sealed' means that you are keeping a secret."
+  },
+  {
+    "question": "A gesture done to recognize or thank someone is a 'pat on the ____________.'",
+    "options": [
+      "back",
+      "shoulder",
+      "head"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Pat on the back' means a gesture done to recognize or thank someone."
+  },
+  {
+    "question": "To joke or tease someone, you 'pull someone's ____________.'",
+    "options": [
+      "leg",
+      "arm",
+      "finger"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Pull someone's leg' means to joke with or tease someone."
+  },
+  {
+    "question": "To know something very well, you 'know something like the back of my ____________.'",
+    "options": [
+      "hand",
+      "mind",
+      "book"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'To know something like the back of my hand' means to know something, someone, or somewhere very well."
+  },
+  {
+    "question": "If someone betrays you, they might 'stab you in the ____________.'",
+    "options": [
+      "chest",
+      "back",
+      "arm"
+    ],
+    "type": "body_idiom",
+    "answer": 2,
+    "explanation": "'Stab someone in the back' means to betray someone unexpectedly or deceitfully."
+  },
+  {
+    "question": "If you’re being very attentive, you might be 'on the edge of your ____________.'",
+    "options": [
+      "seat",
+      "feet",
+      "toes"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'On the edge of your seat' means being very excited or nervous while watching or listening to something."
+  },
+  {
+    "question": "If you’re good at judging character or value, you have a good 'head on your ____________.'",
+    "options": [
+      "neck",
+      "shoulders",
+      "back"
+    ],
+    "type": "body_idiom",
+    "answer": 2,
+    "explanation": "'A good head on your shoulders' means you are sensible and intelligent."
+  },
+  {
+    "question": "If someone is extremely annoying or bothering you, they are 'getting under your ____________.'",
+    "options": [
+      "skin",
+      "nails",
+      "hair"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Get under your skin' means to really annoy or irritate someone."
+  },
+  {
+    "question": "If you barely escape a bad situation, you escape by 'the skin of your ____________.'",
+    "options": [
+      "teeth",
+      "nose",
+      "fingernails"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'By the skin of your teeth' means to barely succeed or escape a situation."
+  },
+  {
+    "question": "If you’re under pressure and barely coping, you’re 'up to your ____________ in something.'",
+    "options": [
+      "neck",
+      "waist",
+      "eyes"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Up to your neck' in something means being deeply involved or overwhelmed."
+  },
+  {
+    "question": "If you’re nervous or afraid, you might have 'butterflies in your ____________.'",
+    "options": [
+      "stomach",
+      "chest",
+      "head"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Butterflies in your stomach' means to feel nervous or anxious."
+  },
+  {
+    "question": "If you don’t react or show emotion, you keep a 'straight ____________.'",
+    "options": [
+      "face",
+      "eye",
+      "mouth"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Keep a straight face' means not to laugh or show emotion."
+  },
+  {
+    "question": "If you feel suspicious or unsure about something, you might 'raise an ____________.'",
+    "options": [
+      "eyelid",
+      "eyebrow",
+      "eye"
+    ],
+    "type": "body_idiom",
+    "answer": 2,
+    "explanation": "'Raise an eyebrow' means to show doubt, surprise, or suspicion."
+  },
+  {
+    "question": "If someone is following very closely behind you, they are 'breathing down your ____________.'",
+    "options": [
+      "neck",
+      "shoulder",
+      "back"
+    ],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Breathing down your neck' means someone is watching you too closely, often creating pressure."
+  },
+  {
+    "question": "If someone is very close to you emotionally, you might say they are your right ____________.",
+    "options": ["hand", "arm", "foot"],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Right hand' means a person who is very close and helpful to you."
+  },
+  {
+    "question": "If you are very busy and have a lot to do, you might say you are up to your ____________ in work.",
+    "options": ["ears", "eyes", "shoulders"],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Up to your ears' means you are very busy or overwhelmed with something."
+  },
+  {
+    "question": "If someone is very brave, you might say they have a lot of ____________.",
+    "options": ["guts", "bones", "skin"],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Have a lot of guts' means to be very brave."
+  },
+  {
+    "question": "If you are very happy, you might say you are walking on ____________.",
+    "options": ["air", "clouds", "legs"],
+    "type": "body_idiom",
+    "answer": 2,
+    "explanation": "'Walking on air' or 'walking on clouds' means to be extremely happy."
+  },
+  {
+    "question": "If someone is very thin, you might say they are skin and ____________.",
+    "options": ["bones", "muscle", "fat"],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Skin and bones' means very thin."
+  },
+  {
+    "question": "If you are very honest and direct, you might be called a straight ____________.",
+    "options": ["shooter", "face", "head"],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Straight shooter' means someone who is honest and direct."
+  },
+  {
+    "question": "If you are very nervous, you might say you have sweaty ____________.",
+    "options": ["palms", "feet", "knees"],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Sweaty palms' means to be nervous."
+  },
+  {
+    "question": "If you are very tired, you might say you are dead on your ____________.",
+    "options": ["feet", "hands", "knees"],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Dead on your feet' means to be extremely tired."
+  },
+  {
+    "question": "If someone is very eager to do something, you might say they are champing at the ____________.",
+    "options": ["bit", "mouth", "teeth"],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Champing at the bit' means to be very eager or impatient to start."
+  },
+  {
+    "question": "If you are very surprised, you might say your jaw ____________.",
+    "options": ["dropped", "opened", "closed"],
+    "type": "body_idiom",
+    "answer": 1,
+    "explanation": "'Jaw dropped' means to be very surprised or shocked."
+  },
+  {
+    "question": "To be exactly right or to say something precisely correct is to 'hit the nail on the ____________.'",
+    "options": [
+      "Head",
+      "Target",
+      "Mark"
+    ],
+    "type": "en_idiom",
+    "answer": 1,
+    "explanation": "'Hit the nail on the head' means to describe exactly what is causing a situation or problem, or to be perfectly correct."
+  }
+]

@@ -1,0 +1,101 @@
+{
+  "title": "nothing but",
+  "description": [
+    "\"오직 ~뿐\", \"~밖에 없는\", \"그저 ~일 뿐\"이라는 뜻의 관용 표현입니다.",
+    "어떤 것 외에는 다른 것이 전혀 없다고 강조할 때 씁니다.",
+    "nothing but trouble처럼 불평할 때도, nothing but praise처럼 칭찬할 때도 쓰며, 뒤에는 명사나 동사원형이 자주 옵니다.",
+    "예: \"He’s had nothing but bad luck this year.\" (그는 올해 운이 나쁜 일뿐이었어.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "새 차가 자꾸 고장 날 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How’s your new car?", "meaning": "새 차는 어때?" },
+        { "speaker": "B", "text": "It’s been nothing but trouble since I bought it.", "meaning": "산 뒤로 말썽만 부려." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "신입 직원을 평가할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What do people think of the new hire?", "meaning": "사람들이 신입을 어떻게 생각해?" },
+        { "speaker": "B", "text": "I’ve heard nothing but good things about her.", "meaning": "좋은 얘기밖에 못 들었어." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "냉장고가 비었을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is there anything to eat?", "meaning": "먹을 것 좀 있어?" },
+        { "speaker": "B", "text": "There’s nothing but a bottle of ketchup in the fridge.", "meaning": "냉장고에 케첩 한 병밖에 없어." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "법정에서처럼 진실을 요구할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Tell me what happened, and I want nothing but the truth.", "meaning": "무슨 일인지 말해 줘. 사실만 듣고 싶어." },
+        { "speaker": "B", "text": "Okay, I’m the one who broke the vase.", "meaning": "알았어, 꽃병 깬 건 나야." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "아이가 게임만 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What did your son do over the break?", "meaning": "아들은 방학 동안 뭐 했어?" },
+        { "speaker": "B", "text": "He did nothing but play video games.", "meaning": "게임만 했어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "여행 내내 비가 왔을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did you enjoy your trip to the island?", "meaning": "섬 여행은 즐거웠어?" },
+        { "speaker": "B", "text": "Not really. We had nothing but rain the whole week.", "meaning": "별로. 일주일 내내 비만 왔어." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "도와준 사람에게 고마움을 전할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How’s your host family treating you?", "meaning": "홈스테이 가족은 잘해 줘?" },
+        { "speaker": "B", "text": "They’ve shown me nothing but kindness.", "meaning": "한결같이 친절하게 대해 주셨어." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "시험 걱정을 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You look exhausted. Are you okay?", "meaning": "너 엄청 지쳐 보여. 괜찮아?" },
+        { "speaker": "B", "text": "I’ve been thinking about nothing but this exam.", "meaning": "이번 시험 생각밖에 안 하고 있어." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "소문을 부정할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I heard the company is closing down.", "meaning": "회사가 문 닫는다던데." },
+        { "speaker": "B", "text": "That’s nothing but a rumor.", "meaning": "그건 그냥 소문일 뿐이야." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "친구의 앞날을 응원할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Tomorrow’s my last day here.", "meaning": "내일이 여기서 마지막 날이야." },
+        { "speaker": "B", "text": "I wish you nothing but the best.", "meaning": "좋은 일만 가득하길 바라." }
+      ]
+    }
+  ]
+}

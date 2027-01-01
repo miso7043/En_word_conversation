@@ -1,0 +1,178 @@
+[
+  {
+    "question": "If someone is feeling a bit unwell or sick, they are 'under the ____________.'",
+    "options": [
+      "Weather",
+      "Cloud",
+      "Storm"
+    ],
+    "type": "weather_idiom",
+    "answer": 1,
+    "explanation": "'Under the weather' means feeling slightly ill or unwell."
+  },
+  {
+    "question": "When it's raining very heavily, you can say 'It's raining ____________ and dogs.'",
+    "options": [
+      "Cats",
+      "Hounds",
+      "Pigs"
+    ],
+    "type": "weather_idiom",
+    "answer": 1,
+    "explanation": "'Raining cats and dogs' means it's raining extremely heavily."
+  },
+  {
+    "question": "If you do something regardless of the circumstances or difficulties, you do it 'come rain or ____________.'",
+    "options": [
+      "Wind",
+      "Shine",
+      "Snow"
+    ],
+    "type": "weather_idiom",
+    "answer": 2,
+    "explanation": "'Come rain or shine' means no matter what happens or what the weather is like."
+  },
+  {
+    "question": "To save money or resources for future needs or emergencies is to 'save for a ____________ day.'",
+    "options": [
+      "Cold",
+      "Rainy",
+      "Windy"
+    ],
+    "type": "weather_idiom",
+    "answer": 2,
+    "explanation": "'Save for a rainy day' means to save money for a time when it might be needed unexpectedly."
+  },
+  {
+    "question": "A situation where a small problem is exaggerated and causes a lot of unnecessary fuss is 'a storm in a ____________.'",
+    "options": [
+      "Glass",
+      "Teacup",
+      "Bowl"
+    ],
+    "type": "weather_idiom",
+    "answer": 2,
+    "explanation": "'A storm in a teacup' (or 'a tempest in a teapot' in American English) means a lot of fuss about something unimportant."
+  },
+  {
+    "question": "To postpone an invitation or an offer for a later time is to 'take a rain ____________.'",
+    "options": [
+      "Date",
+      "Check",
+      "Pause"
+    ],
+    "type": "weather_idiom",
+    "answer": 2,
+    "explanation": "'Take a rain check' means to politely decline an offer or invitation but express a willingness to accept it at a later time."
+  },
+  {
+    "question": "A period of peace and quiet before a period of intense activity or trouble is 'the calm before the ____________.'",
+    "options": [
+      "Wind",
+      "Rain",
+      "Storm"
+    ],
+    "type": "weather_idiom",
+    "answer": 3,
+    "explanation": "'The calm before the storm' refers to a period of unusual quiet or inactivity before a period of great activity or trouble."
+  },
+  {
+    "question": "To overcome or successfully deal with a difficult period or crisis is to 'weather the ____________.'",
+    "options": [
+      "Rain",
+      "Wind",
+      "Storm"
+    ],
+    "type": "weather_idiom",
+    "answer": 3,
+    "explanation": "'Weather the storm' means to successfully endure a difficult or dangerous period."
+  },
+  {
+    "question": "If you are extremely happy or in a state of euphoria, you are 'on cloud ____________.'",
+    "options": [
+      "Four",
+      "Seven",
+      "Nine"
+    ],
+    "type": "weather_idiom",
+    "answer": 3,
+    "explanation": "'On cloud nine' means to be extremely happy."
+  },
+  {
+    "question": "To act recklessly or without worrying about the risks is to 'throw caution to the ____________.'",
+    "options": [
+      "Rain",
+      "Wind",
+      "Air"
+    ],
+    "type": "weather_idiom",
+    "answer": 2,
+    "explanation": "'Throw caution to the wind' means to act in a careless or reckless way, ignoring potential risks."
+  },
+  {
+    "question": "When one bad thing happens, and then more bad things often follow, it's said 'it never rains but it ____________.'",
+    "options": [
+      "Pours",
+      "Drips",
+      "Floods"
+    ],
+    "type": "weather_idiom",
+    "answer": 1,
+    "explanation": "'It never rains but it pours' means that when one bad thing happens, a lot of other bad things tend to happen at the same time."
+  },
+  {
+    "question": "To be completely well or healthy, especially after an illness, is to be 'as right as ____________.'",
+    "options": [
+      "Day",
+      "Rain",
+      "New"
+    ],
+    "type": "weather_idiom",
+    "answer": 2,
+    "explanation": "'As right as rain' means to be perfectly healthy or fine."
+  },
+  {
+    "question": "If you appear very angry or upset, you have a 'face like ____________.'",
+    "options": [
+      "Lightning",
+      "Rain",
+      "Thunder"
+    ],
+    "type": "weather_idiom",
+    "answer": 3,
+    "explanation": "'Face like thunder' means to look very angry."
+  },
+  {
+    "question": "To spoil someone's enjoyment or plans is to 'rain on someone's ____________.'",
+    "options": [
+      "Parade",
+      "Party",
+      "Picnic"
+    ],
+    "type": "weather_idiom",
+    "answer": 1,
+    "explanation": "'Rain on someone's parade' means to spoil someone's plans or happiness."
+  },
+  {
+    "question": "To try to achieve something impossible or impractical is to 'chase ____________.'",
+    "options": [
+      "Clouds",
+      "Rainbows",
+      "Storms"
+    ],
+    "type": "weather_idiom",
+    "answer": 2,
+    "explanation": "'Chase rainbows' means to pursue something that is impossible or unlikely to be achieved."
+  },
+  {
+    "question": "If you are completely overwhelmed with work or tasks, you are 'snowed ____________.'",
+    "options": [
+      "Under",
+      "Over",
+      "In"
+    ],
+    "type": "weather_idiom",
+    "answer": 1,
+    "explanation": "'Snowed under' means to have too much work or too many things to deal with."
+  }
+]

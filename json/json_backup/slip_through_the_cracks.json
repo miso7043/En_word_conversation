@@ -1,0 +1,181 @@
+{
+  "title": "slip through the cracks",
+  "description": [
+    "[숙어/동사구] 간과되다, 놓쳐지다, (시스템·관리 등의) 사각지대에 빠지다, 누락되다",
+    "바쁜 업무나 복잡한 시스템, 절차 속에서 중요한 일·사람·세부 사항 등이 아무도 알아차리지 못한 채 슬쩍 빠져나가거나 잊히는 뉘앙스를 가집니다. 의도적으로 무시한 것이 아니라 실수나 관리 소홀로 인해 자연스럽게 누락된 상황에 주로 쓰입니다.",
+    "비슷한 표현으로 'fall through the cracks'가 있으며, 둘 다 거의 같은 의미로 쓰이지만 'slip'은 더욱 눈에 띄지 않게 스르르 빠져나간 느낌을 줍니다. 또한 'get overlooked'나 'go unnoticed'보다 비유적이고 생생한 일상·비즈니스 표현입니다.",
+    "We need a better tracking system so no customer complaints slip through the cracks. (고객 불만 사항이 누락되는 일이 없도록 더 나은 추적 시스템이 필요합니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "업무 중 고객 문의 누락",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you get a chance to reply to Mr. Kim's email from last Tuesday?",
+          "meaning": "지난주 화요일에 온 김 선생님 이메일에 답장할 시간 있으셨나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh no, I completely missed it. It must have slipped through the cracks during the product launch.",
+          "meaning": "아이고, 완전히 놓쳤네요. 신제품 출시 준비하느라 그만 누락된 것 같아요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "프로젝트 일정 관리 도구 도입",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are we switching to a new project management app?",
+          "meaning": "왜 새로운 프로젝트 관리 앱으로 바꾸는 건가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because too many small tasks have been slipping through the cracks lately.",
+          "meaning": "요즘 자잘한 업무들이 너무 많이 누락되고 있어서요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "학교에서 소외되는 학생 걱정",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How are the quiet students doing in your class this semester?",
+          "meaning": "이번 학기에 반에서 조용한 학생들은 어떻게 지내고 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm trying to check in with them regularly so nobody slips through the cracks.",
+          "meaning": "아무도 관리 사각지대에 빠지지 않도록 정기적으로 챙기려고 노력 중이에요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "병원 진료 예약 확인",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I submitted my test request a week ago, but I haven't heard back.",
+          "meaning": "일주일 전에 검사 요청을 했는데 아직 연락이 없네요."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm sorry about that. Let me look it up—it looks like your paperwork slipped through the cracks.",
+          "meaning": "죄송합니다. 확인해 볼게요. 서류가 그만 누락된 것 같습니다."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "회계 정산 및 영수증 처리",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Wait, why wasn't my travel expense reimbursed this month?",
+          "meaning": "잠깐만요, 이번 달 제 출장비가 왜 정산되지 않았죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "Maybe your receipt slipped through the cracks. Could you resend it to accounting?",
+          "meaning": "영수증이 누락됐을 수도 있어요. 회계팀에 다시 보내주시겠어요?"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "복지 제도의 사각지대",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does the new housing subsidy cover part-time workers as well?",
+          "meaning": "새 주거 지원금은 파트타임 근무자도 포함되나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not really. A lot of them end up slipping through the cracks because of the income threshold.",
+          "meaning": "그렇지 않아요. 소득 기준 때문에 많은 사람들이 지원 사각지대에 놓이게 됩니다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "소프트웨어 버그 리포트",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did that login bug make it into the final release?",
+          "meaning": "저 로그인 버그가 어떻게 최종 버전에 들어간 거죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "We were rushing QA, so it just slipped through the cracks.",
+          "meaning": "QA를 서두르다가 그냥 지나쳐 버린 것 같아요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "파티 초대 명단 실수",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you invite Sarah to the housewarming party?",
+          "meaning": "사라를 집들이 파티에 초대했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh my gosh, I didn't! Her name slipped through the cracks when I made the guest list.",
+          "meaning": "세상에, 안 했어! 초대 명단 만들 때 사라 이름을 빼먹었네."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "신규 입사자 온보딩 체크리스트",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We should make a checklist for onboarding new hires.",
+          "meaning": "신규 입사자 온보딩 체크리스트를 만들어야겠어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Good idea. That way, setting up their email or security badge won't slip through the cracks.",
+          "meaning": "좋은 생각이에요. 그래야 이메일이나 보안 카드 발급 같은 게 누락되지 않죠."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "가족 간 일정 공유",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why didn't you remind me about the dentist appointment today?",
+          "meaning": "오늘 치과 예약 있다고 왜 나한테 안 알려줬어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry! We've both been so busy this week that it completely slipped through the cracks.",
+          "meaning": "미안해! 이번 주에 우리 둘 다 너무 바빠서 완전히 깜빡하고 놓쳤네."
+        }
+      ]
+    }
+  ]
+}

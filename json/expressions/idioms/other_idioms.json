@@ -1,0 +1,233 @@
+[
+  {
+    "question": "If you make a situation worse, you’re 'adding fuel to the ____________.'",
+    "options": [
+      "stove",
+      "fire",
+      "oven"
+    ],
+    "type": "other_idiom",
+    "answer": 2,
+    "explanation": "'Add fuel to the fire' means to worsen a conflict, like adding more fuel to a cooking fire."
+  },
+  {
+    "question": "If someone is easily fooled, they’re a 'soft ____________.'",
+    "options": [
+      "egg",
+      "touch",
+      "cotton"
+    ],
+    "type": "other_idiom",
+    "answer": 2,
+    "explanation": "'Soft touch' means someone easily manipulated."
+  },
+  {
+    "question": "When you are forced to make a difficult decision, you are 'between a rock and a hard ____________.'",
+    "options": [
+      "Place",
+      "Spot",
+      "Surface"
+    ],
+    "type": "other_idiom",
+    "answer": 1,
+    "explanation": "This idiom is actually 'between a rock and a hard place' which is not sports-related. A more fitting sports idiom for a difficult decision is 'caught between two stools' or 'on the horns of a dilemma.' However, 'between a rock and a hard place' is a common idiom meaning a difficult situation with no easy escape. If we were to adapt it to a sports context, 'spot' might be used loosely to imply a tight position in a game."
+  },
+  {
+    "question": "To take advantage of an opportunity when it arises is to 'strike while the ____________ is hot.'",
+    "options": [
+      "Iron",
+      "Moment",
+      "Ball"
+    ],
+    "type": "other_idiom",
+    "answer": 1,
+    "explanation": "'Strike while the iron is hot' is a blacksmithing idiom meaning to take action at the most opportune time. While not strictly sports, it's about timing, which is crucial in sports. If we wanted a more direct sports idiom, 'seize the moment' or 'take the shot' would be more fitting."
+  },
+  {
+    "question": "To have a hidden advantage or secret weapon is to have an 'ace in the ____________.'",
+    "options": [
+      "Sleeve",
+      "Deck",
+      "Hole"
+    ],
+    "type": "other_idiom",
+    "answer": 3,
+    "explanation": "'Ace in the hole' means a hidden advantage or resource that can be used if needed (from card games)."
+  },
+  {
+    "question": "To risk everything in an attempt to achieve something is to 'go for ____________.'",
+    "options": [
+      "All",
+      "Broke",
+      "It"
+    ],
+    "type": "other_idiom",
+    "answer": 2,
+    "explanation": "'Go for broke' means to risk everything in an attempt to achieve something."
+  },
+  {
+    "question": "To make people who have just met feel more comfortable with each other is to 'break the ____________.'",
+    "options": [
+      "Silence",
+      "Ice",
+      "Tension"
+    ],
+    "type": "other_idiom",
+    "answer": 2,
+    "explanation": "'Break the ice' means to initiate social interaction in a situation that is initially uncomfortable or formal, making people feel more relaxed."
+  },
+  {
+    "question": "To endure a difficult or unpleasant situation with courage is to 'bite the ____________.'",
+    "options": [
+      "Tongue",
+      "Bullet",
+      "Dust"
+    ],
+    "type": "other_idiom",
+    "answer": 2,
+    "explanation": "'Bite the bullet' means to bravely endure a difficult or unpleasant situation."
+  },
+  {
+    "question": "A euphemistic way to say 'to die' is to 'kick the ____________.'",
+    "options": [
+      "Bucket",
+      "Can",
+      "Pail"
+    ],
+    "type": "other_idiom",
+    "answer": 1,
+    "explanation": "'Kick the bucket' is an informal idiom meaning to die."
+  },
+  {
+    "question": "To accidentally reveal a secret is to 'let the cat out of the ____________.'",
+    "options": [
+      "Bag",
+      "Box",
+      "Cage"
+    ],
+    "type": "other_idiom",
+    "answer": 1,
+    "explanation": "'Let the cat out of the bag' means to reveal a secret, usually by accident."
+  },
+  {
+    "question": "If something is very easy to do, it's 'a piece of ____________.'",
+    "options": [
+      "Cake",
+      "Pie",
+      "Bread"
+    ],
+    "type": "other_idiom",
+    "answer": 1,
+    "explanation": "'Piece of cake' means something that is very easy to do."
+  },
+  {
+    "question": "If you are under pressure or facing intense scrutiny, you are 'under the ____________.'",
+    "options": [
+      "Clock",
+      "Gun",
+      "Stress"
+    ],
+    "type": "other_idiom",
+    "answer": 2,
+    "explanation": "'Under the gun' means to be under intense pressure, often with a deadline or high stakes."
+  },
+  {
+    "question": "To take shortcuts or do something in the easiest or cheapest way, often sacrificing quality, is to 'cut ____________.'",
+    "options": [
+      "Edges",
+      "Corners",
+      "Lines"
+    ],
+    "type": "other_idiom",
+    "answer": 2,
+    "explanation": "'Cut corners' means to do something in the quickest, cheapest, or easiest way, often by omitting details or proper procedures."
+  },
+  {
+    "question": "To go to bed or go to sleep is to 'hit the ____________.'",
+    "options": [
+      "Bed",
+      "Pillow",
+      "Sack"
+    ],
+    "type": "other_idiom",
+    "answer": 3,
+    "explanation": "'Hit the sack' means to go to bed or go to sleep."
+  },
+  {
+    "question": "To act too soon or prematurely, often before all necessary preparations are made, is to 'jump the ____________.'",
+    "options": [
+      "Start",
+      "Mark",
+      "Gun"
+    ],
+    "type": "other_idiom",
+    "answer": 3,
+    "explanation": "'Jump the gun' means to do something too soon or too hastily, originating from starting a race before the starting pistol is fired."
+  },
+  {
+    "question": "If you are unable to make a decision or are undecided about something, you are 'on the ____________.'",
+    "options": [
+      "Edge",
+      "Line",
+      "Fence"
+    ],
+    "type": "other_idiom",
+    "answer": 3,
+    "explanation": "'On the fence' means to be undecided or neutral about a particular issue, unable to make a firm decision."
+  },
+  {
+    "question": "To not believe something completely, or to be skeptical, is to 'take it with a grain of ____________.'",
+    "options": [
+      "Pepper",
+      "Sugar",
+      "Salt"
+    ],
+    "type": "other_idiom",
+    "answer": 3,
+    "explanation": "'Take it with a grain of salt' means to understand that something might not be completely accurate or true, and to be skeptical."
+  },
+  {
+    "question": "When it's someone else's turn to take action or make a decision, 'the ____________ is in your court.'",
+    "options": [
+      "Ball",
+      "Turn",
+      "Move"
+    ],
+    "type": "other_idiom",
+    "answer": 1,
+    "explanation": "'The ball is in your court' means it is your turn to make a move or decision, originating from tennis."
+  },
+  {
+    "question": "To give up or admit defeat is to 'throw in the ____________.'",
+    "options": [
+      "Sponge",
+      "Towel",
+      "Hat"
+    ],
+    "type": "other_idiom",
+    "answer": 2,
+    "explanation": "'Throw in the towel' means to give up or admit defeat (originally from boxing, when a corner person throws a towel into the ring to signal surrender)."
+  },
+  {
+    "question": "If something is done secretly or illicitly, it is done 'under the ____________.'",
+    "options": [
+      "Cover",
+      "Table",
+      "Radar"
+    ],
+    "type": "other_idiom",
+    "answer": 2,
+    "explanation": "'Under the table' means done secretly, often implying something illicit or unofficial."
+  },
+  {
+    "question": "If a plan or decision is uncertain or unresolved, it is 'up in the ____________.'",
+    "options": [
+      "Sky",
+      "Air",
+      "Clouds"
+    ],
+    "type": "other_idiom",
+    "answer": 2,
+    "explanation": "'Up in the air' means undecided or unresolved, with the outcome still uncertain."
+  }
+]

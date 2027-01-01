@@ -1,0 +1,181 @@
+{
+  "title": "end up",
+  "description": [
+    "\"결국 ~하게 되다\", \"(어떤 곳·상태에) 이르게 되다\"라는 뜻의 구동사입니다.",
+    "처음의 의도나 예상과 상관없이, 어떤 과정 끝에 도달한 결과를 말할 때 사용합니다. 계획에 없던 결과나 뜻밖의 상황에 자주 쓰며, 일상 회화에서 아주 흔한 표현입니다. 과거형은 ended up입니다.",
+    "end up + -ing (결국 ~하다): \"We ended up ordering pizza.\" (결국 피자를 시켜 먹었다.) end up to do 형태는 쓰지 않습니다. / end up + 장소 (결국 ~에 가게 되다): \"He ended up in Busan.\" (그는 결국 부산에 가게 됐다.) 장소에 맞춰 in, at 등의 전치사를 쓰며, home, here, there 앞에는 전치사가 없습니다. / end up + 형용사 (결국 ~한 상태가 되다): \"She ended up exhausted.\" (그녀는 결국 녹초가 됐다.) / end up + 명사 (결국 ~이 되다): \"He ended up a chef.\" (그는 결국 요리사가 됐다.) end up as a chef처럼 as를 넣어도 됩니다. / end up with + 명사 (결국 ~을 갖게 되다): \"I ended up with a cold.\" (결국 감기에 걸렸다.) / 부정형은 end up not -ing입니다: \"I ended up not calling her.\" (결국 그녀에게 전화하지 않았다.)",
+    "예: \"I ended up staying home.\" (나는 결국 집에 있게 됐다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "-ing: 결국 야근하게 되었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you get home early yesterday?",
+          "meaning": "어제 일찍 들어갔어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I ended up working until ten.",
+          "meaning": "아니, 결국 10시까지 일했어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "-ing: 충동구매를 했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I thought you were just window-shopping.",
+          "meaning": "그냥 구경만 하는 줄 알았는데."
+        },
+        {
+          "speaker": "B",
+          "text": "I was, but I ended up buying two jackets.",
+          "meaning": "그랬는데 결국 재킷을 두 벌이나 샀어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "장소: 길을 잘못 들었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How was your drive to the beach?",
+          "meaning": "바닷가까지 운전은 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "We took a wrong turn and ended up in a tiny mountain village.",
+          "meaning": "길을 잘못 들어서 결국 작은 산골 마을에 가게 됐어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "장소: 무리하면 벌어질 일을 경고할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I’ve only slept three hours a night this week.",
+          "meaning": "이번 주에 하루 세 시간밖에 못 잤어."
+        },
+        {
+          "speaker": "B",
+          "text": "Slow down, or you’ll end up in the hospital.",
+          "meaning": "좀 쉬엄쉬엄해. 그러다 병원 신세 지게 돼."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "형용사: 요리 결과를 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did the new recipe turn out?",
+          "meaning": "새 레시피는 어떻게 됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I added too much chili, and it ended up really spicy.",
+          "meaning": "고춧가루를 너무 많이 넣어서 결국 엄청 매워졌어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "형용사: 걱정이 괜한 것이었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Were you nervous about the presentation?",
+          "meaning": "발표 때문에 긴장했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Very, but everything ended up fine.",
+          "meaning": "엄청. 그런데 결국 다 잘 끝났어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "명사: 뜻밖의 직업을 갖게 되었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did Sora always want to teach?",
+          "meaning": "소라는 원래 선생님이 꿈이었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not at all. She studied law but ended up a teacher.",
+          "meaning": "전혀. 법을 공부했는데 결국 선생님이 됐어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "as + 명사: 임시 역할이 커졌을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you become the team leader?",
+          "meaning": "어떻게 팀장이 됐어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I was just filling in, but I ended up as the manager.",
+          "meaning": "잠깐 대신하던 건데 결국 관리자가 됐어요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "with: 원치 않는 결과를 얻었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you stay up late playing games again?",
+          "meaning": "또 게임하느라 늦게 잤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, and I ended up with a terrible headache.",
+          "meaning": "응, 그래서 결국 두통이 심하게 생겼어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "부정형: 계획이 흐지부지되었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How was the concert last night?",
+          "meaning": "어젯밤 콘서트 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "We ended up not going because of the snow.",
+          "meaning": "눈 때문에 결국 안 갔어."
+        }
+      ]
+    }
+  ]
+}

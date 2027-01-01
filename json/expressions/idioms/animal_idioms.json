@@ -1,0 +1,722 @@
+[
+  {
+    "question": "If you work hard, you 'work like a ____________.'",
+    "options": [
+      "cow",
+      "horse",
+      "dog"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "Horses are often associated with hard physical labor, so 'working like a horse' means putting in a lot of effort."
+  },
+  {
+    "question": "If you say there is danger when there is no danger, you are 'crying __________________.'",
+    "options": [
+      "tiger",
+      "wolf",
+      "mouse"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This idiom comes from the fable of the boy who cried wolf, falsely alarming people about danger."
+  },
+  {
+    "question": "When you 'let the cat out of the bag,' you are:",
+    "options": [
+      "telling a secret",
+      "telling a lie",
+      "buying a present"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "This means to reveal a secret, often accidentally."
+  },
+  {
+    "question": "If you're very strong, people say you're 'as strong as a ___________.'",
+    "options": [
+      "a bear",
+      "an ox",
+      "a horse"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "Oxen are large, powerful animals known for their strength, often used for plowing or pulling heavy loads."
+  },
+  {
+    "question": "If you're very busy, you're 'as busy as a ___________.'",
+    "options": [
+      "squirrel",
+      "bee",
+      "cat"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "Bees are constantly active, collecting nectar and making honey, symbolizing intense activity."
+  },
+  {
+    "question": "When you 'pig out,' you are:",
+    "options": [
+      "being very messy",
+      "eating a lot",
+      "playing dangerous"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "Pigs are often associated with eating a large amount of food quickly."
+  },
+  {
+    "question": "If you are not a 'spring chicken' anymore, you are no longer:",
+    "options": [
+      "in the spring",
+      "young",
+      "happy"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "A 'spring chicken' refers to a young, new chicken, so not being one means you're no longer young or naive."
+  },
+  {
+    "question": "To 'eat like a bird' means to:",
+    "options": [
+      "eat without your hands",
+      "eat a little",
+      "eat a lot"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "Birds are often perceived as eating very small amounts, so this idiom means to have a small appetite."
+  },
+  {
+    "question": "If someone drinks a lot of alcohol, he or she 'drinks like a __________________.'",
+    "options": [
+      "fish",
+      "camel",
+      "elephant"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "Fish live in water and are constantly 'drinking' it, hence the association with consuming a lot of liquid."
+  },
+  {
+    "question": "In Canada, we may say that someone is 'as crazy as a ___________.'",
+    "options": [
+      "loon",
+      "horse",
+      "dog"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "Loons are aquatic birds known for their distinctive, wild-sounding calls, which can sound quite erratic."
+  },
+  {
+    "question": "What does it mean if you say you feel 'like a fish out of water?'",
+    "options": [
+      "You are feeling sick.",
+      "You are feeling uncomfortable in a new situation",
+      "You are feeling thirsty."
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "A fish cannot survive out of water, symbolizing a feeling of being out of place, awkward, or uncomfortable in a new or alien situation."
+  },
+  {
+    "question": "If you're very hungry, you could say, 'I'm so hungry, I could eat a __________________.'",
+    "options": [
+      "whale",
+      "horse",
+      "lobster"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This is a hyperbolic expression to convey extreme hunger, as eating an entire horse is obviously impossible."
+  },
+  {
+    "question": "If you save something, you are '__________________ it away.'",
+    "options": [
+      "tigering",
+      "dogging",
+      "squirreling"
+    ],
+    "type": "animal_idiom", "answer": 3,
+    "explanation": "Squirrels are known for gathering and hiding nuts and food for later use, symbolizing saving or hoarding."
+  },
+  {
+    "question": "A stubborn person is '___-headed.'",
+    "options": [
+      "cow",
+      "dog",
+      "pig"
+    ],
+    "type": "animal_idiom", "answer": 3,
+    "explanation": "Pigs are often associated with stubbornness, implying someone who is obstinate and unwilling to change their mind."
+  },
+  {
+    "question": "If you're 'chicken,' you are:",
+    "options": [
+      "scared",
+      "brave",
+      "hungry"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "Chickens are often seen as timid animals, so being 'chicken' means being cowardly or afraid."
+  },
+  {
+    "question": "If you're working lazily, you are '____________ it.'",
+    "options": [
+      "beeing",
+      "horsing",
+      "dogging"
+    ],
+    "type": "animal_idiom", "answer": 3,
+    "explanation": "This means to work lazily or to shirk one's responsibilities."
+  },
+  {
+    "question": "A 'sly fox' is a person who is:",
+    "options": [
+      "clever (smart)",
+      "shy",
+      "lazy"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "Foxes are known for their cunning and intelligence, making a 'sly fox' someone who is clever and often artful."
+  },
+  {
+    "question": "A person may be 'as stubborn as a ______________.'",
+    "options": [
+      "horse",
+      "mule (donkey)",
+      "zebra"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "Mules are renowned for their stubbornness and refusal to move when they don't want to."
+  },
+  {
+    "question": "Someone who takes advantage of another person's problems is a:",
+    "options": [
+      "sheep",
+      "vulture",
+      "snake"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "Vultures are scavengers that feed on carrion, so metaphorically, a 'vulture' preys on the misfortunes of others."
+  },
+  {
+    "question": "A 'cat nap' is a ________________ sleep.",
+    "options": [
+      "long",
+      "short",
+      "deep"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "Cats often take brief, light naps, so a 'cat nap' is a quick, light sleep."
+  },
+  {
+    "question": "A person who deliberately says mean things is:",
+    "options": [
+      "catty",
+      "piggy",
+      "fishy"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "'Catty' describes someone who is spiteful or malicious, often in a sneaky or indirect way."
+  },
+  {
+    "question": "Someone who is playing/fooling around a little naughtily is '____________ around.'",
+    "options": [
+      "sheeping",
+      "horsing",
+      "dogging"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This means to play boisterously or roughly, often without serious intent."
+  },
+  {
+    "question": "A 'sheepish' person is feeling:",
+    "options": [
+      "lazy",
+      "impolite/rude",
+      "shy and ashamed"
+    ],
+    "type": "animal_idiom", "answer": 3,
+    "explanation": "Sheep are often seen as timid and easily led, so 'sheepish' implies a feeling of embarrassment or awkwardness."
+  },
+  {
+    "question": "A 'can of worms' is a ________________.'",
+    "options": [
+      "difficult problem/situation",
+      "very easy problem/situation",
+      "very sad problem/situation"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "If you open a can of worms, you create a complex and unpleasant situation with many interconnected problems."
+  },
+  {
+    "question": "Someone who is alone a lot is called a 'lone ________________.'",
+    "options": [
+      "horse",
+      "wolf",
+      "parrot"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "Wolves typically live in packs, so a 'lone wolf' is an individual who prefers to be independent and does not associate with groups."
+  },
+  {
+    "question": "If you've had a streak of bad luck but things are finally looking up, you might say, 'Every ____________ has its day.'",
+    "options": [
+      "cat",
+      "dog",
+      "bird"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This idiom means that everyone eventually gets a chance to be successful or fortunate."
+  },
+  {
+    "question": "In a highly competitive environment where everyone is looking out for themselves, you could describe it as a '____________-eat-____________ world.'",
+    "options": [
+      "cat-eat-mouse",
+      "horse-eat-horse",
+      "dog-eat-dog"
+    ],
+    "type": "animal_idiom", "answer": 3,
+    "explanation": "This phrase describes a situation where there is fierce competition and ruthless self-interest."
+  },
+  {
+    "question": "If you advise someone not to bring up a sensitive topic to avoid causing trouble, you might say, 'Let sleeping ____________ lie.'",
+    "options": [
+      "cats",
+      "dogs",
+      "horses"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This means to leave a difficult or unpleasant situation undisturbed because disturbing it is likely to cause more trouble."
+  },
+  {
+    "question": "After a very long and exhausting day at work, you might complain, 'I had to work like a ____________ all day.'",
+    "options": [
+      "chicken",
+      "dog",
+      "pig"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "To 'work like a dog' means to work extremely hard."
+  },
+  {
+    "question": "Someone who is always asking too many questions about other people's business might be warned, 'Curiosity killed the ____________.'",
+    "options": [
+      "cat",
+      "bird",
+      "dog"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "This idiom warns that being too curious about things that don't concern you can lead to danger or trouble."
+  },
+  {
+    "question": "When an old friend you haven't seen in ages unexpectedly shows up, you might exclaim jokingly, 'Look what the ____________ dragged in!'",
+    "options": [
+      "dog",
+      "mouse",
+      "cat"
+    ],
+    "type": "animal_idiom", "answer": 3,
+    "explanation": "This is a humorous way to greet someone who has just arrived, especially if they are looking disheveled or have been gone for a while."
+  },
+  {
+    "question": "If you're stuck on a problem and someone suggests a different approach, they might say, 'There's more than one way to ____________ _ ____________.'",
+    "options": [
+      "catch a mouse",
+      "skin a cat",
+      "train a dog"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This idiom means that there are many different ways to achieve the same result."
+  },
+  {
+    "question": "Before you rush into a decision, someone might tell you to 'Hold your ____________,' meaning to calm down or wait a moment.",
+    "options": [
+      "dogs",
+      "horses",
+      "cats"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This is an informal way of telling someone to slow down, be patient, or wait."
+  },
+  {
+    "question": "When you hear information directly from the most reliable source, you heard it 'Straight from the ____________ ____________.'",
+    "options": [
+      "bird's nest",
+      "horse's mouth",
+      "dog's ear"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This means getting information directly from the original or most authoritative source."
+  },
+  {
+    "question": "If someone offers you a gift or opportunity, you shouldn't criticize it. As the saying goes, 'Don't look a gift ____________ __ ___ ____________.'",
+    "options": [
+      "horse in the mouth",
+      "dog in the eye",
+      "cat in the face"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "This means you shouldn't be critical or ungrateful when receiving a gift or opportunity."
+  },
+  {
+    "question": "If someone suggests something highly improbable, you might sarcastically reply, 'Yeah, and ____________ ____________!'",
+    "options": [
+      "when pigs fly",
+      "when dogs bark",
+      "when cats purr"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "This is an idiomatic expression used to say that something will never happen."
+  },
+  {
+    "question": "After eating an enormous amount of food, you might feel like you 'made a ____________ of yourself.'",
+    "options": [
+      "pig",
+      "horse",
+      "cow"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "To 'make a pig of yourself' means to eat a very large amount of food, often too much."
+  },
+  {
+    "question": "During a very hot and humid day, you might say, 'I'm ____________ like a ____________!' even though it's not scientifically accurate.",
+    "options": [
+      "running like a horse",
+      "sweating like a pig",
+      "working like a dog"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This idiom means to sweat profusely. (Note: Scientifically, pigs don't sweat much, but the idiom is commonly used)."
+  },
+  {
+    "question": "Someone who is frantic and disorganized, moving around without clear direction, is said to 'Run around like a ____________ with its ____________ cut off.'",
+    "options": [
+      "chicken with its head",
+      "dog with its tail",
+      "cat with its whiskers"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "This vividly describes someone acting in a very frantic and disorganized way."
+  },
+  {
+    "question": "If you're warned not to assume success before it's certain, you're being told, 'Don't count your ____________ before they ____________.'",
+    "options": [
+      "lambs before they jump",
+      "chickens before they hatch",
+      "fish before they swim"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This idiom means not to make plans based on a future event that may not happen."
+  },
+  {
+    "question": "If someone backs out of a challenge or competition due to fear, they '____________ out.'",
+    "options": [
+      "chicken",
+      "duck",
+      "run"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "To 'chicken out' means to decide not to do something because you are afraid."
+  },
+  {
+    "question": "A person who appears friendly and harmless but is secretly malicious or dangerous is a '____________ in ____________'s clothing.'",
+    "options": [
+      "fox in rabbit's clothing",
+      "wolf in sheep's clothing",
+      "snake in bird's clothing"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This describes a person who seems kind and friendly but is actually hostile or dangerous."
+  },
+  {
+    "question": "People who unquestioningly follow what others do or say are often said to 'Follow like ____________.'",
+    "options": [
+      "dogs",
+      "birds",
+      "sheep"
+    ],
+    "type": "animal_idiom", "answer": 3,
+    "explanation": "This implies following without independent thought or judgment, as sheep tend to follow their flock."
+  },
+  {
+    "question": "Someone who is very clever and cunning is often described as 'Sly as a ____________.'",
+    "options": [
+      "cat",
+      "fox",
+      "snake"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "Foxes are known for their cunning, so 'sly as a fox' means very clever and artful."
+  },
+  {
+    "question": "If you manage to outsmart or trick someone, you '____________ someone.'",
+    "options": [
+      "outdog",
+      "outcat",
+      "outfox"
+    ],
+    "type": "animal_idiom", "answer": 3,
+    "explanation": "To 'outfox' someone means to defeat them by being more clever or cunning."
+  },
+  {
+    "question": "A very obvious and difficult problem that everyone is aware of but avoids discussing is called 'The ____________ in the room.'",
+    "options": [
+      "elephant",
+      "lion",
+      "bear"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "This refers to a major issue or problem that is obvious to everyone present but is intentionally ignored or avoided."
+  },
+  {
+    "question": "Someone with an exceptional memory is sometimes described by the idiom, 'An ____________ never forgets.'",
+    "options": [
+      "elephant",
+      "owl",
+      "eagle"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "Elephants are popularly believed to have excellent memories, so this phrase is used to describe someone with a very good memory."
+  },
+  {
+    "question": "A deceitful or treacherous person who appears friendly but is secretly harmful is known as a '____________ in the grass.'",
+    "options": [
+      "frog",
+      "snake",
+      "worm"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "A 'snake in the grass' refers to a treacherous person who feigns friendship while secretly planning harm."
+  },
+  {
+    "question": "If you are trying to move through a crowded space by twisting and turning, you might '____________ your way through.'",
+    "options": [
+      "dog",
+      "cat",
+      "snake"
+    ],
+    "type": "animal_idiom", "answer": 3,
+    "explanation": "To 'snake your way through' means to move in a winding or twisting path, often to avoid obstacles."
+  },
+  {
+    "question": "If you need someone to be patient while you finish something, you might ask them to '____________ with me.'",
+    "options": [
+      "bear",
+      "lion",
+      "tiger"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "To 'bear with me' means to be patient with someone while they do something, especially when it takes time or effort."
+  },
+  {
+    "question": "A large, strong, and possibly intimidating man might be described as a 'Grizzly ____________ of a man.'",
+    "options": [
+      "wolf",
+      "bear",
+      "lion"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "A 'grizzly bear of a man' describes a large, strong, and often rough or formidable man."
+  },
+  {
+    "question": "After a day of fasting, you might feel 'Hungry as a ____________.'",
+    "options": [
+      "squirrel",
+      "bear",
+      "bird"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This idiom means to be extremely hungry."
+  },
+  {
+    "question": "Someone who is important or successful only within a small, limited group is a 'Big ____________ in a small ____________.'",
+    "options": [
+      "fish in a small pond",
+      "dog in a small kennel",
+      "bird in a small cage"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "This describes a person who has achieved a high position or success in a small community or organization, but would not be as important in a larger one."
+  },
+  {
+    "question": "If something seems suspicious or odd, you might say it 'feels ____________.'",
+    "options": [
+      "doggy",
+      "catty",
+      "fishy"
+    ],
+    "type": "animal_idiom", "answer": 3,
+    "explanation": "'Fishy' means suspicious or not quite right."
+  },
+  {
+    "question": "When a place is extremely crowded, with people packed tightly together, they are 'Packed in like ____________.'",
+    "options": [
+      "sardines",
+      "anchovies",
+      "tuna"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "Sardines are small fish packed tightly in cans, so this idiom means to be very tightly packed or crowded."
+  },
+  {
+    "question": "The final burden or problem that causes a complete collapse or breakdown, even if it seems small, is 'The ____________ that broke the ____________'s back.'",
+    "options": [
+      "feather that broke the bird's wing",
+      "straw that broke the camel's back",
+      "leaf that broke the branch's stem"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This refers to the last in a series of minor problems that causes a major breakdown or makes a situation unbearable."
+  },
+  {
+    "question": "If someone repeats what others say without understanding or critical thought, they '____________ something.'",
+    "options": [
+      "monkey",
+      "parrot",
+      "echo"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "To 'parrot something' means to repeat exactly what someone else has said without understanding or thinking about it."
+  },
+  {
+    "question": "The last public performance or creative work of an artist, especially before retirement or death, is often called their '____________ song.'",
+    "options": [
+      "duck",
+      "swan",
+      "nightingale"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "A 'swan song' is a final performance or effort, often implying a beautiful or poignant farewell."
+  },
+  {
+    "question": "If someone is very enthusiastic and hardworking, they are called an 'eager __________.'",
+    "options": [
+      "beaver",
+      "bee",
+      "ant"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "Beavers are known for their industrious nature, so an 'eager beaver' refers to someone who is extremely eager and hardworking."
+  },
+  {
+    "question": "To 'smell a rat' means to:",
+    "options": [
+      "notice a bad odor",
+      "suspect something is wrong",
+      "see a rodent"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This idiom means to sense that something is not right or that someone is being dishonest."
+  },
+  {
+    "question": "If someone is a 'black sheep' in the family, they are:",
+    "options": [
+      "the youngest member",
+      "the most successful member",
+      "considered a disgrace or outcast"
+    ],
+    "type": "animal_idiom", "answer": 3,
+    "explanation": "A 'black sheep' is someone who is different from the rest of the group and is often considered a disgrace."
+  },
+  {
+    "question": "To 'kill two birds with one stone' means to:",
+    "options": [
+      "harm animals",
+      "accomplish two tasks with one action",
+      "fail at two tasks"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This idiom means to achieve two objectives with a single effort."
+  },
+  {
+    "question": "When it's 'raining cats and dogs,' it means:",
+    "options": [
+      "pets are falling from the sky",
+      "it's raining very heavily",
+      "animals are noisy"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This phrase is used to describe a very heavy rainstorm."
+  },
+  {
+    "question": "A 'bull in a china shop' refers to someone who is:",
+    "options": [
+      "very careful",
+      "clumsy and likely to cause damage",
+      "a skilled negotiator"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This idiom describes a person who is clumsy or tactless in a delicate situation."
+  },
+  {
+    "question": "To 'have butterflies in your stomach' means to:",
+    "options": [
+      "feel hungry",
+      "feel nervous",
+      "feel sick"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This idiom describes the fluttery feeling in the stomach when one is nervous or anxious."
+  },
+  {
+    "question": "If your voice is hoarse and you can't speak clearly, you might say, 'I have a ____________ in my throat.'",
+    "options": [
+      "frog",
+      "bird",
+      "mouse"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "To 'have a frog in your throat' means to have a hoarse or croaky voice due to phlegm or a cold."
+  },
+  {
+    "question": "What does 'a big fish in a small pond' refer to?",
+    "options": [
+      "A successful person in a competitive field",
+      "A person who acts important in a small group or limited setting",
+      "A fisherman with a large catch"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This idiom describes someone who may seem impressive or powerful, but only because they are in a small or unimportant setting."
+  },
+  {
+    "question": "If something is described as 'fishy,' what does it mean?",
+    "options": [
+      "It smells like fish",
+      "It is suspicious or seems dishonest",
+      "It is wet or slippery"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "The word 'fishy' is used informally to suggest that something seems suspicious or not quite right."
+  },
+  {
+    "question": "What does 'packed in like sardines' mean?",
+    "options": [
+      "People are swimming closely together",
+      "People are very tightly crowded in a small space",
+      "People are lying down to rest"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "This idiom compares people in a crowded place to sardines tightly packed in a can."
+  },
+  {
+    "question": "What does 'the straw that broke the camel’s back' mean?",
+    "options": [
+      "The last minor burden that causes failure or collapse",
+      "A camel that can no longer walk",
+      "A situation that is very easy to fix"
+    ],
+    "type": "animal_idiom", "answer": 1,
+    "explanation": "This expression refers to a small addition to an already heavy load that finally causes it to collapse — a metaphor for reaching a breaking point."
+  },
+  {
+    "question": "To 'parrot' someone means to:",
+    "options": [
+      "Fly from place to place",
+      "Repeat what someone says without understanding",
+      "Sing beautifully like a bird"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "Like a parrot mimics human speech, this idiom means to repeat someone else's words mindlessly or without comprehension."
+  },
+  {
+    "question": "What is a 'swan song'?",
+    "options": [
+      "A loud cry for attention",
+      "A farewell performance or final act before retirement or death",
+      "A graceful dance performance"
+    ],
+    "type": "animal_idiom", "answer": 2,
+    "explanation": "A 'swan song' refers to someone's final work or performance, especially before they retire or die, based on the myth that swans sing before they die."
+  }
+]

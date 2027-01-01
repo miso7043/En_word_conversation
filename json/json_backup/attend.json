@@ -1,0 +1,239 @@
+{
+  "title": "attend / attend to / attendant / attention / attentive",
+  "description": [
+    "attend: 기본 어원 이미지는 관심이나 마음을 어떤 대상으로 향하게 하는 것.",
+    "attend (참석하다): 회의, 행사 등에 참석하다.",
+    "attend (다니다): 학교, 수업 등에 정기적으로 다니다.",
+    "attend (수반되다): 주로 격식체에서 어떤 일에 동반되다. 현대 영어에서는 be attended by 형태가 흔하다.",
+    "attend (수행하다): 누군가를 시중들거나 보살피다. 이 뜻은 다소 격식적이며 attend to와 구별한다.",
+    "attend to: 돌보다, 주의를 기울이다. 사람이나 문제에 관심을 돌려 처리하다.",
+    "attendant (명사): 돌보는 사람, 수행원, 종업원.",
+    "attendant (형용사): 수반되는, 동반되는.",
+    "attention (명사): 주의, 관심.",
+    "attentive (형용사): 주의 깊은, 배려하는.",
+    "어원 연결: attend (관심을 향하다) → attend to (돌보다, 주의를 기울이다) → attendant (돌보는 사람, 수행원 / 수반되는) → attention (주의, 관심) → attentive (주의 깊은, 배려하는)."
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "[attend: 참석하다] 회의 참석 여부를 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Will you attend the meeting tomorrow?",
+          "meaning": "내일 회의에 참석할 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I will be there at ten.",
+          "meaning": "응, 열 시에 갈 거야."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "[attend: 다니다] 학교에 다니는지 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Which university do you attend?",
+          "meaning": "어느 대학교에 다녀?"
+        },
+        {
+          "speaker": "B",
+          "text": "I attend a university in Jeonju.",
+          "meaning": "전주에 있는 대학교에 다녀."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "[attend: 수반되다] 성공에 책임이 따르는지 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is success always attended by responsibility?",
+          "meaning": "성공에는 항상 책임이 수반되나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not always, but greater success often brings greater responsibility.",
+          "meaning": "항상 그런 것은 아니지만, 더 큰 성공에는 더 큰 책임이 따르는 경우가 많아요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "[attend: 수행하다·시중들다] 행사에서 손님을 수행할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who will attend the guest during the ceremony?",
+          "meaning": "행사 중에 누가 손님을 수행할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "A staff member will stay with the guest.",
+          "meaning": "직원 한 명이 손님 곁에 있을 거예요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "[attend to: 돌보다] 아픈 아이를 돌볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you attend to the child while I cook?",
+          "meaning": "내가 요리하는 동안 아이를 돌봐 줄 수 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Of course. I will stay with her.",
+          "meaning": "물론이지. 아이 곁에 있을게."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "[attend to: 주의를 기울이다·처리하다] 급한 문제를 처리할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Could you attend to this problem first?",
+          "meaning": "이 문제부터 신경 써서 처리해 줄 수 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I will look into it right away.",
+          "meaning": "네, 바로 살펴볼게요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "[attendant: 돌보는 사람·종업원] 주차장 직원에게 도움을 요청할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is there a parking attendant here?",
+          "meaning": "여기 주차 관리 직원이 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the attendant is near the entrance.",
+          "meaning": "네, 직원이 입구 근처에 있어요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "[attendant: 수행원] 대표의 수행원에 대해 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who is the person accompanying the director?",
+          "meaning": "이사님과 동행하는 분은 누구예요?"
+        },
+        {
+          "speaker": "B",
+          "text": "That is the director’s attendant.",
+          "meaning": "그분은 이사님의 수행원이에요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "[attendant: 수반되는] 변화에 따른 위험을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you considered the attendant risks?",
+          "meaning": "그에 수반되는 위험을 고려해 봤나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we discussed the risks that come with the change.",
+          "meaning": "네, 그 변화에 따르는 위험을 논의했어요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "[attention: 주의] 설명에 집중하라고 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you paying attention to the instructions?",
+          "meaning": "설명에 주의를 기울이고 있니?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I am listening carefully.",
+          "meaning": "네, 주의 깊게 듣고 있어요."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "[attention: 관심] 재판 사건이 주목받는 이유를 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is this court case getting so much attention?",
+          "meaning": "이 재판 사건은 왜 이렇게 많은 관심을 받고 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because many people are interested in the outcome.",
+          "meaning": "많은 사람이 결과에 관심을 갖고 있기 때문이에요."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "[attentive: 주의 깊은] 수업을 잘 듣는 학생을 칭찬할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is Mina an attentive student?",
+          "meaning": "미나는 수업에 집중하는 학생인가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, she listens carefully and asks good questions.",
+          "meaning": "네, 주의 깊게 듣고 좋은 질문을 해요."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "[attentive: 배려하는] 친절한 직원에 대해 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Was the hotel staff attentive?",
+          "meaning": "호텔 직원들이 세심하게 배려해 줬나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, they noticed what we needed before we asked.",
+          "meaning": "네, 우리가 요청하기 전에 필요한 것을 알아차렸어요."
+        }
+      ]
+    }
+  ]
+}

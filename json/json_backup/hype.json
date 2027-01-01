@@ -1,0 +1,231 @@
+{
+  "title": "hype",
+  "description": [
+    "hype: 과장된 홍보, 열광, 들썩임 (명사/동사) — 파생·연관 표현: worth the hype(소문만큼 값어치가 있는), live up to the hype(기대·소문에 부응하다), overhyped(과대광고된, 거품이 낀)",
+    "영화, 맛집, 신제품, 콘서트, 게임 등 출시 전후로 여론이나 마케팅이 크게 달아오를 때 쓰입니다. 'hype' 자체는 중립~약간 회의적인 뉘앙스를 가질 수 있으며, 실제 평가에 따라 worth the hype / live up to the hype / overhyped로 세분화됩니다.",
+    "be worth the hype는 '가성비·만족도가 충분하다'는 평가에, live up to the hype는 '사전 기대치에 못 미치지 않고 충족했다'는 과정·결과에, overhyped는 '실속 없이 말만 요란하다'는 비판에 주로 쓰입니다.",
+    "The new sci-fi movie was totally worth the hype. (그 새 SF 영화는 소문만큼 충분히 볼 만했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "[hype] 신제품 출시 전 분위기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you seen all the hype around that new phone?",
+          "meaning": "그 새 폰을 둘러싼 요란한 홍보와 열기 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, my feed has been nothing but ads and teaser clips for weeks.",
+          "meaning": "응, 몇 주째 피드에 광고랑 티저 영상밖에 안 떠."
+        },
+        {
+          "speaker": "A",
+          "text": "Marketing really knows how to build hype before launch.",
+          "meaning": "마케팅팀이 출시 전에 기대감을 끌어올리는 법을 진짜 잘 아네."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "[hype] 콘서트 티켓팅 열기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did the tickets sell out in ten seconds?",
+          "meaning": "왜 티켓이 10초 만에 매진된 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "The comeback hype is crazy this year—everyone wants to go.",
+          "meaning": "올해 컴백 열기가 미쳤어. 다들 가고 싶어 하거든."
+        },
+        {
+          "speaker": "A",
+          "text": "I guess I missed the wave this time.",
+          "meaning": "이번엔 타이밍을 놓쳤나 보네."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "[worth the hype] 줄 서서 먹은 맛집",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Was waiting an hour in the rain for those burgers actually worth it?",
+          "meaning": "비 맞으면서 한 시간이나 기다려 먹은 버거가 진짜 그럴 만했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "One bite and I knew it was totally worth the hype.",
+          "meaning": "한 입 먹자마자 소문만큼 충분히 값어치가 있다는 걸 알았어."
+        },
+        {
+          "speaker": "A",
+          "text": "Alright, you convinced me to try it next weekend.",
+          "meaning": "좋아, 다음 주말에 가봐야겠다는 생각이 드네."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "[worth the hype] 노이즈 캔슬링 헤드폰",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How are the new headphones on long flights?",
+          "meaning": "장거리 비행할 때 새 헤드폰 어때?"
+        },
+        {
+          "speaker": "B",
+          "text": "They block out engine noise completely—definitely worth the hype.",
+          "meaning": "엔진 소음을 완전히 차단해 줘. 확실히 소문만큼 제값 해."
+        },
+        {
+          "speaker": "A",
+          "text": "Good to know, I might pick up a pair before my trip.",
+          "meaning": "알아둘게, 여행 전에 하나 장만해야겠다."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "[live up to the hype] 시즌 파이널 감상",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the season finale live up to the hype?",
+          "meaning": "시즌 마지막 화가 소문만큼 기대에 부응했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "More than that—every twist landed right where it should.",
+          "meaning": "그 이상이었어. 반전마다 딱 맞아떨어졌거든."
+        },
+        {
+          "speaker": "A",
+          "text": "No spoilers! I'm watching it tonight.",
+          "meaning": "스포 금지! 오늘 밤에 볼 거야."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "[live up to the hype] AI 코딩 도구 후기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Everyone kept praising that AI assistant. Does it actually help?",
+          "meaning": "다들 그 AI 어시스턴트를 칭찬하길래. 실제로 도움이 돼?"
+        },
+        {
+          "speaker": "B",
+          "text": "So far it lives up to the hype, especially for writing tests.",
+          "meaning": "지금까지는 기대에 부응해, 특히 테스트 코드 작성할 때."
+        },
+        {
+          "speaker": "A",
+          "text": "Nice, I'll request a trial license on Monday.",
+          "meaning": "오, 월요일에 체험판 라이선스 신청해 봐야겠다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "[overhyped] 유명 전시회 방문 후기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What did you think of the pop-up exhibition?",
+          "meaning": "그 팝업 전시회 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Honestly, it felt pretty overhyped—mostly just photo zones.",
+          "meaning": "솔직히 좀 과대포장된 느낌이었어. 대부분 포토존뿐이라."
+        },
+        {
+          "speaker": "A",
+          "text": "Glad I skipped the ticket rush then.",
+          "meaning": "그럼 티켓팅 안 하길 잘했네."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "[overhyped] 화제의 디저트 카페",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we go to that viral bakery for brunch?",
+          "meaning": "브런치 먹으러 그 화제의 베이커리에 갈까?"
+        },
+        {
+          "speaker": "B",
+          "text": "I think it's overhyped and way overpriced for what you get.",
+          "meaning": "내 생각엔 거품이 좀 꼈고, 나오는 것에 비해 너무 비싸."
+        },
+        {
+          "speaker": "A",
+          "text": "Fair enough—let's go to our usual spot instead.",
+          "meaning": "그럴 만하네. 대신 우리 단골집으로 가자."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "[hype + worth the hype] 게임 출시 후 평가",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "There was so much hype before the game came out.",
+          "meaning": "게임 나오기 전에 정말 난리였잖아."
+        },
+        {
+          "speaker": "B",
+          "text": "I was skeptical, but after ten hours I'd say it's worth the hype.",
+          "meaning": "반신반의했는데, 10시간 해보니 소문만큼 값어치 한다고 봐."
+        },
+        {
+          "speaker": "A",
+          "text": "That's a solid endorsement.",
+          "meaning": "꽤 믿음직한 추천이네."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "[live up to the hype + overhyped] 영화 평론 비교",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Half my friends say it lived up to the hype, and the other half say it's overhyped.",
+          "meaning": "친구들 절반은 기대에 부응했다고 하고, 절반은 과대광고래."
+        },
+        {
+          "speaker": "B",
+          "text": "That usually means the visuals are amazing, even if the plot is thin.",
+          "meaning": "보통 그런 반응이면 스토리는 얇아도 영상미가 엄청나다는 뜻이지."
+        },
+        {
+          "speaker": "A",
+          "text": "Makes sense—I'll go in with low expectations.",
+          "meaning": "이해가 되네. 기대 낮추고 보러 가야지."
+        }
+      ]
+    }
+  ]
+}

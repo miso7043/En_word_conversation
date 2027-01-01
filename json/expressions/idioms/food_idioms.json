@@ -1,0 +1,409 @@
+[
+  {
+    "question": "If something is very easy to do, you might say it’s 'a piece of ____________.'",
+    "options": [
+      "cake",
+      "bread",
+      "cheese"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "The idiom 'a piece of cake' means something is very easy or simple to accomplish, like eating a slice of cake."
+  },
+  {
+    "question": "When someone is in a difficult or problematic situation, they are 'in a ____________.'",
+    "options": [
+      "soup",
+      "pickle",
+      "salad"
+    ],
+    "type": "food_idiom",
+    "answer": 2,
+    "explanation": "'In a pickle' refers to being in a tricky or problematic situation, derived from being preserved in a difficult-to-escape brine."
+  },
+  {
+    "question": "If you reveal a secret or sensitive information, you are said to 'spill the ____________.'",
+    "options": [
+      "beans",
+      "soup",
+      "milk"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Spill the beans' means to reveal a secret, possibly from the idea of accidentally knocking over a container of beans."
+  },
+  {
+    "question": "If you’re trying to earn a living, you’re 'bringing home the ____________.'",
+    "options": [
+      "bread",
+      "bacon",
+      "butter"
+    ],
+    "type": "food_idiom",
+    "answer": 2,
+    "explanation": "'Bring home the bacon' means to earn money for the household, referencing bacon as a valuable food item."
+  },
+  {
+    "question": "If something is the best or most desirable part, it’s 'the cream of the ____________.'",
+    "options": [
+      "cake",
+      "crop",
+      "soup"
+    ],
+    "type": "food_idiom",
+    "answer": 2,
+    "explanation": "'The cream of the crop' refers to the best of a group, like the cream that rises to the top of milk."
+  },
+  {
+    "question": "If you have many tasks or responsibilities, you have 'a lot on your ____________.'",
+    "options": [
+      "plate",
+      "table",
+      "kitchen"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'A lot on your plate' means being very busy, as if your plate is piled high with food."
+  },
+  {
+    "question": "If you take something with a bit of skepticism, you take it 'with a grain of ____________.'",
+    "options": [
+      "sugar",
+      "salt",
+      "pepper"
+    ],
+    "type": "food_idiom",
+    "answer": 2,
+    "explanation": "'Take it with a grain of salt' means to not fully believe something, as a pinch of salt can alter a dish’s flavor."
+  },
+  {
+    "question": "If someone is very calm and composed, they are 'cool as a ____________.'",
+    "options": [
+      "carrot",
+      "cucumber",
+      "cabbage"
+    ],
+    "type": "food_idiom",
+    "answer": 2,
+    "explanation": "'Cool as a cucumber' describes someone who remains calm, referencing the vegetable’s cool temperature."
+  },
+  {
+    "question": "If you flatter someone to gain favor, you’re 'buttering them ____________.'",
+    "options": [
+      "up",
+      "down",
+      "over"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Butter someone up' means to flatter them, like spreading butter to make something more palatable."
+  },
+  {
+    "question": "If you’re in a good financial position, you’re 'in the ____________.'",
+    "options": [
+      "sauce",
+      "gravy",
+      "soup"
+    ],
+    "type": "food_idiom",
+    "answer": 2,
+    "explanation": "'In the gravy' means being financially well-off, as gravy is associated with abundance."
+  },
+  {
+    "question": "If you’re very excited or eager, you’re 'full of ____________.'",
+    "options": [
+      "beans",
+      "rice",
+      "pasta"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Full of beans' means being energetic or lively, possibly linked to beans as a source of energy."
+  },
+  {
+    "question": "If something is not to your liking, you might say it’s 'not my cup of ____________.'",
+    "options": [
+      "tea",
+      "coffee",
+      "milk"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Not my cup of tea' means something isn’t to your taste or preference, like tea that doesn’t suit you."
+  },
+  {
+    "question": "If you’re trying to please everyone, you can’t 'have your cake and ____________ it too.'",
+    "options": [
+      "eat",
+      "bake",
+      "frost"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Have your cake and eat it too' means you can’t have two desirable but mutually exclusive things."
+  },
+  {
+    "question": "If someone is very appealing or attractive, they’re 'the apple of my ____________.'",
+    "options": [
+      "pie",
+      "eye",
+      "tree"
+    ],
+    "type": "food_idiom",
+    "answer": 2,
+    "explanation": "'The apple of my eye' refers to someone cherished, like a perfect apple."
+  },
+  {
+    "question": "If you compare two dissimilar things, you’re comparing 'apples and ____________.'",
+    "options": [
+      "oranges",
+      "bananas",
+      "pears"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Apples and oranges' refers to comparing things that are fundamentally different."
+  },
+  {
+    "question": "If you’re in trouble, you’ve 'upset the apple ____________.'",
+    "options": [
+      "cart",
+      "pie",
+      "tree"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Upset the apple cart' means to disrupt plans or cause trouble, like knocking over a cart of apples."
+  },
+  {
+    "question": "If something is of poor quality, you might call it 'a half-baked ____________.'",
+    "options": [
+      "cookie",
+      "idea",
+      "loaf"
+    ],
+    "type": "food_idiom",
+    "answer": 2,
+    "explanation": "'A half-baked idea' refers to something poorly thought out, like dough that hasn’t been fully cooked."
+  },
+  {
+    "question": "If you’re the main provider for a family, you’re the ____________.",
+    "options": [
+      "breadwinner",
+      "cakebaker",
+      "soupmaker"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Breadwinner' refers to the person who earns the primary income, as bread is a staple food."
+  },
+  {
+    "question": "If you're in trouble, you're 'in hot ____________.'",
+    "options": [
+      "water",
+      "soup",
+      "oil"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'In hot water' means being in trouble, originally linked to being in a boiling or dangerous situation."
+  },
+  {
+    "question": "If you earn just enough to survive, you’re living 'hand to ____________.'",
+    "options": [
+      "mouth",
+      "plate",
+      "spoon"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Hand to mouth' means living with barely enough to eat, as if food goes straight from hand to mouth."
+  },
+  {
+    "question": "If something is very cheap, it’s 'dirt ____________.'",
+    "options": [
+      "cheap",
+      "bread",
+      "soup"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Dirt cheap' means extremely inexpensive, like the cost of dirt compared to food."
+  },
+  {
+    "question": "If you’re very hungry, you’re 'hungry as a ____________.'",
+    "options": [
+      "bear",
+      "wolf",
+      "horse"
+    ],
+    "type": "food_idiom",
+    "answer": 2,
+    "explanation": "'Hungry as a horse' means extremely hungry, referencing a horse’s large appetite."
+  },
+  {
+    "question": "If you eat a lot quickly, you might 'wolf down' your ____________.",
+    "options": [
+      "food",
+      "soup",
+      "bread"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Wolf down' means to eat quickly and greedily, like a hungry wolf."
+  },
+  {
+    "question": "If you exaggerate or lie, you might be said to 'cook the ____________.'",
+    "options": [
+      "books",
+      "recipe",
+      "story"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Cook the books' means to falsify financial records, metaphorically applying cooking to manipulation."
+  },
+  {
+    "question": "If you’re extremely poor, you don’t have 'two pennies to rub ____________.'",
+    "options": [
+      "together",
+      "in bread",
+      "in soup"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Two pennies to rub together' implies poverty, as pennies can’t even buy basic food like bread or soup."
+  },
+  {
+    "question": "If you’re acting foolishly, you’re 'as nutty as a ____________.'",
+    "options": [
+      "peanut",
+      "fruitcake",
+      "walnut"
+    ],
+    "type": "food_idiom",
+    "answer": 2,
+    "explanation": "'Nutty as a fruitcake' means acting crazy or eccentric, referencing the nut-filled dessert."
+  },
+  {
+    "question": "If you’re in a comfortable situation, you’re 'in clover' or 'like a pig in ____________.'",
+    "options": [
+      "mud",
+      "gravy",
+      "soup"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Like a pig in mud' means being very content, though mud isn’t food, it’s linked to pigs and eating."
+  },
+  {
+    "question": "If you’re taking a small portion of something large, you’re getting 'a slice of the ____________.'",
+    "options": [
+      "pie",
+      "cake",
+      "loaf"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'A slice of the pie' means getting a share of something valuable, like a pie divided among people."
+  },
+  {
+    "question": "If someone is angry or in a bad mood, they might be said to have a 'chip on their ____________.'",
+    "options": [
+      "shoulder",
+      "plate",
+      "cup"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Chip on your shoulder' means being resentful or looking for a fight, possibly referencing a literal chip (like potato chip) as a symbol of attitude."
+  },
+  {
+    "question": "If someone is very enthusiastic about something, they might be said to be 'eating it ____________.'",
+    "options": [
+      "up",
+      "down",
+      "in"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Eat it up' means to eagerly accept or enjoy something, like a delicious meal."
+  },
+  {
+    "question": "If someone gets very little benefit, they get 'the crumbs from the ____________.'",
+    "options": [
+      "loaf",
+      "feast",
+      "table"
+    ],
+    "type": "food_idiom",
+    "answer": 3,
+    "explanation": "'The crumbs from the table' means receiving the leftovers or very little benefit."
+  },
+  {
+    "question": "If someone is upset or annoyed, they may be told 'don’t cry over spilled ____________.'",
+    "options": [
+      "milk",
+      "soup",
+      "wine"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Don’t cry over spilled milk' means don’t worry about things that have already happened and can’t be changed."
+  },
+  {
+    "question": "If someone is nervous, they may have 'butterflies in their ____________.'",
+    "options": [
+      "belly",
+      "mouth",
+      "stomach"
+    ],
+    "type": "food_idiom",
+    "answer": 3,
+    "explanation": "'Butterflies in your stomach' means feeling nervous, especially before something important."
+  },
+  {
+    "question": "If you make something sound better than it is, you 'sugarcoat' the ____________.",
+    "options": [
+      "truth",
+      "cake",
+      "bread"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Sugarcoat the truth' means to make something seem more pleasant than it is, like coating something bitter with sugar."
+  },
+  {
+    "question": "If you’re in a tough situation, you might be 'in a real ____________.'",
+    "options": [
+      "jam",
+      "soup",
+      "salad"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'In a real jam' means being in a difficult situation, like being stuck in sticky jam."
+  },
+  {
+    "question": "If someone is very appealing, they might be described as 'sweet as ____________.'",
+    "options": [
+      "honey",
+      "sugar",
+      "syrup"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Sweet as honey' describes someone or something very pleasant or charming, like the taste of honey."
+  },
+  {
+    "question": "If you take on too much responsibility, you’ve 'bitten off more than you can ____________.'",
+    "options": [
+      "chew",
+      "swallow",
+      "taste"
+    ],
+    "type": "food_idiom",
+    "answer": 1,
+    "explanation": "'Bitten off more than you can chew' means taking on more than you can handle, like biting a piece of food too big to chew."
+  }
+]

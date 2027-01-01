@@ -1,0 +1,181 @@
+{
+  "title": "throw off",
+  "description": [
+    "\"(계획을) 틀어지게 하다\", \"당황하게 하다\", \"(리듬·균형을) 깨뜨리다\"라는 뜻의 구동사입니다.",
+    "예상치 못한 일 때문에 계획, 집중력, 생활 리듬이 흐트러질 때 쓰며, '추적을 따돌리다'라는 뜻으로도 씁니다.",
+    "목적어가 명사면 throw off our schedule과 throw our schedule off 모두 되지만, 대명사는 반드시 가운데에 넣어 threw me off라고 합니다.",
+    "예: \"That really threw me off.\" (그거 때문에 정말 당황했어.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "비행기가 지연되었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did we miss the city tour?",
+          "meaning": "우리 왜 시티 투어를 놓친 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "The flight delay threw off our entire schedule.",
+          "meaning": "비행기 지연 때문에 일정 전체가 꼬였거든."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "갑작스러운 회의가 생겼을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you finish your report?",
+          "meaning": "보고서 다 끝냈어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet. That unexpected meeting threw off my plans for the day.",
+          "meaning": "아직. 갑작스러운 회의 때문에 오늘 계획이 틀어졌어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "여행 중 지연이 걱정될 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The train is only ten minutes late. Relax.",
+          "meaning": "기차 겨우 10분 늦는 거야. 진정해."
+        },
+        {
+          "speaker": "B",
+          "text": "Even a small delay can throw off our itinerary.",
+          "meaning": "작은 지연도 우리 여행 일정을 꼬이게 할 수 있어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "면접에서 예상 밖의 질문을 받았을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did your interview go?",
+          "meaning": "면접 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Pretty well, but his unexpected question threw me off.",
+          "meaning": "꽤 괜찮았는데, 예상치 못한 질문에 당황했어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "발표 중 실수를 걱정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What if I mess up the first slide?",
+          "meaning": "첫 슬라이드에서 실수하면 어떡하지?"
+        },
+        {
+          "speaker": "B",
+          "text": "Keep going. Don’t let one mistake throw you off.",
+          "meaning": "그냥 계속해. 실수 하나 때문에 흔들리지 마."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "시차로 고생할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You look exhausted. Didn’t you sleep?",
+          "meaning": "너 엄청 피곤해 보여. 못 잤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Jet lag has completely thrown off my sleep schedule.",
+          "meaning": "시차 때문에 수면 패턴이 완전히 엉망이 됐어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "소음 때문에 집중이 안 될 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did you stop playing in the middle of the song?",
+          "meaning": "왜 곡 중간에 연주를 멈췄어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The sudden noise threw off my concentration.",
+          "meaning": "갑작스러운 소음 때문에 집중력이 흐트러졌어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "야근이 계속될 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why aren’t you going to the gym these days?",
+          "meaning": "요즘 왜 헬스장에 안 가?"
+        },
+        {
+          "speaker": "B",
+          "text": "Working late every night is throwing off my routine.",
+          "meaning": "매일 밤늦게 일하다 보니 생활 리듬이 깨지고 있어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "용의자를 쫓는 장면을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did the suspect change cars twice?",
+          "meaning": "용의자가 왜 차를 두 번이나 바꿨어?"
+        },
+        {
+          "speaker": "B",
+          "text": "He was trying to throw off the police.",
+          "meaning": "경찰의 추적을 따돌리려던 거야."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "친구의 말에 상처받고 당황했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You went quiet after what she said.",
+          "meaning": "걔 말 듣고 나서 너 조용해지더라."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, her comment really threw me off.",
+          "meaning": "응, 걔 말에 정말 당황했어."
+        }
+      ]
+    }
+  ]
+}

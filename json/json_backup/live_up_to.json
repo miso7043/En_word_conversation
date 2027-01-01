@@ -1,0 +1,181 @@
+{
+  "title": "live up to",
+  "description": [
+    "\"(기대에) 부응하다\", \"(기준·약속에) 걸맞게 행동하다\"라는 뜻의 구동사입니다.",
+    "영화, 제품, 사람이 기대나 명성만큼 좋은지 말할 때 자주 씁니다.",
+    "live up to 뒤에는 expectations, hype, reputation, promise, name 같은 명사가 자주 오며, to를 빼먹지 않아야 합니다.",
+    "예: \"The movie didn’t live up to the hype.\" (그 영화는 소문만큼은 아니었어.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "화제의 영화를 보고 나서",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Was the movie as good as everyone said?",
+          "meaning": "그 영화 다들 말한 만큼 좋았어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not really. It didn’t live up to the hype.",
+          "meaning": "별로. 소문만큼은 아니었어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "유명 식당을 다녀온 뒤",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How was that famous steak place?",
+          "meaning": "그 유명한 스테이크집 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Amazing. It totally lived up to its reputation.",
+          "meaning": "끝내줬어. 명성 그대로였어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "부모님의 기대가 부담될 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you so stressed about your grades?",
+          "meaning": "성적 때문에 왜 그렇게 스트레스를 받아?"
+        },
+        {
+          "speaker": "B",
+          "text": "I feel like I have to live up to my parents’ expectations.",
+          "meaning": "부모님 기대에 부응해야 할 것 같아서."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "새 휴대폰을 평가할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does your new phone have good battery life?",
+          "meaning": "새 휴대폰 배터리는 오래가?"
+        },
+        {
+          "speaker": "B",
+          "text": "It doesn’t live up to what the ads promised.",
+          "meaning": "광고에서 약속한 만큼은 아니야."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "승진한 동료를 격려할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I’m not sure I can replace our old manager.",
+          "meaning": "전임 팀장님 자리를 제가 메울 수 있을지 모르겠어요."
+        },
+        {
+          "speaker": "B",
+          "text": "You don’t have to live up to anyone else. Just be yourself.",
+          "meaning": "다른 사람에게 맞출 필요 없어요. 자기 방식대로 하세요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "정치인의 공약을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What do you think of the new mayor?",
+          "meaning": "새 시장은 어떻게 생각해?"
+        },
+        {
+          "speaker": "B",
+          "text": "So far, he hasn’t lived up to his campaign promises.",
+          "meaning": "지금까지는 선거 공약을 지키지 못했어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "여행지에 대한 감상을 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did Santorini look like the photos?",
+          "meaning": "산토리니는 사진처럼 생겼어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the sunset really lived up to my expectations.",
+          "meaning": "응, 노을은 정말 기대했던 그대로였어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "별명이 잘 어울릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do they call him Speedy?",
+          "meaning": "왜 다들 그를 스피디라고 불러?"
+        },
+        {
+          "speaker": "B",
+          "text": "Watch him run. He lives up to his name.",
+          "meaning": "뛰는 걸 봐. 이름값을 해."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "속편이 걱정될 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you excited about the sequel?",
+          "meaning": "속편 기대돼?"
+        },
+        {
+          "speaker": "B",
+          "text": "A bit nervous. It’ll be hard to live up to the original.",
+          "meaning": "좀 걱정돼. 원작만큼 해내긴 어려울 거야."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "신인 선수를 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the rookie as talented as they say?",
+          "meaning": "그 신인 선수 말처럼 재능이 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "He’s still young, but I think he’ll live up to his potential.",
+          "meaning": "아직 어리지만 잠재력을 제대로 발휘할 거라고 봐."
+        }
+      ]
+    }
+  ]
+}

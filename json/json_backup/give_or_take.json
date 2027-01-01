@@ -1,0 +1,181 @@
+{
+  "title": "give or take",
+  "description": [
+    "관용구(Idiom): ~쯤, ~전후로, 플러스마이너스(오차를 감안한 대략의 수치)",
+    "시간, 금액, 거리, 인원, 무게 등 정확한 수치를 단정하지 않고 오차 범위를 포함해 어림잡아 말할 때 쓰는 매우 실용적인 구어체 표현입니다.",
+    "보통 숫자 뒤나 문장 끝에 붙여서 쓰며, 'roughly', 'about', 'around'보다 훨씬 대화체답고 유연한 느낌을 줍니다. 'give and take'는 '주고받음/타협'이라는 전혀 다른 뜻이므로 혼동하지 않도록 주의하세요.",
+    "The commute takes about forty minutes, give or take. (출퇴근길은 오락가락하지만 대략 40분쯤 걸려.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "이동 시간 어림잡기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How long does it take to drive from here to the station?",
+          "meaning": "여기서 역까지 차로 얼마나 걸려?"
+        },
+        {
+          "speaker": "B",
+          "text": "About twenty minutes, give or take, depending on traffic.",
+          "meaning": "교통 상황에 따라 다르지만 대략 20분쯤 걸려."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "프로젝트 예산 범위 안내",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you have a ballpark figure for the renovation?",
+          "meaning": "리모델링 대략적인 비용이 나와 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It should be around ten thousand dollars, give or take a few hundred.",
+          "meaning": "몇 백 달러 정도 오락가락하겠지만 1만 달러 안팎일 거야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "행사 참석 인원 예측",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How many chairs should we set up for the workshop?",
+          "meaning": "워크숍에 의자를 몇 개쯤 세팅해 둘까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Thirty people, give or take. A few might RSVP late.",
+          "meaning": "30명 전후로 보면 돼. 늦게 참석한다고 하는 사람도 있을 거야."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "영화 상영 시간 확인",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What time will we get out of the theater?",
+          "meaning": "영화관에서 몇 시쯤 나오게 돼?"
+        },
+        {
+          "speaker": "B",
+          "text": "The movie is two hours, give or take, so around nine.",
+          "meaning": "영화가 2시간쯤 되니까 9시 전후일 거야."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "재료 무게 가늠하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How heavy is that bag of soil?",
+          "meaning": "저 흙 포대 얼마나 무거워?"
+        },
+        {
+          "speaker": "B",
+          "text": "Probably five kilos, give or take.",
+          "meaning": "아마 5킬로그램쯤 될 거야."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "작업 완료 기한 조율",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When do you think the draft will be ready?",
+          "meaning": "초안은 언제쯤 나올 것 같아?"
+        },
+        {
+          "speaker": "B",
+          "text": "In two weeks, give or take a day.",
+          "meaning": "하루 이틀 차이 나겠지만 2주쯤 뒤면 될 거야."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "월세 및 관리비 이야기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are your monthly living expenses like?",
+          "meaning": "한 달 생활비가 어느 정도 나와?"
+        },
+        {
+          "speaker": "B",
+          "text": "Roughly fifteen hundred dollars, give or take.",
+          "meaning": "대충 1,500달러 안팎이야."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "거리 설명하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the bakery far from here?",
+          "meaning": "빵집 여기서 멀어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not really. It's a kilometer, give or take.",
+          "meaning": "별로 안 멀어. 1킬로미터쯤 돼."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "연식이나 나이 추측",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How old is that building?",
+          "meaning": "저 건물 얼마나 됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Forty years old, give or take.",
+          "meaning": "40년쯤 됐을 거야."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "배터리 사용 시간 안내",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How long does the battery last on a full charge?",
+          "meaning": "완충하면 배터리가 얼마나 가?"
+        },
+        {
+          "speaker": "B",
+          "text": "Six hours, give or take, if you're streaming video.",
+          "meaning": "영상 스트리밍 기준으로 6시간 전후로 가."
+        }
+      ]
+    }
+  ]
+}

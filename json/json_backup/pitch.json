@@ -1,0 +1,181 @@
+{
+  "title": "pitch",
+  "description": [
+    "동사/명사: (동사) 던지다, 투구하다, (텐트·캠프를) 치다, (음높이를) 맞추다, (제안·아이디어를) 설득력 있게 발표하다, (배·비행기가) 앞뒤로 흔들리다; (명사) 음높이, 투구, (영국식) 운동장, (설득력 있는) 제안/발표, 경사도, 역청/타르.",
+    "상황에 따라 물리적 동작(공 던지기, 텐트 설치), 음향/음악(절대음감, 피치 조절), 비즈니스(투자자·클라이언트 피치), 해양/항공(선체 피칭)까지 폭넓게 쓰이는 다의어입니다.",
+    "throw(단순히 던지다)나 present(발표하다)보다 목적성·각도·설득 의도가 뚜렷하며, 음악의 pitch는 음높이(frequency), volume은 음량을 뜻합니다.",
+    "She delivered a sharp two-minute pitch to the investors. (그녀는 투자자들에게 2분짜리 날카로운 피치를 선보였다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "스타트업 투자 제안 연습",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did your elevator pitch go at the demo day?",
+          "meaning": "데모데이에서 엘리베이터 피치는 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It went smoothly, and two angels asked for the deck.",
+          "meaning": "매끄럽게 끝났고, 엔젤 투자자 두 명이 자료를 요청했어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "합주 전 음높이 맞추기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Your harmonica sounds slightly flat compared to the keyboard.",
+          "meaning": "네 하모니카 소리가 건반보다 약간 낮게 들리는데."
+        },
+        {
+          "speaker": "B",
+          "text": "Let me adjust my pitch and try that phrase again.",
+          "meaning": "음높이를 조절해서 그 프레이즈를 다시 불어볼게."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "캠핑장에서 텐트 치기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we pitch the tent under the pines or near the ridge?",
+          "meaning": "소나무 아래에 텐트를 칠까, 능선 근처에 칠까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Under the pines—it blocks the wind better.",
+          "meaning": "소나무 아래가 좋아. 바람을 더 잘 막아주거든."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "야구 경기 투구 전략",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "That last pitch was right on the outside corner.",
+          "meaning": "방금 그 투구는 바깥쪽 코너에 딱 걸쳤어."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, the catcher framed it brilliantly.",
+          "meaning": "응, 포수가 프레이밍을 기가 막히게 했지."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "영국식 축구장 표현",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the pitch still soggy after last night's rain?",
+          "meaning": "어젯밤 비 온 뒤에 경기장이 아직 질퍽해?"
+        },
+        {
+          "speaker": "B",
+          "text": "A bit in the penalty box, so cleats are a must.",
+          "meaning": "페널티 박스 쪽이 조금 그래서 축구화는 필수야."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "광고 기획안 세일즈",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We need to pitch this campaign before the budget freezes.",
+          "meaning": "예산이 동결되기 전에 이 캠페인을 제안해야 해."
+        },
+        {
+          "speaker": "B",
+          "text": "I have the ROI chart ready on slide four.",
+          "meaning": "4번 슬라이드에 ROI 차트 준비해 뒀어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "거친 바다 위 선체 움직임",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You can really feel the bow pitch in these swells.",
+          "meaning": "이런 너울에서는 선수(뱃머리)가 위아래로 흔들리는 게 확실히 느껴지네."
+        },
+        {
+          "speaker": "B",
+          "text": "Moving amidships will make it much steadier.",
+          "meaning": "선체 중앙 쪽으로 가면 훨씬 덜 흔들릴 거야."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "지붕 경사도 확인",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What is the pitch of the shed roof you drew?",
+          "meaning": "네가 그린 창고 지붕 경사도가 어떻게 돼?"
+        },
+        {
+          "speaker": "B",
+          "text": "Steep enough to shed heavy snow without pooling.",
+          "meaning": "눈이 고이지 않고 흘러내릴 만큼 충분히 가팔라."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "목소리 톤과 전달력",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Her voice hit a high pitch when the alarm went off.",
+          "meaning": "경보가 울리자 그녀의 목소리가 높은 음역대로 올라갔어."
+        },
+        {
+          "speaker": "B",
+          "text": "Everyone turned around immediately.",
+          "meaning": "주변 사람들이 다 곧바로 뒤를 돌아봤지."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "협상에서 가격 조건 제시",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "They pitched a lower monthly rate if we sign for a year.",
+          "meaning": "1년 계약을 하면 더 낮은 월 이용료를 제시했어."
+        },
+        {
+          "speaker": "B",
+          "text": "Not bad, as long as there is an early-exit clause.",
+          "meaning": "중도 해지 조항만 있다면 나쁘지 않네."
+        }
+      ]
+    }
+  ]
+}

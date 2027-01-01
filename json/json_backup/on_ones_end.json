@@ -1,0 +1,101 @@
+{
+  "title": "On one's end",
+  "description": [
+    "\"자신의 쪽에서\", \"내 입장에서는\", \"내 쪽에서는\"이라는 뜻의 관용 표현입니다.",
+    "상황이나 문제가 자신(또는 상대)의 쪽/환경에서 어떤지 말할 때 주로 씁니다.",
+    "비즈니스·업무 대화에서 특히 자주 쓰이며, \"on my end / on your end / on our end\"처럼 소유격을 바꿔 사용합니다. 책임을 나누거나 상황을 확인할 때 자연스럽게 등장합니다.",
+    "예: \"Is everything working fine on your end?\" (당신 쪽에서는 다 잘 되고 있나요?)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "원격으로 기술 지원할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I still can’t log in. What should I do?", "meaning": "아직도 로그인이 안 돼. 어떻게 해야 해?" },
+        { "speaker": "B", "text": "I’ve reset your password on my end. Try again now.", "meaning": "내 쪽에서 비밀번호를 재설정해 뒀어. 지금 다시 시도해 봐." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "화상 회의 중 화면이 안 보일 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Can you see my slides?", "meaning": "내 슬라이드 보여?" },
+        { "speaker": "B", "text": "No, nothing’s showing on my end. Can you share again?", "meaning": "아니, 내 쪽에서는 아무것도 안 보여. 다시 공유해 줄래?" }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "배송 문제를 확인할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The package still hasn’t arrived.", "meaning": "아직 택배가 안 왔어." },
+        { "speaker": "B", "text": "Everything looks fine on our end. It was shipped two days ago.", "meaning": "우리 쪽에서는 문제없어 보여. 이틀 전에 발송됐어." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "팀 프로젝트 진행 상황을 물을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How’s the design part going?", "meaning": "디자인 부분은 어떻게 되고 있어?" },
+        { "speaker": "B", "text": "We’re almost done on our end. Just waiting for the final feedback.", "meaning": "우리 쪽에서는 거의 다 끝났어. 최종 피드백만 기다리고 있어." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "인터넷 연결이 불안정할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You’re freezing a lot. Is your connection okay?", "meaning": "화면이 자꾸 멈춰. 연결 상태 괜찮아?" },
+        { "speaker": "B", "text": "It seems fine on my end. Maybe it’s the network on your side.", "meaning": "내 쪽에서는 괜찮은 것 같은데. 혹시 네 쪽 네트워크 문제일지도." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "고객 서비스에 문의할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I paid the invoice but still got a reminder.", "meaning": "청구서를 냈는데도 독촉이 왔어." },
+        { "speaker": "B", "text": "Let me check… Yes, the payment is confirmed on our end. Sorry about the reminder.", "meaning": "확인해볼게요… 네, 저희 쪽에서는 결제가 확인됐습니다. 독촉 드려 죄송합니다." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "친구와 약속 시간을 조율할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are you free around 7?", "meaning": "7시쯤 시간 돼?" },
+        { "speaker": "B", "text": "Everything’s clear on my end. See you then!", "meaning": "내 쪽에서는 다 괜찮아. 그때 보자!" }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "소프트웨어 버그를 보고할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The app keeps crashing when I upload files.", "meaning": "파일 업로드할 때 앱이 계속 멈춰." },
+        { "speaker": "B", "text": "We’re looking into it on our end. Can you send a screenshot?", "meaning": "우리 쪽에서 조사 중이야. 스크린샷 좀 보내줄 수 있어?" }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "이직 준비를 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Have you told your team yet?", "meaning": "팀에 이미 말했어?" },
+        { "speaker": "B", "text": "Not yet. I want to make sure everything is settled on my end first.", "meaning": "아직. 먼저 내 쪽 일들을 다 정리해 두고 싶어." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "온라인 게임에서 연결 상태를 확인할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did I get disconnected again?", "meaning": "왜 또 끊겼어?" },
+        { "speaker": "B", "text": "The server looks stable on our end. It might be your internet.", "meaning": "서버는 우리 쪽에서 안정적으로 보여. 네 인터넷 문제일 수도 있어." }
+      ]
+    }
+  ]
+}

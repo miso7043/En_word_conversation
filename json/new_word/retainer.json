@@ -1,0 +1,198 @@
+{
+  "title": "retainer",
+  "description": [
+    "\"치아 교정 유지장치\", \"선임료\", \"고정 계약료\"라는 뜻의 명사입니다.",
+    "치과에서는 교정 후 치아를 고정하는 장치를, 업무에서는 전문가의 서비스를 확보하려고 미리 내는 돈을 말합니다.",
+    "계약료 뜻으로는 on a retainer(고정 계약을 맺은) 형태를 자주 쓰고, 문맥으로 두 뜻을 구분합니다.",
+    "예: \"The company keeps a lawyer on a retainer.\" (그 회사는 변호사와 고정 자문 계약을 맺고 있어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "치과 교정이 끝났을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Your braces are finally off!",
+          "meaning": "드디어 교정기를 뗐네!"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, but I have to wear a retainer at night.",
+          "meaning": "응, 그런데 밤에는 유지장치를 껴야 해."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "외출 전에 물건을 찾을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are you looking for?",
+          "meaning": "뭘 찾고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "My retainer. I think I left it on the sink.",
+          "meaning": "내 유지장치. 세면대에 둔 것 같아."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "식사를 시작할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Aren’t you going to eat?",
+          "meaning": "안 먹을 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let me take my retainer out first.",
+          "meaning": "유지장치부터 빼고."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "치과에 문의할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How can I help you?",
+          "meaning": "무엇을 도와드릴까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "My retainer cracked, so I need a new one.",
+          "meaning": "유지장치에 금이 가서 새로 맞춰야 해요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "변호사를 선임할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Will you take my case?",
+          "meaning": "제 사건을 맡아 주시겠어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, but we require a retainer before we begin.",
+          "meaning": "네, 다만 착수 전에 선임료를 내셔야 합니다."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "프리랜서 계약을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How do you charge your regular clients?",
+          "meaning": "단골 고객에게는 비용을 어떻게 청구해?"
+        },
+        {
+          "speaker": "B",
+          "text": "They pay me a monthly retainer.",
+          "meaning": "매달 고정 계약료를 받아."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "외부 자문을 검토할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we hire that consultant?",
+          "meaning": "그 컨설턴트를 고용할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let’s keep her on a retainer for six months.",
+          "meaning": "6개월 동안 자문 계약을 맺고 두죠."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "예산을 검토할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did our legal costs go up?",
+          "meaning": "법률 비용이 왜 늘었나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The law firm raised its annual retainer.",
+          "meaning": "법무법인이 연간 자문료를 올렸어요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "계약 조건을 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the retainer refundable?",
+          "meaning": "선임료는 환불되나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Only the part that hasn’t been used.",
+          "meaning": "사용되지 않은 부분만 됩니다."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "안정적인 수입을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Isn’t freelancing stressful?",
+          "meaning": "프리랜서 일은 스트레스받지 않아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Less so now. Two retainers cover my rent.",
+          "meaning": "이제는 덜해. 고정 계약 두 건으로 월세가 해결돼."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "번역 업무 계약 방식을 의논할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we put you on a monthly retainer for the translation work?",
+          "meaning": "번역 업무에 대해 월정액 계약을 맺을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Since the volume varies so much, ad-hoc billing per project might work better.",
+          "meaning": "업무량 변동이 워낙 커서, 프로젝트별로 그때그때 청구하는 편이 더 나을 것 같아요."
+        }
+      ]
+    }
+  ]
+}

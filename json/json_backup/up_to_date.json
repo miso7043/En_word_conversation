@@ -1,0 +1,181 @@
+{
+  "title": "up to date",
+  "description": [
+    "\"최신의\", \"최신 상태인\", \"(최근 소식까지) 알고 있는\"이라는 뜻의 형용사 표현입니다.",
+    "정보, 서류, 소프트웨어 등이 가장 새로운 상태이거나 사람이 최근 상황을 파악하고 있을 때 씁니다.",
+    "'keep/bring someone up to date'처럼 자주 쓰며, 명사 앞에서는 보통 'up-to-date'로 하이픈을 붙입니다.",
+    "예: \"Please keep me up to date on the project.\" (프로젝트 진행 상황을 계속 알려 주세요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "앱 업데이트를 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why does the app keep crashing?",
+          "meaning": "앱이 왜 자꾸 꺼지지?"
+        },
+        {
+          "speaker": "B",
+          "text": "Are you sure it’s up to date?",
+          "meaning": "최신 버전인 거 확실해?"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "회의 전에 상황을 공유할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I missed yesterday’s meeting.",
+          "meaning": "어제 회의를 놓쳤어요."
+        },
+        {
+          "speaker": "B",
+          "text": "No problem. I’ll bring you up to date.",
+          "meaning": "괜찮아요. 최신 상황을 알려 드릴게요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "프로젝트 보고를 요청할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Could you keep me up to date on the schedule?",
+          "meaning": "일정 진행 상황을 계속 알려 주시겠어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, I’ll send you an update every Friday.",
+          "meaning": "물론이죠, 매주 금요일마다 보고드릴게요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "이력서를 제출할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I send you the resume I used last year?",
+          "meaning": "작년에 썼던 이력서를 보내도 될까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Please make sure it’s up to date first.",
+          "meaning": "먼저 최신 내용으로 되어 있는지 확인해 주세요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "여권을 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We’re flying to Japan next month!",
+          "meaning": "우리 다음 달에 일본 간다!"
+        },
+        {
+          "speaker": "B",
+          "text": "Is your passport up to date? Mine expired.",
+          "meaning": "네 여권 유효해? 내 건 만료됐거든."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "뉴스를 따라갈 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How do you know so much about AI?",
+          "meaning": "AI에 대해 어떻게 그렇게 많이 알아?"
+        },
+        {
+          "speaker": "B",
+          "text": "I read the news every morning to stay up to date.",
+          "meaning": "최신 동향을 놓치지 않으려고 매일 아침 뉴스를 읽어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "병원에서 예방접종을 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Has your dog had all his shots?",
+          "meaning": "강아지 예방접종은 다 했나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, he’s completely up to date.",
+          "meaning": "네, 빠짐없이 다 맞았어요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "고객 정보를 정리할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This email bounced back again.",
+          "meaning": "이 이메일이 또 반송됐어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Our customer list isn’t up to date. I’ll fix it.",
+          "meaning": "고객 명단이 최신이 아니네요. 제가 고칠게요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "밀린 수업을 따라잡을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You were out sick all week. Are you okay?",
+          "meaning": "일주일 내내 아파서 못 나왔잖아. 괜찮아?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’m fine. I just need to get up to date on the lessons.",
+          "meaning": "괜찮아. 밀린 수업 내용만 따라잡으면 돼."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "오래된 지도를 볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The map says there’s a café here.",
+          "meaning": "지도에는 여기에 카페가 있다고 나와."
+        },
+        {
+          "speaker": "B",
+          "text": "I don’t think that map is up to date.",
+          "meaning": "그 지도는 최신 정보가 아닌 것 같아."
+        }
+      ]
+    }
+  ]
+}

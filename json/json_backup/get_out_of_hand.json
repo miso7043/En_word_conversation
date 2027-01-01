@@ -1,0 +1,215 @@
+{
+  "title": "get out of hand",
+  "description": [
+    "[숙어/구동사] (물가·비용·감정·문제·상황 등이) 걷잡을 수 없게 되다, 통제 불능이 되다, 감당하기 어려워지다 / [추가 뜻] (reject/dismiss 등과 함께) 즉시, 무턱대고 (거절하다)",
+    "핵심 이미지: hand(손, 통제력) + out of hand(손에서 벗어난 상태) → 내 손으로 더 이상 제어하기 어려워지는 상황을 뜻합니다. 물가, 월세, 지출, 말다툼, 파티 등 일상에서 아주 자연스럽게 쓰입니다.",
+    "비교 포인트: be out of hand(현재 통제 불능 상태), get out of hand(통제 불능이 되는 변화), be getting out of hand(점점 악화되는 진행), got out of hand(과거에 발생한 변화). completely, really, totally, a little 같은 부사를 붙여 심각성을 강조할 수 있습니다. 유사 표현인 get out of control은 더 직접적이고, go too far는 행동/말이 도를 넘음, get worse는 일반적인 악화를 뜻합니다.",
+    "대표 예문: Rent in the city center is getting completely out of hand. (도심의 월세가 정말 감당할 수 없을 정도로 치솟고 있어.) / Things are getting out of hand. (상황이 점점 걷잡을 수 없게 되고 있어.) / Don't let it get out of hand. (일이 걷잡을 수 없이 커지게 두지 마.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "대표 문장 — 도심 월세 상승 (getting completely out of hand)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you thinking about renewing your lease downtown?",
+          "meaning": "도심 쪽 집 계약 연장할 생각 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No way. Rent in the city center is getting completely out of hand.",
+          "meaning": "절대 아니야. 도심의 월세가 정말 감당할 수 없을 정도로 치솟고 있어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "물가가 감당하기 어려울 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I spent over a hundred dollars just on basic groceries today.",
+          "meaning": "오늘 기본 식료품만 샀는데도 100달러가 넘게 나왔어."
+        },
+        {
+          "speaker": "B",
+          "text": "I know, prices are getting out of hand.",
+          "meaning": "맞아, 물가가 점점 감당하기 어려워지고 있어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "지출이 지나치게 늘어날 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you check your credit card bill this month?",
+          "meaning": "이번 달 신용카드 명세서 확인했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, my spending is getting out of hand. I need a budget.",
+          "meaning": "응, 내 지출이 점점 통제하기 어려워지고 있어. 예산을 짜야겠어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "상황이 악화될 때 (필수 암기 문장)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Everyone is arguing in the group chat again.",
+          "meaning": "단톡방에서 사람들이 또 싸우고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "Things are getting out of hand. We should step in.",
+          "meaning": "상황이 점점 걷잡을 수 없게 되고 있어. 우리가 개입해야겠다."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "말다툼이 심해질 때 (과거형 got out of hand)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did the meeting end so early?",
+          "meaning": "회의가 왜 그렇게 일찍 끝났어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The argument got out of hand, so the manager stopped it.",
+          "meaning": "말다툼이 걷잡을 수 없이 커져서 매니저가 중단시켰어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "아이들이 말을 듣지 않을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you watch the living room for a second?",
+          "meaning": "거실 좀 잠깐 봐줄 수 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, the kids are getting out of hand in there.",
+          "meaning": "알겠어, 저기서 아이들이 점점 통제가 안 되고 있네."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "문제가 커지기 전에 해결할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we wait until next week to fix this bug?",
+          "meaning": "이 버그는 다음 주까지 기다렸다가 고칠까?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, we need to fix this before it gets out of hand.",
+          "meaning": "아니, 일이 걷잡을 수 없이 커지기 전에 해결해야 해."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "파티가 난장판이 되었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How was Mike's house party last night?",
+          "meaning": "어젯밤 마이크 집 파티 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The party got completely out of hand. Even the police showed up.",
+          "meaning": "파티가 완전히 난장판이 됐어. 경찰까지 출동했다니까."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "be out of hand vs get out of hand (상태 vs 진행)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the situation getting out of hand, or is it already too late?",
+          "meaning": "상황이 점점 통제 불능이 되고 있는 거야, 아니면 이미 늦은 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Honestly, the situation is out of hand already.",
+          "meaning": "솔직히, 상황은 이미 통제 불능 상태야."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "강조 부사 비교 — a little / really / totally",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Don't you think these overtime hours are getting a little out of hand?",
+          "meaning": "이 야근 시간이 좀 지나쳐지고 있다고 생각하지 않아?"
+        },
+        {
+          "speaker": "B",
+          "text": "A little? It's getting totally out of hand!",
+          "meaning": "좀? 완전히 걷잡을 수 없어지고 있다고!"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "필수 암기 문장 — Don't let it get out of hand",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "He keeps missing deadlines, and I'm worried about the project.",
+          "meaning": "그 사람이 계속 마감일을 어겨서 프로젝트가 걱정돼."
+        },
+        {
+          "speaker": "B",
+          "text": "Talk to him today. Don't let it get out of hand.",
+          "meaning": "오늘 얘기해 봐. 일이 걷잡을 수 없이 커지게 두지 마."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "추가 의미 — reject something out of hand (무턱대고 거절하다)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "That proposal sounds way too expensive. Let's just say no.",
+          "meaning": "그 제안서는 너무 비싼 것 같아. 그냥 거절하자."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's read it first. Don't reject the idea out of hand.",
+          "meaning": "먼저 읽어 보자. 그 아이디어를 무턱대고 거절하지 마."
+        }
+      ]
+    }
+  ]
+}

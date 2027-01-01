@@ -1,0 +1,226 @@
+[
+  {
+    "question": "She's a social ____________.",
+    "options": ["bee", "butterfly", "bird"],
+    "type": "animal_metaphor",
+    "answer": 2,
+    "explanation": "A 'social butterfly' is a person who is outgoing and has many friends or acquaintances."
+  },
+  {
+    "question": "The classroom was a ____________.",
+    "options": ["circus", "zoo", "playground"],
+    "type": "animal_metaphor",
+    "answer": 2,
+    "explanation": "A zoo is used to describe a place that is chaotic, noisy, and uncontrolled, full of activity."
+  },
+  {
+    "question": "The children were a ____________ of bees in the playground.",
+    "options": ["group", "swarm", "colony"],
+    "type": "animal_metaphor",
+    "answer": 2,
+    "explanation": "Compares children's energetic and possibly chaotic movement to a swarm of bees."
+  },
+  {
+    "question": "He's a lone ____________.",
+    "options": ["bear", "wolf", "fox"],
+    "type": "animal_metaphor",
+    "answer": 2,
+    "explanation": "A 'lone wolf' refers to a person who prefers to be independent and do things alone."
+  },
+  {
+    "question": "She's a busy ____________.",
+    "options": ["ant", "bee", "squirrel"],
+    "type": "animal_metaphor",
+    "answer": 2,
+    "explanation": "A 'busy bee' is someone who is actively engaged in work or activities."
+  },
+  {
+    "question": "He's a sly ____________.",
+    "options": ["fox", "weasel", "cat"],
+    "type": "animal_metaphor",
+    "answer": 1,
+    "explanation": "A 'sly fox' describes a cunning or clever person."
+  },
+  {
+    "question": "She's a ____________.",
+    "options": ["bookworm", "knowledge sponge", "reading machine"],
+    "type": "animal_metaphor",
+    "answer": 1,
+    "explanation": "A 'bookworm' is a person who loves to read and spends a lot of time doing it."
+  },
+  {
+    "question": "He's a couch ____________.",
+    "options": ["potato", "bear", "sloth"],
+    "type": "animal_metaphor",
+    "answer": 1,
+    "explanation": "A 'couch potato' is a person who spends a lot of time sitting or lying down, usually watching television."
+  },
+  {
+    "question": "She's a cold ____________.",
+    "options": ["stone", "fish", "heart"],
+    "type": "animal_metaphor",
+    "answer": 2,
+    "explanation": "A 'cold fish' describes an unemotional and unfriendly person."
+  },
+  {
+    "question": "He's a black ____________.",
+    "options": ["sheep", "swan", "horse"],
+    "type": "animal_metaphor",
+    "answer": 1,
+    "explanation": "A 'black sheep' is a member of a family or group who is considered a disgrace or failure."
+  },
+  {
+    "question": "She's a ____________.",
+    "options": ["mimic", "copycat", "imitator"],
+    "type": "animal_metaphor",
+    "answer": 2,
+    "explanation": "A 'copycat' is a person who imitates or copies the actions or ideas of another."
+  },
+  {
+    "question": "He's a snake in the ____________.",
+    "options": ["bush", "weeds", "grass"],
+    "type": "animal_metaphor",
+    "answer": 3,
+    "explanation": "A 'snake in the grass' refers to a treacherous or deceitful person."
+  },
+  {
+    "question": "She's a paper ____________.",
+    "options": ["lion", "tiger", "shark"],
+    "type": "animal_metaphor",
+    "answer": 2,
+    "explanation": "A 'paper tiger' is someone or something that appears powerful but is actually weak or ineffective."
+  },
+  {
+    "question": "He's a bull in a china ____________.",
+    "options": ["shop", "store", "room"],
+    "type": "animal_metaphor",
+    "answer": 1,
+    "explanation": "A 'bull in a china shop' describes a clumsy person who often causes damage."
+  },
+  {
+    "question": "She's a cash ____________.",
+    "options": ["cow", "pig", "goat"],
+    "type": "animal_metaphor",
+    "answer": 1,
+    "explanation": "A 'cash cow' is a product, business, or person that provides a steady source of profits or income."
+  },
+  {
+    "question": "He's a ____________.",
+    "options": ["test subject", "guinea pig", "experimenter"],
+    "type": "animal_metaphor",
+    "answer": 2,
+    "explanation": "A 'guinea pig' is a person used as a subject for an experiment or test."
+  },
+  {
+    "question": "She's a ____________.",
+    "options": ["peacock", "swan", "pheasant"],
+    "type": "animal_metaphor",
+    "answer": 1,
+    "explanation": "A 'peacock' is a person who is vain or proud of their appearance or achievements."
+  },
+  {
+    "question": "He's a ____________.",
+    "options": ["mouse", "rat", "weasel"],
+    "type": "animal_metaphor",
+    "answer": 2,
+    "explanation": "To call someone a 'rat' is to imply they are disloyal or betray others."
+  },
+  {
+    "question": "She's as quiet as a ____________.",
+    "options": ["corner", "shadows", "closet"],
+    "type": "animal_metaphor",
+    "answer": 1,
+    "explanation": "A 'as quiet as a mouse' refers to someone who is shy, quiet, or inconspicuous."
+  },
+  {
+    "question": "He's a ____________ in the business world.",
+    "options": ["lion", "shark", "tiger"],
+    "type": "animal_metaphor",
+    "answer": 2,
+    "explanation": "A 'shark' in the business world is someone who is aggressive, ruthless, and highly competitive."
+  },
+  {
+    "question": "She's a lamb among ____________.",
+    "options": ["sheep", "wolves", "lions"],
+    "type": "animal_metaphor",
+    "answer": 2,
+    "explanation": "A 'lamb among wolves' describes an innocent or vulnerable person in a dangerous or hostile environment."
+  },
+  {
+    "question": "He's a ____________ in the morning.",
+    "options": ["bear", "grumpy cat", "owl"],
+    "type": "animal_metaphor",
+    "answer": 1,
+    "explanation": "A 'bear in the morning' refers to someone who is grumpy or ill-tempered early in the day."
+  },
+  {
+    "question": "She's a ____________.",
+    "options": ["songbird", "canary", "nightingale"],
+    "type": "animal_metaphor",
+    "answer": 3,
+    "explanation": "A 'nightingale' refers to someone with a beautiful singing voice."
+  },
+  {
+    "question": "He's a ____________.",
+    "options": ["coward", "chicken", "rabbit"],
+    "type": "animal_metaphor",
+    "answer": 2,
+    "explanation": "To call someone a 'chicken' means they are cowardly."
+  },
+  {
+    "question": "She's a ____________ of peace.",
+    "options": ["owl", "eagle", "dove"],
+    "type": "animal_metaphor",
+    "answer": 3,
+    "explanation": "A 'dove of peace' symbolizes a person or entity advocating for peace."
+  },
+  {
+    "question": "He's stubborn as a ____________.",
+    "options": ["donkey", "mule", "ox"],
+    "type": "animal_metaphor",
+    "answer": 2,
+    "explanation": "A 'mule' refers to someone who is stubborn and unyielding."
+  },
+  {
+    "question": "She's a ____________ when it comes to collecting things.",
+    "options": ["hoarder", "magpie", "pack rat"],
+    "type": "animal_metaphor",
+    "answer": 2,
+    "explanation": "A 'magpie' refers to someone who collects many small, often unnecessary, items."
+  },
+  {
+    "question": "He's a ____________, always repeating what others say.",
+    "options": ["parrot", "echo", "mimic"],
+    "type": "animal_metaphor",
+    "answer": 1,
+    "explanation": "A 'parrot' refers to someone who mindlessly repeats what others say."
+  },
+  {
+    "question": "She's a ____________ on the field.",
+    "options": ["gull", "lion", "cheetah"],
+    "type": "animal_metaphor",
+    "answer": 2,
+    "explanation": "To be a 'lion on the field' means someone is fierce and aggressive in competition."
+  },
+  {
+    "question": "He's a ____________, always scavenging for opportunities.",
+    "options": ["hyena", "vulture", "vulture"],
+    "type": "animal_metaphor",
+    "answer": 2,
+    "explanation": "A 'vulture' refers to someone who preys on others' misfortunes or scavenges for opportunities."
+  },
+  {
+    "question": "She's a ____________ when protecting her family.",
+    "options": ["lioness", "she-wolf", "bear"],
+    "type": "animal_metaphor",
+    "answer": 1,
+    "explanation": "A 'lioness' refers to a woman who fiercely protects her family."
+  },
+  {
+    "question": "He's a ____________, always blending in.",
+    "options": ["octopus", "chameleon", "lizard"],
+    "type": "animal_metaphor",
+    "answer": 2,
+    "explanation": "A 'chameleon' refers to someone who easily adapts to various situations or blends in with their surroundings."
+  }
+]

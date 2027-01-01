@@ -1,0 +1,219 @@
+[
+  {
+    "question": "If someone is very kind and generous, they 'have a heart of _________.'",
+    "options": ["silver", "gold", "steel"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'Heart of gold' is an idiom meaning a very kind and generous nature."
+  },
+  {
+    "question": "Intense emotional pain from sadness or grief is referred to as a ____________.",
+    "options": ["sore heart", "broken heart", "heavy heart"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "A broken heart describes deep emotional pain or sorrow, especially from loss or disappointment."
+  },
+  {
+    "question": "His heart is an ____________, cold and distant.",
+    "options": ["rock", "iceberg", "stone"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "Compares a heart to an iceberg, implying emotional coldness, detachment, and possibly hidden depths."
+  },
+  {
+    "question": "If someone's words caused great emotional pain, they were 'a knife to her _________.'",
+    "options": ["mind", "heart", "soul"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'A knife to the heart' means words or actions that cause deep emotional pain."
+  },
+  {
+    "question": "If someone is cold, unfeeling, and cruel, they 'have a heart of _________.'",
+    "options": ["ice", "stone", "iron"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'Heart of stone' is an idiom describing someone who is emotionless and unsympathetic."
+  },
+  {
+    "question": "The most important part or central point of an issue is often called 'the heart of the _________.'",
+    "options": ["problem", "situation", "matter"],
+    "type": "body_metaphor",
+    "answer": 3,
+    "explanation": "'The heart of the matter' refers to the core or most essential part of an issue."
+  },
+  {
+    "question": "The person responsible for the intelligence and planning of an operation is 'the _________ of the operation.'",
+    "options": ["leader", "brains", "muscle"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'The brains of the operation' refers to the intellectual leader or planner."
+  },
+  {
+    "question": "When someone firmly asserts their authority or makes a final decision, they 'put their _________ down.'",
+    "options": ["hand", "foot", "head"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'To put one's foot down' means to take a firm stand or assert authority."
+  },
+  {
+    "question": "If someone tends to speak in a critical or sarcastic way, they 'have a sharp _________.'",
+    "options": ["mind", "wit", "tongue"],
+    "type": "body_metaphor",
+    "answer": 3,
+    "explanation": "'Sharp tongue' describes someone who speaks cuttingly or critically."
+  },
+  {
+    "question": "Someone who openly displays their emotions or feelings 'wears their heart on their _________.'",
+    "options": ["face", "sleeve", "chest"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'To wear one's heart on one's sleeve' means to openly show emotions."
+  },
+  {
+    "question": "When someone is intentionally unfriendly or ignores you, they 'give you the cold _________.'",
+    "options": ["hand", "look", "shoulder"],
+    "type": "body_metaphor",
+    "answer": 3,
+    "explanation": "'To give someone the cold shoulder' means to be unfriendly or ignore them."
+  },
+  {
+    "question": "Someone who tends to reveal secrets or talk too much has 'a big _________.'",
+    "options": ["head", "mouth", "ego"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'Big mouth' describes someone who talks too much or reveals secrets."
+  },
+  {
+    "question": "If someone deliberately ignores something wrong, they 'turn a blind _________.'",
+    "options": ["ear", "eye", "face"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'To turn a blind eye' means to intentionally ignore something wrong."
+  },
+  {
+    "question": "A person who is cherished and loved above all others is 'the apple of his _________.'",
+    "options": ["heart", "eye", "world"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'The apple of one's eye' refers to a person or thing that is greatly cherished."
+  },
+  {
+    "question": "If someone is eagerly waiting to listen to what you have to say, they are 'all _________.'",
+    "options": ["eyes", "ears", "attention"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'To be all ears' means to be listening intently."
+  },
+  {
+    "question": "Someone who is very strong and determined, especially in character, has 'a backbone of _________.'",
+    "options": ["iron", "steel", "rock"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'Backbone of steel' describes someone with great strength of character and determination."
+  },
+  {
+    "question": "If someone is annoying or troublesome, they are 'a pain in the _________.'",
+    "options": ["head", "foot", "neck"],
+    "type": "body_metaphor",
+    "answer": 3,
+    "explanation": "'A pain in the neck' is an idiom for someone or something annoying."
+  },
+  {
+    "question": "Someone who has a strong desire to travel or move to a new place 'has itchy _________.'",
+    "options": ["hands", "feet", "wanderlust"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'Itchy feet' means a strong desire to travel or move."
+  },
+  {
+    "question": "If someone seems to be easily offended or has a lingering resentment, they 'have a chip on their _________.'",
+    "options": ["head", "shoulder", "back"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'A chip on one's shoulder' means holding a grudge or being easily offended."
+  },
+  {
+    "question": "Someone who is very good at gardening or making plants grow 'has a green _________.'",
+    "options": ["hand", "finger", "thumb"],
+    "type": "body_metaphor",
+    "answer": 3,
+    "explanation": "'Green thumb' refers to a natural talent for gardening."
+  },
+  {
+    "question": "If someone is eloquent and persuasive in speaking, they 'have a silver _________.'",
+    "options": ["voice", "tongue", "mouth"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'Silver tongue' describes someone who is skilled at speaking persuasively."
+  },
+  {
+    "question": "When someone looks sad or unhappy, they 'have a long _________.'",
+    "options": ["expression", "face", "look"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'Long face' is an idiom meaning a sad or unhappy expression."
+  },
+  {
+    "question": "Someone who is very brave and courageous 'has a heart of a _________.'",
+    "options": ["tiger", "bear", "lion"],
+    "type": "body_metaphor",
+    "answer": 3,
+    "explanation": "'Heart of a lion' describes someone extremely brave."
+  },
+  {
+    "question": "If someone is involved in many different activities or businesses, they 'have a _________ in every pie.'",
+    "options": ["hand", "finger", "part"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'A finger in every pie' means being involved in many different things."
+  },
+  {
+    "question": "Someone who shows courage and self-restraint in the face of emotional difficulty 'has a stiff upper _________.'",
+    "options": ["face", "lip", "jaw"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'Stiff upper lip' means to show courage and emotional control."
+  },
+  {
+    "question": "If someone is daydreaming or not paying attention to reality, they 'have their _________ in the clouds.'",
+    "options": ["mind", "head", "thoughts"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'Head in the clouds' means to be daydreaming or impractical."
+  },
+  {
+    "question": "Someone who is good at detecting or finding trouble 'has a _________ for trouble.'",
+    "options": ["sense", "nose", "eye"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'Nose for trouble' means having an instinct for finding trouble."
+  },
+  {
+    "question": "If someone has a strong liking for sweet foods, they 'have a sweet _________.'",
+    "options": ["taste", "tooth", "craving"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'Sweet tooth' means a strong craving for sweet foods."
+  },
+  {
+    "question": "Someone who can tolerate unpleasant things or situations without feeling sick or upset 'has a strong _________.'",
+    "options": ["mind", "stomach", "will"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'Strong stomach' means being able to tolerate unpleasant things."
+  },
+  {
+    "question": "If someone is very observant and seems to know everything that's happening, they 'have eyes in the back of their _________.'",
+    "options": ["mind", "head", "brain"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'Eyes in the back of her head' means being extremely observant."
+  },
+  {
+    "question": "If someone is too strict or controlling, they 'have a heavy _________.'",
+    "options": ["grip", "hand", "fist"],
+    "type": "body_metaphor",
+    "answer": 2,
+    "explanation": "'Heavy hand' means being strict or harsh in control."
+  }
+]

@@ -1,0 +1,191 @@
+{
+  "title": "suburb",
+  "description": [
+    "명사(noun): 교외, 근교, 도시 외곽의 주거 지역",
+    "대도시의 중심부(downtown/city center) 바로 바깥에 위치하며, 주로 단독주택이나 아파트 등 주거 시설과 학교, 공원, 쇼핑몰 등이 조성된 조용하고 쾌적한 지역을 가리킬 때 사용합니다.",
+    "복수형인 'the suburbs'로 쓰일 때가 매우 많으며('live in the suburbs': 교외에 살다), 도시 자체의 가장자리를 뜻하는 'outskirts'가 다소 한적하고 외진 느낌이라면 'suburb'는 체계적으로 형성된 주거 공동체의 뉘앙스가 강합니다. 형용사형은 'suburban'입니다.",
+    "They decided to move to a quiet suburb after having their second child. (그들은 둘째 아이를 낳은 후 조용한 교외로 이사하기로 결정했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "이사 계획에 대한 대화",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I heard you're moving out of the city next month.",
+          "meaning": "다음 달에 도시 밖으로 이사한다고 들었어."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, we bought a house in a quiet suburb about thirty minutes north of downtown.",
+          "meaning": "응, 시내에서 북쪽으로 약 30분 거리에 있는 조용한 교외에 집을 샀어."
+        },
+        {
+          "speaker": "A",
+          "text": "That sounds wonderful. It'll be so much more peaceful.",
+          "meaning": "정말 좋겠다. 훨씬 더 평화로울 것 같아."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "출퇴근 시간에 대한 고민",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How's the commute from the suburbs?",
+          "meaning": "교외에서 출퇴근하는 건 어때?"
+        },
+        {
+          "speaker": "B",
+          "text": "Honestly, the traffic is brutal during rush hour, so I started taking the train instead.",
+          "meaning": "솔직히 출퇴근 시간에는 교통 체증이 너무 심해서, 대신 기차를 타기 시작했어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "성장 배경 이야기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you grow up in the city?",
+          "meaning": "도시에서 자랐니?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I actually grew up in a small suburb outside of Chicago.",
+          "meaning": "아니, 사실 시카고 외곽의 작은 교외에서 자랐어."
+        },
+        {
+          "speaker": "A",
+          "text": "I bet it was a great place to be a kid.",
+          "meaning": "어린 시절을 보내기에 정말 좋은 곳이었겠다."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "부동산 매물 문의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We're looking for a family-friendly neighborhood with good schools.",
+          "meaning": "우리는 좋은 학교가 있는 가족 친화적인 동네를 찾고 있어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Then I highly recommend looking at the western suburbs. They have top-rated school districts.",
+          "meaning": "그렇다면 서쪽 교외 지역을 보시는 걸 적극 추천합니다. 그쪽이 학군이 최고 수준이거든요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "주말 나들이 계획",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you staying in town this weekend?",
+          "meaning": "이번 주말에 시내에 있을 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm driving out to the suburbs to visit my parents and have a barbecue.",
+          "meaning": "부모님 뵙고 바비큐도 하려고 교외로 운전해서 나갈 거야."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "도심과 교외의 생활비 비교",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Rent in the city center is getting completely out of hand.",
+          "meaning": "도심 월세가 완전히 감당이 안 될 정도로 오르고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "Tell me about it. Moving to a nearby suburb saved us almost a thousand dollars a month.",
+          "meaning": "내 말이. 근처 교외로 이사해서 한 달에 거의 천 달러를 아꼈어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "교외 생활의 장점",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you ever get bored living in the suburbs?",
+          "meaning": "교외에 살면 심심하지 않아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sometimes, yeah, but having a backyard and easy parking more than makes up for it.",
+          "meaning": "가끔은 그렇긴 한데, 뒷마당이 있고 주차가 편하다는 점이 그걸 충분히 상쇄해 줘."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "새 지점 오픈 논의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we open the next branch downtown?",
+          "meaning": "다음 지점을 시내에 여는 게 좋을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Actually, our market research shows a lot of untapped demand in the southern suburbs.",
+          "meaning": "사실 시장 조사에 따르면 남쪽 교외 지역에 아직 개척되지 않은 수요가 많다고 합니다."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "대중교통 접근성에 대한 이야기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I get to your place without a car?",
+          "meaning": "차 없이 너희 집에 갈 수 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's a bit tricky since it's a new suburb, and the bus only runs once an hour.",
+          "meaning": "새로 생긴 교외 지역이라 좀 까다로워. 버스가 한 시간에 한 대밖에 안 다니거든."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "은퇴 후 계획",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where do you see yourself after you retire?",
+          "meaning": "은퇴 후에는 어디에서 살고 싶으세요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Probably a cozy suburb by the coast, close enough to the city for good restaurants and hospitals.",
+          "meaning": "아마 해안가의 아늑한 교외일 것 같아요. 좋은 식당이나 병원에 가기엔 도시와 충분히 가까운 곳으로요."
+        }
+      ]
+    }
+  ]
+}

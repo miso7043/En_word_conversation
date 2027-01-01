@@ -1,0 +1,181 @@
+{
+  "title": "discrepancy",
+  "description": [
+    "\"불일치\", \"차이\", \"어긋남\"이라는 뜻의 명사입니다.",
+    "서로 같아야 할 두 가지 정보나 숫자, 진술이 맞지 않을 때 씁니다.",
+    "단순한 차이인 difference보다 격식 있고, 확인이나 해명이 필요하다는 뉘앙스가 있으며 between, in과 자주 함께 씁니다.",
+    "예: \"There is a discrepancy between the two reports.\" (두 보고서 사이에 불일치가 있어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "회계 장부를 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the monthly report ready?",
+          "meaning": "월간 보고서 준비됐어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet. I found a discrepancy in the sales figures.",
+          "meaning": "아직요. 매출 수치에서 불일치를 발견했어요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "영수증 금액이 다를 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is something wrong with the bill?",
+          "meaning": "계산서에 문제 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "There’s a discrepancy between the menu price and what we were charged.",
+          "meaning": "메뉴 가격이랑 청구된 금액이 달라."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "재고를 점검할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did the inventory check go?",
+          "meaning": "재고 조사는 어땠어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We found a few discrepancies between the records and the actual stock.",
+          "meaning": "기록과 실제 재고 사이에 몇 가지 차이가 있었어요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "진술이 엇갈릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do their stories match?",
+          "meaning": "두 사람 말이 일치해?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, there are major discrepancies between them.",
+          "meaning": "아니, 둘 사이에 크게 어긋나는 부분들이 있어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "은행에 문의할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How can I help you today?",
+          "meaning": "무엇을 도와드릴까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I noticed a discrepancy in my account balance.",
+          "meaning": "계좌 잔액이 맞지 않는 것 같아서요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "데이터를 검토할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you checking the data again?",
+          "meaning": "데이터를 왜 다시 확인해?"
+        },
+        {
+          "speaker": "B",
+          "text": "The two systems show a discrepancy of three percent.",
+          "meaning": "두 시스템 사이에 3퍼센트 차이가 나."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "계약서를 검토할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we sign the contract today?",
+          "meaning": "오늘 계약서에 서명할 수 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We should resolve the discrepancy in the dates first.",
+          "meaning": "먼저 날짜가 서로 다른 부분을 해결해야 해요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "예약 정보가 다를 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is our reservation confirmed?",
+          "meaning": "우리 예약은 확정됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "There’s a discrepancy. The email says Friday, but the website says Saturday.",
+          "meaning": "정보가 달라. 이메일에는 금요일인데 웹사이트에는 토요일이래."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "연구 결과를 논의할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are the new results the same as before?",
+          "meaning": "새 결과가 이전과 같나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, and we can’t explain the discrepancy yet.",
+          "meaning": "아니요, 그 차이는 아직 설명이 안 돼요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "배송 수량이 틀릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did all the boxes arrive?",
+          "meaning": "상자는 다 도착했나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "There’s a discrepancy. We ordered twenty but received eighteen.",
+          "meaning": "수량이 안 맞아요. 20개를 주문했는데 18개만 왔어요."
+        }
+      ]
+    }
+  ]
+}

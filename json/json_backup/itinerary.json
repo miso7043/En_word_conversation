@@ -1,0 +1,181 @@
+{
+  "title": "itinerary",
+  "description": [
+    "\"여행 일정\", \"여행 일정표\", \"여정\"이라는 뜻의 명사입니다.",
+    "여행이나 출장, 행사 방문에서 언제 어디를 가고 무엇을 할지 정리한 계획을 말할 때 씁니다.",
+    "schedule보다 여행·이동에 초점이 있으며, 발음은 '아이티너러리'에 가깝고 복수형은 itineraries입니다.",
+    "예: \"Could you send me the itinerary for our trip?\" (우리 여행 일정표 좀 보내 줄래?)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "여행 계획을 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you planned our Japan trip yet?",
+          "meaning": "일본 여행 계획 벌써 짰어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I’ve put together a five-day itinerary.",
+          "meaning": "응, 5일짜리 일정을 짜 놨어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "출장 일정표를 요청할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When does the director leave for Singapore?",
+          "meaning": "이사님 싱가포르로 언제 출발하세요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Monday morning. I’ll email you her itinerary.",
+          "meaning": "월요일 아침이요. 이사님 일정표를 메일로 보내 드릴게요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "일정이 너무 빡빡할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We’re visiting seven cities in eight days!",
+          "meaning": "8일 동안 일곱 도시를 가!"
+        },
+        {
+          "speaker": "B",
+          "text": "That itinerary sounds exhausting. Can we cut a few?",
+          "meaning": "그 일정 진짜 힘들겠다. 몇 군데 빼면 안 돼?"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "여행사에서 상담할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we add a day in Florence?",
+          "meaning": "피렌체에서 하루 더 있을 수 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Of course. I’ll revise your itinerary and send it tonight.",
+          "meaning": "물론이죠. 일정을 수정해서 오늘 밤에 보내 드릴게요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "항공편이 취소되었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our flight to Paris just got canceled.",
+          "meaning": "파리행 비행기가 방금 취소됐어."
+        },
+        {
+          "speaker": "B",
+          "text": "Great, that throws off our whole itinerary.",
+          "meaning": "이런, 그러면 일정이 전부 꼬이잖아."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "공항 입국 심사를 받을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How long will you be staying, and where?",
+          "meaning": "얼마나, 어디에서 머무르실 건가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ten days. Here’s my itinerary with the hotel addresses.",
+          "meaning": "열흘이요. 호텔 주소가 적힌 제 일정표입니다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "가족에게 일정을 공유할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Mom’s worried about you backpacking alone.",
+          "meaning": "엄마가 너 혼자 배낭여행 가는 거 걱정하셔."
+        },
+        {
+          "speaker": "B",
+          "text": "I’ll share my itinerary so she knows where I am.",
+          "meaning": "내가 어디 있는지 아시게 일정을 공유해 드릴게."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "즉흥 여행을 좋아할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What’s the plan for tomorrow?",
+          "meaning": "내일 계획이 뭐야?"
+        },
+        {
+          "speaker": "B",
+          "text": "No plan. I don’t like sticking to a strict itinerary.",
+          "meaning": "없어. 난 빡빡한 일정에 매이는 거 싫어해."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "수학여행 안내를 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are we going to the museum on the school trip?",
+          "meaning": "수학여행 때 박물관에 가나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Check the itinerary. It’s scheduled for the second morning.",
+          "meaning": "일정표를 확인해 보렴. 둘째 날 오전에 잡혀 있어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "크루즈 상품을 비교할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did you pick that cruise over the cheaper one?",
+          "meaning": "왜 더 싼 것 말고 그 크루즈를 골랐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The itineraries are different. This one stops in Greece.",
+          "meaning": "기항 일정이 달라. 이건 그리스에 들르거든."
+        }
+      ]
+    }
+  ]
+}

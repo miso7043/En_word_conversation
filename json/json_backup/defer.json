@@ -1,0 +1,182 @@
+{
+  "title": "defer [dɪˈfɝː]",
+  "description": [
+    "\"미루다\", \"연기하다\", \"(의견에) 따르다\"라는 뜻의 동사입니다.",
+    "의도적으로 나중으로 미루다 / 결정이나 처리를 보류",
+    "결정, 결제, 입학, 일정처럼 지금 해야 할 일을 나중으로 넘길 때, 또는 더 잘 아는 사람의 판단에 맡길 때 씁니다.",
+    "postpone보다 격식 있는 느낌이며, 'defer to someone'은 '~의 의견을 존중해 따르다'라는 뜻이므로 to의 유무에 주의하세요.",
+    "예: \"We decided to defer the decision until next month.\" (우리는 그 결정을 다음 달까지 미루기로 했어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "회의에서 예산 결정을 미룰 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are we approving the budget today?",
+          "meaning": "오늘 예산을 승인하나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, let’s defer it until we see the sales figures.",
+          "meaning": "아니요, 매출 수치를 볼 때까지 미룹시다."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "대학 입학을 연기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you starting college this fall?",
+          "meaning": "올가을에 대학에 입학해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Actually, I’ve deferred my admission for a year to travel.",
+          "meaning": "사실 여행하려고 입학을 1년 연기했어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "대출 상환을 유예할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How are you managing your loan payments?",
+          "meaning": "대출 상환은 어떻게 하고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "The bank let me defer them for six months.",
+          "meaning": "은행에서 6개월 유예해 줬어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "전문가의 의견에 따를 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Which server setup do you think is better?",
+          "meaning": "어떤 서버 구성이 더 나은 것 같아요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’ll defer to Mina on that. She knows it far better than I do.",
+          "meaning": "그건 미나 씨 의견에 따를게요. 저보다 훨씬 잘 아니까요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "병원 수술 일정을 미룰 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is your dad still having surgery this week?",
+          "meaning": "아버지는 이번 주에 수술받으셔?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, the doctor deferred it because he has a bad cold.",
+          "meaning": "아니, 감기가 심하셔서 의사 선생님이 수술을 미루셨어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "큰 지출을 뒤로 미룰 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Weren’t you going to buy a new car?",
+          "meaning": "새 차 산다고 하지 않았어?"
+        },
+        {
+          "speaker": "B",
+          "text": "We’re deferring that until next year. Money’s a bit tight.",
+          "meaning": "내년으로 미루려고. 돈이 좀 빠듯해."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "연봉 일부를 나중에 받기로 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you take the whole bonus this year?",
+          "meaning": "올해 보너스 전액 받았어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, part of it is deferred until March.",
+          "meaning": "아니요, 일부는 3월에 나중에 받아요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "가족 여행지를 정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "So, beach or mountains this summer?",
+          "meaning": "그래서 올여름은 바다야, 산이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I always defer to the kids on vacations. They want the beach.",
+          "meaning": "휴가는 늘 아이들 뜻에 따라. 바다에 가고 싶대."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "감정적인 대화를 뒤로 미룰 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we talk about what happened last night?",
+          "meaning": "어젯밤 일 얘기 좀 할 수 있을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Can we defer that until we’ve both calmed down?",
+          "meaning": "우리 둘 다 진정될 때까지 미루면 안 될까?"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "소프트웨어 업데이트를 미룰 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is your laptop still running the old version?",
+          "meaning": "네 노트북은 왜 아직 옛날 버전이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I keep deferring the update because I’m always in the middle of something.",
+          "meaning": "항상 뭔가 하는 중이라 업데이트를 계속 미루고 있어."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "title": "hop",
+  "description": [
+    "[동사/명사]: 깡충 뛰다, 가볍게 이동하다; 도약, 짧은 이동 (한 발로 뛰거나 여러 지점을 빠르게 건너다니는 가벼운 움직임)",
+    "일상 회화에서는 '잠깐 들르다(hop by/in)', '갈아타다(hop on/off)', '금방 통화하다(hop on a call)'처럼 속도감 있고 부담 없는 이동·전환을 나타냅니다. IT·네트워크 문맥에서는 패킷이 거치는 중계 구간(hop count)이나 서비스 간 호출 단계를 뜻하기도 합니다.",
+    "유의어인 'jump(점프하다)'가 높이·멀리 뛰는 힘이나 도약에 초점을 둔다면, 'hop'은 가볍고 리듬감 있으며 짧은 거리나 여러 지점을 연달아 오가는 느낌입니다. 'move(이동하다)'보다 훨씬 구어적이고 경쾌한 뉘앙스를 줍니다.",
+    "대표 예문: Let's hop on a quick call before the standup to align on the API changes. (API 변경 사항을 맞추기 위해 스탠드업 전에 잠깐 통화하자.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "잠깐 통화로 연결하자고 제안하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The Slack thread is getting a bit messy with all these edge cases.",
+          "meaning": "엣지 케이스가 많아지면서 슬랙 스레드가 좀 복잡해지네요."
+        },
+        {
+          "speaker": "B",
+          "text": "Agreed—let's hop on a five-minute huddle and sort it out.",
+          "meaning": "맞아요. 5분만 허들로 바로 연결해서 정리하죠."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "퇴근길에 잠깐 들르기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you have time to check the printer toner before you head out?",
+          "meaning": "퇴근하기 전에 프린터 토너 좀 확인해 줄 시간 있어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, I'll hop by the supply room on my way to the elevator.",
+          "meaning": "그럼요, 엘리베이터 가는 길에 비품실에 잠깐 들를게요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "대중교통 환승 경로 설명하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is there a direct bus from the hotel to the convention center?",
+          "meaning": "호텔에서 컨벤션 센터까지 직행버스가 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not really, you hop on the green line for two stops and hop off at City Hall.",
+          "meaning": "딱히 없어요. 초록선 타고 두 정거장 가서 시청역에서 내리면 됩니다."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "네트워크 홉 수 점검하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is latency spiking for users in Seoul right now?",
+          "meaning": "지금 서울 사용자들 레이턴시가 왜 갑자기 치솟죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "The traceroute shows traffic hopping through an extra proxy in Tokyo.",
+          "meaning": "트레이스루트 보니까 트래픽이 도쿄의 추가 프록시를 한 번 더 거쳐 가네요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "주말 카페 투어 계획 나누기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are you up to this Saturday afternoon?",
+          "meaning": "이번 토요일 오후에 뭐 해요?"
+        },
+        {
+          "speaker": "B",
+          "text": "My friend and I are going to cafe-hop around Seongsu and try a couple of roasteries.",
+          "meaning": "친구랑 성수 일대 카페 투어 하면서 로스터리 몇 군데 가보려구요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "테스트 환경으로 빠르게 전환하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you reproduce the checkout bug on your local machine?",
+          "meaning": "로컬 환경에서 결제 버그 재현이 되나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let me hop into the staging branch and pull the latest fixtures first.",
+          "meaning": "스테이징 브랜치로 넘어가서 최신 픽스처부터 받아 볼게요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "출장 일정 중 짧은 이동 조율하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our flight lands at noon—will we make the 2 p.m. client demo?",
+          "meaning": "비행기가 정오에 착륙하는데 오후 2시 클라이언트 데모 맞출 수 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Should be fine if we just hop in a cab straight from baggage claim.",
+          "meaning": "수하물 찾는 곳에서 바로 택시 타고 이동하면 무리 없을 거예요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "라이브 스트림 중 다른 방 이동하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you staying for the Q&A session in this room?",
+          "meaning": "이 방에서 진행하는 Q&A 세션에도 계속 계실 건가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'll catch the first ten minutes, then hop over to the security panel.",
+          "meaning": "앞부분 10분만 보고 보안 패널 세션 쪽으로 넘어갈게요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "물웅덩이 피해서 걷기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Careful, the curb is flooded right after the crosswalk.",
+          "meaning": "조심해요, 횡단보도 바로 지나서 연석이 물에 잠겼어요."
+        },
+        {
+          "speaker": "B",
+          "text": "I'll just hop across the dry stones and keep my sneakers clean.",
+          "meaning": "마른 돌 위로 깡충 건너가서 운동화 안 젖게 할게요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "작업 중 딴생각·다른 탭 전환 인정하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you finish drafting the release notes yet?",
+          "meaning": "릴리스 노트 초안 작성은 끝났어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Almost—I kept hopping between docs and Jira tickets, so it took longer.",
+          "meaning": "거의 다 됐어요. 문서랑 지라 티켓을 자꾸 왔다 갔다 하느라 시간이 좀 걸렸네요."
+        }
+      ]
+    }
+  ]
+}

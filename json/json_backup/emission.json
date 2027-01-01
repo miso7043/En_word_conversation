@@ -1,0 +1,181 @@
+{
+  "title": "emission",
+  "description": [
+    "\"배출\", \"배출물\", \"방출\"이라는 뜻의 명사입니다.",
+    "가스, 빛, 열, 방사선처럼 무언가를 밖으로 내보내는 일이나 그렇게 나온 물질을 말할 때 씁니다.",
+    "환경 분야에서는 carbon emissions(탄소 배출량)처럼 복수형으로 자주 쓰며, 동사는 emit(배출하다)입니다.",
+    "예: \"The city wants to cut carbon emissions.\" (그 도시는 탄소 배출량을 줄이고 싶어 해요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "환경 뉴스를 보고 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you see the news about climate change?",
+          "meaning": "기후 변화 뉴스 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, they said global emissions went up again.",
+          "meaning": "응, 전 세계 배출량이 또 늘었다더라."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "새 차를 고를 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you thinking about an electric car?",
+          "meaning": "왜 전기차를 생각하는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "It has zero tailpipe emissions, and it’s cheaper to run.",
+          "meaning": "배기가스 배출이 없고 유지비도 더 싸거든."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "회사 회의에서 목표를 정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What’s our main goal for next year?",
+          "meaning": "내년 우리의 주요 목표가 뭐죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "We need to reduce our carbon emissions by twenty percent.",
+          "meaning": "탄소 배출량을 20% 줄여야 합니다."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "자동차 검사를 받을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did your car pass the inspection?",
+          "meaning": "차 검사 통과했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it failed the emissions test.",
+          "meaning": "아니, 배출가스 검사에서 떨어졌어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "과학 수업 내용을 물어볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why does this material glow in the dark?",
+          "meaning": "이 물질은 왜 어둠 속에서 빛나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "It’s because of the slow emission of light it absorbed earlier.",
+          "meaning": "전에 흡수한 빛을 천천히 방출하기 때문이야."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "공장 근처로 이사를 고민할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you still moving near that factory?",
+          "meaning": "아직도 그 공장 근처로 이사할 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’m not sure. I’m worried about the emissions from it.",
+          "meaning": "모르겠어. 거기서 나오는 배출물이 걱정돼."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "출장 방법을 정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we fly or take the train?",
+          "meaning": "비행기를 탈까, 기차를 탈까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let’s take the train. It produces far fewer emissions.",
+          "meaning": "기차 타자. 배출가스가 훨씬 적게 나와."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "스마트폰 전자파를 걱정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is it safe to sleep next to my phone?",
+          "meaning": "휴대폰을 옆에 두고 자도 괜찮을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "The radio emissions are very low, but the screen might keep you up.",
+          "meaning": "전파 방출량은 아주 낮은데, 화면 때문에 잠을 설칠 수는 있어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "정부 정책에 대해 토론할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What do you think of the new law?",
+          "meaning": "새 법안 어떻게 생각해?"
+        },
+        {
+          "speaker": "B",
+          "text": "It sets strict emission limits, so I support it.",
+          "meaning": "배출 허용 기준을 엄격하게 정해서 난 찬성이야."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "과제 주제를 정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What’s your research paper about?",
+          "meaning": "연구 과제 주제가 뭐야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’m studying how farming affects methane emissions.",
+          "meaning": "농업이 메탄 배출에 어떤 영향을 주는지 연구하고 있어."
+        }
+      ]
+    }
+  ]
+}

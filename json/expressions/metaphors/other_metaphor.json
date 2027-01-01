@@ -1,0 +1,268 @@
+[
+  {
+    "question": "The snow formed a ____________.",
+    "options": ["sheet", "blanket", "layer"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "A blanket of snow describes a thick, even covering of snow."
+  },
+  {
+    "question": "Their laughter is ____________ in the wind.",
+    "options": ["a song", "music", "a melody"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "Laughter is compared to music, suggesting it is pleasant and harmonious when carried by the wind."
+  },
+  {
+    "question": "The silence was a ____________, covering the room.",
+    "options": ["veil", "blanket", "shroud"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "Silence is compared to a blanket, suggesting it fully covers the room, feeling heavy or profound."
+  },
+  {
+    "question": "The opportunity was a ____________ opening to the sky.",
+    "options": ["door", "window", "gateway"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "An opportunity is compared to a window opening to the sky, suggesting a vast, promising path forward."
+  },
+  {
+    "question": "If someone is very talented and successful in their area, they are called a ____________ in their field.",
+    "options": ["bright light", "shining star", "supernova"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'He is a shining star in his field' compares a talented person to a bright, prominent star."
+  },
+  {
+    "question": "When we say people are like actors playing roles in life, we use 'The world is a ____________'.",
+    "options": ["theater", "stage", "play"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'The world is a stage' compares life to a play, with people as actors performing their roles."
+  },
+  {
+    "question": "The proverb that suggests humor can make you feel better is 'Laughter is the best ____________'.",
+    "options": ["therapy", "cure", "medicine"],
+    "type": "other_metaphor",
+    "answer": 3,
+    "explanation": "'Laughter is the best medicine' suggests laughter has healing or comforting qualities, like medicine."
+  },
+  {
+    "question": "If time seems to pass quickly and take away opportunities, it can be described as 'Time is a ____________'.",
+    "options": ["runner", "thief", "river"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'Time is a thief' personifies time as something that steals moments or opportunities."
+  },
+  {
+    "question": "A complex series of interconnected untruths or deceptions is often called a ____________.",
+    "options": ["net of lies", "web of lies", "chain of lies"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'A web of lies' compares a complex series of untruths to a spider's web that traps and entangles."
+  },
+  {
+    "question": "When news brings great joy and pleasure, it is said that the news was ____________ to his ears.",
+    "options": ["a song", "music", "a melody"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'The news was music to his ears' compares pleasing news to the joy of hearing music."
+  },
+  {
+    "question": "Someone who can remember things in great detail, like a picture, is said to have a ____________ memory.",
+    "options": ["perfect", "sharp", "photographic"],
+    "type": "other_metaphor",
+    "answer": 3,
+    "explanation": "'She has a photographic memory' compares a highly accurate memory to the precision of a photograph."
+  },
+  {
+    "question": "When news is shocking and causes significant emotional pain, it can be described as a ____________.",
+    "options": ["punch", "strike", "hammer blow"],
+    "type": "other_metaphor",
+    "answer": 3,
+    "explanation": "'The news was a hammer blow' compares shocking news to a forceful, painful hit from a hammer."
+  },
+  {
+    "question": "If someone is very intelligent and processes information quickly, their mind can be compared to a ____________.",
+    "options": ["machine", "calculator", "computer"],
+    "type": "other_metaphor",
+    "answer": 3,
+    "explanation": "'His mind is a computer' compares a fast-thinking mind to the processing power of a computer."
+  },
+  {
+    "question": "An argument or idea that could lead to a series of increasingly bad consequences is described as a ____________.",
+    "options": ["dangerous path", "slippery slope", "downhill road"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'The argument was a slippery slope' describes a course of action leading to negative outcomes."
+  },
+  {
+    "question": "Someone with a lively, cheerful, and enthusiastic personality is said to have a ____________ personality.",
+    "options": ["sparkling", "effervescent", "bubbly"],
+    "type": "other_metaphor",
+    "answer": 3,
+    "explanation": "'She has a bubbly personality' compares a cheerful personality to the effervescence of bubbles."
+  },
+  {
+    "question": "If someone's words have both positive and negative consequences, they are described as a ____________.",
+    "options": ["sharp knife", "double-edged sword", "two-sided coin"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'Her words were a double-edged sword' describes words with both beneficial and harmful effects, like a sword cutting both ways."
+  },
+  {
+    "question": "A promise or plan that is very fragile and likely to collapse is called a ____________.",
+    "options": ["stack of blocks", "house of cards", "tower of sand"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'His promise was a house of cards' describes something unstable, likely to fail, like a structure of playing cards."
+  },
+  {
+    "question": "A very strong and secure friendship that offers protection and strength can be called a ____________.",
+    "options": ["castle", "shelter", "fortress"],
+    "type": "other_metaphor",
+    "answer": 3,
+    "explanation": "'Their friendship is a fortress' compares a strong friendship to an impenetrable, protective fortress."
+  },
+  {
+    "question": "A project that is sure to cause problems in the future, if not addressed, is like a ____________.",
+    "options": ["delayed explosion", "ticking time bomb", "slow disaster"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'The project was a ticking time bomb' describes a situation likely to cause major problems if not addressed."
+  },
+  {
+    "question": "An unseen barrier that prevents someone from advancing, especially in a career, can be described as a ____________.",
+    "options": ["invisible wall", "glass ceiling", "transparent barrier"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'Glass ceiling' describes an invisible barrier preventing advancement, especially for women or minorities."
+  },
+  {
+    "question": "If someone's ambition is insatiable and seemingly never satisfied, it can be called a ____________.",
+    "options": ["deep hole", "endless well", "bottomless pit"],
+    "type": "other_metaphor",
+    "answer": 3,
+    "explanation": "'Her ambition is a bottomless pit' compares insatiable ambition to a pit with no end."
+  },
+  {
+    "question": "A company that is slowly losing its power, influence, and stability is like a ____________.",
+    "options": ["decaying kingdom", "crumbling empire", "fading dynasty"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'The company was a crumbling empire' compares a declining company to an empire falling apart."
+  },
+  {
+    "question": "If someone's patience is running out, it can be described as a ____________.",
+    "options": ["fast clock", "ticking clock", "broken clock"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'His patience is a ticking clock' suggests limited patience nearing its end, like a countdown."
+  },
+  {
+    "question": "When someone's patience disappears quickly and unexpectedly, it's like a ____________.",
+    "options": ["magic trick", "vanishing act", "disappearing trick"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'His patience is a vanishing act' compares sudden loss of patience to a magic trick where something disappears."
+  },
+  {
+    "question": "A classroom environment where there is intense stress and high demands is often called a ____________.",
+    "options": ["stress chamber", "pressure cooker", "boiling pot"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'The classroom was a pressure cooker' compares a stressful environment to a pressure cooker under intense pressure."
+  },
+  {
+    "question": "A city where many different cultures mix and blend together is known as a ____________.",
+    "options": ["cultural blend", "melting pot of cultures", "diverse mix"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'The city is a melting pot of cultures' compares a place where cultures blend harmoniously to a melting pot."
+  },
+  {
+    "question": "If someone's silence prevents communication or access to information, it can be described as a ____________.",
+    "options": ["closed window", "locked door", "sealed barrier"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'Her silence was a locked door' compares unwillingness to communicate to a door preventing access."
+  },
+  {
+    "question": "The internet, with its complex and often confusing pathways, can be described as a ____________.",
+    "options": ["maze", "network", "labyrinth"],
+    "type": "other_metaphor",
+    "answer": 3,
+    "explanation": "'The internet is a labyrinth' compares the internet's complex structure to a confusing labyrinth."
+  },
+  {
+    "question": "If someone's ideas are brilliant, exciting, and full of energy, they can be described as ____________.",
+    "options": ["explosions", "fireworks", "sparks"],
+    "type": "other_metaphor",
+    "Answer": 2,
+    "explanation": "'His ideas are fireworks' compares brilliant, exciting ideas to the dazzling nature of fireworks."
+  },
+  {
+    "question": "A plan that is highly likely to fail or lead to catastrophic results is called a ____________.",
+    "options": ["recipe for failure", "blueprint for disaster", "guide to ruin"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'The plan was a blueprint for disaster' describes a flawed plan likely to lead to failure, like a faulty design."
+  },
+  {
+    "question": "A relationship filled with hidden dangers, sensitive issues, and potential conflicts is often described as a ____________.",
+    "options": ["battleground", "danger zone", "minefield"],
+    "type": "other_metaphor",
+    "answer": 3,
+    "explanation": "'Their relationship is a minefield' compares a relationship with hidden issues to a field full of landmines."
+  },
+  {
+    "question": "A simple, magical, and highly effective solution to a difficult problem is often called a ____________.",
+    "options": ["golden key", "silver bullet", "quick fix"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'The solution is a silver bullet' describes a simple, effective remedy for a complex problem."
+  },
+  {
+    "question": "If someone is very good at keeping secrets, their mind can be described as a ____________.",
+    "options": ["safe", "container", "vault"],
+    "type": "other_metaphor",
+    "answer": 3,
+    "explanation": "'His mind is a vault' compares a secretive mind to a secure vault for sensitive information."
+  },
+  {
+    "question": "If life has many ups and downs, it can be described as a ____________.",
+    "options": ["merry-go-round", "roller-coaster", "swing"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'Life is a roller-coaster' compares life's highs and lows to the thrilling ride of a roller-coaster."
+  },
+  {
+    "question": "A small sign that something good might happen is often called a ____________.",
+    "options": ["light of hope", "ray of hope", "glimmer of hope"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'A ray of hope' describes a small sign of something positive, like light breaking through darkness."
+  },
+  {
+    "question": "A company that is facing severe and irreversible failure is often described as a ____________.",
+    "options": ["dying business", "sinking ship", "failing venture"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'The company was a sinking ship' compares a failing business to a ship going down."
+  },
+  {
+    "question": "A meeting where participants use strategic thinking and careful moves to gain an advantage is like a ____________.",
+    "options": ["game of strategy", "chess match", "mind game"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'The meeting was a chess match' compares a strategic meeting to a chess game with calculated moves."
+  },
+  {
+    "question": "A conversation that is very delicate and requires extreme caution to navigate without making mistakes is like a ____________.",
+    "options": ["thin line", "tightrope", "balancing act"],
+    "type": "other_metaphor",
+    "answer": 2,
+    "explanation": "'The conversation was a tightrope' compares a delicate conversation to walking a tightrope, where a misstep can lead to failure."
+  }
+]

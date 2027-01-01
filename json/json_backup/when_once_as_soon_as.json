@@ -1,0 +1,231 @@
+{
+  "title": "when vs once vs as soon as",
+  "description": [
+    "접속사(시간/조건): 세 표현 모두 '~할 때 / ~하면'을 뜻하지만, 시점(when), 완료 후의 결과(once), 즉각적 반응(as soon as)이라는 초점의 차이가 있습니다.",
+    "when은 사건이 일어나는 시점 그 자체나 동시 발생에 집중하고, once는 선행 사건이 '일단 완료된 직후'와 그 이후의 결과·상태 지속에 집중하며, as soon as는 시간 지체 없이 '하자마자 곧바로' 일어나는 즉각성에 집중합니다.",
+    "문법적 특징: 세 표현 모두 시간·조건 부사절에서는 미래 시제(will) 대신 현재 시제를 씁니다. 다만 과거의 지속적 상태/동시 진행 시점이나 의문/일반적 시점 질문에는 when만 가능하며, once와 as soon as는 어색하거나 불가능(X)합니다.",
+    "대표 예문: Call me when you arrive. (도착하면 전화해 - 시점) / Call me once you arrive. (일단 도착하고 나면 전화해 - 완료) / Call me as soon as you arrive. (도착하자마자 바로 전화해 - 즉각성)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "도착 후 전화하기 (기본 뉘앙스 비교)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Call me when you arrive.",
+          "meaning": "[when: 시점] 도착하면(도착하는 때에) 전화해. (단순한 시간 안내)"
+        },
+        {
+          "speaker": "B",
+          "text": "Call me once you arrive.",
+          "meaning": "[once: 완료] 일단 도착하고 나면 전화해. (도착이라는 행위가 완료되고 한숨 돌린 뒤의 느낌)"
+        },
+        {
+          "speaker": "C",
+          "text": "Call me as soon as you arrive.",
+          "meaning": "[as soon as: 즉각] 도착하자마자 바로 전화해. (1초의 지체도 없이 즉시 연락하라는 뉘앙스)"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "자전거 타기 습득 (완료 후 상태 지속)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When you learn how to ride a bike, you never forget.",
+          "meaning": "[when: 가능] 자전거 타는 법을 배우면 절대 안 잊어버려. (자연스럽지만 일반적인 조건 설명)"
+        },
+        {
+          "speaker": "B",
+          "text": "Once you learn how to ride a bike, you never forget.",
+          "meaning": "[once: 가장 자연스러움] 일단 자전거 타는 법을 터득하고 나면, 절대 안 잊어버려. (완료 후 평생 지속 강조)"
+        },
+        {
+          "speaker": "C",
+          "text": "X - As soon as you learn how to ride a bike, you never forget.",
+          "meaning": "[as soon as: 부자연스러움/X] 배우자마자 안 잊어버린다는 즉각성 표현은 맥락상 어색합니다."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "과거의 한 시점 / 지속된 상태 묘사",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When I was a child, I lived in Seoul.",
+          "meaning": "[when: 가능] 내가 어렸을 때, 나는 서울에 살았다. (과거의 지속된 시점 묘사)"
+        },
+        {
+          "speaker": "B",
+          "text": "X - Once I was a child, I lived in Seoul.",
+          "meaning": "[once: 불가능/X] 접속사로 쓸 때 과거의 지속 상태나 동시 진행에는 쓸 수 없습니다. ('예전에'라는 부사라면 별개)"
+        },
+        {
+          "speaker": "C",
+          "text": "X - As soon as I was a child, I lived in Seoul.",
+          "meaning": "[as soon as: 불가능/X] '어린아이가 되자마자'라는 말이 되어 의미가 성립하지 않습니다."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "이메일 확인 및 회신 (업무 지시)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Please reply when you read this email.",
+          "meaning": "[when: 시점] 이 이메일을 읽을 때(읽으면) 회신해 주세요."
+        },
+        {
+          "speaker": "B",
+          "text": "Please reply once you've read this email.",
+          "meaning": "[once: 완료] 일단 이 이메일을 다 읽고 나면(내용 파악 완료 후) 회신해 주세요."
+        },
+        {
+          "speaker": "C",
+          "text": "Please reply as soon as you read this email.",
+          "meaning": "[as soon as: 즉각] 이 이메일을 읽자마자 곧바로(최대한 빨리) 회신해 주세요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "두 동작의 동시 진행",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "It was raining when I left the office.",
+          "meaning": "[when: 가능] 내가 사무실을 나섰을 때 비가 오고 있었다. (두 사건의 동시성)"
+        },
+        {
+          "speaker": "B",
+          "text": "X - It was raining once I left the office.",
+          "meaning": "[once: 불가능/X] 비가 이미 오고 있던 상황(동시 진행)에는 once를 쓰지 않습니다."
+        },
+        {
+          "speaker": "C",
+          "text": "X - It was raining as soon as I left the office.",
+          "meaning": "[as soon as: 불가능/X] 주절이 진행형(was raining)일 때 즉각적인 결과로 연결할 수 없습니다. (It started raining이면 가능)"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "결제가 완료된 후 서비스 시작",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Your account activates when payment is received.",
+          "meaning": "[when: 시점] 결제가 접수될 때 계정이 활성화됩니다."
+        },
+        {
+          "speaker": "B",
+          "text": "Your account activates once payment is received.",
+          "meaning": "[once: 완료 강조] 일단 결제 수령이 완료되면 계정이 활성화됩니다. (안내문에서 매우 선호됨)"
+        },
+        {
+          "speaker": "C",
+          "text": "Your account activates as soon as payment is received.",
+          "meaning": "[as soon as: 속도 강조] 결제가 접수되자마자(대기 시간 없이 즉시) 계정이 활성화됩니다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "약속 시간 질문 / 의문사 역할",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When does the meeting start?",
+          "meaning": "[when: 가능] 회의가 언제 시작하나요? (의문 부사 역할)"
+        },
+        {
+          "speaker": "B",
+          "text": "X - Once does the meeting start?",
+          "meaning": "[once: 불가능/X] once는 시간을 묻는 의문사로 쓸 수 없습니다."
+        },
+        {
+          "speaker": "C",
+          "text": "X - As soon as does the meeting start?",
+          "meaning": "[as soon as: 불가능/X] as soon as는 접속사구이므로 의문사로 쓸 수 없습니다."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "알람이 울리자마자 일어나기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I get up when my alarm goes off.",
+          "meaning": "[when: 시점] 알람이 울릴 때 일어난다. (일반적인 루틴 설명)"
+        },
+        {
+          "speaker": "B",
+          "text": "X - I get up once my alarm goes off.",
+          "meaning": "[once: 부자연스러움/X] 알람 울림이 '완료되어서' 일어난다는 뉘앙스보다 울리는 순간 즉각 반응하므로 어색합니다."
+        },
+        {
+          "speaker": "C",
+          "text": "I get up as soon as my alarm goes off.",
+          "meaning": "[as soon as: 가장 자연스러움] 알람이 울리자마자(미루지 않고 바로) 일어난다."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "비가 그치면 외출하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We'll leave when the rain stops.",
+          "meaning": "[when: 시점] 비가 그치면 출발할 거야."
+        },
+        {
+          "speaker": "B",
+          "text": "We'll leave once the rain stops.",
+          "meaning": "[once: 완료] 일단 비가 그치고 나면 출발할 거야. (비 그침이라는 조건 충족 강조)"
+        },
+        {
+          "speaker": "C",
+          "text": "We'll leave as soon as the rain stops.",
+          "meaning": "[as soon as: 즉각] 비가 그치자마자(단 1분도 기다리지 않고 바로) 출발할 거야."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "중독성 있는 음악 / 변화의 불가역성",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When you hear this song, you'll love it.",
+          "meaning": "[when: 시점] 이 노래를 들으면 좋아하게 될 거야."
+        },
+        {
+          "speaker": "B",
+          "text": "Once you hear this song, you'll love it.",
+          "meaning": "[once: 가장 자연스러움] 일단 이 노래를 한 번 듣고 나면(이전으로 못 돌아가고) 푹 빠질 거야."
+        },
+        {
+          "speaker": "C",
+          "text": "As soon as you hear this song, you'll love it.",
+          "meaning": "[as soon as: 즉각] 이 노래를 듣자마자(첫 소절만 들어도 바로) 좋아하게 될 거야."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "title": "incident / accident",
+  "description": [
+    "incident는 \"사건\", \"발생한 일\", accident는 \"사고\", \"우연\"이라는 뜻의 명사입니다.",
+    "incident는 눈에 띄거나 문제가 된 일을, accident는 의도치 않게 일어나 주로 피해를 낳은 일을 말할 때 씁니다.",
+    "incident는 고의 여부를 따지지 않아 폭력이나 보안 문제에도 쓰고, accident는 고의가 아니라는 뜻이 담기며 by accident는 '우연히, 실수로'입니다.",
+    "예: \"The police said the incident was not an accident.\" (경찰은 그 사건이 우발적 사고가 아니었다고 말했습니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "교통사고로 늦었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you so late?",
+          "meaning": "왜 이렇게 늦었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "There was a car accident on the highway.",
+          "meaning": "고속도로에서 교통사고가 났어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "매장에서 있었던 소동을 보고할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did anything happen during your shift?",
+          "meaning": "근무 중에 무슨 일 있었어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We had an incident with an angry customer.",
+          "meaning": "화난 손님과 소동이 있었어요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "실수로 물건을 깼을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who broke this vase?",
+          "meaning": "이 꽃병 누가 깼어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I did. It was an accident, I swear.",
+          "meaning": "내가 그랬어. 정말 실수였어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "보안 문제를 알릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the system down?",
+          "meaning": "시스템이 왜 멈췄죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "We’re investigating a security incident.",
+          "meaning": "보안 사고를 조사 중이에요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "작업장 안전을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do we have to wear helmets here?",
+          "meaning": "여기선 왜 헬멧을 써야 해요?"
+        },
+        {
+          "speaker": "B",
+          "text": "To protect you in case of an accident.",
+          "meaning": "사고가 날 경우에 대비해 보호하려는 거예요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "경찰 신고를 언급할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What did the police say?",
+          "meaning": "경찰이 뭐래?"
+        },
+        {
+          "speaker": "B",
+          "text": "They’re treating the fire as a suspicious incident.",
+          "meaning": "그 화재를 수상한 사건으로 보고 있대."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "우연히 알게 됐을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you find this café?",
+          "meaning": "이 카페는 어떻게 알았어?"
+        },
+        {
+          "speaker": "B",
+          "text": "By accident. I got lost on my way home.",
+          "meaning": "우연히. 집에 가다가 길을 잃었거든."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "지난 일을 사과할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you still upset about yesterday?",
+          "meaning": "어제 일로 아직 화났어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, let’s just forget the whole incident.",
+          "meaning": "아니, 그 일은 그냥 다 잊자."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "다친 이유를 설명할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What happened to your arm?",
+          "meaning": "팔은 왜 그래?"
+        },
+        {
+          "speaker": "B",
+          "text": "I had an accident while riding my bike.",
+          "meaning": "자전거 타다가 사고가 났어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "두 단어를 구분해 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Was the leak an accident?",
+          "meaning": "그 유출은 사고였나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We don’t know yet. The report just calls it an incident.",
+          "meaning": "아직 몰라요. 보고서에는 그냥 ‘발생한 일’로만 되어 있어요."
+        }
+      ]
+    }
+  ]
+}

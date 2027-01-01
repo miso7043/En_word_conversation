@@ -1,0 +1,2841 @@
+[
+  {
+        "question": "If you work hard, you 'work like a ____________.'",
+        "options": ["cow", "horse", "dog"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "Horses are often associated with hard physical labor, so 'working like a horse' means putting in a lot of effort."
+    },
+    {
+        "question": "If you say there is danger when there is no danger, you are 'crying __________________.'",
+        "options": ["tiger", "wolf", "mouse"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This idiom comes from the fable of the boy who cried wolf, falsely alarming people about danger."
+    },
+    {
+        "question": "When you 'let the cat out of the bag,' you are:",
+        "options": ["telling a secret", "telling a lie", "buying a present"],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "This means to reveal a secret, often accidentally."
+    },
+    {
+        "question": "If you're very strong, people say you're 'as strong as a ___________.'",
+        "options": ["a bear", "an ox", "a horse"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "Oxen are large, powerful animals known for their strength, often used for plowing or pulling heavy loads."
+    },
+    {
+        "question": "If you're very busy, you're 'as busy as a ___________.'",
+        "options": ["squirrel", "bee", "cat"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "Bees are constantly active, collecting nectar and making honey, symbolizing intense activity."
+    },
+    {
+        "question": "When you 'pig out,' you are:",
+        "options": ["being very messy", "eating a lot", "playing dangerous"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "Pigs are often associated with eating a large amount of food quickly."
+    },
+    {
+        "question": "If you are not a 'spring chicken' anymore, you are no longer:",
+        "options": ["in the spring", "young", "happy"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "A 'spring chicken' refers to a young, new chicken, so not being one means you're no longer young or naive."
+    },
+    {
+        "question": "To 'eat like a bird' means to:",
+        "options": ["eat without your hands", "eat a little", "eat a lot"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "Birds are often perceived as eating very small amounts, so this idiom means to have a small appetite."
+    },
+    {
+        "question": "If someone drinks a lot of alcohol, he or she 'drinks like a __________________.'",
+        "options": ["fish", "camel", "elephant"],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "Fish live in water and are constantly 'drinking' it, hence the association with consuming a lot of liquid."
+    },
+    {
+        "question": "In Canada, we may say that someone is 'as crazy as a ___________.'",
+        "options": ["loon", "horse", "dog"],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "Loons are aquatic birds known for their distinctive, wild-sounding calls, which can sound quite erratic."
+    },
+    {
+        "question": "What does it mean if you say you feel 'like a fish out of water?'",
+        "options": [
+            "You are feeling sick.",
+            "You are feeling uncomfortable in a new situation",
+            "You are feeling thirsty."
+        ],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "A fish cannot survive out of water, symbolizing a feeling of being out of place, awkward, or uncomfortable in a new or alien situation."
+    },
+    {
+        "question": "If you're very hungry, you could say, 'I'm so hungry, I could eat a __________________.'",
+        "options": ["whale", "horse", "lobster"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This is a hyperbolic expression to convey extreme hunger, as eating an entire horse is obviously impossible."
+    },
+    {
+        "question": "If you save something, you are '__________________ it away.'",
+        "options": ["tigering", "dogging", "squirreling"],
+        "type": "animal_idiom",
+        "answer": 3,
+        "explanation": "Squirrels are known for gathering and hiding nuts and food for later use, symbolizing saving or hoarding."
+    },
+    {
+        "question": "A stubborn person is '___-headed.'",
+        "options": ["cow", "dog", "pig"],
+        "type": "animal_idiom",
+        "answer": 3,
+        "explanation": "Pigs are often associated with stubbornness, implying someone who is obstinate and unwilling to change their mind."
+    },
+    {
+        "question": "If you're 'chicken,' you are:",
+        "options": ["scared", "brave", "hungry"],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "Chickens are often seen as timid animals, so being 'chicken' means being cowardly or afraid."
+    },
+    {
+        "question": "If you're working lazily, you are '____________ it.'",
+        "options": ["beeing", "horsing", "dogging"],
+        "type": "animal_idiom",
+        "answer": 3,
+        "explanation": "This means to work lazily or to shirk one's responsibilities."
+    },
+    {
+        "question": "A 'sly fox' is a person who is:",
+        "options": ["clever (smart)", "shy", "lazy"],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "Foxes are known for their cunning and intelligence, making a 'sly fox' someone who is clever and often artful."
+    },
+    {
+        "question": "A person may be 'as stubborn as a ______________.'",
+        "options": ["horse", "mule (donkey)", "zebra"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "Mules are renowned for their stubbornness and refusal to move when they don't want to."
+    },
+    {
+        "question": "Someone who takes advantage of another person's problems is a:",
+        "options": ["sheep", "vulture", "snake"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "Vultures are scavengers that feed on carrion, so metaphorically, a 'vulture' preys on the misfortunes of others."
+    },
+    {
+        "question": "A 'cat nap' is a ________________ sleep.",
+        "options": ["long", "short", "deep"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "Cats often take brief, light naps, so a 'cat nap' is a quick, light sleep."
+    },
+    {
+        "question": "A person who deliberately says mean things is:",
+        "options": ["catty", "piggy", "fishy"],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "'Catty' describes someone who is spiteful or malicious, often in a sneaky or indirect way."
+    },
+    {
+        "question": "Someone who is playing/fooling around a little naughtily is '____________ around.'",
+        "options": ["sheeping", "horsing", "dogging"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This means to play boisterously or roughly, often without serious intent."
+    },
+    {
+        "question": "A 'sheepish' person is feeling:",
+        "options": ["lazy", "impolite/rude", "shy and ashamed"],
+        "type": "animal_idiom",
+        "answer": 3,
+        "explanation": "Sheep are often seen as timid and easily led, so 'sheepish' implies a feeling of embarrassment or awkwardness."
+    },
+    {
+        "question": "A 'can of worms' is a ________________.'",
+        "options": [
+            "difficult problem/situation",
+            "very easy problem/situation",
+            "very sad problem/situation"
+        ],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "If you open a can of worms, you create a complex and unpleasant situation with many interconnected problems."
+    },
+    {
+        "question": "Someone who is alone a lot is called a 'lone ________________.'",
+        "options": ["horse", "wolf", "parrot"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "Wolves typically live in packs, so a 'lone wolf' is an individual who prefers to be independent and does not associate with groups."
+    },
+    {
+        "question": "If you've had a streak of bad luck but things are finally looking up, you might say, 'Every ____________ has its day.'",
+        "options": ["cat", "dog", "bird"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This idiom means that everyone eventually gets a chance to be successful or fortunate."
+    },
+    {
+        "question": "In a highly competitive environment where everyone is looking out for themselves, you could describe it as a '____________-eat-____________ world.'",
+        "options": ["cat-eat-mouse", "horse-eat-horse", "dog-eat-dog"],
+        "type": "animal_idiom",
+        "answer": 3,
+        "explanation": "This phrase describes a situation where there is fierce competition and ruthless self-interest."
+    },
+    {
+        "question": "If you advise someone not to bring up a sensitive topic to avoid causing trouble, you might say, 'Let sleeping ____________ lie.'",
+        "options": ["cats", "dogs", "horses"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This means to leave a difficult or unpleasant situation undisturbed because disturbing it is likely to cause more trouble."
+    },
+    {
+        "question": "After a very long and exhausting day at work, you might complain, 'I had to work like a ____________ all day.'",
+        "options": ["chicken", "dog", "pig"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "To 'work like a dog' means to work extremely hard."
+    },
+    {
+        "question": "Someone who is always asking too many questions about other people's business might be warned, 'Curiosity killed the ____________.'",
+        "options": ["cat", "bird", "dog"],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "This idiom warns that being too curious about things that don't concern you can lead to danger or trouble."
+    },
+    {
+        "question": "When an old friend you haven't seen in ages unexpectedly shows up, you might exclaim jokingly, 'Look what the ____________ dragged in!'",
+        "options": ["dog", "mouse", "cat"],
+        "type": "animal_idiom",
+        "answer": 3,
+        "explanation": "This is a humorous way to greet someone who has just arrived, especially if they are looking disheveled or have been gone for a while."
+    },
+    {
+        "question": "If you're stuck on a problem and someone suggests a different approach, they might say, 'There's more than one way to ____________ _ ____________.'",
+        "options": ["catch a mouse", "skin a cat", "train a dog"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This idiom means that there are many different ways to achieve the same result."
+    },
+    {
+        "question": "Before you rush into a decision, someone might tell you to 'Hold your ____________,' meaning to calm down or wait a moment.",
+        "options": ["dogs", "horses", "cats"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This is an informal way of telling someone to slow down, be patient, or wait."
+    },
+    {
+        "question": "When you hear information directly from the most reliable source, you heard it 'Straight from the ____________ ____________.'",
+        "options": ["bird's nest", "horse's mouth", "dog's ear"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This means getting information directly from the original or most authoritative source."
+    },
+    {
+        "question": "If someone offers you a gift or opportunity, you shouldn't criticize it. As the saying goes, 'Don't look a gift ____________ __ ___ ____________.'",
+        "options": ["horse in the mouth", "dog in the eye", "cat in the face"],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "This means you shouldn't be critical or ungrateful when receiving a gift or opportunity."
+    },
+    {
+        "question": "If someone suggests something highly improbable, you might sarcastically reply, 'Yeah, and ____________ ____________!'",
+        "options": ["when pigs fly", "when dogs bark", "when cats purr"],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "This is an idiomatic expression used to say that something will never happen."
+    },
+    {
+        "question": "After eating an enormous amount of food, you might feel like you 'made a ____________ of yourself.'",
+        "options": ["pig", "horse", "cow"],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "To 'make a pig of yourself' means to eat a very large amount of food, often too much."
+    },
+    {
+        "question": "During a very hot and humid day, you might say, 'I'm ____________ like a ____________!' even though it's not scientifically accurate.",
+        "options": [
+            "running like a horse",
+            "sweating like a pig",
+            "working like a dog"
+        ],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This idiom means to sweat profusely. (Note: Scientifically, pigs don't sweat much, but the idiom is commonly used)."
+    },
+    {
+        "question": "Someone who is frantic and disorganized, moving around without clear direction, is said to 'Run around like a ____________ with its ____________ cut off.'",
+        "options": [
+            "chicken with its head",
+            "dog with its tail",
+            "cat with its whiskers"
+        ],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "This vividly describes someone acting in a very frantic and disorganized way."
+    },
+    {
+        "question": "If you're warned not to assume success before it's certain, you're being told, 'Don't count your ____________ before they ____________.'",
+        "options": [
+            "lambs before they jump",
+            "chickens before they hatch",
+            "fish before they swim"
+        ],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This idiom means not to make plans based on a future event that may not happen."
+    },
+    {
+        "question": "If someone backs out of a challenge or competition due to fear, they '____________ out.'",
+        "options": ["chicken", "duck", "run"],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "To 'chicken out' means to decide not to do something because you are afraid."
+    },
+    {
+        "question": "A person who appears friendly and harmless but is secretly malicious or dangerous is a '____________ in ____________'s clothing.'",
+        "options": [
+            "fox in rabbit's clothing",
+            "wolf in sheep's clothing",
+            "snake in bird's clothing"
+        ],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This describes a person who seems kind and friendly but is actually hostile or dangerous."
+    },
+    {
+        "question": "People who unquestioningly follow what others do or say are often said to 'Follow like ____________.'",
+        "options": ["dogs", "birds", "sheep"],
+        "type": "animal_idiom",
+        "answer": 3,
+        "explanation": "This implies following without independent thought or judgment, as sheep tend to follow their flock."
+    },
+    {
+        "question": "Someone who is very clever and cunning is often described as 'Sly as a ____________.'",
+        "options": ["cat", "fox", "snake"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "Foxes are known for their cunning, so 'sly as a fox' means very clever and artful."
+    },
+    {
+        "question": "If you manage to outsmart or trick someone, you '____________ someone.'",
+        "options": ["outdog", "outcat", "outfox"],
+        "type": "animal_idiom",
+        "answer": 3,
+        "explanation": "To 'outfox' someone means to defeat them by being more clever or cunning."
+    },
+    {
+        "question": "A very obvious and difficult problem that everyone is aware of but avoids discussing is called 'The ____________ in the room.'",
+        "options": ["elephant", "lion", "bear"],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "This refers to a major issue or problem that is obvious to everyone present but is intentionally ignored or avoided."
+    },
+    {
+        "question": "Someone with an exceptional memory is sometimes described by the idiom, 'An ____________ never forgets.'",
+        "options": ["elephant", "owl", "eagle"],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "Elephants are popularly believed to have excellent memories, so this phrase is used to describe someone with a very good memory."
+    },
+    {
+        "question": "A deceitful or treacherous person who appears friendly but is secretly harmful is known as a '____________ in the grass.'",
+        "options": ["frog", "snake", "worm"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "A 'snake in the grass' refers to a treacherous person who feigns friendship while secretly planning harm."
+    },
+    {
+        "question": "If you are trying to move through a crowded space by twisting and turning, you might '____________ your way through.'",
+        "options": ["dog", "cat", "snake"],
+        "type": "animal_idiom",
+        "answer": 3,
+        "explanation": "To 'snake your way through' means to move in a winding or twisting path, often to avoid obstacles."
+    },
+    {
+        "question": "If you need someone to be patient while you finish something, you might ask them to '____________ with me.'",
+        "options": ["bear", "lion", "tiger"],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "To 'bear with me' means to be patient with someone while they do something, especially when it takes time or effort."
+    },
+    {
+        "question": "A large, strong, and possibly intimidating man might be described as a 'Grizzly ____________ of a man.'",
+        "options": ["wolf", "bear", "lion"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "A 'grizzly bear of a man' describes a large, strong, and often rough or formidable man."
+    },
+    {
+        "question": "After a day of fasting, you might feel 'Hungry as a ____________.'",
+        "options": ["squirrel", "bear", "bird"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This idiom means to be extremely hungry."
+    },
+    {
+        "question": "Someone who is important or successful only within a small, limited group is a 'Big ____________ in a small ____________.'",
+        "options": [
+            "fish in a small pond",
+            "dog in a small kennel",
+            "bird in a small cage"
+        ],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "This describes a person who has achieved a high position or success in a small community or organization, but would not be as important in a larger one."
+    },
+    {
+        "question": "If something seems suspicious or odd, you might say it 'feels ____________.'",
+        "options": ["doggy", "catty", "fishy"],
+        "type": "animal_idiom",
+        "answer": 3,
+        "explanation": "'Fishy' means suspicious or not quite right."
+    },
+    {
+        "question": "When a place is extremely crowded, with people packed tightly together, they are 'Packed in like ____________.'",
+        "options": ["sardines", "anchovies", "tuna"],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "Sardines are small fish packed tightly in cans, so this idiom means to be very tightly packed or crowded."
+    },
+    {
+        "question": "The final burden or problem that causes a complete collapse or breakdown, even if it seems small, is 'The ____________ that broke the ____________'s back.'",
+        "options": [
+            "feather that broke the bird's wing",
+            "straw that broke the camel's back",
+            "leaf that broke the branch's stem"
+        ],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This refers to the last in a series of minor problems that causes a major breakdown or makes a situation unbearable."
+    },
+    {
+        "question": "If someone repeats what others say without understanding or critical thought, they '____________ something.'",
+        "options": ["monkey", "parrot", "echo"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "To 'parrot something' means to repeat exactly what someone else has said without understanding or thinking about it."
+    },
+    {
+        "question": "The last public performance or creative work of an artist, especially before retirement or death, is often called their '____________ song.'",
+        "options": ["duck", "swan", "nightingale"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "A 'swan song' is a final performance or effort, often implying a beautiful or poignant farewell."
+    },
+    {
+        "question": "If someone is very enthusiastic and hardworking, they are called an 'eager __________.'",
+        "options": ["beaver", "bee", "ant"],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "Beavers are known for their industrious nature, so an 'eager beaver' refers to someone who is extremely eager and hardworking."
+    },
+    {
+        "question": "To 'smell a rat' means to:",
+        "options": [
+            "notice a bad odor",
+            "suspect something is wrong",
+            "see a rodent"
+        ],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This idiom means to sense that something is not right or that someone is being dishonest."
+    },
+    {
+        "question": "If someone is a 'black sheep' in the family, they are:",
+        "options": [
+            "the youngest member",
+            "the most successful member",
+            "considered a disgrace or outcast"
+        ],
+        "type": "animal_idiom",
+        "answer": 3,
+        "explanation": "A 'black sheep' is someone who is different from the rest of the group and is often considered a disgrace."
+    },
+    {
+        "question": "To 'kill two birds with one stone' means to:",
+        "options": [
+            "harm animals",
+            "accomplish two tasks with one action",
+            "fail at two tasks"
+        ],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This idiom means to achieve two objectives with a single effort."
+    },
+    {
+        "question": "When it's 'raining cats and dogs,' it means:",
+        "options": [
+            "pets are falling from the sky",
+            "it's raining very heavily",
+            "animals are noisy"
+        ],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This phrase is used to describe a very heavy rainstorm."
+    },
+    {
+        "question": "A 'bull in a china shop' refers to someone who is:",
+        "options": [
+            "very careful",
+            "clumsy and likely to cause damage",
+            "a skilled negotiator"
+        ],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This idiom describes a person who is clumsy or tactless in a delicate situation."
+    },
+    {
+        "question": "To 'have butterflies in your stomach' means to:",
+        "options": ["feel hungry", "feel nervous", "feel sick"],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This idiom describes the fluttery feeling in the stomach when one is nervous or anxious."
+    },
+    {
+        "question": "If your voice is hoarse and you can't speak clearly, you might say, 'I have a ____________ in my throat.'",
+        "options": ["frog", "bird", "mouse"],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "To 'have a frog in your throat' means to have a hoarse or croaky voice due to phlegm or a cold."
+    },
+    {
+        "question": "What does 'a big fish in a small pond' refer to?",
+        "options": [
+            "A successful person in a competitive field",
+            "A person who acts important in a small group or limited setting",
+            "A fisherman with a large catch"
+        ],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This idiom describes someone who may seem impressive or powerful, but only because they are in a small or unimportant setting."
+    },
+    {
+        "question": "If something is described as 'fishy,' what does it mean?",
+        "options": [
+            "It smells like fish",
+            "It is suspicious or seems dishonest",
+            "It is wet or slippery"
+        ],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "The word 'fishy' is used informally to suggest that something seems suspicious or not quite right."
+    },
+    {
+        "question": "What does 'packed in like sardines' mean?",
+        "options": [
+            "People are swimming closely together",
+            "People are very tightly crowded in a small space",
+            "People are lying down to rest"
+        ],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "This idiom compares people in a crowded place to sardines tightly packed in a can."
+    },
+    {
+        "question": "What does 'the straw that broke the camel’s back' mean?",
+        "options": [
+            "The last minor burden that causes failure or collapse",
+            "A camel that can no longer walk",
+            "A situation that is very easy to fix"
+        ],
+        "type": "animal_idiom",
+        "answer": 1,
+        "explanation": "This expression refers to a small addition to an already heavy load that finally causes it to collapse — a metaphor for reaching a breaking point."
+    },
+    {
+        "question": "To 'parrot' someone means to:",
+        "options": [
+            "Fly from place to place",
+            "Repeat what someone says without understanding",
+            "Sing beautifully like a bird"
+        ],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "Like a parrot mimics human speech, this idiom means to repeat someone else's words mindlessly or without comprehension."
+    },
+    {
+        "question": "What is a 'swan song'?",
+        "options": [
+            "A loud cry for attention",
+            "A farewell performance or final act before retirement or death",
+            "A graceful dance performance"
+        ],
+        "type": "animal_idiom",
+        "answer": 2,
+        "explanation": "A 'swan song' refers to someone's final work or performance, especially before they retire or die, based on the myth that swans sing before they die."
+    },
+    {
+        "question": "If something is very easy to do, you might say it’s 'a piece of ____________.'",
+        "options": ["cake", "bread", "cheese"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "The idiom 'a piece of cake' means something is very easy or simple to accomplish, like eating a slice of cake."
+    },
+    {
+        "question": "When someone is in a difficult or problematic situation, they are 'in a ____________.'",
+        "options": ["soup", "pickle", "salad"],
+        "type": "food_idiom",
+        "answer": 2,
+        "explanation": "'In a pickle' refers to being in a tricky or problematic situation, derived from being preserved in a difficult-to-escape brine."
+    },
+    {
+        "question": "If you reveal a secret or sensitive information, you are said to 'spill the ____________.'",
+        "options": ["beans", "soup", "milk"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Spill the beans' means to reveal a secret, possibly from the idea of accidentally knocking over a container of beans."
+    },
+    {
+        "question": "If you’re trying to earn a living, you’re 'bringing home the ____________.'",
+        "options": ["bread", "bacon", "butter"],
+        "type": "food_idiom",
+        "answer": 2,
+        "explanation": "'Bring home the bacon' means to earn money for the household, referencing bacon as a valuable food item."
+    },
+    {
+        "question": "If something is the best or most desirable part, it’s 'the cream of the ____________.'",
+        "options": ["cake", "crop", "soup"],
+        "type": "food_idiom",
+        "answer": 2,
+        "explanation": "'The cream of the crop' refers to the best of a group, like the cream that rises to the top of milk."
+    },
+    {
+        "question": "If you have many tasks or responsibilities, you have 'a lot on your ____________.'",
+        "options": ["plate", "table", "kitchen"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'A lot on your plate' means being very busy, as if your plate is piled high with food."
+    },
+    {
+        "question": "If you take something with a bit of skepticism, you take it 'with a grain of ____________.'",
+        "options": ["sugar", "salt", "pepper"],
+        "type": "food_idiom",
+        "answer": 2,
+        "explanation": "'Take it with a grain of salt' means to not fully believe something, as a pinch of salt can alter a dish’s flavor."
+    },
+    {
+        "question": "If someone is very calm and composed, they are 'cool as a ____________.'",
+        "options": ["carrot", "cucumber", "cabbage"],
+        "type": "food_idiom",
+        "answer": 2,
+        "explanation": "'Cool as a cucumber' describes someone who remains calm, referencing the vegetable’s cool temperature."
+    },
+    {
+        "question": "If you flatter someone to gain favor, you’re 'buttering them ____________.'",
+        "options": ["up", "down", "over"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Butter someone up' means to flatter them, like spreading butter to make something more palatable."
+    },
+    {
+        "question": "If you’re in a good financial position, you’re 'in the ____________.'",
+        "options": ["sauce", "gravy", "soup"],
+        "type": "food_idiom",
+        "answer": 2,
+        "explanation": "'In the gravy' means being financially well-off, as gravy is associated with abundance."
+    },
+    {
+        "question": "If you’re very excited or eager, you’re 'full of ____________.'",
+        "options": ["beans", "rice", "pasta"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Full of beans' means being energetic or lively, possibly linked to beans as a source of energy."
+    },
+    {
+        "question": "If something is not to your liking, you might say it’s 'not my cup of ____________.'",
+        "options": ["tea", "coffee", "milk"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Not my cup of tea' means something isn’t to your taste or preference, like tea that doesn’t suit you."
+    },
+    {
+        "question": "If you’re trying to please everyone, you can’t 'have your cake and ____________ it too.'",
+        "options": ["eat", "bake", "frost"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Have your cake and eat it too' means you can’t have two desirable but mutually exclusive things."
+    },
+    {
+        "question": "If someone is very appealing or attractive, they’re 'the apple of my ____________.'",
+        "options": ["pie", "eye", "tree"],
+        "type": "food_idiom",
+        "answer": 2,
+        "explanation": "'The apple of my eye' refers to someone cherished, like a perfect apple."
+    },
+    {
+        "question": "If you compare two dissimilar things, you’re comparing 'apples and ____________.'",
+        "options": ["oranges", "bananas", "pears"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Apples and oranges' refers to comparing things that are fundamentally different."
+    },
+    {
+        "question": "If you’re in trouble, you’ve 'upset the apple ____________.'",
+        "options": ["cart", "pie", "tree"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Upset the apple cart' means to disrupt plans or cause trouble, like knocking over a cart of apples."
+    },
+    {
+        "question": "If something is of poor quality, you might call it 'a half-baked ____________.'",
+        "options": ["cookie", "idea", "loaf"],
+        "type": "food_idiom",
+        "answer": 2,
+        "explanation": "'A half-baked idea' refers to something poorly thought out, like dough that hasn’t been fully cooked."
+    },
+    {
+        "question": "If you’re the main provider for a family, you’re the ____________.",
+        "options": ["breadwinner", "cakebaker", "soupmaker"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Breadwinner' refers to the person who earns the primary income, as bread is a staple food."
+    },
+    {
+        "question": "If you're in trouble, you're 'in hot ____________.'",
+        "options": ["water", "soup", "oil"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'In hot water' means being in trouble, originally linked to being in a boiling or dangerous situation."
+    },
+    {
+        "question": "If you earn just enough to survive, you’re living 'hand to ____________.'",
+        "options": ["mouth", "plate", "spoon"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Hand to mouth' means living with barely enough to eat, as if food goes straight from hand to mouth."
+    },
+    {
+        "question": "If something is very cheap, it’s 'dirt ____________.'",
+        "options": ["cheap", "bread", "soup"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Dirt cheap' means extremely inexpensive, like the cost of dirt compared to food."
+    },
+    {
+        "question": "If you’re very hungry, you’re 'hungry as a ____________.'",
+        "options": ["bear", "wolf", "horse"],
+        "type": "food_idiom",
+        "answer": 2,
+        "explanation": "'Hungry as a horse' means extremely hungry, referencing a horse’s large appetite."
+    },
+    {
+        "question": "If you eat a lot quickly, you might 'wolf down' your ____________.",
+        "options": ["food", "soup", "bread"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Wolf down' means to eat quickly and greedily, like a hungry wolf."
+    },
+    {
+        "question": "If you exaggerate or lie, you might be said to 'cook the ____________.'",
+        "options": ["books", "recipe", "story"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Cook the books' means to falsify financial records, metaphorically applying cooking to manipulation."
+    },
+    {
+        "question": "If you’re extremely poor, you don’t have 'two pennies to rub ____________.'",
+        "options": ["together", "in bread", "in soup"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Two pennies to rub together' implies poverty, as pennies can’t even buy basic food like bread or soup."
+    },
+    {
+        "question": "If you’re acting foolishly, you’re 'as nutty as a ____________.'",
+        "options": ["peanut", "fruitcake", "walnut"],
+        "type": "food_idiom",
+        "answer": 2,
+        "explanation": "'Nutty as a fruitcake' means acting crazy or eccentric, referencing the nut-filled dessert."
+    },
+    {
+        "question": "If you’re in a comfortable situation, you’re 'in clover' or 'like a pig in ____________.'",
+        "options": ["mud", "gravy", "soup"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Like a pig in mud' means being very content, though mud isn’t food, it’s linked to pigs and eating."
+    },
+    {
+        "question": "If you’re taking a small portion of something large, you’re getting 'a slice of the ____________.'",
+        "options": ["pie", "cake", "loaf"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'A slice of the pie' means getting a share of something valuable, like a pie divided among people."
+    },
+    {
+        "question": "If someone is angry or in a bad mood, they might be said to have a 'chip on their ____________.'",
+        "options": ["shoulder", "plate", "cup"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Chip on your shoulder' means being resentful or looking for a fight, possibly referencing a literal chip (like potato chip) as a symbol of attitude."
+    },
+    {
+        "question": "If someone is very enthusiastic about something, they might be said to be 'eating it ____________.'",
+        "options": ["up", "down", "in"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Eat it up' means to eagerly accept or enjoy something, like a delicious meal."
+    },
+    {
+        "question": "If someone gets very little benefit, they get 'the crumbs from the ____________.'",
+        "options": ["loaf", "feast", "table"],
+        "type": "food_idiom",
+        "answer": 3,
+        "explanation": "'The crumbs from the table' means receiving the leftovers or very little benefit."
+    },
+    {
+        "question": "If someone is upset or annoyed, they may be told 'don’t cry over spilled ____________.'",
+        "options": ["milk", "soup", "wine"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Don’t cry over spilled milk' means don’t worry about things that have already happened and can’t be changed."
+    },
+    {
+        "question": "If someone is nervous, they may have 'butterflies in their ____________.'",
+        "options": ["belly", "mouth", "stomach"],
+        "type": "food_idiom",
+        "answer": 3,
+        "explanation": "'Butterflies in your stomach' means feeling nervous, especially before something important."
+    },
+    {
+        "question": "If you make something sound better than it is, you 'sugarcoat' the ____________.",
+        "options": ["truth", "cake", "bread"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Sugarcoat the truth' means to make something seem more pleasant than it is, like coating something bitter with sugar."
+    },
+    {
+        "question": "If you’re in a tough situation, you might be 'in a real ____________.'",
+        "options": ["jam", "soup", "salad"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'In a real jam' means being in a difficult situation, like being stuck in sticky jam."
+    },
+    {
+        "question": "If someone is very appealing, they might be described as 'sweet as ____________.'",
+        "options": ["honey", "sugar", "syrup"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Sweet as honey' describes someone or something very pleasant or charming, like the taste of honey."
+    },
+    {
+        "question": "If you take on too much responsibility, you’ve 'bitten off more than you can ____________.'",
+        "options": ["chew", "swallow", "taste"],
+        "type": "food_idiom",
+        "answer": 1,
+        "explanation": "'Bitten off more than you can chew' means taking on more than you can handle, like biting a piece of food too big to chew."
+    },
+    {
+        "question": "If you are very nervous just before a big event, you might have 'cold ____________.'",
+        "options": ["hands", "feet", "sweat"],
+        "type": "body_idiom",
+        "answer": 2,
+        "explanation": "'Cold feet' means to become nervous or hesitant, often before a significant event like a wedding."
+    },
+    {
+        "question": "If something is very expensive, it 'costs an arm and a ____________.'",
+        "options": ["leg", "head", "finger"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Cost an arm and a leg' describes something that is very expensive."
+    },
+    {
+        "question": "If you need to talk to someone about your problems or frustrations, you need to 'get something off your ____________.'",
+        "options": ["chest", "mind", "shoulders"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Get something off your chest' means to tell someone your problems or frustrations."
+    },
+    {
+        "question": "If you are listening intently, you are 'all ____________.'",
+        "options": ["eyes", "ears", "mouth"],
+        "type": "body_idiom",
+        "answer": 2,
+        "explanation": "'All ears' means to be listening very carefully and giving full attention."
+    },
+    {
+        "question": "If you tell someone to try and be happy despite feeling sad, you tell them to 'keep your chin ____________.'",
+        "options": ["up", "down", "out"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Keep your chin up' means to stay positive when facing difficulties."
+    },
+    {
+        "question": "If you are happy to see someone or something, you might say it's 'a sight for sore ____________.'",
+        "options": ["eyes", "hearts", "souls"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'A sight for sore eyes' is used to express happiness at seeing someone or something."
+    },
+    {
+        "question": "If you ignore someone, you 'give them the cold ____________.'",
+        "options": ["hand", "shoulder", "foot"],
+        "type": "body_idiom",
+        "answer": 2,
+        "explanation": "'Give someone the cold shoulder' means to ignore someone."
+    },
+    {
+        "question": "If you want to watch or take care of something or somebody, you 'keep an ____________ on' them.",
+        "options": ["eye", "ear", "hand"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Keep an eye on' means to watch or look after something or someone to prevent damage or trouble."
+    },
+    {
+        "question": "If you think you are better or more important than someone, you 'look down your ____________' at them.",
+        "options": ["nose", "eye", "chin"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Look down your nose' means to act like you are superior to someone else."
+    },
+    {
+        "question": "To wish someone good luck, especially in a performance, you might say 'break a ____________!'",
+        "options": ["leg", "arm", "neck"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Break a leg' is an idiom used to wish someone good luck."
+    },
+    {
+        "question": "If you cry a lot about something, you 'cry your ____________ out.'",
+        "options": ["eyes", "heart", "lungs"],
+        "type": "body_idiom",
+        "answer": 2,
+        "explanation": "'Cry your heart out' means to cry very hard about something."
+    },
+    {
+        "question": "If you do something without someone knowing, in an unfair way, you do it 'behind someone's ____________.'",
+        "options": ["back", "face", "head"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Behind someone's back' means doing something without the person knowing, in an unfair way."
+    },
+    {
+        "question": "If someone is criticizing you or telling you what to do constantly, you might tell them to 'get off my ____________.'",
+        "options": ["back", "case", "head"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Get off my back' means to tell someone to stop criticizing or telling you what to do."
+    },
+    {
+        "question": "If you have taken on something that you can't handle, you are 'in over your ____________.'",
+        "options": ["head", "neck", "mind"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'In over your head' means that you have taken on something that you cannot handle."
+    },
+    {
+        "question": "If you agree on something with someone, you 'see eye to ____________.'",
+        "options": ["eye", "face", "head"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'See eye to eye' means to agree fully with someone."
+    },
+    {
+        "question": "If you do something very slowly because you don't want to do it, you 'drag your ____________.'",
+        "options": ["feet", "hands", "legs"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Drag your feet' means to do something very slowly because you are reluctant."
+    },
+    {
+        "question": "If you say something without careful consideration, you say it 'off the top of my ____________.'",
+        "options": ["head", "tongue", "mind"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Off the top of my head' refers to information offered quickly, without research or careful thought."
+    },
+    {
+        "question": "If someone is distracted and daydreaming, they have their 'head in the ____________.'",
+        "options": ["clouds", "sky", "stars"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Head in the clouds' describes someone who is distracted and daydreaming."
+    },
+    {
+        "question": "To offer help or assistance to someone, you 'lend a ____________.'",
+        "options": ["hand", "shoulder", "foot"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Lend a hand' means to offer help or assistance."
+    },
+    {
+        "question": "To do something without a plan, you 'play it by ____________.'",
+        "options": ["ear", "heart", "nose"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Play it by ear' means to do something without a plan, reacting to circumstances as they arise."
+    },
+    {
+        "question": "A minor mistake in speaking is often called 'a slip of the ____________.'",
+        "options": ["tongue", "lip", "mouth"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'A slip of the tongue' is a minor mistake in speaking."
+    },
+    {
+        "question": "If you have a love for sweet things, you have a 'sweet ____________.'",
+        "options": ["tooth", "tongue", "mouth"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Sweet tooth' refers to a strong craving for sugary or sweet foods."
+    },
+    {
+        "question": "If you say something really inappropriate, you 'put your foot in your ____________.'",
+        "options": ["mouth", "hand", "shoe"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'To put your foot in your mouth' means to say something really inappropriate or embarrassing."
+    },
+    {
+        "question": "If you ignore something or pretend you don't see it, you 'turn a blind ____________' to it.",
+        "options": ["eye", "ear", "face"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Turn a blind eye to something' means to ignore it or pretend not to notice it."
+    },
+    {
+        "question": "If your hair stood on end, it means you were really ____________ or freaked out.",
+        "options": ["scared", "happy", "angry"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Your hair stood on end' means you were really scared or freaked out."
+    },
+    {
+        "question": "If you can't quite remember something, but it's close, it's 'on the tip of my ____________.'",
+        "options": ["tongue", "mind", "brain"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'On the tip of my tongue' means you are almost able to remember or express something."
+    },
+    {
+        "question": "To talk with someone to find out information from them, you 'pick someone's ____________.'",
+        "options": ["brain", "mind", "head"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'To pick someone's brain' means to talk with someone to find out information from them."
+    },
+    {
+        "question": "To take a risk, you 'stick your ____________ out.'",
+        "options": ["neck", "chin", "foot"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Stick your neck out' means to take a risk."
+    },
+    {
+        "question": "If something is a relief after a period of worrying, it's 'a weight off your ____________.'",
+        "options": ["shoulders", "chest", "mind"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'A weight off your shoulders' means a relief after a period of worrying about something or dealing with something difficult."
+    },
+    {
+        "question": "If you are prevented from doing something because you don't have the power or authority, your 'hands are ____________.'",
+        "options": ["tied", "full", "empty"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Hands are tied' means you are prevented from doing something because you don't have the power or authority."
+    },
+    {
+        "question": "If someone irritates you or makes your life difficult, they are a 'pain in the ____________.'",
+        "options": ["neck", "head", "back"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Pain in the neck' describes someone or something that irritates you or makes life difficult."
+    },
+    {
+        "question": "If you are very angry about something, you are 'up in ____________.'",
+        "options": ["arms", "hands", "fists"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Up in arms' means to be very angry about something."
+    },
+    {
+        "question": "To pressure someone to do something, you 'twist someone's ____________.'",
+        "options": ["arm", "leg", "hand"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Twist someone's arm' means to pressure someone to do something."
+    },
+    {
+        "question": "To be very welcoming to someone, you 'welcome someone with open ____________.'",
+        "options": ["arms", "hands", "hearts"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Welcome someone with open arms' means to be very welcoming."
+    },
+    {
+        "question": "To keep your distance from someone, you 'keep them at arm's ____________.'",
+        "options": ["length", "reach", "end"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Keep someone at arm's length' means to maintain a distance from someone."
+    },
+    {
+        "question": "To socialize with important people, you 'rub ____________ with someone.'",
+        "options": ["elbows", "shoulders", "hands"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Rub elbows with someone' means to socialize with important people."
+    },
+    {
+        "question": "If something is out of control, it is 'out of ____________.'",
+        "options": ["hand", "control", "reach"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Out of hand' means out of control."
+    },
+    {
+        "question": "To blame someone, you 'point the ____________ at someone.'",
+        "options": ["finger", "hand", "thumb"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Point the finger at someone' means to blame someone."
+    },
+    {
+        "question": "If you were very scared or freaked out, you might say you were 'weak at the ____________.'",
+        "options": ["knees", "feet", "legs"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Weak at the knees' means to feel an emotion so strongly that it makes you feel unstable on your feet."
+    },
+    {
+        "question": "If you want to keep a secret, you can say 'my ____________ are sealed.'",
+        "options": ["lips", "mouth", "tongue"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'My lips are sealed' means that you are keeping a secret."
+    },
+    {
+        "question": "A gesture done to recognize or thank someone is a 'pat on the ____________.'",
+        "options": ["back", "shoulder", "head"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Pat on the back' means a gesture done to recognize or thank someone."
+    },
+    {
+        "question": "To joke or tease someone, you 'pull someone's ____________.'",
+        "options": ["leg", "arm", "finger"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Pull someone's leg' means to joke with or tease someone."
+    },
+    {
+        "question": "To know something very well, you 'know something like the back of my ____________.'",
+        "options": ["hand", "mind", "book"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'To know something like the back of my hand' means to know something, someone, or somewhere very well."
+    },
+    {
+        "question": "If someone betrays you, they might 'stab you in the ____________.'",
+        "options": ["chest", "back", "arm"],
+        "type": "body_idiom",
+        "answer": 2,
+        "explanation": "'Stab someone in the back' means to betray someone unexpectedly or deceitfully."
+    },
+    {
+        "question": "If you’re being very attentive, you might be 'on the edge of your ____________.'",
+        "options": ["seat", "feet", "toes"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'On the edge of your seat' means being very excited or nervous while watching or listening to something."
+    },
+    {
+        "question": "If you’re good at judging character or value, you have a good 'head on your ____________.'",
+        "options": ["neck", "shoulders", "back"],
+        "type": "body_idiom",
+        "answer": 2,
+        "explanation": "'A good head on your shoulders' means you are sensible and intelligent."
+    },
+    {
+        "question": "If someone is extremely annoying or bothering you, they are 'getting under your ____________.'",
+        "options": ["skin", "nails", "hair"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Get under your skin' means to really annoy or irritate someone."
+    },
+    {
+        "question": "If you barely escape a bad situation, you escape by 'the skin of your ____________.'",
+        "options": ["teeth", "nose", "fingernails"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'By the skin of your teeth' means to barely succeed or escape a situation."
+    },
+    {
+        "question": "If you’re under pressure and barely coping, you’re 'up to your ____________ in something.'",
+        "options": ["neck", "waist", "eyes"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Up to your neck' in something means being deeply involved or overwhelmed."
+    },
+    {
+        "question": "If you’re nervous or afraid, you might have 'butterflies in your ____________.'",
+        "options": ["stomach", "chest", "head"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Butterflies in your stomach' means to feel nervous or anxious."
+    },
+    {
+        "question": "If you don’t react or show emotion, you keep a 'straight ____________.'",
+        "options": ["face", "eye", "mouth"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Keep a straight face' means not to laugh or show emotion."
+    },
+    {
+        "question": "If you feel suspicious or unsure about something, you might 'raise an ____________.'",
+        "options": ["eyelid", "eyebrow", "eye"],
+        "type": "body_idiom",
+        "answer": 2,
+        "explanation": "'Raise an eyebrow' means to show doubt, surprise, or suspicion."
+    },
+    {
+        "question": "If someone is following very closely behind you, they are 'breathing down your ____________.'",
+        "options": ["neck", "shoulder", "back"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Breathing down your neck' means someone is watching you too closely, often creating pressure."
+    },
+    {
+        "question": "If someone is very close to you emotionally, you might say they are your right ____________.",
+        "options": ["hand", "arm", "foot"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Right hand' means a person who is very close and helpful to you."
+    },
+    {
+        "question": "If you are very busy and have a lot to do, you might say you are up to your ____________ in work.",
+        "options": ["ears", "eyes", "shoulders"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Up to your ears' means you are very busy or overwhelmed with something."
+    },
+    {
+        "question": "If someone is very brave, you might say they have a lot of ____________.",
+        "options": ["guts", "bones", "skin"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Have a lot of guts' means to be very brave."
+    },
+    {
+        "question": "If you are very happy, you might say you are walking on ____________.",
+        "options": ["air", "clouds", "legs"],
+        "type": "body_idiom",
+        "answer": 2,
+        "explanation": "'Walking on air' or 'walking on clouds' means to be extremely happy."
+    },
+    {
+        "question": "If someone is very thin, you might say they are skin and ____________.",
+        "options": ["bones", "muscle", "fat"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Skin and bones' means very thin."
+    },
+    {
+        "question": "If you are very honest and direct, you might be called a straight ____________.",
+        "options": ["shooter", "face", "head"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Straight shooter' means someone who is honest and direct."
+    },
+    {
+        "question": "If you are very nervous, you might say you have sweaty ____________.",
+        "options": ["palms", "feet", "knees"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Sweaty palms' means to be nervous."
+    },
+    {
+        "question": "If you are very tired, you might say you are dead on your ____________.",
+        "options": ["feet", "hands", "knees"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Dead on your feet' means to be extremely tired."
+    },
+    {
+        "question": "If someone is very eager to do something, you might say they are champing at the ____________.",
+        "options": ["bit", "mouth", "teeth"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Champing at the bit' means to be very eager or impatient to start."
+    },
+    {
+        "question": "If you are very surprised, you might say your jaw ____________.",
+        "options": ["dropped", "opened", "closed"],
+        "type": "body_idiom",
+        "answer": 1,
+        "explanation": "'Jaw dropped' means to be very surprised or shocked."
+    },
+    {
+        "question": "To be exactly right or to say something precisely correct is to 'hit the nail on the ____________.'",
+        "options": ["Head", "Target", "Mark"],
+        "type": "en_idiom",
+        "answer": 1,
+        "explanation": "'Hit the nail on the head' means to describe exactly what is causing a situation or problem, or to be perfectly correct."
+    },
+    {
+        "question": "If you are past the most difficult part of a bad situation, you are 'out of the ____________.'",
+        "options": ["Forest", "Trees", "Woods"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'Out of the woods' means: If you are “out of the woods” then you have gotten past the worst part of a bad situation."
+    },
+    {
+        "question": "If something is a very small amount compared to what is needed, it's 'a drop in the ____________.'",
+        "options": ["Bucket", "Ocean", "River"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'A drop in the ocean' means: A tiny amount compared with what is needed or expected."
+    },
+    {
+        "question": "If you avoid saying something directly, you 'beat around the ____________.'",
+        "options": ["Tree", "Bush", "Garden"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Beat around the bush' means: To not say something directly, usually because you don't want to upset someone or waste time."
+    },
+    {
+        "question": "A practical and sensible person is described as 'down to ____________.'",
+        "options": ["Ground", "Earth", "Land"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Down to Earth' means: A person who is humble, nice and an all-round good person; practical and sensible."
+    },
+    {
+        "question": "If something happens very rarely, it happens 'once in a blue ____________.'",
+        "options": ["Star", "Sky", "Moon"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'Once in a blue moon' means: Something that happens very rarely."
+    },
+    {
+        "question": "If you exaggerate a minor issue into a major problem, you 'make a mountain out of a ____________.'",
+        "options": ["Hill", "Stone", "Molehilla"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'Make a mountain out of a molehill' means: To make a small problem or issue into a much bigger one by worrying about it and panicking."
+    },
+    {
+        "question": "If you are pursuing the wrong course of action or blaming the wrong person, you are 'barking up the wrong ____________.'",
+        "options": ["Branch", "Tree", "Bush"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Barking up the wrong tree' means: To make a mistake by pursuing the wrong course of action or blaming the wrong person."
+    },
+    {
+        "question": "To get through a difficult or challenging period, you 'weather the ____________.'",
+        "options": ["Rain", "Storm", "Wind"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Weather the storm' means: To endure a difficult situation."
+    },
+    {
+        "question": "Something new and refreshing that brings positive change is 'a breath of fresh ____________.'",
+        "options": ["Wind", "Air", "Breeze"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'A breath of fresh air' means: Something that is new and refreshing; something or someone that brings positive change."
+    },
+    {
+        "question": "Someone or something that brings happiness to others is 'a ray of ____________.'",
+        "options": ["Light", "Sunshine", "Hope"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'A Ray of Sunshine' means: Something or someone that brings happiness to someone."
+    },
+    {
+        "question": "If you need to go to the toilet, you 'answer the call of ____________.'",
+        "options": ["Duty", "Nature", "Necessity"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Answer the call of nature' means: To go to the toilet."
+    },
+    {
+        "question": "If you are confused and not sure what to do, you are 'at ____________.'",
+        "options": ["Sea", "Land", "Shore"],
+        "type": "nature_idiom",
+        "answer": 1,
+        "explanation": "'At sea' means: To be confused about something and not sure what to do."
+    },
+    {
+        "question": "If something is confusing or unclear, it's 'as clear as ____________.'",
+        "options": ["Water", "Glass", "Mud"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'Clear as mud' means: To be confusing or unclear."
+    },
+    {
+        "question": "If something happened a very long time ago, it happened 'many ____________ ago.'",
+        "options": ["Years", "Moons", "Days"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Many moons ago' means: A long time ago."
+    },
+    {
+        "question": "To offer reconciliation or end a conflict, you 'extend an ____________ branch.'",
+        "options": ["Oak", "Olive", "Willow"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Olive Branch' means: A symbol of peace; extending it means reconciling or ending a fight."
+    },
+    {
+        "question": "If you are extremely happy, you are 'on cloud ____________.'",
+        "options": ["Seven", "Eight", "Nine"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'On cloud nine' means: Feeling extremely happy or joyful."
+    },
+    {
+        "question": "A very shy person who avoids attention is called a 'shrinking ____________.'",
+        "options": ["Rose", "Lily", "Violet"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'Shrinking violet' means: Someone who is very shy and does not like a lot of attention."
+    },
+    {
+        "question": "If you are feeling unwell or sick, you are 'under the ____________.'",
+        "options": ["Sky", "Weather", "Clouds"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Under the weather' means: Feeling unwell or sick."
+    },
+    {
+        "question": "The proverb 'A rolling stone gathers no ____________' means someone who keeps moving avoids responsibilities.",
+        "options": ["Dust", "Moss", "Dirt"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'A rolling stone gathers no moss' means: A person who does not settle in one place will not accumulate commitments or responsibilities, or will avoid stagnation."
+    },
+    {
+        "question": "If problems or trouble are about to start, you might say 'a storm is ____________.'",
+        "options": ["Coming", "Brewing", "Forming"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'A storm is brewing' means: Problems or trouble are imminent."
+    },
+    {
+        "question": "Someone expressing an unpopular opinion that is largely ignored is 'a voice in the ____________.'",
+        "options": ["Desert", "Wilderness", "Crowd"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'A Voice in the wilderness' means: Someone who expresses an unpopular opinion or insight that is ignored."
+    },
+    {
+        "question": "Referring to the UK or USA from the other side of the Atlantic, you might say 'across the ____________.'",
+        "options": ["Lake", "Pond", "Sea"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Across the Pond' means: On the other side of the Atlantic Ocean (referring to the UK or USA)."
+    },
+    {
+        "question": "To accept situations as they come and adapt without resistance is to 'go with the ____________.'",
+        "options": ["Tide", "Flow", "Current"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Go with the flow' means: To relax and go along with whatever is happening."
+    },
+    {
+        "question": "If you are in a difficult or troublesome situation, you are 'in deep ____________.'",
+        "options": ["Sea", "Water", "Trouble"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'In deep water' means: To be in some sort of trouble or a difficult situation."
+    },
+    {
+        "question": "A small, visible part of a much larger problem is 'the tip of the ____________.'",
+        "options": ["Mountain", "Glacier", "Iceberg"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'The tip of the iceberg' means: You can say something is the tip of the iceberg when it's just a small part of something much bigger."
+    },
+    {
+        "question": "If someone is suspected of having done something wrong, they are 'under a ____________.'",
+        "options": ["Shadow", "Cloud", "Veil"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Under a cloud' means: To be suspected of having done something wrong."
+    },
+    {
+        "question": "A subject or area that has never been explored or done before is 'virgin ____________.'",
+        "options": ["Land", "Territory", "Ground"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Virgin territory' means: Something that has never been explored before or never been done before."
+    },
+    {
+        "question": "If you are feeling refreshed and energetic, you are 'as fresh as a ____________.'",
+        "options": ["Rose", "Lily", "Daisy"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'As fresh as a daisy' means: Healthy, energetic, youthful; feeling refreshed and energetic."
+    },
+    {
+        "question": "The belief that other people's situations are always better is expressed as 'the grass is always greener on the other ____________.'",
+        "options": ["Field", "Side", "Hill"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'The grass is always greener on the other side' means: Other people's situations always seem superior to one's own."
+    },
+    {
+        "question": "To stop a problem when it's still small before it gets worse, you 'nip it in the ____________.'",
+        "options": ["Leaf", "Bud", "Root"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Nip something in the bud' means: To put an end to something before it has the chance to grow out of hand and into a problem."
+    },
+    {
+        "question": "To do something regardless of the circumstances, you do it 'come rain or ____________.'",
+        "options": ["Wind", "Storm", "Shine"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'Come rain or shine' means: No matter what happens or what the weather is like; regardless of the circumstances."
+    },
+    {
+        "question": "The saying 'Every cloud has a ____________ lining' means there's always a positive side to a bad situation.",
+        "options": ["Golden", "Silver", "Bright"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Every cloud has a silver lining' means: There is something positive in every negative situation."
+    },
+    {
+        "question": "To take advantage of an opportunity while it exists, you 'make hay while the sun ____________.'",
+        "options": ["Sets", "Shines", "Rises"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Make hay while the sun shines' means: To take advantage of a good opportunity while it lasts."
+    },
+    {
+        "question": "A period of unusual quiet before a period of trouble or excitement is 'the calm before the ____________.'",
+        "options": ["Wind", "Rain", "Storm"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'Calm before the storm' means: A brief moment of peace or quiet before a busy or difficult period arrives."
+    },
+    {
+        "question": "If you are past the most difficult part of a bad situation, you are 'out of the ____________.'",
+        "options": ["Forest", "Trees", "Woods"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'Out of the woods' means: If you are “out of the woods” then you have gotten past the worst part of a bad situation."
+    },
+    {
+        "question": "If something is a very small amount compared to what is needed, it's 'a drop in the ____________.'",
+        "options": ["Bucket", "Ocean", "River"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'A drop in the ocean' means: A tiny amount compared with what is needed or expected."
+    },
+    {
+        "question": "If you avoid saying something directly, you 'beat around the ____________.'",
+        "options": ["Tree", "Bush", "Garden"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Beat around the bush' means: To not say something directly, usually because you don't want to upset someone or waste time."
+    },
+    {
+        "question": "A practical and sensible person is described as 'down to ____________.'",
+        "options": ["Ground", "Earth", "Land"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Down to Earth' means: A person who is humble, nice and an all-round good person; practical and sensible."
+    },
+    {
+        "question": "If something happens very rarely, it happens 'once in a blue ____________.'",
+        "options": ["Star", "Sky", "Moon"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'Once in a blue moon' means: Something that happens very rarely."
+    },
+    {
+        "question": "If you exaggerate a minor issue into a major problem, you 'make a mountain out of a ____________.'",
+        "options": ["Hill", "Stone", "Molehill"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'Make a mountain out of a molehill' means: To make a small problem or issue into a much bigger one by worrying about it and panicking."
+    },
+    {
+        "question": "If you are pursuing the wrong course of action or blaming the wrong person, you are 'barking up the wrong ____________.'",
+        "options": ["Branch", "Tree", "Bush"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Barking up the wrong tree' means: To make a mistake by pursuing the wrong course of action or blaming the wrong person."
+    },
+    {
+        "question": "To get through a difficult or challenging period, you 'weather the ____________.'",
+        "options": ["Rain", "Storm", "Wind"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Weather the storm' means: To endure a difficult situation."
+    },
+    {
+        "question": "Something new and refreshing that brings positive change is 'a breath of fresh ____________.'",
+        "options": ["Wind", "Air", "Breeze"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'A breath of fresh air' means: Something that is new and refreshing; something or someone that brings positive change."
+    },
+    {
+        "question": "Someone or something that brings happiness to others is 'a ray of ____________.'",
+        "options": ["Light", "Sunshine", "Hope"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'A Ray of Sunshine' means: Something or someone that brings happiness to someone."
+    },
+    {
+        "question": "If you need to go to the toilet, you 'answer the call of ____________.'",
+        "options": ["Duty", "Nature", "Necessity"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Answer the call of nature' means: To go to the toilet."
+    },
+    {
+        "question": "If you are confused and not sure what to do, you are 'at ____________.'",
+        "options": ["Sea", "Land", "Shore"],
+        "type": "nature_idiom",
+        "answer": 1,
+        "explanation": "'At sea' means: To be confused about something and not sure what to do."
+    },
+    {
+        "question": "If something is confusing or unclear, it's 'as clear as ____________.'",
+        "options": ["Water", "Glass", "Mud"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'Clear as mud' means: To be confusing or unclear."
+    },
+    {
+        "question": "If something happened a very long time ago, it happened 'many ____________ ago.'",
+        "options": ["Years", "Moons", "Days"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Many moons ago' means: A long time ago."
+    },
+    {
+        "question": "To offer reconciliation or end a conflict, you 'extend an ____________ branch.'",
+        "options": ["Oak", "Olive", "Willow"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Olive Branch' means: A symbol of peace; extending it means reconciling or ending a fight."
+    },
+    {
+        "question": "If you are extremely happy, you are 'on cloud ____________.'",
+        "options": ["Seven", "Eight", "Nine"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'On cloud nine' means: Feeling extremely happy or joyful."
+    },
+    {
+        "question": "A very shy person who avoids attention is called a 'shrinking ____________.'",
+        "options": ["Rose", "Lily", "Violet"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'Shrinking violet' means: Someone who is very shy and does not like a lot of attention."
+    },
+    {
+        "question": "If you are feeling unwell or sick, you are 'under the ____________.'",
+        "options": ["Sky", "Weather", "Clouds"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Under the weather' means: Feeling unwell or sick."
+    },
+    {
+        "question": "The proverb 'A rolling stone gathers no ____________' means someone who keeps moving avoids responsibilities.",
+        "options": ["Dust", "Moss", "Dirt"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'A rolling stone gathers no moss' means: A person who does not settle in one place will not accumulate commitments or responsibilities, or will avoid stagnation."
+    },
+    {
+        "question": "If problems or trouble are about to start, you might say 'a storm is ____________.'",
+        "options": ["Coming", "Brewing", "Forming"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'A storm is brewing' means: Problems or trouble are imminent."
+    },
+    {
+        "question": "Someone expressing an unpopular opinion that is largely ignored is 'a voice in the ____________.'",
+        "options": ["Desert", "Wilderness", "Crowd"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'A Voice in the wilderness' means: Someone who expresses an unpopular opinion or insight that is ignored."
+    },
+    {
+        "question": "Referring to the UK or USA from the other side of the Atlantic, you might say 'across the ____________.'",
+        "options": ["Lake", "Pond", "Sea"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Across the Pond' means: On the other side of the Atlantic Ocean (referring to the UK or USA)."
+    },
+    {
+        "question": "To accept situations as they come and adapt without resistance is to 'go with the ____________.'",
+        "options": ["Tide", "Flow", "Current"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Go with the flow' means: To relax and go along with whatever is happening."
+    },
+    {
+        "question": "If you are in a difficult or troublesome situation, you are 'in deep ____________.'",
+        "options": ["Sea", "Water", "Trouble"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'In deep water' means: To be in some sort of trouble or a difficult situation."
+    },
+    {
+        "question": "A small, visible part of a much larger problem is 'the tip of the ____________.'",
+        "options": ["Mountain", "Glacier", "Iceberg"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'The tip of the iceberg' means: You can say something is the tip of the iceberg when it's just a small part of something much bigger."
+    },
+    {
+        "question": "If someone is suspected of having done something wrong, they are 'under a ____________.'",
+        "options": ["Shadow", "Cloud", "Veil"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Under a cloud' means: To be suspected of having done something wrong."
+    },
+    {
+        "question": "A subject or area that has never been explored or done before is 'virgin ____________.'",
+        "options": ["Land", "Territory", "Ground"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Virgin territory' means: Something that has never been explored before or never been done before."
+    },
+    {
+        "question": "If you are feeling refreshed and energetic, you are 'as fresh as a ____________.'",
+        "options": ["Rose", "Lily", "Daisy"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'As fresh as a daisy' means: Healthy, energetic, youthful; feeling refreshed and energetic."
+    },
+    {
+        "question": "The belief that other people's situations are always better is expressed as 'the grass is always greener on the other ____________.'",
+        "options": ["Field", "Side", "Hill"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'The grass is always greener on the other side' means: Other people's situations always seem superior to one's own."
+    },
+    {
+        "question": "To stop a problem when it's still small before it gets worse, you 'nip it in the ____________.'",
+        "options": ["Leaf", "Bud", "Root"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Nip something in the bud' means: To put an end to something before it has the chance to grow out of hand and into a problem."
+    },
+    {
+        "question": "To do something regardless of the circumstances, you do it 'come rain or ____________.'",
+        "options": ["Wind", "Storm", "Shine"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'Come rain or shine' means: No matter what happens or what the weather is like; regardless of the circumstances."
+    },
+    {
+        "question": "The saying 'Every cloud has a ____________ lining' means there's always a positive side to a bad situation.",
+        "options": ["Golden", "Silver", "Bright"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Every cloud has a silver lining' means: There is something positive in every negative situation."
+    },
+    {
+        "question": "Someone good at gardening is said to have a 'green ____________.'",
+        "options": ["Finger", "Hand", "Thumb"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'Green thumb' means: To have a natural talent for gardening or growing plants."
+    },
+    {
+        "question": "To take advantage of an opportunity while it exists, you 'make hay while the sun ____________.'",
+        "options": ["Sets", "Shines", "Rises"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'Make hay while the sun shines' means: To take advantage of a good opportunity while it lasts."
+    },
+    {
+        "question": "A period of unusual quiet before a period of trouble or excitement is 'the calm before the ____________.'",
+        "options": ["Wind", "Rain", "Storm"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'Calm before the storm' means: A brief moment of peace or quiet before a busy or difficult period arrives."
+    },
+    {
+        "question": "If you have too much work to handle, you are 'to be snowed ____________.'",
+        "options": ["over", "under", "with"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'To be snowed under' means to have so much work or so many things to deal with that you are unable to cope."
+    },
+    {
+        "question": "When you are going to go to bed, you are going 'to hit the ____________.'",
+        "options": ["sheets", "pillows", "hay/sack"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'To hit the hay/sack' means to go to bed or go to sleep. 'Hay' is a natural element (dried grass)."
+    },
+    {
+        "question": "If you are in the same difficult situation as someone else, you are 'to be in the same ____________.'",
+        "options": ["car", "boat", "house"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'To be in the same boat' means to be in the same difficult situation as someone else. A 'boat' is an element connected to the natural environment (water)."
+    },
+    {
+        "question": "If you take a risk, you 'go out on a ____________.'",
+        "options": ["branch", "limb", "tree"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'To go out on a limb' means to put oneself in a risky or vulnerable position. It implies climbing out on a tree branch."
+    },
+    {
+        "question": "If you imitate or follow someone's example, you 'take a ____________ out of someone’s book.'",
+        "options": ["page", "chapter", "leaf"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'To take a leaf out of someone’s book' means to imitate someone's behavior or copy their methods. A 'leaf' is a natural element."
+    },
+    {
+        "question": "If you are trapped at home because of heavy snow, you are 'to be snowed ____________.'",
+        "options": ["up", "down", "in"],
+        "type": "nature_idiom",
+        "answer": 3,
+        "explanation": "'To be snowed in' means to be confined indoors by heavy snow."
+    },
+    {
+        "question": "If you are in a difficult or embarrassing situation, you are 'to be in ____________ water.'",
+        "options": ["cold", "hot", "deep"],
+        "type": "nature_idiom",
+        "answer": 2,
+        "explanation": "'To be in hot water' means to be in trouble or in a difficult situation. While 'hot water' itself isn't a natural landscape feature, it relates to the state of water, a natural element."
+    },
+    {
+        "question": "In a challenging situation, to be 'elbows up' means you are ready to ____________.",
+        "options": ["Give up", "Fight or defend yourself", "Relax"],
+        "type": "sports_idiom",
+        "answer": 2,
+        "explanation": "'Elbows up' is a hockey-derived idiom meaning to be ready to fight or defend oneself, especially when facing a challenge or aggression."
+    },
+    {
+        "question": "If you gain an early advantage or head start in a competition, you 'get a ____________ start.'",
+        "options": ["Running", "Jumping", "Flying"],
+        "type": "sports_idiom",
+        "answer": 2,
+        "explanation": "'Get a jumping start' means to gain an early advantage or head start in a competition or endeavor."
+    },
+    {
+        "question": "If something is easily achieved or won, it's 'a ____________ in the park.'",
+        "options": ["Walk", "Run", "Stroll"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'A walk in the park' means something that is very easy to do or achieve."
+    },
+    {
+        "question": "To start a project or activity with great enthusiasm and energy is to 'hit the ground ____________.'",
+        "options": ["Running", "Sprinting", "Leaping"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Hit the ground running' means to start a new activity quickly and effectively, without needing a period of adjustment."
+    },
+    {
+        "question": "If you are very successful and in a dominant position, you are 'on a ____________.'",
+        "options": ["Roll", "Streak", "Wave"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'On a roll' means experiencing a period of continuous success or good luck."
+    },
+    {
+        "question": "To succeed easily and without much effort, you 'sail ____________ it.'",
+        "options": ["Through", "Over", "Past"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Sail through' means to do something very easily and quickly."
+    },
+    {
+        "question": "If you do something with great force or enthusiasm, you 'go full ____________.'",
+        "options": ["Throttle", "Speed", "Power"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Go full throttle' means to do something with maximum energy, speed, or effort."
+    },
+    {
+        "question": "To acknowledge a mistake or accept defeat is to 'throw in the ____________.'",
+        "options": ["Towel", "Sponge", "Gloves"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Throw in the towel' means to give up or admit defeat (originally from boxing)."
+    },
+    {
+        "question": "If you are prepared for a challenging situation, you are 'up to the ____________.'",
+        "options": ["Task", "Challenge", "Mark"],
+        "type": "sports_idiom",
+        "answer": 3,
+        "explanation": "'Up to the mark' means good enough or of an acceptable standard."
+    },
+    {
+        "question": "To avoid or postpone making a difficult decision is to 'punt the ____________ down the road.'",
+        "options": ["Ball", "Can", "Problem"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Punt the can down the road' means to postpone dealing with a problem or decision."
+    },
+    {
+        "question": "To be caught completely unaware or unprepared is to be 'caught ____________-footed.'",
+        "options": ["Flat", "Off", "Wrong"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Caught flat-footed' means to be caught unprepared or at a disadvantage."
+    },
+    {
+        "question": "To have a backup plan or an alternative strategy is to have 'another ____________ in the hole.'",
+        "options": ["Card", "Trick", "Ace"],
+        "type": "sports_idiom",
+        "answer": 2,
+        "explanation": "'An ace in the hole' means a hidden advantage or resource that can be used if needed (from card games, but widely used in sports context)."
+    },
+    {
+        "question": "To achieve a significant victory or success is to 'score a ____________ run.'",
+        "options": ["Home", "Grand", "Big"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Score a home run' or simply 'hit a home run' means to achieve great success (from baseball)."
+    },
+    {
+        "question": "To take a risk in order to achieve a goal is to 'go for ____________.'",
+        "options": ["Broke", "It", "Gold"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Go for broke' means to risk everything in an attempt to achieve something."
+    },
+    {
+        "question": "If you are 'on the ball', you are...",
+        "options": ["alert", "tired", "confused"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'On the ball' means being alert and quick to understand."
+    },
+    {
+        "question": "To 'drop the ball' means to...",
+        "options": ["make a mistake", "win", "ignore"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Drop the ball' means to make a mistake or fail to do something."
+    },
+    {
+        "question": "To 'call the shots' means to...",
+        "options": ["make decisions", "follow orders", "watch"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Call the shots' means to be in charge or make decisions."
+    },
+    {
+        "question": "To 'get the ball rolling' means to...",
+        "options": ["start something", "stop something", "delay something"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Get the ball rolling' means to start an activity or process."
+    },
+    {
+        "question": "To 'keep your eye on the ball' means to...",
+        "options": ["stay focused", "relax", "give up"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Keep your eye on the ball' means to stay focused on the goal."
+    },
+    {
+        "question": "To 'throw a curveball' means to...",
+        "options": ["surprise someone", "lose", "win"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Throw a curveball' means to surprise or confuse someone."
+    },
+    {
+        "question": "To 'level the playing field' means to...",
+        "options": ["make conditions fair", "cheat", "win easily"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Level the playing field' means to make conditions fair for everyone."
+    },
+    {
+        "question": "To 'drop the gloves' means to...",
+        "options": ["start a fight", "stop a fight", "ignore"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Drop the gloves' means to start a fight, especially in hockey."
+    },
+    {
+        "question": "To 'hit below the belt' means to...",
+        "options": [
+            "act unfairly",
+            "hit someone physically",
+            "play by the rules"
+        ],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Hit below the belt' means to do or say something that is unfair or cruel, referencing an illegal move in boxing."
+    },
+    {
+        "question": "If something comes 'out of left field', it is...",
+        "options": ["unexpected", "common", "planned"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Out of left field' means something happens unexpectedly or without warning, from baseball where a ball hit far out of the normal playing area can be surprising."
+    },
+    {
+        "question": "To 'win hands down' means to...",
+        "options": ["win easily", "win with difficulty", "lose intentionally"],
+        "type": "sports_idiom",
+        "answer": 1,
+        "explanation": "'Win hands down' means to win very easily and decisively, from horse racing where a jockey can relax their hold on the reins because victory is certain."
+    },
+    {
+        "question": "If someone is a person who is different from the rest of their family or group, often in a negative way, they are called the 'black ____________.'",
+        "options": ["sheep", "cat", "dog"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Black sheep' refers to a person who is considered a disgrace or embarrassment to a particular group or family."
+    },
+    {
+        "question": "If you find someone in the middle of doing something wrong, you 'catch them red-____________.'",
+        "options": ["handed", "faced", "eyed"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Catch red-handed' means to find someone in the act of doing something wrong."
+    },
+    {
+        "question": "If something happens suddenly and unexpectedly, it happens 'out of the ____________.'",
+        "options": ["blue", "green", "red"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Out of the blue' describes something that happens without warning or unexpectedly."
+    },
+    {
+        "question": "If you are feeling sad or depressed, you are 'feeling ____________.'",
+        "options": ["blue", "green", "yellow"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Feeling blue' means to feel sad or depressed."
+    },
+    {
+        "question": "If you give permission to start something, you 'give the green ____________.'",
+        "options": ["light", "card", "flag"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Give the green light' means to give permission to proceed with a project or plan."
+    },
+    {
+        "question": "If you give someone special treatment or a grand welcome, you 'roll out the red ____________.'",
+        "options": ["carpet", "flag", "tape"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Roll out the red carpet' means to give someone special treatment or a grand welcome."
+    },
+    {
+        "question": "A small lie that doesn't hurt another person is called a 'white ____________.'",
+        "options": ["lie", "flag", "wash"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'White lie' refers to a harmless or trivial lie, often told to avoid hurting someone's feelings."
+    },
+    {
+        "question": "If something happens extremely rarely, it happens 'once in a blue ____________.'",
+        "options": ["moon", "sky", "day"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Once in a blue moon' means something that happens very rarely."
+    },
+    {
+        "question": "If you have a talent for gardening and working with plants, you have a 'green ____________.'",
+        "options": ["thumb", "finger", "hand"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Green thumb' means: To have a natural talent for gardening or growing plants."
+    },
+    {
+        "question": "The saying 'the grass is always ____________ on the other side' means that the things we don't have seem better than the things we have.",
+        "options": ["greener", "yellow", "red"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'The grass is always greener on the other side' means that people often think other situations or places are better than their own."
+    },
+    {
+        "question": "If someone has bruises all over their body, they are 'black and ____________.'",
+        "options": ["blue", "white", "red"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Black and blue' describes someone who has bruises all over their body, usually from being hit or injured."
+    },
+    {
+        "question": "To go out and have a good time partying, you 'paint the town ____________.'",
+        "options": ["red", "blue", "pink"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Paint the town red' means to go out and have a wild or lively time, often celebrating."
+    },
+    {
+        "question": "If you are extremely jealous, you are 'green with ____________.'",
+        "options": ["envy", "hatred", "anger"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Green with envy' means to be very jealous or envious."
+    },
+    {
+        "question": "Complicated, inefficient bureaucracy that stops things from getting done is called 'red ____________.'",
+        "options": ["tape", "line", "flag"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Red tape' refers to excessive bureaucracy and official rules that cause delays."
+    },
+    {
+        "question": "If you are very happy or pleased, you are 'tickled ____________.'",
+        "options": ["pink", "blue", "gold"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Tickled pink' means to be very happy or pleased."
+    },
+    {
+        "question": "If a business is in debt or losing money, it is 'in the ____________.'",
+        "options": ["red", "black", "blue"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'In the red' means to be in debt or operating at a loss."
+    },
+    {
+        "question": "To become extremely angry, you 'see ____________.'",
+        "options": ["red", "black", "white"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'See red' means to become extremely angry."
+    },
+    {
+        "question": "If something is clearly defined or straightforward, it is 'black and ____________.'",
+        "options": ["white", "blue", "red"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Black and white' describes something that is clearly defined or straightforward, with no ambiguity."
+    },
+    {
+        "question": "A topic or situation that is not clearly one thing or the other, or ambiguous, is a 'grey ____________.'",
+        "options": ["area", "zone", "spot"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Grey area' refers to a situation that is not clearly defined or understood, ambiguous."
+    },
+    {
+        "question": "If a business is doing very well financially or has a good money situation, it is 'in the ____________.'",
+        "options": ["black", "red", "green"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'In the black' means doing very well financially or having a positive balance."
+    },
+    {
+        "question": "If someone's face turns dark red, usually from embarrassment or anger, they are 'beet ____________.'",
+        "options": ["red", "purple", "pink"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Beet red' describes a face that has turned a very dark red, often due to embarrassment or anger."
+    },
+    {
+        "question": "If you try really hard to convince someone, but usually unsuccessfully, you argue until you are 'blue in the ____________.'",
+        "options": ["face", "head", "mouth"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Blue in the face' means to expend a lot of effort arguing or trying to convince someone, typically without success."
+    },
+    {
+        "question": "An excellent or advantageous opportunity is called a 'golden ____________.'",
+        "options": ["opportunity", "chance", "moment"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Golden opportunity' refers to a very favorable chance or opportunity."
+    },
+    {
+        "question": "A positive aspect in a negative situation is called a 'silver ____________.'",
+        "options": ["lining", "coin", "medal"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Silver lining' refers to a positive aspect in a negative situation, suggesting that even difficult situations have a positive side."
+    },
+    {
+        "question": "Writing that is overly elaborate or ornate is called 'purple ____________.'",
+        "options": ["prose", "text", "words"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Purple prose' refers to writing that is overly elaborate or ornate, often considered flowery or pretentious."
+    },
+    {
+        "question": "If you receive something without having to work for it, you get it 'on a silver ____________.'",
+        "options": ["platter", "plate", "spoon"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'On a silver platter' means to receive something without having to work for it, implying it was given easily."
+    },
+    {
+        "question": "Someone who is cowardly or fearful is called 'yellow-____________.'",
+        "options": ["bellied", "faced", "hearted"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Yellow-bellied' means cowardly or fearful."
+    },
+    {
+        "question": "A notice of dismissal from employment is called a 'pink ____________.'",
+        "options": ["slip", "card", "note"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Pink slip' is a notice of dismissal from employment, meaning someone has been fired."
+    },
+    {
+        "question": "Informal recognition for a good deed or effort is called 'brownie ____________.'",
+        "options": ["points", "stars", "cookies"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Brownie points' are informal recognition or credit for doing something good or helpful."
+    },
+    {
+        "question": "If someone is innocent and pure, they are 'white as ____________.'",
+        "options": ["snow", "paper", "milk"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'White as snow' means to be innocent and pure."
+    },
+    {
+        "question": "If a person's face is very pale because they're shocked or scared, they are 'white as a ____________.'",
+        "options": ["ghost", "sheet", "wall"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'White as a ghost' describes a person's face being very pale due to shock or fear."
+    },
+    {
+        "question": "To show that you've lost and you give up, you 'wave a white ____________.'",
+        "options": ["flag", "banner", "hand"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Wave a white flag' means to surrender or give up, especially in a conflict."
+    },
+    {
+        "question": "Something that is very black is 'as black as ____________.'",
+        "options": ["coal", "night", "ink"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'As black as coal' means to be very black."
+    },
+    {
+        "question": "When the area around your eye looks very black because it has been hit, it's called a 'black ____________.'",
+        "options": ["eye", "mark", "spot"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Black eye' refers to a bruise around the eye, typically from an injury."
+    },
+    {
+        "question": "The illegal buying and selling of goods is called the 'black ____________.'",
+        "options": ["market", "exchange", "trade"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Black market' refers to the illegal buying and selling of goods or currencies."
+    },
+    {
+        "question": "A formal event at which men are required to wear a dinner jacket or tuxedo and a black bow tie is a 'black ____________ event.'",
+        "options": ["tie", "suit", "dress"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Black tie event' describes a formal occasion requiring specific attire."
+    },
+    {
+        "question": "If someone comes from a wealthy or royal family, they have 'blue ____________.'",
+        "options": ["blood", "money", "heritage"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Blue blood' refers to being of noble or aristocratic descent."
+    },
+    {
+        "question": "A sign that something is not right or a warning sign is a 'red ____________.'",
+        "options": ["flag", "light", "signal"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Red flag' means a warning sign or an indication that something is wrong."
+    },
+    {
+        "question": "If something is in high demand and everybody wants it, it is 'red ____________.'",
+        "options": ["hot", "popular", "selling"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Red hot' describes something that is in high demand, usually because it is new and exciting."
+    },
+    {
+        "question": "A day of great importance is a 'red ____________ day.'",
+        "options": ["letter", "calendar", "mark"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Red letter day' refers to a memorable, joyful, or important day."
+    },
+    {
+        "question": "If something is likely to make someone angry, it is 'like a red ____________ to a bull.'",
+        "options": ["rag", "cloth", "flag"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Like a red rag to a bull' means something that is certain to provoke anger or a strong negative reaction."
+    },
+    {
+        "question": "If someone is a good gardener, they have 'green ____________.'",
+        "options": ["fingers", "hands", "paws"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Green fingers' (or green thumb) means to be a good gardener."
+    },
+    {
+        "question": "An area of protected land surrounding a town or city is called a 'green-belt ____________.'",
+        "options": ["area", "zone", "land"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Green-belt area' refers to an area of protected land surrounding a town or city, where building is restricted."
+    },
+    {
+        "question": "The political ideology focused on environmental protection is called 'green ____________.'",
+        "options": ["politics", "party", "movement"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Green politics' refers to political ideologies and movements focused on environmental issues."
+    },
+    {
+        "question": "If someone is irritable, angry, or even depressed, they are in a 'black ____________.'",
+        "options": ["mood", "temper", "state"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Black mood' means to be irritable, angry, or depressed."
+    },
+    {
+        "question": "To lose consciousness, you 'black ____________.'",
+        "options": ["out", "down", "off"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Black out' means to lose consciousness, often temporarily."
+    },
+    {
+        "question": "If a person looks unwell or sick, they look 'blue around the ____________.'",
+        "options": ["gills", "ears", "eyes"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Blue around the gills' means to look unwell or sick, often with a pale or bluish complexion."
+    },
+    {
+        "question": "A company with a solid reputation for the quality of its products and the stability of its growth and earnings is a 'blue ____________ company.'",
+        "options": ["chip", "ribbon", "collar"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Blue chip company' refers to a company with a solid reputation for quality and financial stability."
+    },
+    {
+        "question": "Someone's favorite person who receives better treatment, especially from someone in authority, is called a 'blue-eyed ____________.'",
+        "options": ["boy", "child", "friend"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Blue-eyed boy' refers to someone's favorite person, who is often treated preferentially."
+    },
+    {
+        "question": "If someone shouts or complains very loudly as if something very serious has happened, they 'scream blue ____________.'",
+        "options": ["murder", "bloody", "hell"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Scream blue murder' means to shout or complain very loudly, as if something terrible has happened."
+    },
+    {
+        "question": "If you are feeling embarrassed or ashamed, you are 'red-____________.'",
+        "options": ["faced", "cheeked", "mouthed"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Red-faced' means feeling embarrassed or ashamed, often visibly so."
+    },
+    {
+        "question": "If someone is not feeling well or looking pale and unwell, they are 'off ____________.'",
+        "options": ["colour", "tone", "hue"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Off colour' means to be not feeling well or looking pale and unwell."
+    },
+    {
+        "question": "To achieve something with great success or to do something exceptionally well, you do it 'with flying ____________.'",
+        "options": ["colors", "banners", "flags"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'With flying colors' means to achieve something with great success or to do something exceptionally well."
+    },
+    {
+        "question": "When someone reveals their real character or personality, they show their 'true ____________.'",
+        "options": ["colors", "self", "nature"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'True colors' refers to someone revealing their real character or personality, often after hiding it."
+    },
+    {
+        "question": "Something that is expensive or costs a lot of money to run, but doesn't serve any useful purpose, is a 'white ____________.'",
+        "options": ["elephant", "house", "castle"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'White elephant' refers to something that is expensive or costly to maintain but has no practical use."
+    },
+    {
+        "question": "Something that draws attention away from an important topic is a 'red ____________.'",
+        "options": ["herring", "fish", "lobster"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Red herring' refers to something that draws attention away from the main issue or topic."
+    },
+    {
+        "question": "A term for the cinema or movie industry is 'the silver ____________.'",
+        "options": ["screen", "plate", "lining"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'The silver screen' is a term used to refer to the cinema or movie industry."
+    },
+    {
+        "question": "If someone is born into a rich family, they are 'born with a silver spoon in one's ____________.'",
+        "options": ["mouth", "hand", "pocket"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Born with a silver spoon in one's mouth' means to be born into a rich or privileged family."
+    },
+    {
+        "question": "If someone is tanned from the sun, they are 'brown as a ____________.'",
+        "options": ["berry", "nut", "loaf"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Brown as a berry' means to be deeply tanned from exposure to the sun."
+    },
+    {
+        "question": "Relating to manual or industrial work, typically requiring protective clothing, describes 'blue-____________' workers.",
+        "options": ["collar", "shirt", "hand"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'Blue-collar' refers to manual laborers or industrial workers."
+    },
+    {
+        "question": "Relating to office work or professional jobs, often implying a suit and tie, describes 'white-____________' workers.",
+        "options": ["collar", "shirt", "tie"],
+        "type": "color_idiom",
+        "answer": 1,
+        "explanation": "'White-collar' refers to professional, managerial, or administrative workers, typically working in an office."
+    },
+    {
+        "question": "If someone is feeling a bit unwell or sick, they are 'under the ____________.'",
+        "options": ["Weather", "Cloud", "Storm"],
+        "type": "weather_idiom",
+        "answer": 1,
+        "explanation": "'Under the weather' means feeling slightly ill or unwell."
+    },
+    {
+        "question": "When it's raining very heavily, you can say 'It's raining ____________ and dogs.'",
+        "options": ["Cats", "Hounds", "Pigs"],
+        "type": "weather_idiom",
+        "answer": 1,
+        "explanation": "'Raining cats and dogs' means it's raining extremely heavily."
+    },
+    {
+        "question": "If you do something regardless of the circumstances or difficulties, you do it 'come rain or ____________.'",
+        "options": ["Wind", "Shine", "Snow"],
+        "type": "weather_idiom",
+        "answer": 2,
+        "explanation": "'Come rain or shine' means no matter what happens or what the weather is like."
+    },
+    {
+        "question": "To save money or resources for future needs or emergencies is to 'save for a ____________ day.'",
+        "options": ["Cold", "Rainy", "Windy"],
+        "type": "weather_idiom",
+        "answer": 2,
+        "explanation": "'Save for a rainy day' means to save money for a time when it might be needed unexpectedly."
+    },
+    {
+        "question": "A situation where a small problem is exaggerated and causes a lot of unnecessary fuss is 'a storm in a ____________.'",
+        "options": ["Glass", "Teacup", "Bowl"],
+        "type": "weather_idiom",
+        "answer": 2,
+        "explanation": "'A storm in a teacup' (or 'a tempest in a teapot' in American English) means a lot of fuss about something unimportant."
+    },
+    {
+        "question": "To postpone an invitation or an offer for a later time is to 'take a rain ____________.'",
+        "options": ["Date", "Check", "Pause"],
+        "type": "weather_idiom",
+        "answer": 2,
+        "explanation": "'Take a rain check' means to politely decline an offer or invitation but express a willingness to accept it at a later time."
+    },
+    {
+        "question": "A period of peace and quiet before a period of intense activity or trouble is 'the calm before the ____________.'",
+        "options": ["Wind", "Rain", "Storm"],
+        "type": "weather_idiom",
+        "answer": 3,
+        "explanation": "'The calm before the storm' refers to a period of unusual quiet or inactivity before a period of great activity or trouble."
+    },
+    {
+        "question": "To overcome or successfully deal with a difficult period or crisis is to 'weather the ____________.'",
+        "options": ["Rain", "Wind", "Storm"],
+        "type": "weather_idiom",
+        "answer": 3,
+        "explanation": "'Weather the storm' means to successfully endure a difficult or dangerous period."
+    },
+    {
+        "question": "If you are extremely happy or in a state of euphoria, you are 'on cloud ____________.'",
+        "options": ["Four", "Seven", "Nine"],
+        "type": "weather_idiom",
+        "answer": 3,
+        "explanation": "'On cloud nine' means to be extremely happy."
+    },
+    {
+        "question": "To act recklessly or without worrying about the risks is to 'throw caution to the ____________.'",
+        "options": ["Rain", "Wind", "Air"],
+        "type": "weather_idiom",
+        "answer": 2,
+        "explanation": "'Throw caution to the wind' means to act in a careless or reckless way, ignoring potential risks."
+    },
+    {
+        "question": "When one bad thing happens, and then more bad things often follow, it's said 'it never rains but it ____________.'",
+        "options": ["Pours", "Drips", "Floods"],
+        "type": "weather_idiom",
+        "answer": 1,
+        "explanation": "'It never rains but it pours' means that when one bad thing happens, a lot of other bad things tend to happen at the same time."
+    },
+    {
+        "question": "To be completely well or healthy, especially after an illness, is to be 'as right as ____________.'",
+        "options": ["Day", "Rain", "New"],
+        "type": "weather_idiom",
+        "answer": 2,
+        "explanation": "'As right as rain' means to be perfectly healthy or fine."
+    },
+    {
+        "question": "If you appear very angry or upset, you have a 'face like ____________.'",
+        "options": ["Lightning", "Rain", "Thunder"],
+        "type": "weather_idiom",
+        "answer": 3,
+        "explanation": "'Face like thunder' means to look very angry."
+    },
+    {
+        "question": "To spoil someone's enjoyment or plans is to 'rain on someone's ____________.'",
+        "options": ["Parade", "Party", "Picnic"],
+        "type": "weather_idiom",
+        "answer": 1,
+        "explanation": "'Rain on someone's parade' means to spoil someone's plans or happiness."
+    },
+    {
+        "question": "To try to achieve something impossible or impractical is to 'chase ____________.'",
+        "options": ["Clouds", "Rainbows", "Storms"],
+        "type": "weather_idiom",
+        "answer": 2,
+        "explanation": "'Chase rainbows' means to pursue something that is impossible or unlikely to be achieved."
+    },
+    {
+        "question": "If you are completely overwhelmed with work or tasks, you are 'snowed ____________.'",
+        "options": ["Under", "Over", "In"],
+        "type": "weather_idiom",
+        "answer": 1,
+        "explanation": "'Snowed under' means to have too much work or too many things to deal with."
+    },
+
+    {
+        "question": "Someone who gives unwanted advice or tries to control a situation from the sidelines is a 'backseat ____________.'",
+        "options": ["Passenger", "Driver", "Advisor"],
+        "type": "transportation_idiom",
+        "answer": 2,
+        "explanation": "'Backseat driver' means a passenger who gives unwanted advice to the driver; metaphorically, someone who interferes or tries to control from a subordinate position."
+    },
+    {
+        "question": "To suddenly stop an activity or slow down progress means to 'hit the ____________.'",
+        "options": ["Accelerator", "Brakes", "Road"],
+        "type": "transportation_idiom",
+        "answer": 2,
+        "explanation": "'Hit the brakes' means to suddenly stop an action or slow down progress on something."
+    },
+    {
+        "question": "If someone is living or working at a very fast pace, often taking risks, they are 'in the fast ____________.'",
+        "options": ["Street", "Lane", "Road"],
+        "type": "transportation_idiom",
+        "answer": 2,
+        "explanation": "'In the fast lane' means living or behaving in a way that is exciting, often involving taking risks or spending a lot of money."
+    },
+    {
+        "question": "To assume responsibility or take control of a situation means to 'take the ____________.'",
+        "options": ["Seat", "Control", "Wheel"],
+        "type": "transportation_idiom",
+        "answer": 3,
+        "explanation": "'Take the wheel' means to take control or assume responsibility for a situation."
+    },
+    {
+        "question": "If something is out of control, disorganized, or behaving erratically, it's 'off the ____________.'",
+        "options": ["Tracks", "Rails", "Path"],
+        "type": "transportation_idiom",
+        "answer": 2,
+        "explanation": "'Off the rails' means out of control or behaving in an abnormal way, often referring to a person's behavior."
+    },
+    {
+        "question": "If something is heading in the correct direction or making good progress, it's 'on the right ____________.'",
+        "options": ["Path", "Track", "Course"],
+        "type": "transportation_idiom",
+        "answer": 2,
+        "explanation": "'On the right track' means to be doing something correctly or making progress toward a goal."
+    },
+    {
+        "question": "To irritate or annoy someone intensely is to 'drive someone up the ____________.'",
+        "options": ["Building", "Road", "Wall"],
+        "type": "transportation_idiom",
+        "answer": 3,
+        "explanation": "'Drive someone up the wall' means to make someone very angry or annoyed."
+    },
+    {
+        "question": "To lose energy, enthusiasm, or motivation to continue an activity is to 'run out of ____________.'",
+        "options": ["Power", "Fuel", "Steam"],
+        "type": "transportation_idiom",
+        "answer": 3,
+        "explanation": "'Run out of steam' means to lose energy or enthusiasm to continue doing something, like a steam engine losing power."
+    },
+    {
+        "question": "To act too soon or make a decision too quickly before it's appropriate is to 'jump the ____________.'",
+        "options": ["Start", "Line", "Gun"],
+        "type": "transportation_idiom",
+        "answer": 3,
+        "explanation": "'Jump the gun' means to do something too soon or too hastily, originating from starting a race before the starting pistol is fired."
+    },
+    {
+        "question": "To take a less important or less active role in a situation is to 'take a back ____________.'",
+        "options": ["Seat", "Position", "Stand"],
+        "type": "transportation_idiom",
+        "answer": 1,
+        "explanation": "'Take a back seat' means to take a less important or less active role in a situation or organization."
+    },
+    {
+        "question": "If you decide to leave or depart, you 'hit the ____________.'",
+        "options": ["Street", "Road", "Path"],
+        "type": "transportation_idiom",
+        "answer": 2,
+        "explanation": "'Hit the road' means to leave or depart, often to begin a journey."
+    },
+    {
+        "question": "If you are in control of a situation or making the decisions, you are 'in the ____________ seat.'",
+        "options": ["Front", "Driver's", "Control"],
+        "type": "transportation_idiom",
+        "answer": 2,
+        "explanation": "'In the driver's seat' means to be in a position of control or authority."
+    },
+    {
+        "question": "To lose an opportunity because you were too slow to act is to 'miss the ____________.'",
+        "options": ["Train", "Ship", "Boat"],
+        "type": "transportation_idiom",
+        "answer": 3,
+        "explanation": "'Miss the boat' means to lose an opportunity by not taking action quickly enough."
+    },
+    {
+        "question": "To proceed with maximum speed or effort, you go 'full steam ____________.'",
+        "options": ["Forward", "Ahead", "Fast"],
+        "type": "transportation_idiom",
+        "answer": 2,
+        "explanation": "'Full steam ahead' means to proceed with maximum speed or effort, originally referring to a steam engine operating at full power."
+    },
+    {
+        "question": "To waste time or effort on something unproductive, you 'spin one's ____________.'",
+        "options": ["Tires", "Wheels", "Engine"],
+        "type": "transportation_idiom",
+        "answer": 2,
+        "explanation": "'Spin one's wheels' means to expend a lot of effort without achieving anything, like a car stuck in mud or ice."
+    },
+    {
+        "question": "To lose energy, motivation, or enthusiasm to continue doing something is to 'run out of ____________.'",
+        "options": ["Fuel", "Power", "Gas"],
+        "type": "transportation_idiom",
+        "answer": 3,
+        "explanation": "'Run out of gas' means to lose energy, motivation, or enthusiasm, like a car running out of fuel."
+    },
+    {
+        "question": "To go as fast as possible or exert maximum effort is to put the 'pedal to the ____________.'",
+        "options": ["Floor", "Gas", "Metal"],
+        "type": "transportation_idiom",
+        "answer": 3,
+        "explanation": "'Pedal to the metal' means to go as fast as possible or use maximum effort, referring to pressing a car's accelerator pedal all the way down."
+    },
+    {
+        "question": "Nearing the end of a task, project, or journey is to be 'on the home ____________.'",
+        "options": ["Straight", "Finish", "Stretch"],
+        "type": "transportation_idiom",
+        "answer": 3,
+        "explanation": "'On the home stretch' means nearing the end of a task, race, or project, derived from the final part of a race track."
+    },
+    {
+        "question": "To avoid someone or something is to 'steer ____________ of them.'",
+        "options": ["Away", "Clear", "Off"],
+        "type": "transportation_idiom",
+        "answer": 2,
+        "explanation": "'Steer clear of' means to avoid someone or something, like steering a vehicle away from an obstacle."
+    },
+    {
+        "question": "To join a popular activity, trend, or cause is to 'jump on the ____________.'",
+        "options": ["Cart", "Wagon", "Bandwagon"],
+        "type": "transportation_idiom",
+        "answer": 3,
+        "explanation": "'Jump on the bandwagon' means to join a particular activity or cause that is popular or looks as if it will be successful, originating from political campaigns where supporters would jump onto a band's wagon."
+    },
+    {
+        "question": "To be completely independent and self-sufficient is to 'paddle your own ____________.'",
+        "options": ["Boat", "Canoe", "Kayak"],
+        "type": "transportation_idiom",
+        "answer": 2,
+        "explanation": "'Paddle your own canoe' means to be independent and self-reliant, managing your own affairs without help."
+    },
+    {
+        "question": "To cause problems or disturb a stable situation is to 'rock the ____________.'",
+        "options": ["Ship", "Boat", "Cradle"],
+        "type": "transportation_idiom",
+        "answer": 2,
+        "explanation": "'Rock the boat' means to say or do something that upsets an existing situation and causes problems."
+    },
+    {
+        "question": "If you make a situation worse, you’re 'adding fuel to the ____________.'",
+        "options": ["stove", "fire", "oven"],
+        "type": "other_idiom",
+        "answer": 2,
+        "explanation": "'Add fuel to the fire' means to worsen a conflict, like adding more fuel to a cooking fire."
+    },
+    {
+        "question": "If someone is easily fooled, they’re a 'soft ____________.'",
+        "options": ["egg", "touch", "cotton"],
+        "type": "other_idiom",
+        "answer": 2,
+        "explanation": "'Soft touch' means someone easily manipulated."
+    },
+    {
+        "question": "When you are forced to make a difficult decision, you are 'between a rock and a hard ____________.'",
+        "options": ["Place", "Spot", "Surface"],
+        "type": "other_idiom",
+        "answer": 1,
+        "explanation": "This idiom is actually 'between a rock and a hard place' which is not sports-related. A more fitting sports idiom for a difficult decision is 'caught between two stools' or 'on the horns of a dilemma.' However, 'between a rock and a hard place' is a common idiom meaning a difficult situation with no easy escape. If we were to adapt it to a sports context, 'spot' might be used loosely to imply a tight position in a game."
+    },
+    {
+        "question": "To take advantage of an opportunity when it arises is to 'strike while the ____________ is hot.'",
+        "options": ["Iron", "Moment", "Ball"],
+        "type": "other_idiom",
+        "answer": 1,
+        "explanation": "'Strike while the iron is hot' is a blacksmithing idiom meaning to take action at the most opportune time. While not strictly sports, it's about timing, which is crucial in sports. If we wanted a more direct sports idiom, 'seize the moment' or 'take the shot' would be more fitting."
+    },
+    {
+        "question": "To have a hidden advantage or secret weapon is to have an 'ace in the ____________.'",
+        "options": ["Sleeve", "Deck", "Hole"],
+        "type": "other_idiom",
+        "answer": 3,
+        "explanation": "'Ace in the hole' means a hidden advantage or resource that can be used if needed (from card games)."
+    },
+    {
+        "question": "To risk everything in an attempt to achieve something is to 'go for ____________.'",
+        "options": ["All", "Broke", "It"],
+        "type": "other_idiom",
+        "answer": 2,
+        "explanation": "'Go for broke' means to risk everything in an attempt to achieve something."
+    },
+    {
+        "question": "To make people who have just met feel more comfortable with each other is to 'break the ____________.'",
+        "options": ["Silence", "Ice", "Tension"],
+        "type": "other_idiom",
+        "answer": 2,
+        "explanation": "'Break the ice' means to initiate social interaction in a situation that is initially uncomfortable or formal, making people feel more relaxed."
+    },
+    {
+        "question": "To endure a difficult or unpleasant situation with courage is to 'bite the ____________.'",
+        "options": ["Tongue", "Bullet", "Dust"],
+        "type": "other_idiom",
+        "answer": 2,
+        "explanation": "'Bite the bullet' means to bravely endure a difficult or unpleasant situation."
+    },
+    {
+        "question": "A euphemistic way to say 'to die' is to 'kick the ____________.'",
+        "options": ["Bucket", "Can", "Pail"],
+        "type": "other_idiom",
+        "answer": 1,
+        "explanation": "'Kick the bucket' is an informal idiom meaning to die."
+    },
+    {
+        "question": "To accidentally reveal a secret is to 'let the cat out of the ____________.'",
+        "options": ["Bag", "Box", "Cage"],
+        "type": "other_idiom",
+        "answer": 1,
+        "explanation": "'Let the cat out of the bag' means to reveal a secret, usually by accident."
+    },
+    {
+        "question": "If something is very easy to do, it's 'a piece of ____________.'",
+        "options": ["Cake", "Pie", "Bread"],
+        "type": "other_idiom",
+        "answer": 1,
+        "explanation": "'Piece of cake' means something that is very easy to do."
+    },
+    {
+        "question": "If you are under pressure or facing intense scrutiny, you are 'under the ____________.'",
+        "options": ["Clock", "Gun", "Stress"],
+        "type": "other_idiom",
+        "answer": 2,
+        "explanation": "'Under the gun' means to be under intense pressure, often with a deadline or high stakes."
+    },
+    {
+        "question": "To take shortcuts or do something in the easiest or cheapest way, often sacrificing quality, is to 'cut ____________.'",
+        "options": ["Edges", "Corners", "Lines"],
+        "type": "other_idiom",
+        "answer": 2,
+        "explanation": "'Cut corners' means to do something in the quickest, cheapest, or easiest way, often by omitting details or proper procedures."
+    },
+    {
+        "question": "To go to bed or go to sleep is to 'hit the ____________.'",
+        "options": ["Bed", "Pillow", "Sack"],
+        "type": "other_idiom",
+        "answer": 3,
+        "explanation": "'Hit the sack' means to go to bed or go to sleep."
+    },
+    {
+        "question": "To act too soon or prematurely, often before all necessary preparations are made, is to 'jump the ____________.'",
+        "options": ["Start", "Mark", "Gun"],
+        "type": "other_idiom",
+        "answer": 3,
+        "explanation": "'Jump the gun' means to do something too soon or too hastily, originating from starting a race before the starting pistol is fired."
+    },
+    {
+        "question": "If you are unable to make a decision or are undecided about something, you are 'on the ____________.'",
+        "options": ["Edge", "Line", "Fence"],
+        "type": "other_idiom",
+        "answer": 3,
+        "explanation": "'On the fence' means to be undecided or neutral about a particular issue, unable to make a firm decision."
+    },
+    {
+        "question": "To not believe something completely, or to be skeptical, is to 'take it with a grain of ____________.'",
+        "options": ["Pepper", "Sugar", "Salt"],
+        "type": "other_idiom",
+        "answer": 3,
+        "explanation": "'Take it with a grain of salt' means to understand that something might not be completely accurate or true, and to be skeptical."
+    },
+    {
+        "question": "When it's someone else's turn to take action or make a decision, 'the ____________ is in your court.'",
+        "options": ["Ball", "Turn", "Move"],
+        "type": "other_idiom",
+        "answer": 1,
+        "explanation": "'The ball is in your court' means it is your turn to make a move or decision, originating from tennis."
+    },
+    {
+        "question": "To give up or admit defeat is to 'throw in the ____________.'",
+        "options": ["Sponge", "Towel", "Hat"],
+        "type": "other_idiom",
+        "answer": 2,
+        "explanation": "'Throw in the towel' means to give up or admit defeat (originally from boxing, when a corner person throws a towel into the ring to signal surrender)."
+    },
+    {
+        "question": "If something is done secretly or illicitly, it is done 'under the ____________.'",
+        "options": ["Cover", "Table", "Radar"],
+        "type": "other_idiom",
+        "answer": 2,
+        "explanation": "'Under the table' means done secretly, often implying something illicit or unofficial."
+    },
+    {
+        "question": "If a plan or decision is uncertain or unresolved, it is 'up in the ____________.'",
+        "options": ["Sky", "Air", "Clouds"],
+        "type": "other_idiom",
+        "answer": 2,
+        "explanation": "'Up in the air' means undecided or unresolved, with the outcome still uncertain."
+    }
+]

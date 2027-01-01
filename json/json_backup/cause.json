@@ -1,0 +1,181 @@
+{
+  "title": "cause",
+  "description": [
+    "명사: 원인, 이유, 대의명분 / 동사: ~을 야기하다, 초래하다, 일으키다",
+    "주로 부정적이거나 중대한 결과·사건의 근원적 원인을 설명할 때 쓰이며, 명사로는 추구할 만한 가치 있는 대의나 운동을 뜻하기도 합니다.",
+    "reason은 '이유·설명'에 초점을 맞추고, trigger는 '즉각적 방아쇠·촉발'에 가깝다면 cause는 '인과관계의 출발점'을 객관적으로 나타냅니다. 동사로는 'cause + 목적어 + to부정사' 구문이 매우 흔합니다.",
+    "The sudden storm caused widespread power outages across the city. (갑작스러운 폭풍이 도시 전역에 광범위한 정전을 일으켰다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "서버 장애의 원인 파악하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we know what caused the database crash this morning?",
+          "meaning": "오늘 아침 데이터베이스 장애의 원인이 뭔지 알아요?"
+        },
+        {
+          "speaker": "B",
+          "text": "A memory leak in the new deployment caused it to run out of resources.",
+          "meaning": "새 배포판의 메모리 누수 때문에 리소스가 고갈된 게 원인이었어요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "지연에 대한 사과와 설명",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm sorry for the inconvenience caused by the late train.",
+          "meaning": "열차 지연으로 불편을 끼쳐 드려 죄송합니다."
+        },
+        {
+          "speaker": "B",
+          "text": "No worries, it happens. What was the cause of the delay?",
+          "meaning": "괜찮아요, 그럴 수 있죠. 지연 원인이 뭐였나요?"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "환경 운동과 대의명분",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "She quit her corporate job to work full-time for a charitable cause.",
+          "meaning": "그녀는 자선 대의를 위해 전업으로 일하려고 기업 직장을 그만뒀어요."
+        },
+        {
+          "speaker": "B",
+          "text": "That takes real courage. Which cause is she supporting?",
+          "meaning": "정말 용기가 필요한 일이네요. 어떤 운동을 지지하고 있나요?"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "수면 부족의 영향 논의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Lack of sleep can cause serious concentration problems during exams.",
+          "meaning": "수면 부족은 시험 기간에 심각한 집중력 문제를 일으킬 수 있어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Agreed. I'm going to turn off my phone an hour earlier tonight.",
+          "meaning": "맞아요. 오늘 밤엔 한 시간 일찍 휴대폰을 꺼 두려고요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "법적·과학적 인과관계",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Correlation doesn't always prove cause and effect.",
+          "meaning": "상관관계가 항상 인과관계를 증명하는 것은 아니에요."
+        },
+        {
+          "speaker": "B",
+          "text": "Right, we need a controlled experiment to isolate the actual cause.",
+          "meaning": "맞아, 실제 원인을 분리하려면 통제된 실험이 필요해."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "오해가 커진 경위",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "That joke really caused a lot of tension in the meeting.",
+          "meaning": "그 농담이 회의에서 꽤 많은 긴장을 유발했어."
+        },
+        {
+          "speaker": "B",
+          "text": "I didn't mean to cause any offense—I'll apologize right away.",
+          "meaning": "기분을 상하게 할 의도는 없었어. 바로 사과할게."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "과도한 걱정 말기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The lab results look normal, so there's no cause for alarm.",
+          "meaning": "검사 결과가 정상이라 걱정할 이유가 없어요."
+        },
+        {
+          "speaker": "B",
+          "text": "What a relief. I was bracing for bad news.",
+          "meaning": "정말 다행이네요. 나쁜 소식이 올까 봐 마음 졸이고 있었어요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "제품 리콜 배경",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did they recall the toaster?",
+          "meaning": "왜 그 토스터기를 리콜했대?"
+        },
+        {
+          "speaker": "B",
+          "text": "A wiring defect could cause the unit to overheat.",
+          "meaning": "배선 결함 때문에 기기가 과열될 수 있대."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "팀 내 갈등 중재",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Unclear ownership is the root cause of most missed handoffs.",
+          "meaning": "불명확한 담당자가 대부분의 인수인계 누락의 근본 원인이에요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's assign a single DRI for every milestone from now on.",
+          "meaning": "앞으로는 모든 마일스톤마다 단일 담당자(DRI)를 지정하죠."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "기부 캠페인 참여 독려",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Would you like to donate to the clean water cause?",
+          "meaning": "깨끗한 물 지원 캠페인에 기부하실래요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, it's a worthy cause and the match doubles my impact.",
+          "meaning": "물론이죠, 가치 있는 일이고 매칭 기부라 효과도 두 배네요."
+        }
+      ]
+    }
+  ]
+}

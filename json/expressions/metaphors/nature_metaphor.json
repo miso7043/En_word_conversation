@@ -1,0 +1,170 @@
+[
+  {
+    "question": "Her temper is a ____________.",
+    "options": ["mountain", "volcano", "fire"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "A volcano is used to describe a temper that can erupt suddenly and violently."
+  },
+  {
+    "question": "There was a ____________ of faces in the crowd.",
+    "options": ["ocean", "sea", "river"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "A sea of faces describes a very large, dense crowd of people, likening it to the vastness of the sea."
+  },
+  {
+    "question": "The city is a ____________.",
+    "options": ["stone forest", "concrete jungle", "steel canyon"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "A concrete jungle likens a city to a wild, untamed place filled with buildings, implying it can be harsh or overwhelming."
+  },
+  {
+    "question": "Her ideas are a ____________.",
+    "options": ["wave of change", "breath of fresh air", "gust of wind"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "A breath of fresh air describes ideas that are new, refreshing, and invigorating."
+  },
+  {
+    "question": "His mind is a ____________, thriving with new thoughts.",
+    "options": ["field", "garden", "forest"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "Compares the mind to a garden, where ideas can grow and flourish."
+  },
+  {
+    "question": "Time is a ____________, always flowing forward.",
+    "options": ["stream", "river", "current"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "Compares time to a river, emphasizing its continuous, irreversible movement."
+  },
+  {
+    "question": "The news was a ____________ of emotion.",
+    "options": ["flood", "tidal wave", "storm"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "A tidal wave of emotion implies an overwhelming and sudden rush of feelings, likening it to a powerful ocean wave."
+  },
+  {
+    "question": "His words are ____________, planting inspiration.",
+    "options": ["ideas", "seeds", "thoughts"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "Compares words to seeds, suggesting they can grow and develop into something meaningful, like inspiration."
+  },
+  {
+    "question": "There was a ____________ of hope in the dark times.",
+    "options": ["beam", "ray", "light"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "A ray of hope suggests a small, bright sign of optimism in a difficult situation."
+  },
+  {
+    "question": "Her smile is ____________ on a cloudy day.",
+    "options": ["a warm light", "sunshine", "a bright moment"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "Her smile is likened to sunshine, implying it brings warmth, happiness, and brightness to an otherwise dull or sad situation."
+  },
+  {
+    "question": "His voice is ____________ in the silence.",
+    "options": ["a boom", "thunder", "a crack"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "Compares his voice to thunder, suggesting it is loud, powerful, and commands attention, especially in a quiet environment."
+  },
+  {
+    "question": "The argument was a ____________ brewing on the horizon.",
+    "options": ["conflict", "storm", "clash"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "Compares an argument to a brewing storm, implying that conflict is imminent and will likely be turbulent or intense."
+  },
+  {
+    "question": "His anger is a ____________, hard to contain.",
+    "options": ["blaze", "wildfire", "inferno"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "Likens anger to a wildfire, suggesting it spreads rapidly, is destructive, and difficult to control."
+  },
+  {
+    "question": "The ____________ of paperwork overwhelmed him.",
+    "options": ["pile", "mountain", "stack"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "Compares paperwork to a mountain, emphasizing its immense quantity and the feeling of being overwhelmed."
+  },
+  {
+    "question": "The rumor spread like ____________.",
+    "options": ["a disease", "wildfire", "a virus"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "Compares the spread of a rumor to wildfire, suggesting it is rapid, uncontrolled, and destructive."
+  },
+  {
+    "question": "His heart is an ____________, cold and distant.",
+    "options": ["rock", "iceberg", "stone"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "Compares a heart to an iceberg, implying emotional coldness, detachment, and possibly hidden depths."
+  },
+  {
+    "question": "Her hair is a ____________ of gold.",
+    "options": ["cascade", "waterfall", "stream"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "Likens hair to a waterfall, suggesting it is long, flowing, and possibly a golden color."
+  },
+  {
+    "question": "Her eyes are deep ____________, reflecting her soul.",
+    "options": ["pools", "lakes", "forest"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "Compares eyes to deep lakes, suggesting they are profound, serene, and reveal inner depths or emotions."
+  },
+  {
+    "question": "The idea ____________ in her mind.",
+    "options": ["grew", "blossomed", "developed"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "Compares the development of an idea to a flower blossoming, suggesting it unfolds beautifully and fully."
+  },
+  {
+    "question": "Their friendship is an ____________, strong and enduring.",
+    "options": ["elm", "oak tree", "willow"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "Compares friendship to an oak tree, emphasizing its strength, longevity, and deep roots."
+  },
+  {
+    "question": "The city lights are ____________ on earth.",
+    "options": ["gems", "stars", "sparkles"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "Compares city lights to stars, highlighting their numerous, sparkling appearance from a distance."
+  },
+  {
+    "question": "His patience is a ____________, steady and unmoving.",
+    "options": ["stone", "rock", "pillar"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "Compares patience to a rock, emphasizing its unwavering and stable nature."
+  },
+  {
+    "question": "Her tears are ____________ on a summer day.",
+    "options": ["showers", "rain", "drops"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "Compares tears to rain, suggesting they are abundant and perhaps cleansing, or unexpected on a pleasant day."
+  },
+  {
+    "question": "His determination is a ____________ cutting through stone.",
+    "options": ["force", "river", "current"],
+    "type": "nature_metaphor",
+    "answer": 2,
+    "explanation": "Compares determination to a river cutting through stone, emphasizing its persistent, powerful, and unstoppable nature."
+  }
+]

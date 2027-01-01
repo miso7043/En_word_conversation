@@ -1,0 +1,181 @@
+{
+  "title": "enclosure",
+  "description": [
+    "\"울타리를 친 공간, 우리\", \"(기기를 감싸는) 외함, 케이스\", \"동봉물\"이라는 뜻의 명사입니다.",
+    "동물원의 사육장, 전자 장비를 보호하는 박스, 편지에 함께 넣은 서류 등을 말할 때 씁니다.",
+    "동사형 enclose는 '둘러싸다, 동봉하다'라는 뜻이며, 발음은 '인클로저'에 가깝습니다.",
+    "예: \"The sensor needs a waterproof enclosure.\" (센서에는 방수 케이스가 필요해.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "동물원에서",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where are the pandas?",
+          "meaning": "판다는 어디 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Their enclosure is just past the gift shop.",
+          "meaning": "판다 우리는 기념품 가게를 지나면 바로 있어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "야외에 센서를 설치할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we put this circuit board outside?",
+          "meaning": "이 회로 기판을 밖에 둬도 될까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Only if it’s inside a waterproof enclosure.",
+          "meaning": "방수 케이스 안에 넣는다면 괜찮아."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "3D 프린터로 부품을 만들 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are you printing?",
+          "meaning": "뭘 출력하고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "An enclosure for my Raspberry Pi.",
+          "meaning": "라즈베리 파이를 넣을 케이스야."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "편지의 동봉 서류를 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the letter come with anything else?",
+          "meaning": "편지에 다른 것도 같이 왔어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, there were two enclosures: a map and a form.",
+          "meaning": "응, 동봉물이 두 개였어. 지도랑 신청서."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "반려동물 공간을 만들 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How do you keep your rabbits from running away?",
+          "meaning": "토끼가 도망 못 가게 어떻게 해?"
+        },
+        {
+          "speaker": "B",
+          "text": "I built a small enclosure in the backyard.",
+          "meaning": "뒷마당에 작은 울타리 공간을 만들었어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "서버 장비의 발열을 점검할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why does the device keep overheating?",
+          "meaning": "장치가 왜 자꾸 과열되지?"
+        },
+        {
+          "speaker": "B",
+          "text": "The enclosure doesn’t have enough ventilation.",
+          "meaning": "외함에 통풍이 충분하지 않아."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "동물 복지를 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think zoos treat animals well?",
+          "meaning": "동물원이 동물을 잘 대우한다고 생각해?"
+        },
+        {
+          "speaker": "B",
+          "text": "It depends. Some enclosures are far too small.",
+          "meaning": "곳에 따라 달라. 어떤 사육장은 너무 좁아."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "재활용 분리수거 공간을 안내할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where do we take out the recycling?",
+          "meaning": "재활용품은 어디에 버려요?"
+        },
+        {
+          "speaker": "B",
+          "text": "In the fenced enclosure behind the building.",
+          "meaning": "건물 뒤 울타리로 둘러싼 공간에 버리시면 돼요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "시끄러운 장비를 다룰 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "That pump is really loud.",
+          "meaning": "저 펌프 정말 시끄럽다."
+        },
+        {
+          "speaker": "B",
+          "text": "We could put a soundproof enclosure around it.",
+          "meaning": "방음 덮개함을 씌우면 될 거야."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "외장 하드를 재활용할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What can I do with this old laptop drive?",
+          "meaning": "이 오래된 노트북 드라이브로 뭘 할 수 있을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Put it in an enclosure and use it as external storage.",
+          "meaning": "외장 케이스에 넣어서 외장 저장장치로 써."
+        }
+      ]
+    }
+  ]
+}

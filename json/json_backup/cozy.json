@@ -1,0 +1,181 @@
+{
+  "title": "cozy",
+  "description": [
+    "[형용사] 1. 아늑한, 포근한, 따뜻한 2. (분위기·관계 등이) 편안한, 친밀한 3. (부정적 뉘앙스) 지나치게 밀착된, 유착된",
+    "작고 따뜻한 공간에서 느끼는 심리적·신체적 편안함과 포근함을 뜻합니다. 거실, 카페, 담요, 스웨터, 분위기 등에 자주 쓰이며, 미국식 철자는 cozy, 영국식 철자는 cosy입니다.",
+    "'comfortable'은 의자나 신발처럼 신체적 편안함에 초점이 맞춰진 반면, 'cozy'는 따뜻함·친밀함·정서적 아늑함까지 포함합니다. 'cozy up to someone'은 (~에게 아부하다, 친해지려 하다)라는 숙어로도 쓰입니다.",
+    "This café has such a cozy atmosphere on rainy days. (이 카페는 비 오는 날에 정말 아늑한 분위기를 자아냅니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "아늑한 카페 분위기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I love this little coffee shop you found.",
+          "meaning": "네가 찾은 이 작은 커피숍 정말 마음에 들어."
+        },
+        {
+          "speaker": "B",
+          "text": "Right? The warm lighting makes it feel so cozy.",
+          "meaning": "그렇지? 따뜻한 조명 덕분에 정말 아늑한 느낌이 들어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "비 오는 날 집에서 쉬기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you going out tonight?",
+          "meaning": "오늘 밤에 나갈 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I'm just staying cozy at home with a blanket and a movie.",
+          "meaning": "아니, 그냥 집에서 담요 덮고 영화 보면서 포근하게 쉴 거야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "작지만 아늑한 집 묘사",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How's your new apartment?",
+          "meaning": "새 아파트는 어때?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's pretty small, but it's super cozy.",
+          "meaning": "꽤 작긴 한데, 엄청 아늑해."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "포근한 겨울 스웨터",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "That sweater looks really cozy.",
+          "meaning": "그 스웨터 정말 포근해 보인다."
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks! I bought it on sale last winter and wear it all the time.",
+          "meaning": "고마워! 지난 겨울 세일할 때 샀는데 맨날 입어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "호텔 객실 후기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Would you recommend that cabin in the mountains?",
+          "meaning": "산속에 있는 그 오두막 숙소 추천할 만해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Definitely. The fireplace makes the whole room feel cozy.",
+          "meaning": "그럼. 벽난로 덕분에 방 전체가 아늑하게 느껴져."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "comfortable과의 차이",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is this chair comfortable enough for reading?",
+          "meaning": "이 의자 책 읽기에 충분히 편해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, and with a cushion and warm tea, this corner feels really cozy.",
+          "meaning": "응, 게다가 쿠션이랑 따뜻한 차까지 있으니까 이 구석이 정말 아늑하네."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "소규모 가족 모임",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How many people are coming to dinner?",
+          "meaning": "저녁 식사에 몇 명이나 와?"
+        },
+        {
+          "speaker": "B",
+          "text": "Just five of us, so it'll be a nice, cozy dinner.",
+          "meaning": "우리 다섯 명뿐이라서 좋고 오붓한 저녁이 될 거야."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "잠자리가 포근할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Time to wake up! We have to leave in thirty minutes.",
+          "meaning": "일어날 시간이야! 30분 뒤에 출발해야 해."
+        },
+        {
+          "speaker": "B",
+          "text": "Five more minutes... This bed is way too cozy.",
+          "meaning": "5분만 더... 이 침대가 너무 포근하단 말이야."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "따뜻한 침대/이불 정리 (get cozy)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Grab some popcorn and get cozy on the couch.",
+          "meaning": "팝콘 좀 챙겨서 소파에 편하게 자리 잡아."
+        },
+        {
+          "speaker": "B",
+          "text": "Already on it! Start the movie whenever you're ready.",
+          "meaning": "이미 준비됐어! 너 준비되면 영화 틀어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "부정적 뉘앙스 — 지나친 유착 관계",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why didn't the audit catch that mistake?",
+          "meaning": "감사를 했는데 왜 그 실수를 못 잡아냈을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Some people think the two companies have a cozy relationship.",
+          "meaning": "두 회사가 지나치게 유착된 관계라고 생각하는 사람들이 있어요."
+        }
+      ]
+    }
+  ]
+}

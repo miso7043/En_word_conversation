@@ -1,0 +1,181 @@
+{
+  "title": "Grammar 1: 단어가 짝을 이루는 4가지 패턴",
+  "description": [
+    "타동사 + 목적어 (1~3번): 전치사 없이 바로 목적어를 씁니다. discuss about, attend to the meeting(참석의 뜻)처럼 쓰지 않습니다.",
+    "자동사 + 전치사 + 명사 (4~6번): 대상을 말하려면 전치사가 필요합니다. listen to, depend on, apologize for를 한 덩어리로 익힙니다.",
+    "형용사 + 전치사 + 명사 (7~9번): 주로 be동사와 함께 쓰며 형용사마다 어울리는 전치사가 다릅니다. good at, interested in, afraid of",
+    "예: 10번처럼 \"형용사 + 명사\"는 형용사가 명사를 바로 꾸밉니다. heavy traffic처럼 자연스럽게 어울리는 짝을 익힙니다."
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "타동사+목적어: discuss the plan",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When should we discuss the plan?",
+          "meaning": "그 계획은 언제 논의할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let’s discuss it after lunch.",
+          "meaning": "점심 먹고 논의하자."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "타동사+목적어: attend the meeting",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you attend the meeting yesterday?",
+          "meaning": "어제 회의에 참석했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I had to visit a client.",
+          "meaning": "아니, 고객을 방문해야 했어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "타동사+목적어: answer my question",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You didn’t answer my question.",
+          "meaning": "내 질문에 대답 안 했어."
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, I didn’t hear your question.",
+          "meaning": "미안, 네 질문을 못 들었어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "자동사+전치사+명사: listen to music",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What do you do on your way home?",
+          "meaning": "집에 가는 길에 뭐 해?"
+        },
+        {
+          "speaker": "B",
+          "text": "I usually listen to music.",
+          "meaning": "보통 음악을 들어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "자동사+전치사+명사: depend on the weather",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are we going hiking tomorrow?",
+          "meaning": "우리 내일 등산 가?"
+        },
+        {
+          "speaker": "B",
+          "text": "It depends on the weather.",
+          "meaning": "날씨에 달렸어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "자동사+전치사+명사: apologize for the delay",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The client has been waiting for an hour.",
+          "meaning": "고객이 한 시간째 기다리고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "I’ll apologize for the delay right away.",
+          "meaning": "바로 지연에 대해 사과할게."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "형용사+전치사+명사: good at math",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you help me with this problem?",
+          "meaning": "이 문제 좀 도와줄래?"
+        },
+        {
+          "speaker": "B",
+          "text": "Ask Mina. She’s good at math.",
+          "meaning": "미나한테 물어봐. 걔 수학 잘해."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "형용사+전치사+명사: interested in gardening",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You bought a lot of seeds.",
+          "meaning": "씨앗을 많이 샀네."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I’m interested in gardening these days.",
+          "meaning": "응, 요즘 원예에 관심이 있어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "형용사+전치사+명사: afraid of dogs",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did you cross the street?",
+          "meaning": "왜 길을 건너갔어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’m afraid of big dogs.",
+          "meaning": "나는 큰 개를 무서워하거든."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "형용사+명사: heavy traffic",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you so late?",
+          "meaning": "왜 이렇게 늦었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "There was heavy traffic on the bridge.",
+          "meaning": "다리에 교통 체증이 심했어."
+        }
+      ]
+    }
+  ]
+}

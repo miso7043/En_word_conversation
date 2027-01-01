@@ -1,0 +1,181 @@
+{
+  "title": "outage",
+  "description": [
+    "\"정전\", \"(서비스) 중단\", \"장애\"라는 뜻의 명사입니다.",
+    "전기, 인터넷, 통신, 수도처럼 계속 공급되던 것이 한동안 끊긴 상황에서 씁니다.",
+    "정전은 power outage라고 하며, 셀 수 있는 명사로 an outage, outages처럼 자주 씁니다.",
+    "예: \"The power outage lasted for three hours.\" (정전은 세 시간 동안 계속됐어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "동네 전체가 정전됐을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the whole street so dark?",
+          "meaning": "왜 온 동네가 이렇게 깜깜해?"
+        },
+        {
+          "speaker": "B",
+          "text": "There’s a power outage. It started about ten minutes ago.",
+          "meaning": "정전이야. 10분쯤 전부터 그랬어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "회사 서버가 멈췄을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I can’t log in to the company system.",
+          "meaning": "회사 시스템에 로그인이 안 돼요."
+        },
+        {
+          "speaker": "B",
+          "text": "We’re having a server outage. IT is working on it.",
+          "meaning": "서버 장애가 났어요. IT팀에서 조치 중이에요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "인터넷이 끊겼을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did your internet just cut out?",
+          "meaning": "방금 네 인터넷도 끊겼어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I think there’s an outage in our area.",
+          "meaning": "응, 우리 지역에 장애가 난 것 같아."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "폭풍 뒤 정전을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How was your night during the storm?",
+          "meaning": "폭풍 치던 밤은 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not great. The outage lasted until morning.",
+          "meaning": "별로였어. 정전이 아침까지 계속됐거든."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "고객센터에 문의할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My phone has had no signal all afternoon.",
+          "meaning": "오후 내내 휴대폰 신호가 안 잡혀요."
+        },
+        {
+          "speaker": "B",
+          "text": "We’re sorry. We’re currently dealing with a network outage.",
+          "meaning": "죄송합니다. 현재 통신망 장애를 처리하고 있습니다."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "점검 일정을 안내할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Will the website be available tonight?",
+          "meaning": "오늘 밤에 웹사이트 이용할 수 있어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, there’s a planned outage from midnight to 2 a.m.",
+          "meaning": "아니요, 자정부터 새벽 2시까지 예정된 서비스 중단이 있어요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "정전에 대비할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you buying so many batteries?",
+          "meaning": "건전지를 왜 그렇게 많이 사?"
+        },
+        {
+          "speaker": "B",
+          "text": "We’ve had a few outages lately, so I want to be ready.",
+          "meaning": "요즘 정전이 몇 번 있어서 대비해 두려고."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "장애 원인을 보고할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we know what caused yesterday’s outage?",
+          "meaning": "어제 장애 원인은 파악됐나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "A failed software update caused it.",
+          "meaning": "소프트웨어 업데이트가 실패해서 생겼어요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "단수가 됐을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "There’s no water coming out of the tap!",
+          "meaning": "수도에서 물이 안 나와!"
+        },
+        {
+          "speaker": "B",
+          "text": "The building manager said there’s a water outage until noon.",
+          "meaning": "관리소장님이 정오까지 단수라고 하셨어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "온라인 수업에 못 들어갔을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did you miss the online class?",
+          "meaning": "온라인 수업에는 왜 빠졌어?"
+        },
+        {
+          "speaker": "B",
+          "text": "An internet outage hit my neighborhood right before it started.",
+          "meaning": "수업 시작 직전에 우리 동네 인터넷이 끊겼어."
+        }
+      ]
+    }
+  ]
+}

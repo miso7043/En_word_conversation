@@ -1,0 +1,181 @@
+{
+  "title": "proactive",
+  "description": [
+    "\"주도적인\", \"선제적인\", \"앞서서 대처하는\"이라는 뜻의 형용사입니다.",
+    "일이 벌어진 뒤에 반응하는 것이 아니라, 미리 내다보고 먼저 행동하는 태도를 말할 때 씁니다.",
+    "업무 평가, 이력서, 문제 예방, 건강 관리에서 긍정적인 의미로 자주 쓰이며, 반대말은 reactive(사후 대응적인)이고 부사형은 proactively입니다.",
+    "예: \"We need to be proactive about security.\" (보안에 선제적으로 대응해야 합니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "직원 평가를 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How’s the new hire doing?",
+          "meaning": "신입 직원은 어때요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Great. She’s really proactive and doesn’t wait to be told.",
+          "meaning": "아주 좋아요. 정말 주도적이라 시킬 때까지 기다리지 않아요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "서버 문제를 예방할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The server went down again last night.",
+          "meaning": "어젯밤에 서버가 또 다운됐어요."
+        },
+        {
+          "speaker": "B",
+          "text": "We need a more proactive approach to monitoring.",
+          "meaning": "모니터링을 더 선제적으로 해야겠어요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "건강 관리를 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you getting a checkup? Are you sick?",
+          "meaning": "건강검진은 왜 받아? 어디 아파?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I’m just trying to be proactive about my health.",
+          "meaning": "아니, 그냥 건강을 미리 챙기려는 거야."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "면접에서 강점을 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What would you say is your biggest strength?",
+          "meaning": "가장 큰 강점이 뭐라고 생각하세요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’m proactive. I like to spot problems before they grow.",
+          "meaning": "주도적인 편입니다. 문제가 커지기 전에 찾아내는 걸 좋아합니다."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "고객에게 지연을 알릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The shipment is going to be a few days late.",
+          "meaning": "배송이 며칠 늦어질 것 같아요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let’s proactively contact the customer before they ask.",
+          "meaning": "고객이 묻기 전에 먼저 연락합시다."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "시험 공부를 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You’re already studying? The exam is a month away.",
+          "meaning": "벌써 공부해? 시험은 한 달 남았잖아."
+        },
+        {
+          "speaker": "B",
+          "text": "I’m being proactive this time. No more last-minute cramming.",
+          "meaning": "이번엔 미리미리 하려고. 벼락치기는 이제 안 해."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "친구 관계를 고민할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I feel like I’m losing touch with my old friends.",
+          "meaning": "옛 친구들과 점점 멀어지는 것 같아."
+        },
+        {
+          "speaker": "B",
+          "text": "Then be more proactive and text them first.",
+          "meaning": "그럼 더 적극적으로 먼저 문자해 봐."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "여행을 준비할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you get such a good hotel during peak season?",
+          "meaning": "성수기에 어떻게 이렇게 좋은 호텔을 잡았어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I was proactive and booked it six months ago.",
+          "meaning": "미리 움직여서 6개월 전에 예약했지."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "상사가 피드백을 줄 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You could have been more proactive on this project.",
+          "meaning": "이번 프로젝트에서 좀 더 주도적으로 할 수 있었을 텐데요."
+        },
+        {
+          "speaker": "B",
+          "text": "You’re right. I should have raised the issue earlier.",
+          "meaning": "맞습니다. 문제를 더 일찍 말씀드렸어야 했어요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "집을 관리할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The roof isn’t leaking. Why fix it now?",
+          "meaning": "지붕이 새지도 않는데 왜 지금 고쳐?"
+        },
+        {
+          "speaker": "B",
+          "text": "Being proactive now will save us money later.",
+          "meaning": "지금 미리 손보면 나중에 돈이 덜 들어."
+        }
+      ]
+    }
+  ]
+}

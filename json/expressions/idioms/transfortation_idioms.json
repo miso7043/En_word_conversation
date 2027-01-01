@@ -1,0 +1,244 @@
+[
+  {
+    "question": "Someone who gives unwanted advice or tries to control a situation from the sidelines is a 'backseat ____________.'",
+    "options": [
+      "Passenger",
+      "Driver",
+      "Advisor"
+    ],
+    "type": "transportation_idiom",
+    "answer": 2,
+    "explanation": "'Backseat driver' means a passenger who gives unwanted advice to the driver; metaphorically, someone who interferes or tries to control from a subordinate position."
+  },
+  {
+    "question": "To suddenly stop an activity or slow down progress means to 'hit the ____________.'",
+    "options": [
+      "Accelerator",
+      "Brakes",
+      "Road"
+    ],
+    "type": "transportation_idiom",
+    "answer": 2,
+    "explanation": "'Hit the brakes' means to suddenly stop an action or slow down progress on something."
+  },
+  {
+    "question": "If someone is living or working at a very fast pace, often taking risks, they are 'in the fast ____________.'",
+    "options": [
+      "Street",
+      "Lane",
+      "Road"
+    ],
+    "type": "transportation_idiom",
+    "answer": 2,
+    "explanation": "'In the fast lane' means living or behaving in a way that is exciting, often involving taking risks or spending a lot of money."
+  },
+  {
+    "question": "To assume responsibility or take control of a situation means to 'take the ____________.'",
+    "options": [
+      "Seat",
+      "Control",
+      "Wheel"
+    ],
+    "type": "transportation_idiom",
+    "answer": 3,
+    "explanation": "'Take the wheel' means to take control or assume responsibility for a situation."
+  },
+  {
+    "question": "If something is out of control, disorganized, or behaving erratically, it's 'off the ____________.'",
+    "options": [
+      "Tracks",
+      "Rails",
+      "Path"
+    ],
+    "type": "transportation_idiom",
+    "answer": 2,
+    "explanation": "'Off the rails' means out of control or behaving in an abnormal way, often referring to a person's behavior."
+  },
+  {
+    "question": "If something is heading in the correct direction or making good progress, it's 'on the right ____________.'",
+    "options": [
+      "Path",
+      "Track",
+      "Course"
+    ],
+    "type": "transportation_idiom",
+    "answer": 2,
+    "explanation": "'On the right track' means to be doing something correctly or making progress toward a goal."
+  },
+  {
+    "question": "To irritate or annoy someone intensely is to 'drive someone up the ____________.'",
+    "options": [
+      "Building",
+      "Road",
+      "Wall"
+    ],
+    "type": "transportation_idiom",
+    "answer": 3,
+    "explanation": "'Drive someone up the wall' means to make someone very angry or annoyed."
+  },
+  {
+    "question": "To lose energy, enthusiasm, or motivation to continue an activity is to 'run out of ____________.'",
+    "options": [
+      "Power",
+      "Fuel",
+      "Steam"
+    ],
+    "type": "transportation_idiom",
+    "answer": 3,
+    "explanation": "'Run out of steam' means to lose energy or enthusiasm to continue doing something, like a steam engine losing power."
+  },
+  {
+    "question": "To act too soon or make a decision too quickly before it's appropriate is to 'jump the ____________.'",
+    "options": [
+      "Start",
+      "Line",
+      "Gun"
+    ],
+    "type": "transportation_idiom",
+    "answer": 3,
+    "explanation": "'Jump the gun' means to do something too soon or too hastily, originating from starting a race before the starting pistol is fired."
+  },
+  {
+    "question": "To take a less important or less active role in a situation is to 'take a back ____________.'",
+    "options": [
+      "Seat",
+      "Position",
+      "Stand"
+    ],
+    "type": "transportation_idiom",
+    "answer": 1,
+    "explanation": "'Take a back seat' means to take a less important or less active role in a situation or organization."
+  },
+  {
+    "question": "If you decide to leave or depart, you 'hit the ____________.'",
+    "options": [
+      "Street",
+      "Road",
+      "Path"
+    ],
+    "type": "transportation_idiom",
+    "answer": 2,
+    "explanation": "'Hit the road' means to leave or depart, often to begin a journey."
+  },
+  {
+    "question": "If you are in control of a situation or making the decisions, you are 'in the ____________ seat.'",
+    "options": [
+      "Front",
+      "Driver's",
+      "Control"
+    ],
+    "type": "transportation_idiom",
+    "answer": 2,
+    "explanation": "'In the driver's seat' means to be in a position of control or authority."
+  },
+  {
+    "question": "To lose an opportunity because you were too slow to act is to 'miss the ____________.'",
+    "options": [
+      "Train",
+      "Ship",
+      "Boat"
+    ],
+    "type": "transportation_idiom",
+    "answer": 3,
+    "explanation": "'Miss the boat' means to lose an opportunity by not taking action quickly enough."
+  },
+  {
+    "question": "To proceed with maximum speed or effort, you go 'full steam ____________.'",
+    "options": [
+      "Forward",
+      "Ahead",
+      "Fast"
+    ],
+    "type": "transportation_idiom",
+    "answer": 2,
+    "explanation": "'Full steam ahead' means to proceed with maximum speed or effort, originally referring to a steam engine operating at full power."
+  },
+  {
+    "question": "To waste time or effort on something unproductive, you 'spin one's ____________.'",
+    "options": [
+      "Tires",
+      "Wheels",
+      "Engine"
+    ],
+    "type": "transportation_idiom",
+    "answer": 2,
+    "explanation": "'Spin one's wheels' means to expend a lot of effort without achieving anything, like a car stuck in mud or ice."
+  },
+  {
+    "question": "To lose energy, motivation, or enthusiasm to continue doing something is to 'run out of ____________.'",
+    "options": [
+      "Fuel",
+      "Power",
+      "Gas"
+    ],
+    "type": "transportation_idiom",
+    "answer": 3,
+    "explanation": "'Run out of gas' means to lose energy, motivation, or enthusiasm, like a car running out of fuel."
+  },
+  {
+    "question": "To go as fast as possible or exert maximum effort is to put the 'pedal to the ____________.'",
+    "options": [
+      "Floor",
+      "Gas",
+      "Metal"
+    ],
+    "type": "transportation_idiom",
+    "answer": 3,
+    "explanation": "'Pedal to the metal' means to go as fast as possible or use maximum effort, referring to pressing a car's accelerator pedal all the way down."
+  },
+  {
+    "question": "Nearing the end of a task, project, or journey is to be 'on the home ____________.'",
+    "options": [
+      "Straight",
+      "Finish",
+      "Stretch"
+    ],
+    "type": "transportation_idiom",
+    "answer": 3,
+    "explanation": "'On the home stretch' means nearing the end of a task, race, or project, derived from the final part of a race track."
+  },
+  {
+    "question": "To avoid someone or something is to 'steer ____________ of them.'",
+    "options": [
+      "Away",
+      "Clear",
+      "Off"
+    ],
+    "type": "transportation_idiom",
+    "answer": 2,
+    "explanation": "'Steer clear of' means to avoid someone or something, like steering a vehicle away from an obstacle."
+  },
+  {
+    "question": "To join a popular activity, trend, or cause is to 'jump on the ____________.'",
+    "options": [
+      "Cart",
+      "Wagon",
+      "Bandwagon"
+    ],
+    "type": "transportation_idiom",
+    "answer": 3,
+    "explanation": "'Jump on the bandwagon' means to join a particular activity or cause that is popular or looks as if it will be successful, originating from political campaigns where supporters would jump onto a band's wagon."
+  },
+  {
+    "question": "To be completely independent and self-sufficient is to 'paddle your own ____________.'",
+    "options": [
+      "Boat",
+      "Canoe",
+      "Kayak"
+    ],
+    "type": "transportation_idiom",
+    "answer": 2,
+    "explanation": "'Paddle your own canoe' means to be independent and self-reliant, managing your own affairs without help."
+  },
+  {
+    "question": "To cause problems or disturb a stable situation is to 'rock the ____________.'",
+    "options": [
+      "Ship",
+      "Boat",
+      "Cradle"
+    ],
+    "type": "transportation_idiom",
+    "answer": 2,
+    "explanation": "'Rock the boat' means to say or do something that upsets an existing situation and causes problems."
+  }
+]

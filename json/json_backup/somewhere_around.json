@@ -1,0 +1,181 @@
+{
+  "title": "somewhere around",
+  "description": [
+    "\"대략 ~쯤\", \"~ 정도\" 또는 \"~ 근처 어딘가\"라는 뜻의 표현입니다.",
+    "정확한 숫자, 시간, 금액을 모르거나 굳이 밝힐 필요가 없을 때 어림잡아 말하며, 장소에도 씁니다.",
+    "'about'이나 'approximately'와 비슷하지만 더 구어적이고 추측하는 느낌이 있습니다.",
+    "예: \"It costs somewhere around $50.\" (대략 50달러쯤 해요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "가격을 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much was your laptop?",
+          "meaning": "노트북 얼마였어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Somewhere around a million won.",
+          "meaning": "대략 백만 원쯤."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "도착 시간을 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What time will you get here?",
+          "meaning": "몇 시쯤 도착해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Somewhere around seven, I think.",
+          "meaning": "아마 7시쯤 될 것 같아."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "참석 인원을 예상할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How many people are coming to the party?",
+          "meaning": "파티에 몇 명이나 와?"
+        },
+        {
+          "speaker": "B",
+          "text": "Somewhere around twenty.",
+          "meaning": "스무 명 정도."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "물건을 찾을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you seen my keys?",
+          "meaning": "내 열쇠 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "They’re somewhere around the kitchen table.",
+          "meaning": "식탁 근처 어딘가에 있을 거야."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "회의 시간을 가늠할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How long will the meeting take?",
+          "meaning": "회의는 얼마나 걸릴까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Somewhere around an hour.",
+          "meaning": "한 시간 정도요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "나이를 짐작할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How old do you think he is?",
+          "meaning": "그 사람 몇 살 같아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Somewhere around forty.",
+          "meaning": "마흔 안팎."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "거리를 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How far is the station from here?",
+          "meaning": "여기서 역까지 얼마나 멀어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Somewhere around two kilometers.",
+          "meaning": "2킬로미터쯤 돼요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "가게 위치를 떠올릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where was that bakery again?",
+          "meaning": "그 빵집이 어디였더라?"
+        },
+        {
+          "speaker": "B",
+          "text": "It was somewhere around the park.",
+          "meaning": "공원 근처 어디였어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "완료 시점을 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When will the project be finished?",
+          "meaning": "프로젝트는 언제 끝나나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Somewhere around the end of March.",
+          "meaning": "3월 말쯤이요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "예산을 정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What’s your budget for the trip?",
+          "meaning": "여행 예산이 얼마야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Somewhere around two thousand dollars.",
+          "meaning": "2천 달러 정도."
+        }
+      ]
+    }
+  ]
+}

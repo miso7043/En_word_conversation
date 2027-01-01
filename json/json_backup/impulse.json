@@ -1,0 +1,181 @@
+{
+  "title": "impulse",
+  "description": [
+    "\"충동\", \"욕구\", \"자극\"이라는 뜻의 명사입니다.",
+    "깊이 생각하지 않고 갑자기 어떤 행동을 하고 싶어지는 마음이나, 그런 순간적인 충동을 말할 때 씁니다.",
+    "on impulse(충동적으로), impulse buy(충동구매), resist an impulse(충동을 참다)처럼 자주 쓰이며, 형용사 impulsive(충동적인)와 함께 알아두면 좋습니다.",
+    "예: \"I bought it on impulse.\" (충동적으로 샀어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "충동구매를 후회할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did you buy another pair of sneakers?",
+          "meaning": "왜 운동화를 또 샀어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I bought them on impulse. I didn’t even need them.",
+          "meaning": "충동적으로 샀어. 필요하지도 않았는데."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "마트 계산대 앞에서",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do stores put candy next to the cash register?",
+          "meaning": "가게들은 왜 계산대 옆에 사탕을 둘까?"
+        },
+        {
+          "speaker": "B",
+          "text": "They want you to make an impulse purchase while you’re waiting.",
+          "meaning": "기다리는 동안 충동구매를 하게 만들려는 거지."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "회의 중 화가 났을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You looked really upset in the meeting.",
+          "meaning": "회의 때 너 정말 화나 보이더라."
+        },
+        {
+          "speaker": "B",
+          "text": "I had to fight the impulse to walk out of the room.",
+          "meaning": "회의실을 박차고 나가고 싶은 충동을 참아야 했어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "갑작스러운 여행 계획",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You’re leaving for Jeju tomorrow? That’s sudden!",
+          "meaning": "내일 제주도 간다고? 갑작스럽네!"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, it was a total impulse. I just booked the flight last night.",
+          "meaning": "응, 완전 충동적이었어. 어젯밤에 그냥 비행기를 예약했어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "야식 유혹을 이겨낼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you order fried chicken last night?",
+          "meaning": "어젯밤에 치킨 시켰어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I resisted the impulse. I had some yogurt instead.",
+          "meaning": "아니, 충동을 참았어. 대신 요거트를 먹었지."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "친구의 성격을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did Minho quit his job without a plan?",
+          "meaning": "민호는 왜 계획도 없이 회사를 그만뒀대?"
+        },
+        {
+          "speaker": "B",
+          "text": "He always acts on impulse. He never thinks things through.",
+          "meaning": "걔는 항상 충동적으로 행동해. 신중하게 생각하는 법이 없어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "장보기 목록으로 충동구매를 막았을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You spent so little at the supermarket this time!",
+          "meaning": "이번엔 마트에서 돈을 정말 적게 썼네!"
+        },
+        {
+          "speaker": "B",
+          "text": "We made a grocery list so we wouldn’t buy any impulse items.",
+          "meaning": "충동구매 안 하려고 장보기 목록을 만들었거든."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "문득 연락하고 싶어졌을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did you text your ex?",
+          "meaning": "왜 전 남친한테 문자를 보냈어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I don’t know. I just had a sudden impulse to say hello.",
+          "meaning": "모르겠어. 갑자기 안부를 전하고 싶은 충동이 들었어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "아이의 행동을 설명할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did your son draw on the wall?",
+          "meaning": "아들이 왜 벽에 낙서를 했어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "He’s only four. He can’t control his impulses yet.",
+          "meaning": "겨우 네 살이잖아요. 아직 충동을 조절하지 못해요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "충동적인 결정을 설명할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you plan to get a puppy?",
+          "meaning": "강아지 키우려고 계획했던 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not at all. I followed an impulse when I saw him at the shelter.",
+          "meaning": "전혀. 보호소에서 그 아이를 보고 충동을 따랐을 뿐이야."
+        }
+      ]
+    }
+  ]
+}

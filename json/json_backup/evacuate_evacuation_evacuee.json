@@ -1,0 +1,181 @@
+{
+  "title": "evacuate / evacuation / evacuee",
+  "description": [
+    "evacuate (동사): 대피시키다, 대피하다; (건물·지역을) 비우다; (위장·장 등을) 비우다 / evacuation (명사): 대피, 피난, 철수 / evacuee (명사): 피난민, 대피자",
+    "재난·화재·전쟁·화학물질 유출 등의 위험 상황에서 사람이나 자산을 안전한 곳으로 빼내거나 스스로 빠져나오는 행위와 그 결과물(명사·사람)을 아우르는 어휘군입니다.",
+    "어법 및 비교: evacuate는 타동사('~을 대피시키다')와 자동사('대피하다')로 모두 쓰이며, evacuation은 조치·작전·절차 자체를, evacuee는 실제 대피한 사람을 가리킵니다. 'abandon'이 버리고 떠나는 뉘앙스라면 'evacuate'는 안전 확보를 위한 계획적·긴급한 이동에 초점이 있습니다.",
+    "대표 예문: Residents were ordered to evacuate before the wildfire spread. (산불이 확산되기 전에 주민들에게 대피 명령이 내려졌다.) / Emergency shelters are preparing for thousands of evacuees. (비상 대피소들이 수천 명의 피난민을 맞을 준비를 하고 있다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "건물 화재 경보 대피",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The fire alarm just went off on the third floor.",
+          "meaning": "방금 3층에서 화재경보가 울렸어."
+        },
+        {
+          "speaker": "B",
+          "text": "Everyone needs to evacuate the building using the stairs, not the elevator.",
+          "meaning": "모두 엘리베이터가 아니라 계단을 이용해서 건물에서 대피해야 해."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "태풍 접근에 따른 대피령",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have the coastal authorities issued an evacuation order yet?",
+          "meaning": "해안 당국에서 아직 대피 명령을 내리지 않았나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, a mandatory evacuation started an hour ago.",
+          "meaning": "네, 한 시간 전에 강제 대피가 시작됐습니다."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "체육관 대피소 현황",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How many evacuees are currently staying at the school gymnasium?",
+          "meaning": "현재 학교 체육관에 머물고 있는 대피민이 몇 명이나 되나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "About three hundred, and volunteers are handing out blankets.",
+          "meaning": "약 300명 정도고, 자원봉사자들이 담요를 나눠주고 있어요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "지하철역 긴급 조치",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are trains skipping this station right now?",
+          "meaning": "왜 지금 열차들이 이 역을 무정차 통과하고 있죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "Police are evacuating the platform due to a suspicious package.",
+          "meaning": "수상한 소포 때문에 경찰이 승강장을 대피시키고 있어요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "훈련 시간 단축 평가",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did this year's safety drill go?",
+          "meaning": "올해 안전 훈련은 어떻게 진행됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Our total evacuation time dropped from six minutes to four.",
+          "meaning": "전체 대피 시간이 6분에서 4분으로 줄었어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "귀가 허가 안내",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can the evacuees return to their homes tonight?",
+          "meaning": "대피민들이 오늘 밤에 집으로 돌아갈 수 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet; engineers still have to inspect the gas lines.",
+          "meaning": "아직은 안 됩니다. 기술자들이 가스관을 아직 점검해야 해요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "의료 긴급 후송",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the injured climber still on the ridge?",
+          "meaning": "부상당한 등반객이 아직 능선에 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "A rescue helicopter is about to evacuate him to the nearest hospital.",
+          "meaning": "구조 헬기가 곧 그를 가장 가까운 병원으로 후송할 예정입니다."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "대피 경로 안내",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Which road should we take to leave the valley?",
+          "meaning": "계곡을 빠져나오려면 어느 도로로 가야 하죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "Follow the marked evacuation route heading north.",
+          "meaning": "북쪽으로 향하는 표시된 대피 경로를 따라가세요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "반려동물 동반 대피",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are pets allowed in the shelter with evacuees?",
+          "meaning": "대피소에서 대피민들과 함께 반려동물도 허용되나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, there's a separate section set up for carriers.",
+          "meaning": "네, 이동장을 위한 별도 구역이 마련되어 있어요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "의학적 의미의 비움",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why does this leaflet use 'evacuate' instead of 'empty'?",
+          "meaning": "이 안내문은 왜 'empty' 대신 'evacuate'를 쓰나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "In medical contexts, it formally describes clearing air or fluid.",
+          "meaning": "의학적 맥락에서는 공기나 체액을 배출해 비우는 것을 격식 있게 뜻하거든요."
+        }
+      ]
+    }
+  ]
+}

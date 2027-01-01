@@ -1,0 +1,370 @@
+{
+  "title": "singular vs. plural",
+  "description": [
+    "영어에는 단어에 -s나 -es가 붙으면 단순히 개수가 많아지는 것을 넘어 의미까지 달라지는 경우가 있습니다.",
+    "⭐ 꼭 알아야 할 단어 20개",
+    "1. power (힘, 권력) → powers (권한, 권능)",
+    "2. custom (관습) → customs (세관, 관세)",
+    "3. manner (방식) → manners (예절, 예의)",
+    "4. work (일, 작업) → works (작품들, 공장·시설)",
+    "5. good (좋은 것) → goods (상품, 물품)",
+    "6. content (내용, 함량) → contents (내용물, 목차)",
+    "7. saving (절약) → savings (저축한 돈)",
+    "8. earning (수입을 얻는 행위) → earnings (소득, 수익)",
+    "9. fund (자금, 기금) → funds (자금, 재원)",
+    "10. ground (땅, 지면) → grounds (근거, 부지)",
+    "11. premise (전제) → premises (건물, 사업장)",
+    "12. regard (존중, 관심) → regards (안부 인사)",
+    "13. spirit (정신, 마음) → spirits (기분, 증류주)",
+    "14. arm (팔) → arms (무기, 무장)",
+    "15. glass (유리) → glasses (안경)",
+    "16. paper (종이) → papers (서류, 논문)",
+    "17. experience (경험) → experiences (개별적인 경험, 체험)",
+    "18. time (시간) → times (시대, 시기, 횟수)",
+    "19. damage (손상, 피해) → damages (손해배상금)",
+    "20. security (안전, 보안) → securities (유가증권)",
+    "특히 customs, manners, premises, damages, securities는 복수형의 의미를 따로 외워두면 좋습니다."
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "power / powers",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Knowledge is power.",
+          "meaning": "아는 것이 힘이다."
+        },
+        {
+          "speaker": "B",
+          "text": "The new law gives the police special powers.",
+          "meaning": "새 법은 경찰에게 특별 권한을 부여한다."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "custom / customs",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "It’s a local custom to remove your shoes indoors.",
+          "meaning": "실내에서 신발을 벗는 것은 이 지역의 관습이다."
+        },
+        {
+          "speaker": "B",
+          "text": "It took an hour to get through customs.",
+          "meaning": "세관을 통과하는 데 한 시간이 걸렸다."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "manner / manners",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "She answered in a calm manner.",
+          "meaning": "그녀는 차분한 방식으로 대답했다."
+        },
+        {
+          "speaker": "B",
+          "text": "It’s bad manners to talk with your mouth full.",
+          "meaning": "입에 음식을 가득 넣고 말하는 것은 예의에 어긋난다."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "work / works",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I have a lot of work to do today.",
+          "meaning": "오늘 할 일이 많다."
+        },
+        {
+          "speaker": "B",
+          "text": "The museum displays the works of many famous artists.",
+          "meaning": "그 박물관은 여러 유명 화가의 작품을 전시한다."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "good / goods",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Exercise will do you good.",
+          "meaning": "운동은 너에게 좋을 것이다."
+        },
+        {
+          "speaker": "B",
+          "text": "The store sells imported goods.",
+          "meaning": "그 가게는 수입 상품을 판다."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "content / contents",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This milk has a low fat content.",
+          "meaning": "이 우유는 지방 함량이 낮다."
+        },
+        {
+          "speaker": "B",
+          "text": "Please check the contents of the box.",
+          "meaning": "상자의 내용물을 확인해 주세요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "saving / savings",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Buying in bulk gives you a saving of ten percent.",
+          "meaning": "대량으로 사면 10%를 절약할 수 있다."
+        },
+        {
+          "speaker": "B",
+          "text": "He spent all his savings on the trip.",
+          "meaning": "그는 저축한 돈을 여행에 모두 썼다."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "earning / earnings",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Earning money online isn’t easy.",
+          "meaning": "온라인에서 돈을 버는 것은 쉽지 않다."
+        },
+        {
+          "speaker": "B",
+          "text": "The company’s earnings rose last quarter.",
+          "meaning": "그 회사의 수익이 지난 분기에 늘었다."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "fund / funds",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "They set up a fund for the flood victims.",
+          "meaning": "그들은 수재민을 위한 기금을 만들었다."
+        },
+        {
+          "speaker": "B",
+          "text": "We don’t have enough funds to finish the project.",
+          "meaning": "그 프로젝트를 끝낼 자금이 부족하다."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "ground / grounds",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The ground is still wet from the rain.",
+          "meaning": "비가 와서 땅이 아직 젖어 있다."
+        },
+        {
+          "speaker": "B",
+          "text": "You have no grounds for complaint.",
+          "meaning": "너는 불평할 근거가 없다."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "premise / premises",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "His argument is based on a false premise.",
+          "meaning": "그의 주장은 잘못된 전제에 기초한다."
+        },
+        {
+          "speaker": "B",
+          "text": "Smoking is not allowed on the premises.",
+          "meaning": "구내에서는 흡연이 금지되어 있다."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "regard / regards",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "He has no regard for other people’s feelings.",
+          "meaning": "그는 다른 사람의 감정을 전혀 배려하지 않는다."
+        },
+        {
+          "speaker": "B",
+          "text": "Please give my regards to your parents.",
+          "meaning": "부모님께 안부 전해 주세요."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "spirit / spirits",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The team showed great fighting spirit.",
+          "meaning": "그 팀은 대단한 투지를 보여 주었다."
+        },
+        {
+          "speaker": "B",
+          "text": "She has been in high spirits all day.",
+          "meaning": "그녀는 하루 종일 기분이 아주 좋다."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "arm / arms",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "He broke his arm while skiing.",
+          "meaning": "그는 스키를 타다가 팔이 부러졌다."
+        },
+        {
+          "speaker": "B",
+          "text": "The country banned the sale of arms to the region.",
+          "meaning": "그 나라는 해당 지역에 무기 판매를 금지했다."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "glass / glasses",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The table is made of glass.",
+          "meaning": "그 탁자는 유리로 만들어졌다."
+        },
+        {
+          "speaker": "B",
+          "text": "I can’t read this without my glasses.",
+          "meaning": "안경 없이는 이걸 읽을 수 없다."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "paper / papers",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I have a sheet of paper?",
+          "meaning": "종이 한 장 주시겠어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Please sign these papers.",
+          "meaning": "이 서류들에 서명해 주세요."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "experience / experiences",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you have any experience in sales?",
+          "meaning": "영업 경험이 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "He shared his experiences of living abroad.",
+          "meaning": "그는 해외에서 살았던 경험담을 들려주었다."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "time / times",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We don’t have much time.",
+          "meaning": "우리에게는 시간이 많지 않다."
+        },
+        {
+          "speaker": "B",
+          "text": "Times have changed.",
+          "meaning": "시대가 변했다."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "damage / damages",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The storm caused serious damage to the roof.",
+          "meaning": "폭풍으로 지붕이 심하게 손상되었다."
+        },
+        {
+          "speaker": "B",
+          "text": "The court awarded her damages.",
+          "meaning": "법원은 그녀에게 손해배상금을 지급하라고 판결했다."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "security / securities",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Airport security has been tightened.",
+          "meaning": "공항 보안이 강화되었다."
+        },
+        {
+          "speaker": "B",
+          "text": "The bank invests in government securities.",
+          "meaning": "그 은행은 국채에 투자한다."
+        }
+      ]
+    }
+  ]
+}

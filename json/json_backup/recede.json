@@ -1,0 +1,181 @@
+{
+  "title": "recede",
+  "description": [
+    "자동사: (물·안개·구름·머리카락 등이) 물러나다, 뒤로 물러서다; (통증·감정·위기·인기 등이) 가라앉다, 약해지다; (지위·기회 등에서) 물러나다.",
+    "물리적 후퇴뿐 아니라 추상적인 현상(홍수, 열기, 공포, 경기 침체, 탈모)이 점차 약해지며 멀어지는 과정을 담는 차분하고 객관적인 뉘앙스를 가집니다.",
+    "retreat(군대·사람의 의도적 후퇴)나 withdraw(철수·철회)와 달리 주로 자연스러운 현상이나 시간 경과에 따른 완화를 나타내며, 타동사로 쓰지 않고 수동태(be receded)로도 쓰지 않습니다.",
+    "As the tide receded, colorful shells appeared along the wet sand. (밀물이 빠져나가자 젖은 모래사장을 따라 알록달록한 조개껍데기가 드러났다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "해변에서 밀물이 빠져나갈 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Look how far the tide has receded this afternoon.",
+          "meaning": "오늘 오후엔 밀물이 얼마나 멀리 빠져나갔는지 봐."
+        },
+        {
+          "speaker": "B",
+          "text": "Great, now we can walk out to the tide pools safely.",
+          "meaning": "좋아, 이제 조수 웅덩이 쪽까지 안전하게 걸어갈 수 있겠다."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "홍수 피해 복구 소식",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Has the floodwater receded from the downtown streets yet?",
+          "meaning": "도심 거리에서 홍수 물이 아직 안 빠졌어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Mostly yes, though a few basements are still being pumped out.",
+          "meaning": "대부분 빠졌지만, 몇몇 지하실은 아직 물을 퍼내는 중이야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "탈모에 대한 솔직한 대화",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think my hairline is starting to recede?",
+          "meaning": "내 헤어라인이 뒤로 물러나기 시작하는 것 같아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Just a tiny bit at the temples, nothing dramatic yet.",
+          "meaning": "관자놀이 쪽이 아주 조금 그렇긴 한데, 아직 심하진 않아."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "폭풍이 지나간 뒤의 하늘",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The storm clouds are finally receding toward the horizon.",
+          "meaning": "폭풍 구름이 마침내 지평선 쪽으로 물러가고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "I can already see a patch of blue sky opening up.",
+          "meaning": "파란 하늘이 조금씩 열리는 게 벌써 보이네."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "발열과 통증이 가라앉을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How is your fever doing after taking the medicine?",
+          "meaning": "약 먹고 나서 열은 좀 어때?"
+        },
+        {
+          "speaker": "B",
+          "text": "It has finally receded, and my headache is much lighter.",
+          "meaning": "마침내 가라앉았고, 두통도 훨씬 덜해졌어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "경제 위기와 시장 분위기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Investors are hoping inflation fears will recede next quarter.",
+          "meaning": "투자자들은 다음 분기에 인플레이션 우려가 수그러들기를 바라고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "Supply chain improvements could help ease the pressure.",
+          "meaning": "공급망 개선이 그 압박을 완화하는 데 도움이 될 수 있겠지."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "어린 시절 기억의 희미함",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you still remember our old elementary school classroom?",
+          "meaning": "우리 옛날 초등학교 교실 아직 기억나?"
+        },
+        {
+          "speaker": "B",
+          "text": "The details are receding, though I still recall the smell of chalk.",
+          "meaning": "세부 모습은 희미해지고 있지만, 분필 냄새는 아직 떠올라."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "무대 조명과 긴장감 완화",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did your stage fright recede once the first song started?",
+          "meaning": "첫 곡이 시작되자마자 무대 공포증이 가라앉았어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, once I focused on the band, the nerves faded away.",
+          "meaning": "응, 밴드에 집중하니까 긴장이 스르르 사라졌어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "산악 지형과 빙하 후퇴",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This glacier has receded noticeably over the past decade.",
+          "meaning": "이 빙하는 지난 10년 동안 눈에 띄게 후퇴했어."
+        },
+        {
+          "speaker": "B",
+          "text": "Scientists use satellite photos to track the exact retreat.",
+          "meaning": "과학자들은 정확한 후퇴 정도를 추적하기 위해 위성 사진을 써."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "과거의 영광과 현실",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Championship hopes are receding after three straight losses.",
+          "meaning": "3연패를 당하면서 우승 희망이 멀어지고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "All we can do now is rebuild and aim for next season.",
+          "meaning": "지금은 팀을 재정비하고 다음 시즌을 노리는 수밖에 없어."
+        }
+      ]
+    }
+  ]
+}

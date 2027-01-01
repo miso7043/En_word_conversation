@@ -1,0 +1,181 @@
+{
+  "title": "stop 목적어 from -ing / prevent 목적어 from -ing / keep 목적어 from -ing / discourage 목적어 from -ing / prohibit 목적어 from -ing",
+  "description": [
+    "\"~가 …하지 못하게 하다\", \"~가 …하는 것을 막다\"라는 뜻의 동사 구문입니다.",
+    "누군가의 행동이나 어떤 일이 일어나는 것을 막거나 말리거나 금지할 때 씁니다.",
+    "stop은 일상적으로 막기, prevent는 예방, keep은 계속 못 하게 하기, discourage는 말리기, prohibit은 법이나 규정으로 금지하기이며, keep은 from을 빼면 \"계속 ~하게 하다\"로 뜻이 반대가 됩니다.",
+    "예: \"The rain prevented us from going out.\" (비 때문에 우리는 나가지 못했어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "외출을 말릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why didn’t you go out last night?",
+          "meaning": "어젯밤에 왜 안 나갔어?"
+        },
+        {
+          "speaker": "B",
+          "text": "My mom stopped me from going out so late.",
+          "meaning": "엄마가 그렇게 늦게 나가는 걸 막으셨어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "소음 때문에 통화가 힘들 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you close the window?",
+          "meaning": "창문 좀 닫아 줄래?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure. That should stop the noise from bothering you.",
+          "meaning": "그래. 그러면 소음이 거슬리지 않을 거야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "사고 예방을 설명할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do we have to wear helmets here?",
+          "meaning": "여기서는 왜 안전모를 써야 해요?"
+        },
+        {
+          "speaker": "B",
+          "text": "They prevent workers from getting seriously hurt.",
+          "meaning": "작업자가 크게 다치는 것을 막아 주거든요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "식물을 관리할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did you cover the plants?",
+          "meaning": "식물을 왜 덮었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "To prevent them from freezing overnight.",
+          "meaning": "밤사이에 얼지 않게 하려고."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "졸음을 참을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You’ve had three cups of coffee!",
+          "meaning": "커피를 벌써 세 잔째야!"
+        },
+        {
+          "speaker": "B",
+          "text": "It’s the only way to keep myself from falling asleep.",
+          "meaning": "이렇게라도 해야 안 졸아."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "아이를 돌볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is there a gate by the stairs?",
+          "meaning": "계단 옆에 왜 문이 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It keeps the baby from climbing up.",
+          "meaning": "아기가 올라가지 못하게 해 줘."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "투자를 만류할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did your father support your investment plan?",
+          "meaning": "아버지가 투자 계획을 지지해 주셨어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, he discouraged me from putting all my money into one stock.",
+          "meaning": "아니, 한 종목에 돈을 다 넣지 말라고 말리셨어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "학교 방침을 설명할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can students bring snacks into the library?",
+          "meaning": "학생들이 도서관에 간식을 가져와도 되나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We discourage them from eating inside.",
+          "meaning": "안에서는 먹지 않도록 권하고 있어요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "박물관에서",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "May I take a picture of this painting?",
+          "meaning": "이 그림 사진 찍어도 될까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, the rules prohibit visitors from using cameras here.",
+          "meaning": "죄송합니다. 규정상 이곳에서는 관람객의 카메라 사용이 금지되어 있어요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "건물 내 흡연을 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is it okay to smoke in the lobby?",
+          "meaning": "로비에서 담배 피워도 되나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, the law prohibits people from smoking indoors.",
+          "meaning": "아니요, 법으로 실내 흡연이 금지되어 있어요."
+        }
+      ]
+    }
+  ]
+}

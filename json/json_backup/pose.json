@@ -1,0 +1,181 @@
+{
+  "title": "pose",
+  "description": [
+    "\"(위험·문제를) 제기하다, 일으키다\", \"자세를 취하다\", \"자세\"라는 뜻의 단어입니다.",
+    "pose a threat, pose a risk, pose a challenge, pose a question처럼 문제나 질문을 내놓을 때 자주 씁니다.",
+    "pose for a photo는 '사진을 위해 포즈를 취하다', pose as는 '~인 척하다, ~을 사칭하다'라는 뜻입니다.",
+    "예: \"This could pose a serious risk.\" (이건 심각한 위험이 될 수 있어.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "태풍 소식을 들었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we worry about the storm?",
+          "meaning": "태풍을 걱정해야 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it could pose a serious threat to the coast.",
+          "meaning": "응, 해안 지역에 심각한 위협이 될 수 있어."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "기념사진을 찍을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you all pose for a photo?",
+          "meaning": "다들 사진 찍게 포즈 좀 취해 줄래?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure! Just make sure you get the sign in it.",
+          "meaning": "좋아! 간판도 꼭 나오게 해 줘."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "재택근무의 문제를 논의할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is remote work causing any problems?",
+          "meaning": "재택근무 때문에 생기는 문제가 있어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "It poses a challenge for training new employees.",
+          "meaning": "신입 직원을 교육할 때 어려움이 돼요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "강연 후 질문을 받을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did anyone ask about privacy?",
+          "meaning": "개인정보에 대해 질문한 사람 있었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "A student posed a really sharp question about it.",
+          "meaning": "한 학생이 아주 날카로운 질문을 던졌어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "사칭 전화를 조심하라고 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Someone called saying he was from my bank.",
+          "meaning": "누가 은행 직원이라면서 전화했어."
+        },
+        {
+          "speaker": "B",
+          "text": "Be careful. Scammers often pose as bank employees.",
+          "meaning": "조심해. 사기꾼들이 은행 직원을 사칭하는 경우가 많아."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "요가 수업을 마치고",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How was your first yoga class?",
+          "meaning": "첫 요가 수업 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Hard. I couldn’t hold a single pose for long.",
+          "meaning": "힘들었어. 어떤 자세도 오래 못 버티겠더라."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "약 복용의 위험을 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is it safe to take both medicines together?",
+          "meaning": "두 약을 같이 먹어도 안전해요?"
+        },
+        {
+          "speaker": "B",
+          "text": "It may pose a risk, so ask your pharmacist first.",
+          "meaning": "위험할 수 있으니 먼저 약사에게 물어보세요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "새 경쟁업체가 나타났을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you worried about the new café next door?",
+          "meaning": "옆에 새로 생긴 카페가 걱정돼?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not much. It doesn’t pose a threat to us yet.",
+          "meaning": "별로. 아직은 우리한테 위협이 안 돼."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "화가의 모델이 되었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you ever posed for a painting?",
+          "meaning": "그림 모델 해 본 적 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Once. Sitting still for two hours was torture.",
+          "meaning": "한 번. 두 시간 동안 가만히 있는 게 고문이었어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "잠입 취재 이야기를 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did the reporter get inside the factory?",
+          "meaning": "기자는 공장에 어떻게 들어갔대?"
+        },
+        {
+          "speaker": "B",
+          "text": "She posed as a new worker.",
+          "meaning": "신입 직원인 척했대."
+        }
+      ]
+    }
+  ]
+}

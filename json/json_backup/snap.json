@@ -1,0 +1,101 @@
+{
+  "title": "snap",
+  "description": [
+    "\"툭 부러지다\", \"딱 소리 내다\", \"버럭 화내다\"라는 뜻의 동사입니다.",
+    "물건이 갑자기 부러지거나 손가락을 딱 튕길 때, 또는 참던 감정이 폭발해 갑자기 화를 낼 때 씁니다.",
+    "snap at someone은 \"~에게 버럭 화내다\", snap out of it은 \"정신 차리다\", snap a photo는 \"사진을 찰칵 찍다\"처럼 다양하게 쓰이며, 한순간에 일어나는 갑작스러움이 핵심 뉘앙스입니다.",
+    "예: \"I’m sorry I snapped at you earlier.\" (아까 너한테 버럭 화내서 미안해.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "연필심이 부러졌을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why are you holding a broken pencil?", "meaning": "왜 부러진 연필을 들고 있어?" },
+        { "speaker": "B", "text": "It snapped in half when I pressed too hard.", "meaning": "너무 세게 눌렀더니 반으로 툭 부러졌어." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "화낸 것을 사과할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You seemed upset during the meeting.", "meaning": "회의 중에 너 화나 보이더라." },
+        { "speaker": "B", "text": "Yeah, I’m sorry I snapped at you. I was just really stressed.", "meaning": "응, 버럭 화내서 미안해. 스트레스가 너무 심했어." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "사진을 찍을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The sunset is incredible tonight!", "meaning": "오늘 노을 정말 멋있다!" },
+        { "speaker": "B", "text": "Hold on, let me snap a quick photo.", "meaning": "잠깐만, 사진 한 장 얼른 찍을게." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "우울한 친구를 격려할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I’ve been feeling down for weeks.", "meaning": "몇 주째 기분이 계속 가라앉아 있어." },
+        { "speaker": "B", "text": "You need to snap out of it and go outside for a bit.", "meaning": "정신 차리고 잠깐 밖에 나가 봐." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "손가락을 튕길 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How did you get the waiter’s attention so fast?", "meaning": "웨이터를 어떻게 그렇게 빨리 불렀어?" },
+        { "speaker": "B", "text": "I just snapped my fingers and he came over.", "meaning": "그냥 손가락을 딱 튕겼더니 왔어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "직장에서 참던 감정이 폭발할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did Mark storm out of the office?", "meaning": "마크는 왜 사무실에서 박차고 나갔어?" },
+        { "speaker": "B", "text": "He’d been overworked for months, and he finally snapped.", "meaning": "몇 달째 과로했는데, 결국 폭발해 버렸어." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "여행 중 고무줄이나 끈이 끊어졌을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is your backpack okay?", "meaning": "네 배낭 괜찮아?" },
+        { "speaker": "B", "text": "No, the strap snapped just as we got to the station.", "meaning": "아니, 역에 도착하자마자 끈이 툭 끊어졌어." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "아이에게 짜증 낸 것을 후회할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You look guilty. What happened?", "meaning": "죄책감 든 표정이네. 무슨 일이야?" },
+        { "speaker": "B", "text": "I snapped at my daughter over homework, and now I feel awful.", "meaning": "숙제 때문에 딸한테 버럭 했는데, 지금 너무 마음이 안 좋아." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "빠른 결정을 요구할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Should we think about the offer for a few days?", "meaning": "이 제안, 며칠 생각해 볼까?" },
+        { "speaker": "B", "text": "No, they want an answer now. We have to make a snap decision.", "meaning": "아니, 지금 답을 달래. 즉석에서 결정해야 해." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "겨울철 정전기나 추위를 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is everyone wearing heavy coats today?", "meaning": "오늘 왜 다들 두꺼운 코트를 입고 있어?" },
+        { "speaker": "B", "text": "There’s a cold snap this week, so the temperature dropped fast.", "meaning": "이번 주에 갑작스러운 한파가 와서 기온이 확 떨어졌어." }
+      ]
+    }
+  ]
+}

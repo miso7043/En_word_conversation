@@ -1,0 +1,212 @@
+[
+  {
+    "question": "When someone performs exceptionally well, they 'hit it out of the ____________.'",
+    "options": ["stadium", "game", "park"],
+    "type": "sport_metaphor",
+    "answer": 3,
+    "explanation": "'Hit it out of the park' is a baseball metaphor used to describe doing something exceptionally well, like hitting a home run."
+  },
+  {
+    "question": "If you decide to surrender or give up, you 'throw in the ____________.'",
+    "options": ["towel", "ring", "sponge"],
+    "type": "sport_metaphor",
+    "answer": 1,
+    "explanation": "'Throw in the towel' comes from boxing, where a corner-man would throw a towel into the ring to signal surrender."
+  },
+  {
+    "question": "When conditions are fair for everyone, it's called a 'level playing ____________.'",
+    "options": ["field", "ground", "area"],
+    "type": "sport_metaphor",
+    "answer": 1,
+    "explanation": "'Level playing field' implies a sports field that is flat and fair, meaning everyone has equal opportunities."
+  },
+  {
+    "question": "To make a mistake or miss an opportunity, you 'drop the ____________.'",
+    "options": ["chance", "ball", "opportunity"],
+    "type": "sport_metaphor",
+    "answer": 2,
+    "explanation": "'Drop the ball' refers to literally dropping a ball in sports, leading to a missed opportunity or a mistake."
+  },
+  {
+    "question": "To be alert and attentive, especially to details, is to be 'on the ____________.'",
+    "options": ["spot", "ball", "mark"],
+    "type": "sport_metaphor",
+    "answer": 2,
+    "explanation": "'On the ball' means being quick to react and understand, like a player who is focused on the ball."
+  },
+  {
+    "question": "Something that significantly alters a situation, often in a positive way, is a 'game ____________.'",
+    "options": ["starter", "changer", "winner"],
+    "type": "sport_metaphor",
+    "answer": 2,
+    "explanation": "A 'game changer' is a new development that significantly changes a situation, especially in a sport or competition."
+  },
+  {
+    "question": "When you are nearing the end of a task or project, you are 'in the home ____________.'",
+    "options": ["stretch", "run", "lap"],
+    "type": "sport_metaphor",
+    "answer": 1,
+    "explanation": "'In the home stretch' is a horse racing term referring to the final part of a race, now used to mean nearing the end of a task."
+  },
+  {
+    "question": "If something happens until the very last moment, it's 'down to the ____________.'",
+    "options": ["second", "finish", "wire"],
+    "type": "sport_metaphor",
+    "answer": 3,
+    "explanation": "'Down to the wire' originates from horse racing, where a wire marked the finish line, meaning a race that is decided at the very last moment."
+  },
+  {
+    "question": "To take responsibility or initiative, you 'step up to the ____________.'",
+    "options": ["base", "plate", "challenge"],
+    "type": "sport_metaphor",
+    "answer": 2,
+    "explanation": "'Step up to the plate' comes from baseball, where the batter steps up to the home plate to face the pitcher, indicating readiness to take action or responsibility."
+  },
+  {
+    "question": "To act aggressively or ruthlessly, especially in business, is to 'play ____________.'",
+    "options": ["tough", "hardball", "unfair"],
+    "type": "sport_metaphor",
+    "answer": 2,
+    "explanation": "'Play hardball' implies playing a game (like baseball) with a hard ball, meaning to be aggressive and uncompromising."
+  },
+  {
+    "question": "To start something, you 'get the ball ____________.'",
+    "options": ["moving", "rolling", "going"],
+    "type": "sport_metaphor",
+    "answer": 2,
+    "explanation": "'Get the ball rolling' means to start an activity or process, implying a literal ball being set in motion."
+  },
+  {
+    "question": "Something unexpected or surprising is said to come 'out of left ____________.'",
+    "options": ["field", "blue", "nowhere"],
+    "type": "sport_metaphor",
+    "answer": 1,
+    "explanation": "'Out of left field' is a baseball term, referring to a ball hit unexpectedly from the left field, meaning something surprising or unusual."
+  },
+  {
+    "question": "If you have to start over from the beginning, you're 'back to square ____________.'",
+    "options": ["zero", "one", "start"],
+    "type": "sport_metaphor",
+    "answer": 2,
+    "explanation": "'Back to square one' comes from board games, meaning you have to return to the starting square."
+  },
+  {
+    "question": "To do something unexpected or present an unexpected problem, you 'throw a ____________.'",
+    "options": ["curve", "fastball", "curveball"],
+    "type": "sport_metaphor",
+    "answer": 3,
+    "explanation": "'Throw a curveball' is a baseball pitch that deviates unexpectedly, meaning to present an unexpected problem or surprise."
+  },
+  {
+    "question": "To postpone or reschedule an invitation or offer, you 'take a rain ____________.'",
+    "options": ["check", "delay", "pass"],
+    "type": "sport_metaphor",
+    "answer": 1,
+    "explanation": "'Take a rain check' comes from baseball, where a ticket for a postponed game due to rain would be a 'rain check' for a future game."
+  },
+  {
+    "question": "To put in intense effort to achieve something, especially in a competitive situation, is to apply a 'full-court ____________.'",
+    "options": ["press", "defense", "offense"],
+    "type": "sport_metaphor",
+    "answer": 1,
+    "explanation": "'Full-court press' is a basketball defensive strategy where players guard opponents across the entire court, implying an intense, all-out effort."
+  },
+  {
+    "question": "What is normal or expected in a given situation is 'par for the ____________.'",
+    "options": ["course", "game", "usual"],
+    "type": "sport_metaphor",
+    "answer": 1,
+    "explanation": "'Par for the course' comes from golf, referring to the expected number of strokes to complete a hole or course, meaning typical or normal."
+  },
+  {
+    "question": "To change the rules or expectations unfairly during an ongoing process is to 'move the ____________.'",
+    "options": ["sticks", "posts", "goalposts"],
+    "type": "sport_metaphor",
+    "answer": 3,
+    "explanation": "'Move the goalposts' refers to literally moving the goals in sports to make it harder to score, meaning to change the rules unfairly during a process."
+  },
+  {
+    "question": "To support someone strongly, especially in a difficult situation, means you are 'in their ____________.'",
+    "options": ["corner", "side", "team"],
+    "type": "sport_metaphor",
+    "answer": 1,
+    "explanation": "'In your corner' comes from boxing, where a boxer's coach or support team is in their corner of the ring, meaning to offer strong support."
+  },
+  {
+    "question": "To be in control or make decisions, you 'call the ____________.'",
+    "options": ["plays", "shots", "rules"],
+    "type": "sport_metaphor",
+    "answer": 2,
+    "explanation": "'Call the shots' implies making strategic decisions in a game, meaning to be in charge."
+  },
+  {
+    "question": "To begin something, especially an event or meeting, is to 'kick ____________.'",
+    "options": ["off", "start", "begin"],
+    "type": "sport_metaphor",
+    "answer": 1,
+    "explanation": "'Kick off' comes from football/soccer, referring to the start of a game, now meaning to begin something."
+  },
+  {
+    "question": "To make contact or check in with someone briefly is to 'touch ____________.'",
+    "options": ["base", "point", "ground"],
+    "type": "sport_metaphor",
+    "answer": 1,
+    "explanation": "'Touch base' comes from baseball, where a runner must touch each base, meaning to make contact or check in with someone."
+  },
+  {
+    "question": "To be in a risky or dangerous situation is to 'skate on thin ____________.'",
+    "options": ["water", "ice", "surface"],
+    "type": "sport_metaphor",
+    "answer": 2,
+    "explanation": "'Skate on thin ice' describes the dangerous situation of ice skating on ice that might break, meaning to be in a precarious situation."
+  },
+  {
+    "question": "Beyond acceptable limits or rules, something is 'out of ____________.'",
+    "options": ["line", "bounds", "reach"],
+    "type": "sport_metaphor",
+    "answer": 2,
+    "explanation": "'Out of bounds' comes from various sports, referring to an area where the ball or player is not allowed, meaning beyond acceptable limits."
+  },
+  {
+    "question": "To improve or advance something to a higher standard is to 'take it to the next ____________.'",
+    "options": ["level", "stage", "step"],
+    "type": "sport_metaphor",
+    "answer": 1,
+    "explanation": "'Take it to the next level' implies advancing to a higher stage or difficulty in a game, meaning to improve or advance significantly."
+  },
+  {
+    "question": "To enter a competition or take on a challenge, you 'throw your hat in the ____________.'",
+    "options": ["arena", "ring", "game"],
+    "type": "sport_metaphor",
+    "answer": 2,
+    "explanation": "'Throw your hat in the ring' comes from boxing or wrestling, where throwing a hat into the ring signaled a challenge, meaning to enter a competition."
+  },
+  {
+    "question": "To be thorough and prepared, ensuring all possibilities are covered, is to 'cover all the ____________.'",
+    "options": ["areas", "bases", "points"],
+    "type": "sport_metaphor",
+    "answer": 2,
+    "explanation": "'Cover all the bases' comes from baseball, where players cover all bases to prevent runs, meaning to be thorough and prepared."
+  },
+  {
+    "question": "To begin before others or to gain an advantage by starting early is to 'get a head ____________.'",
+    "options": ["lead", "start", "jump"],
+    "type": "sport_metaphor",
+    "answer": 2,
+    "explanation": "'Get a head start' refers to starting a race or activity ahead of others, gaining an advantage."
+  },
+  {
+    "question": "To be in a difficult or losing position, often financially or in a struggle, is to be 'on the ____________.'",
+    "options": ["edge", "ropes", "verge"],
+    "type": "sport_metaphor",
+    "answer": 2,
+    "explanation": "'On the ropes' comes from boxing, where a boxer is leaning against the ropes from exhaustion or being badly beaten, meaning to be in a difficult or losing situation."
+  },
+  {
+    "question": "To support or defend someone is to 'go to ____________ for them.'",
+    "options": ["war", "bat", "fight"],
+    "type": "sport_metaphor",
+    "answer": 2,
+    "explanation": "'Go to bat for someone' comes from baseball, where a batter goes to bat to help their team, meaning to support or defend someone."
+  }
+]

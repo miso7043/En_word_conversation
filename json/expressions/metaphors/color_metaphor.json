@@ -1,0 +1,192 @@
+[
+  {
+    "question": "When someone's eyes are described as 'pools of deep __________,' what color is being referenced to emphasize their depth?",
+    "options": ["green", "blue", "brown"],
+    "type": "color_metaphor",
+    "answer": 2,
+    "explanation": "'Pools of deep blue' suggests a vivid and profound blue color, often associated with oceans or deep skies, conveying depth."
+  },
+  {
+    "question": "If someone is '__________ with envy,' what color is used to represent their jealousy?",
+    "options": ["red", "yellow", "green"],
+    "type": "color_metaphor",
+    "answer": 3,
+    "explanation": "'Green with envy' is a common idiom where green symbolizes jealousy or resentment."
+  },
+  {
+    "question": "When 'his words were laced with __________,' what metallic color implies eloquence or deceit?",
+    "options": ["gold", "silver", "bronze"],
+    "type": "color_metaphor",
+    "answer": 2,
+    "explanation": "'Laced with silver' suggests words that are smooth, persuasive, and perhaps charming, but can also imply hidden deceit."
+  },
+  {
+    "question": "If 'the night was a blanket of __________,' what dark color emphasizes its complete coverage?",
+    "options": ["gray", "black", "navy"],
+    "type": "color_metaphor",
+    "answer": 2,
+    "explanation": "'A blanket of black' describes the total darkness of night, covering everything like a blanket."
+  },
+
+  {
+    "question": "When 'her cheeks turned a rosy __________,' what specific shade indicates a blush?",
+    "options": ["blue", "yellow", "pink"],
+    "type": "color_metaphor",
+    "answer": 3,
+    "explanation": "'Rosy pink' specifically denotes the healthy, reddish-pink color associated with blushing or good complexion."
+  },
+  {
+    "question": "If 'the grass was a carpet of __________,' what gemstone color describes its vibrant green hue?",
+    "options": ["sapphire", "ruby", "emerald"],
+    "type": "color_metaphor",
+    "answer": 3,
+    "explanation": "'A carpet of emerald' vividly portrays grass that is a rich, deep green, similar to the precious gemstone."
+  },
+  {
+    "question": "When 'his anger was a __________ beast,' what color is used to symbolize intense fury?",
+    "options": ["blue", "red", "purple"],
+    "type": "color_metaphor",
+    "answer": 2,
+    "explanation": "'A red beast' connects anger with the color red, which often signifies passion, danger, and strong emotions."
+  },
+  {
+    "question": "If 'the sky was painted in shades of __________,' what deep blue-purple color describes the twilight hues?",
+    "options": ["cyan", "indigo", "teal"],
+    "type": "color_metaphor",
+    "answer": 2,
+    "explanation": "'Shades of indigo' refers to the deep, often mystical blue-purple tones seen in the sky, especially during dawn or dusk."
+  },
+  {
+    "question": "When 'her smile was sunshine __________,' what bright color is used to convey warmth and happiness?",
+    "options": ["red", "yellow", "orange"],
+    "type": "color_metaphor",
+    "answer": 2,
+    "explanation": "'Sunshine yellow' directly links a smile to the bright, warm color of the sun, symbolizing cheerfulness."
+  },
+  {
+    "question": "If 'the city streets were rivers of __________,' what neutral color suggests their worn and unglamorous appearance?",
+    "options": ["black", "gray", "brown"],
+    "type": "color_metaphor",
+    "answer": 2,
+    "explanation": "'Rivers of gray' depicts the dull, often concrete or asphalt color of city streets, flowing like rivers."
+  },
+  {
+    "question": "When 'the moon cast a ghostly __________ glow,' what ethereal color suggests a pale, eerie light?",
+    "options": ["white", "silver", "blue"],
+    "type": "color_metaphor",
+    "answer": 1,
+    "explanation": "'Ghostly white glow' describes the pale, spectral light emitted by the moon, often evoking a mysterious or eerie atmosphere."
+  },
+  {
+    "question": "When 'her laughter was a burst of __________ joy,' what vibrant color represents energetic happiness?",
+    "options": ["purple", "orange", "pink"],
+    "type": "color_metaphor",
+    "answer": 2,
+    "explanation": "'A burst of orange joy' uses orange to symbolize energy, enthusiasm, and a joyful outburst, much like a bright, warm explosion of color."
+  },
+  {
+    "question": "If 'the old house was cloaked in __________ memories,' what brownish-gray tone suggests aged, faded recollections?",
+    "options": ["sepia", "ochre", "umber"],
+    "type": "color_metaphor",
+    "answer": 1,
+    "explanation": "'Cloaked in sepia memories' uses sepia, a brownish-gray tone common in old photographs, to evoke a sense of faded, antique memories."
+  },
+  {
+    "question": "When 'the forest was a sea of __________,' what deep green color describes its lushness?",
+    "options": ["teal", "lime", "jade"],
+    "type": "color_metaphor",
+    "answer": 3,
+    "explanation": "'A sea of jade' likens the vast, dense green of a forest to the precious gemstone jade, suggesting a deep and rich color."
+  },
+  {
+    "question": "If 'his mood was a stormy __________,' what color conveys a troubled or turbulent emotional state?",
+    "options": ["red", "gray", "blue"],
+    "type": "color_metaphor",
+    "answer": 3,
+    "explanation": "'Stormy blue' associates a person's unsettled mood with the dark, heavy blue of storm clouds, suggesting turbulence and unhappiness."
+  },
+  {
+    "question": "When 'the silence was a wall of __________,' what pale color implies its solid, unyielding nature?",
+    "options": ["cream", "ivory", "beige"],
+    "type": "color_metaphor",
+    "answer": 2,
+    "explanation": "'A wall of ivory' uses the off-white, solid color of ivory to describe a silence that feels impenetrable and overwhelming."
+  },
+  {
+    "question": "If 'the clouds were cotton balls dipped in __________,' what soft purple shade describes their gentle tint?",
+    "options": ["lilac", "violet", "lavender"],
+    "type": "color_metaphor",
+    "answer": 3,
+    "explanation": "'Cotton balls dipped in lavender' vividly portrays soft, fluffy clouds with a delicate, light purple hue, suggesting a gentle and dreamlike quality."
+  },
+  {
+    "question": "When 'she had a __________ tongue,' what metallic color suggests persuasive and often insincere speech?",
+    "options": ["gold", "silver", "bronze"],
+    "type": "color_metaphor",
+    "answer": 2,
+    "explanation": "'A silver tongue' is an idiom describing someone who speaks eloquently and persuasively, often implying cunning or insincerity."
+  },
+  {
+    "question": "If 'the villain’s heart was __________ as coal,' what dark color emphasizes their profound wickedness?",
+    "options": ["gray", "black", "brown"],
+    "type": "color_metaphor",
+    "answer": 2,
+    "explanation": "'Black as coal' is a strong comparison that uses the deepest, darkest color to represent extreme evil or malice."
+  },
+  {
+    "question": "When 'the autumn leaves were flames of __________,' what warm, brownish-orange color describes their fiery appearance?",
+    "options": ["crimson", "amber", "russet"],
+    "type": "color_metaphor",
+    "answer": 2,
+    "explanation": "'Flames of amber' uses the rich, glowing golden-brown color of amber to describe the vibrant, fire-like appearance of autumn leaves."
+  },
+  {
+    "question": "If 'his ambition was a __________ fire,' what color suggests an intense, often consuming drive?",
+    "options": ["blue", "green", "red"],
+    "type": "color_metaphor",
+    "answer": 3,
+    "explanation": "'A red fire' can symbolize an intense, sometimes obsessive, ambition or desire, hinting at growth but also consuming passion."
+  },
+  {
+    "question": "When 'the truth was a blinding __________ light,' what pure color emphasizes its clarity and undeniable nature?",
+    "options": ["yellow", "white", "blue"],
+    "type": "color_metaphor",
+    "answer": 2,
+    "explanation": "'Blinding white light' uses white to represent purity, clarity, and the overwhelming, undeniable nature of truth."
+  },
+  {
+    "question": "If 'the horizon was a ribbon of __________,' what deep purple color describes a beautiful, transitioning sky?",
+    "options": ["magenta", "violet", "fuchsia"],
+    "type": "color_metaphor",
+    "answer": 2,
+    "explanation": "'A ribbon of violet' describes the strip of deep purple visible at the horizon, often during sunrise or sunset, suggesting beauty and transition."
+  },
+  {
+    "question": "When 'her sorrow was a deep __________ well,' what dark blue-purple color emphasizes the profoundness of her sadness?",
+    "options": ["teal", "indigo", "navy"],
+    "type": "color_metaphor",
+    "answer": 2,
+    "explanation": "'A deep indigo well' uses indigo, a very dark blue-purple, to symbolize an overwhelming and profound sadness, like an endless void."
+  },
+  {
+    "question": "If 'the snow was a blanket of pure __________,' what color highlights its pristine and untouched quality?",
+    "options": ["cream", "white", "coral"],
+    "type": "color_metaphor",
+    "answer": 2,
+    "explanation": "'A blanket of pure white' emphasizes the clean, pristine, and uniform covering of fresh snow."
+  },
+  {
+    "question": "When 'the dawn was a blush of __________,' what soft, warm color describes the gentle light of early morning?",
+    "options": ["coral", "peach", "apricot"],
+    "type": "color_metaphor",
+    "answer": 2,
+    "explanation": "'A blush of peach' likens the soft, warm, orange-pink hues of dawn to the delicate color of a peach or a gentle blush."
+  },
+  {
+    "question": "If 'the desert was a canvas of burnt __________,' what reddish-brown color describes its sun-scorched landscape?",
+    "options": ["ochre", "sienna", "umber"],
+    "type": "color_metaphor",
+    "answer": 2,
+    "explanation": "'Burnt sienna' is a reddish-brown pigment that describes the arid, sun-baked landscape of a desert, appearing like a painted canvas."
+  }
+]

@@ -1,0 +1,181 @@
+{
+  "title": "ad-hoc",
+  "description": [
+    "[형용사/부사]: 즉석의, 임시방편의, 특별한 목적을 위해 마련된 (사전 계획이나 상설 조직 없이 특정 상황이나 필요에 따라 바로 만들어진)",
+    "비즈니스, IT/데이터 분석, 행정, 뉴스/시사 문맥에서 매우 자주 쓰입니다. 정해진 매뉴얼이나 정기 프로세스 밖에서 '그때그때 필요에 의해 급조되거나 특별히 구성된' 느낌을 주며, 긍정적으로는 유연하고 신속한 대응을, 부정적으로는 체계성이 부족한 주먹구구식 처리를 뜻하기도 합니다.",
+    "유의어인 'temporary(일시적인)'는 단순히 지속 기간이 짧다는 시간적 개념에 초점을 맞추는 반면, 'ad-hoc'은 특정 목적이나 당면한 문제를 해결하기 위해 '계획 없이 특별히 만들어졌다'는 맥락이 핵심입니다. 'impromptu(즉흥적인)'가 주로 연설이나 모임 같은 가벼운 일상적 즉흥성에 쓰인다면, 'ad-hoc'은 회의, 위원회, 보고서, 코드 수정 등 좀 더 공식적이거나 업무적인 상황에 어울립니다.",
+    "대표 예문: We formed an ad-hoc committee to handle the urgent security issue. (우리는 긴급한 보안 문제를 처리하기 위해 임시 특별 위원회를 구성했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "긴급 프로젝트 회의 소집하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Was this morning's meeting on the weekly schedule?",
+          "meaning": "오늘 아침 회의가 주간 일정에 있던 건가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it was an ad-hoc meeting called to address the sudden server outage.",
+          "meaning": "아니요, 갑작스러운 서버 장애를 해결하기 위해 소집된 긴급 임시 회의였어요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "데이터 분석 요청에 대응하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we have a standard dashboard for this kind of customer churn metric?",
+          "meaning": "이런 종류의 고객 이탈 지표에 대한 표준 대시보드가 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet, so I had to run an ad-hoc query to pull the numbers for the executives.",
+          "meaning": "아직 없어서 임원진에게 드릴 수치를 뽑기 위해 임시 쿼리를 직접 돌려야 했어요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "특별 위원회 구성 소식 전하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who's going to investigate the budget discrepancy?",
+          "meaning": "예산 불일치 문제는 누가 조사하게 되나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The board set up an ad-hoc committee specifically to audit last quarter's expenses.",
+          "meaning": "이사회에서 지난 분기 지출을 감사하기 위한 특별 임시 위원회를 구성했습니다."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "주먹구구식 업무 방식 지적하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do our deployments keep failing every Friday?",
+          "meaning": "왜 매주 금요일마다 배포가 계속 실패하는 걸까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because we've been fixing bugs on an ad-hoc basis instead of following a proper QA process.",
+          "meaning": "제대로 된 QA 프로세스를 따르는 대신 그때그때 임시방편으로 버그를 수정해 왔기 때문이에요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "정기 스케줄과 비정기 지원 구분하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you joining our design team full-time?",
+          "meaning": "저희 디자인 팀에 풀타임으로 합류하시는 건가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I'm just helping out on an ad-hoc basis whenever you need extra hands.",
+          "meaning": "아니요, 일손이 더 필요하실 때마다 비정기적으로 그때그때 도와드리는 거예요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "일상에서 임시방편으로 문제 해결하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you stop the tent from collapsing in the wind?",
+          "meaning": "바람에 텐트가 무너지지 않게 어떻게 막았어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I tied it down with my shoelaces as an ad-hoc solution until we find proper stakes.",
+          "meaning": "제대로 된 팩을 찾을 때까지 임시방편으로 제 신발 끈으로 묶어 고정해 뒀어요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "재택근무 중 즉석 협업 제안하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm a bit confused about the new API spec you shared.",
+          "meaning": "공유해 주신 새 API 명세가 조금 헷갈리네요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's hop on a quick ad-hoc call right now and walk through it together.",
+          "meaning": "지금 잠깐 즉석 통화로 연결해서 같이 훑어보죠."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "프리랜서 계약 조건 논의하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we put you on a monthly retainer for the translation work?",
+          "meaning": "번역 업무에 대해 월정액 계약을 맺을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Since the volume varies so much, ad-hoc billing per project might work better.",
+          "meaning": "물량 변동이 꽤 큰 편이라 프로젝트별로 건건이 정산하는 방식이 더 나을 것 같아요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "학업 중 스터디 모임 결성하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I didn't know you were part of a formal economics study group.",
+          "meaning": "정규 경제학 스터디 그룹에 들어가 있는 줄 몰랐네요."
+        },
+        {
+          "speaker": "B",
+          "text": "It's not formal—we just formed an ad-hoc group to cram for the midterm exam.",
+          "meaning": "정규 모임은 아니고, 중간고사 벼락치기를 하려고 임시로 급조한 모임이에요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "국제 뉴스 속 임시 협의체 설명하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is this a permanent diplomatic alliance between the two nations?",
+          "meaning": "이번 건은 두 나라 간의 영구적인 외교 동맹인가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, experts describe it as an ad-hoc coalition formed solely to stabilize regional supply chains.",
+          "meaning": "아니요, 전문가들은 이를 오직 역내 공급망을 안정시키기 위해 결성된 임시 연합체로 보고 있습니다."
+        }
+      ]
+    }
+  ]
+}

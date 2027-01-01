@@ -1,0 +1,181 @@
+{
+  "title": "follow up with someone / on something",
+  "description": [
+    "구동사(Phrasal verb): ~와 후속 연락을 취하다(with), ~에 대해 후속 조치를 취하다/진행 상황을 다시 확인하다(on)",
+    "회의, 이메일, 요청, 면접, 병원 방문 등 이전의 일이나 대화 이후에 추가로 연락하거나 진행 상태를 점검할 때 쓰는 매우 자연스러운 표현입니다.",
+    "대상(목적어)에 따라 전치사가 달라집니다. 'follow up with' 뒤에는 사람이나 담당 부서(her, the recruiter, the team 등)가 오고, 'follow up on' 뒤에는 사안이나 업무(the email, the report, the issue 등)가 옵니다.",
+    "I'll follow up with the client tomorrow to follow up on the contract. (계약서 건을 확인하기 위해 내일 고객에게 후속 연락을 취하겠습니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "회의 후 견적서 전달 확인 (with)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did Sarah send over the revised quote from yesterday's meeting?",
+          "meaning": "사라가 어제 회의에서 나온 수정 견적서 보내줬어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet. I'll follow up with her this afternoon.",
+          "meaning": "아직. 오늘 오후에 그녀에게 후속 연락을 해볼게."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "채용 면접 후 결과 문의 (with)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "It's been a week since your final interview. Have you heard back?",
+          "meaning": "최종 면접 본 지 일주일 됐네. 연락 왔어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I'm planning to follow up with the recruiter tomorrow morning.",
+          "meaning": "아니, 내일 아침에 채용 담당자에게 다시 연락해 볼 계획이야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "이메일 답장 지연 챙기기 (with)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We still need Mark's approval before launching the site.",
+          "meaning": "사이트 오픈하기 전에 마크의 승인이 아직 필요해."
+        },
+        {
+          "speaker": "B",
+          "text": "I emailed him two days ago. Let me follow up with him right now.",
+          "meaning": "이틀 전에 이메일 보냈는데, 지금 바로 후속 연락해서 확인해 볼게."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "병원 검사 결과 후속 확인 (with)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Your blood test results should be ready by Friday.",
+          "meaning": "혈액 검사 결과가 금요일쯤 나올 겁니다."
+        },
+        {
+          "speaker": "B",
+          "text": "Okay, should I follow up with the nurse, or will the doctor call me?",
+          "meaning": "알겠습니다. 제가 간호사분께 다시 연락해 봐야 할까요, 아니면 의사 선생님께서 전화 주시나요?"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "팀원에게 업무 진행 상황 체크 (with)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we know if the design team finished the new banners?",
+          "meaning": "디자인 팀이 새 배너 작업 끝냈는지 알아?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm not sure. I'll follow up with Kevin and update you.",
+          "meaning": "확실하진 않아. 케빈한테 확인해보고 알려줄게."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "보낸 이메일 후속 확인 (on)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm just calling to follow up on the email I sent earlier.",
+          "meaning": "조금 전에 보낸 이메일 건을 확인하려고 전화드렸습니다."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, yes! I saw it and I'll reply with the details shortly.",
+          "meaning": "아, 네! 확인했고 곧 자세한 내용 정리해서 회신드리겠습니다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "고객 문의 건 처리 확인 (on)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The customer asked for a refund yesterday.",
+          "meaning": "어제 고객이 환불을 요청했어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Got it. I'll follow up on that request to make sure it's processed.",
+          "meaning": "알겠어. 잘 처리됐는지 확인하려고 그 요청 건을 챙겨볼게."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "수리 요청 건 진행 상황 확인 (on)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the kitchen sink still leaking?",
+          "meaning": "부엌 싱크대 아직도 새?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes. I need to follow up on my repair request from last week.",
+          "meaning": "응. 지난주에 넣은 수리 요청 건이 어떻게 됐는지 다시 확인해 봐야겠어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "주문 및 배송 상태 확인 (on)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the office supplies arrive yet?",
+          "meaning": "사무용품 벌써 도착했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet. I'll follow up on the order before noon.",
+          "meaning": "아직. 정오 전에 주문 건 배송 상황을 확인해 볼게."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "회의 안건 후속 조치 챙기기 (on)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Great meeting today. Should we review the budget again next week?",
+          "meaning": "오늘 회의 좋았습니다. 다음 주에 예산안을 다시 검토할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sounds good. Let's follow up on those numbers on Tuesday.",
+          "meaning": "좋습니다. 화요일에 그 수치들에 대해 후속 점검해 봅시다."
+        }
+      ]
+    }
+  ]
+}

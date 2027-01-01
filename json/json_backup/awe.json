@@ -1,0 +1,181 @@
+{
+  "title": "awe",
+  "description": [
+    "\"경외감\", \"경이로움\", \"경외심을 느끼게 하다\"라는 뜻의 명사·동사입니다.",
+    "웅장한 자연, 뛰어난 실력, 대단한 인물 앞에서 압도되는 감정을 표현할 때 씁니다.",
+    "놀라움에 존경이나 약간의 두려움이 섞인 느낌이며, 'in awe of'(~에 경외감을 느끼는) 형태로 자주 씁니다.",
+    "예: \"I'm in awe of her talent.\" (나는 그녀의 재능에 감탄하고 있어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "그랜드캐니언의 감동을 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What was it like to see the Grand Canyon?",
+          "meaning": "그랜드캐니언을 보니까 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Standing there, I felt a profound sense of awe.",
+          "meaning": "거기 서 있으니까 깊은 경외감이 느껴지더라."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "동료의 실력에 감탄할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you see how Sarah handled that angry client?",
+          "meaning": "Sarah가 화난 고객 응대하는 거 봤어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I did. I’m honestly in awe of her patience.",
+          "meaning": "봤어요. 그 인내심은 정말 존경스러워요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "밤하늘의 별을 볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Look at all those stars. Have you ever seen so many?",
+          "meaning": "저 별들 좀 봐. 이렇게 많은 거 본 적 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Never. I’m just staring up in awe.",
+          "meaning": "한 번도 없어. 그저 감탄하면서 올려다보고 있어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "아이가 처음 바다를 봤을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did your son react to the ocean?",
+          "meaning": "아들이 바다를 보고 어떤 반응이었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "His eyes were wide with awe. He didn’t say a word.",
+          "meaning": "경이로움에 눈이 휘둥그레졌어. 한마디도 못 하더라."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "어릴 적 우상을 떠올릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Were you close to your older brother growing up?",
+          "meaning": "어릴 때 형이랑 친했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sort of. I was totally in awe of him back then.",
+          "meaning": "어느 정도는. 그땐 형을 완전히 우러러봤지."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "공연의 감동을 전할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How was the violin concert last night?",
+          "meaning": "어젯밤 바이올린 연주회는 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Amazing. She played so well that the audience sat in awe.",
+          "meaning": "굉장했어. 연주가 너무 훌륭해서 관객들이 넋을 잃고 앉아 있었어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "오래된 건축물 앞에서",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This cathedral took over 600 years to finish.",
+          "meaning": "이 성당은 완공하는 데 600년 넘게 걸렸대."
+        },
+        {
+          "speaker": "B",
+          "text": "That fills me with awe. Imagine all those workers.",
+          "meaning": "정말 경외감이 든다. 그 수많은 일꾼들을 상상해 봐."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "대단한 선배를 처음 만났을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You finally met the professor. Were you nervous?",
+          "meaning": "드디어 그 교수님을 만났네. 긴장했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Very. I was so awed that I forgot my question.",
+          "meaning": "엄청. 너무 압도돼서 질문을 까먹었어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "폭풍의 위력을 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the storm scare you last night?",
+          "meaning": "어젯밤 폭풍 무서웠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "A little, but I also felt awe at the power of nature.",
+          "meaning": "조금. 그런데 자연의 힘에 경외감도 들었어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "부모님의 헌신을 돌아볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Your mom raised three kids while working two jobs?",
+          "meaning": "어머니가 두 가지 일을 하면서 세 아이를 키우셨다고?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, and the older I get, the more I’m in awe of her.",
+          "meaning": "응, 나이가 들수록 어머니가 더 대단하게 느껴져."
+        }
+      ]
+    }
+  ]
+}

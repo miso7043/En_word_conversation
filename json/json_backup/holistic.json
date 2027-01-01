@@ -1,0 +1,181 @@
+{
+  "title": "holistic",
+  "description": [
+    "형용사: 총체적인, 전체론적인, 전인적인 (부분의 합을 넘어 전체 시스템이나 맥락을 아우르는)",
+    "어떤 대상을 단편적 요소로 쪼개지 않고 상호 연결된 전체 관점에서 이해하고 다루는 뉘앙스 (헬스케어, 교육, 제품 기획, 경영 전략 등에서 자주 쓰임)",
+    "comprehensive(포괄적인), overarching(전반적인)과 유사하지만, holistic은 구성 요소 간 '상호작용과 통합성'을 더 강조하며, 'systematic(체계적인·절차적인)'과는 결이 다름",
+    "대표 예문: The company takes a holistic approach to employee well-being. (그 회사는 직원 웰빙에 대해 총체적인 접근 방식을 취한다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "건강 관리 계획 상담",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should I just switch painkillers for my chronic headaches?",
+          "meaning": "만성 두통 때문에 진통제만 바꿔 볼까?"
+        },
+        {
+          "speaker": "B",
+          "text": "A more holistic plan looking at sleep, stress, and posture might help more.",
+          "meaning": "수면, 스트레스, 자세까지 함께 보는 더 총체적인 계획이 더 도움이 될 거야."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "제품 UX 리디자인 회의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We fixed the checkout button, yet drop-offs are still high.",
+          "meaning": "결제 버튼을 고쳤는데도 이탈률이 여전히 높아."
+        },
+        {
+          "speaker": "B",
+          "text": "We need a holistic redesign covering onboarding, pricing clarity, and mobile speed.",
+          "meaning": "온보딩, 가격 명확성, 모바일 속도까지 아우르는 총체적인 리디자인이 필요해."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "교육 커리큘럼 개편 논의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Coding bootcamps often leave graduates weak on communication.",
+          "meaning": "코딩 부트캠프 수료생들은 소통 역량이 약한 경우가 많더라고."
+        },
+        {
+          "speaker": "B",
+          "text": "That's why our new curriculum takes a holistic view of technical and teamwork skills.",
+          "meaning": "그래서 우리 새 커리큘럼은 기술과 팀워크 역량을 전체적으로 다뤄."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "도시 재생 프로젝트 브리핑",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are we just repaving the roads in the old district?",
+          "meaning": "구도심은 도로 재포장만 하는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it's a holistic revitalization including transit, parks, and local shops.",
+          "meaning": "아니, 대중교통, 공원, 지역 상권까지 포함한 총체적인 재생 사업이야."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "인사 평가 제도 개선",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Judging engineers only by commit counts is backfiring.",
+          "meaning": "커밋 수로만 개발자를 평가하니 역효과가 나고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "Agreed—let's shift to a holistic evaluation with peer feedback and mentorship.",
+          "meaning": "맞아. 동료 피드백과 멘토링을 포함한 총체적인 평가로 바꾸자."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "기후 위기 대응 전략",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can carbon offsets alone solve our supply-chain emissions?",
+          "meaning": "탄소 상쇄만으로도 공급망 배출 문제를 해결할 수 있을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it takes a holistic strategy combining energy efficiency, materials, and logistics.",
+          "meaning": "아니, 에너지 효율, 소재, 물류를 결합한 총체적인 전략이 필요해."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "브랜드 아이덴티티 점검",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our logo looks modern, but the tone on social media feels dated.",
+          "meaning": "로고는 세련돼 보이는데 SNS 톤은 구식처럼 느껴져."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's align everything under one holistic brand guide.",
+          "meaning": "하나의 총체적인 브랜드 가이드 아래 모든 걸 통일하자."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "육아 및 발달 상담",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we focus extra tutoring strictly on math this semester?",
+          "meaning": "이번 학기엔 수학 과외에만 집중할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "A holistic approach that protects play and reading time is healthier long term.",
+          "meaning": "놀이와 독서 시간을 지키는 총체적인 접근이 장기적으로 더 건강해."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "사이버 보안 아키텍처 검토",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Buying another firewall won't stop social engineering.",
+          "meaning": "방화벽을 하나 더 산다고 사회공학적 공격을 막진 못해."
+        },
+        {
+          "speaker": "B",
+          "text": "Right, security has to be holistic—tech controls plus training and culture.",
+          "meaning": "맞아. 보안은 기술 통제에 교육과 문화까지 더한 총체적인 것이어야 해."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "재무 및 라이프스타일 설계",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I cut every discretionary expense and now I'm burned out.",
+          "meaning": "재량 지출을 다 끊었더니 이제 번아웃이 왔어."
+        },
+        {
+          "speaker": "B",
+          "text": "Try a holistic budget that balances savings with sustainable rest.",
+          "meaning": "저축과 지속 가능한 휴식의 균형을 맞추는 총체적인 예산을 짜 봐."
+        }
+      ]
+    }
+  ]
+}

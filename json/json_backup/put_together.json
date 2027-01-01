@@ -1,0 +1,181 @@
+{
+  "title": "put together",
+  "description": [
+    "[구동사/형용사] (동사) 1. 조립하다, 맞추다 2. (계획·문서·모임 등을) 준비하다, 구성하다, 마련하다 3. (사람·돈·자원을) 모으다, 합치다 / (형용사) 침착한, 잘 정돈된, 단정한",
+    "흩어져 있는 여러 부품, 아이디어, 자료, 사람 등을 하나의 완성된 형태나 팀으로 '차곡차곡 모아 결합한다'는 뉘앙스를 가집니다. 형용사로 쓰일 때는 감정이나 옷차림, 태도가 흐트러짐 없이 깔끔하게 정돈된 상태를 뜻합니다.",
+    "'assemble'보다 훨씬 구어적이고 일상적인 표현이며, 물리적인 조립뿐만 아니라 프레젠테이션 준비(put together a presentation), 팀 구성(put together a team) 등 추상적인 구성에도 폭넓게 쓰입니다. 목적어가 대명사(it, them)일 때는 반드시 'put it together'처럼 가운데에 위치해야 합니다.",
+    "We need to put together a solid plan before Monday's meeting. (월요일 회의 전에 탄탄한 계획을 마련해야 합니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "가구 조립하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you have a minute to help me put together this bookshelf?",
+          "meaning": "이 책장 조립하는 것 좀 도와줄 시간 있어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure! Let me grab a screwdriver and check the instructions first.",
+          "meaning": "물론이죠! 드라이버 챙겨서 설명서부터 확인해 볼게요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "발표 자료 준비",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How's the presentation coming along?",
+          "meaning": "발표 준비는 어떻게 되어 가고 있어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm still putting together the final slides, so it'll be ready by 4 PM.",
+          "meaning": "아직 마지막 슬라이드들을 정리하고 있어서 오후 4시까지는 준비될 거예요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "프로젝트 팀 구성",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who's going to lead the new marketing campaign?",
+          "meaning": "새 마케팅 캠페인은 누가 이끌 건가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sarah is putting together a small team from design and sales.",
+          "meaning": "사라가 디자인팀과 영업팀에서 소규모 팀을 꾸리고 있어요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "빠르게 식사 챙기기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm starving. Should we order takeout?",
+          "meaning": "배고파 죽겠어. 배달 시켜 먹을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "No need, I can quickly put together some pasta with what we have in the fridge.",
+          "meaning": "그럴 필요 없어, 냉장고에 있는 걸로 파스타 금방 만들어 줄게."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "예산/자금 모으기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Were you able to get the funding for the event?",
+          "meaning": "행사 자금은 확보할 수 있었나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Almost. We managed to put together about 80% of the budget so far.",
+          "meaning": "거의요. 지금까지 예산의 약 80% 정도를 가까스로 모았어요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "단정하고 침착한 사람 (형용사 용법)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What did you think of the new manager?",
+          "meaning": "새 매니저 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "She seems really put together. Calm, organized, and confident.",
+          "meaning": "정말 잘 정돈되고 침착해 보이더라. 차분하고, 체계적이고, 자신감 넘쳤어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "퍼즐 맞추기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is this the 1,000-piece puzzle you bought last weekend?",
+          "meaning": "이게 지난 주말에 산 1,000피스 퍼즐이야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, my sister and I spent all Sunday trying to put it together.",
+          "meaning": "응, 동생이랑 나랑 일요일 내내 이거 맞추느라 보냈어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "여행 일정 짜기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do we have a plan for our trip to Jeju Island?",
+          "meaning": "제주도 여행 계획은 다 짰어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet, but I'll put together a rough itinerary tonight.",
+          "meaning": "아직인데, 오늘 밤에 대략적인 일정표를 짜 볼게."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "사건의 단서 조합하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you figure out what actually happened?",
+          "meaning": "실제로 무슨 일이 있었는지 어떻게 알아냈어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Once I put together the emails and the receipts, everything made sense.",
+          "meaning": "이메일이랑 영수증을 조합해 보니까 모든 게 이해가 되더라고."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "저녁 모임/파티 마련하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Thanks for inviting me tonight. The atmosphere is amazing!",
+          "meaning": "오늘 밤에 초대해 줘서 고마워요. 분위기가 정말 좋네요!"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm glad you like it. It was fun putting this little gathering together.",
+          "meaning": "마음에 드신다니 기뻐요. 이 작은 모임을 준비하는 게 재미있었어요."
+        }
+      ]
+    }
+  ]
+}

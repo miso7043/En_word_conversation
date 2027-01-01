@@ -1,0 +1,181 @@
+{
+  "title": "skeptical",
+  "description": [
+    "형용사: 회의적인, 의심 많은, 불신하는 (미국 영어 철자; 영국 영어는 sceptical)",
+    "단순히 '모른다'는 뜻이 아니라, 충분한 근거가 없거나 과장된 주장 앞에서 쉽게 믿지 않고 비판적으로 검증하려는 태도를 나타냅니다. 학술·비즈니스·일상 대화 전반에서 자연스럽게 쓰입니다.",
+    "유사어인 doubtful·dubious는 개인적인 불안이나 품질·진실성에 대한 의심을 더 강하게 풍기는 반면, skeptical은 '증거를 요구하는 합리적 의심'이라는 긍정적·지적 뉘앙스도 가질 수 있습니다. 전치사 about, of와 자주 결합합니다.",
+    "대표 예문: She remains skeptical about the company's overnight success claims. (그녀는 그 회사의 하룻밤 새 성공했다는 주장에 여전히 회의적이다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "과장된 광고를 보고 의심하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This ad claims you can lose ten pounds in three days without dieting.",
+          "meaning": "이 광고는 식단 조절 없이 3일 만에 10파운드를 뺄 수 있다고 주장해."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm pretty skeptical about that. It sounds too good to be true.",
+          "meaning": "그건 꽤 회의적이야. 너무 그럴듯해서 믿기 어렵네."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "신제품 출시 계획에 대한 반응",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think the team can finish the app before Friday?",
+          "meaning": "팀이 금요일 전에 앱을 완성할 수 있을 것 같아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Honestly, I'm skeptical. We still have major bugs to fix.",
+          "meaning": "솔직히 회의적이야. 아직 고쳐야 할 큰 버그들이 있거든."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "투자 제안 검토하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "He promised guaranteed returns with zero risk.",
+          "meaning": "그가 위험 부담 제로에 보장된 수익을 약속했어."
+        },
+        {
+          "speaker": "B",
+          "text": "You should be skeptical of anyone promising guaranteed profits.",
+          "meaning": "확정 수익을 약속하는 사람은 누구나 의심해 봐야 해."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "과학적 연구 결과에 대한 시각",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "A lot of scientists were skeptical when the study first came out.",
+          "meaning": "그 연구가 처음 나왔을 때 많은 과학자들이 회의적이었어."
+        },
+        {
+          "speaker": "B",
+          "text": "That makes sense. They wanted to see repeatable data first.",
+          "meaning": "이해가 돼. 그들은 먼저 재현 가능한 데이터를 보고 싶었던 거지."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "친구의 갑작스러운 계획 변경",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Minho says he's going to wake up at 5 a.m. to study every day.",
+          "meaning": "민호가 매일 공부하려고 새벽 5시에 일어날 거라고 해."
+        },
+        {
+          "speaker": "B",
+          "text": "I'll believe it when I see it. I'm a little skeptical.",
+          "meaning": "눈으로 보기 전엔 못 믿겠어. 좀 회의적이네."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "리뷰 점수에 대한 대화",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This restaurant has a 4.9 rating with hundreds of five-star reviews.",
+          "meaning": "이 식당은 별점 5개짜리 리뷰가 수백 개 달린 4.9점이야."
+        },
+        {
+          "speaker": "B",
+          "text": "I'm skeptical whenever all the reviews sound identical.",
+          "meaning": "리뷰들이 전부 똑같이 들릴 때는 의심이 가."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "새로운 업무 방식 도입 논의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Some managers were skeptical about switching to a four-day workweek.",
+          "meaning": "주 4일제 전환에 회의적인 매니저들도 있었어."
+        },
+        {
+          "speaker": "B",
+          "text": "Did their opinion change after the three-month trial?",
+          "meaning": "3개월 시범 운영 후에 그들의 의견이 바뀌었어?"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "소문이나 루머를 접했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you hear the rumor that our office is moving next month?",
+          "meaning": "우리 사무실이 다음 달에 이전한다는 소문 들었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm skeptical until HR sends out an official email.",
+          "meaning": "인사팀에서 공식 이메일을 보내기 전까진 믿기 어려워."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "교육 방식에 대한 의견 교환",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Parents are often skeptical of AI tutors replacing human teachers.",
+          "meaning": "부모님들은 AI 튜터가 인간 교사를 대체하는 것에 종종 회의적이야."
+        },
+        {
+          "speaker": "B",
+          "text": "They work best as a supplement, not a full replacement.",
+          "meaning": "완전한 대체보다는 보조 수단으로 쓸 때 가장 좋지."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "건강한 회의주의의 가치",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Being skeptical doesn't mean being cynical.",
+          "meaning": "회의적이라고 해서 냉소적이라는 뜻은 아니야."
+        },
+        {
+          "speaker": "B",
+          "text": "Right, healthy skepticism just helps you ask better questions.",
+          "meaning": "맞아, 건강한 회의주의는 더 좋은 질문을 하게 도와줄 뿐이지."
+        }
+      ]
+    }
+  ]
+}

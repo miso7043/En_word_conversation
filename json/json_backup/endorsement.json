@@ -1,0 +1,101 @@
+{
+  "title": "endorsement",
+  "description": [
+    "\"지지\", \"(광고 모델의) 보증·추천\", \"승인\"이라는 뜻의 명사입니다.",
+    "어떤 사람이나 제품, 계획을 공개적으로 좋다고 밝히거나 인정할 때 씁니다.",
+    "선거의 지지 선언, 유명인의 광고 계약에 자주 쓰이며 다소 격식 있는 말입니다. 동사는 endorse입니다.",
+    "예: \"The plan received the mayor’s endorsement.\" (그 계획은 시장의 지지를 받았다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "선거 후보의 지지 선언을 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why is everyone talking about her campaign today?", "meaning": "오늘 왜 다들 그 후보 선거 운동 얘기를 해?" },
+        { "speaker": "B", "text": "She just got an endorsement from the former mayor.", "meaning": "전 시장의 지지 선언을 막 받았거든." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "운동선수의 광고 계약을 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How does he make so much money?", "meaning": "그 사람은 어떻게 돈을 그렇게 많이 벌어?" },
+        { "speaker": "B", "text": "Most of it comes from endorsement deals.", "meaning": "대부분 광고 모델 계약에서 나와." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "상사의 승인이 필요할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Can we start the project next week?", "meaning": "다음 주에 프로젝트 시작할 수 있을까?" },
+        { "speaker": "B", "text": "Not without the director’s endorsement.", "meaning": "이사님 승인 없이는 안 돼." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "유명인 추천을 믿을지 의심할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "My favorite actor uses this cream, so it must be good.", "meaning": "내가 좋아하는 배우가 쓰는 크림이니까 분명 좋을 거야." },
+        { "speaker": "B", "text": "A paid endorsement doesn’t prove it works.", "meaning": "돈 받고 하는 광고 추천이 효과를 증명해 주진 않아." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "친구의 칭찬을 받아들일 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I ate there twice this week. You have to go.", "meaning": "이번 주에 거기서 두 번이나 먹었어. 꼭 가 봐." },
+        { "speaker": "B", "text": "Coming from a picky eater, that’s a strong endorsement.", "meaning": "입맛 까다로운 네가 그러면 정말 믿을 만한 추천이네." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "전문가 단체의 인정을 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Why did you choose this toothbrush?", "meaning": "왜 이 칫솔을 골랐어?" },
+        { "speaker": "B", "text": "It has an endorsement from a dental association.", "meaning": "치과 협회의 인증 추천을 받았거든." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "회의에서 제안이 통과되었을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How did the board meeting go?", "meaning": "이사회 회의는 어땠어?" },
+        { "speaker": "B", "text": "Great. Our proposal got their full endorsement.", "meaning": "아주 좋았어. 우리 제안이 전폭적인 지지를 받았어." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "지지로 오해받고 싶지 않을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You shared his post. Do you agree with him?", "meaning": "그 사람 글을 공유했던데, 동의하는 거야?" },
+        { "speaker": "B", "text": "No, sharing it isn’t an endorsement.", "meaning": "아니, 공유했다고 지지하는 건 아니야." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "선수가 광고 계약을 잃었을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What happened after the scandal?", "meaning": "그 추문 이후에 어떻게 됐어?" },
+        { "speaker": "B", "text": "He lost several endorsements overnight.", "meaning": "하룻밤 사이에 광고 계약을 여러 개 잃었어." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "취업 지원에 추천을 부탁할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I’m applying for that research position.", "meaning": "그 연구직에 지원하려고 해." },
+        { "speaker": "B", "text": "An endorsement from your professor would really help.", "meaning": "교수님 추천을 받으면 큰 도움이 될 거야." }
+      ]
+    }
+  ]
+}

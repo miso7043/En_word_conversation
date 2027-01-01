@@ -1,0 +1,181 @@
+{
+  "title": "entry",
+  "description": [
+    "entry (명사): 입장, 들어감, 출입(구); (사전·일기·장부 등의) 항목, 기입; (대회·시험 등의) 참가(작), 응모",
+    "물리적으로 어떤 공간 안으로 '들어가는 행위나 통로'뿐만 아니라, 기록·데이터·대회 목록 등에 '새롭게 이름을 올리거나 적어 넣는 것'까지 폭넓게 쓰이는 핵심 어휘입니다.",
+    "비교: entrance는 주로 건물·방으로 들어가는 물리적인 '입구·문'이나 '화려한 등장'을 강조하는 반면, entry는 '입장 자격/허가', '데이터/장부 입력 항목', '대회 출품작' 등 추상적·제도적 의미로 훨씬 자주 쓰입니다.",
+    "대표 예문: No entry without a valid pass. (유효한 출입증 없이는 출입 금지입니다.) / I added a new entry to my journal. (나는 일기에 새로운 내용을 한 편 적었다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "행사장 입장 확인",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, is this the main entry for the conference?",
+          "meaning": "실례합니다, 여기가 콘퍼런스 주 출입구인가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, but you'll need to show your QR code to gain entry.",
+          "meaning": "네, 하지만 입장하시려면 QR 코드를 보여주셔야 합니다."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "사전 항목 찾기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I can't seem to find the definition of that idiom.",
+          "meaning": "그 관용구의 뜻을 못 찾겠어."
+        },
+        {
+          "speaker": "B",
+          "text": "Check the entry under the main verb instead.",
+          "meaning": "대신 중심 동사 아래에 있는 사전 항목을 확인해 봐."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "사진 공모전 출품작",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you submit your entry for the photography contest yet?",
+          "meaning": "사진 공모전에 출품작 벌써 제출했니?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I uploaded my final shot right before the deadline.",
+          "meaning": "응, 마감 직전에 최종 사진을 올렸어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "회계 장부 입력 오류",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The monthly totals don't match our bank statement.",
+          "meaning": "월간 합계가 은행 거래 내역서랑 안 맞네요."
+        },
+        {
+          "speaker": "B",
+          "text": "I must have made a duplicate entry on Tuesday.",
+          "meaning": "화요일에 중복 기입을 했나 봐요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "박물관 무료 입장",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much are tickets for the national museum?",
+          "meaning": "국립박물관 입장료가 얼마인가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Entry is free on the last Wednesday of every month.",
+          "meaning": "매달 마지막 주 수요일에는 무료 입장입니다."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "보안 구역 출입 금지",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the door to the server room locked?",
+          "meaning": "서버실 문이 왜 잠겨 있어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "There's a 'No Entry' sign for anyone without clearance.",
+          "meaning": "권한이 없는 사람은 '출입 금지'라고 쓰여 있잖아요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "일기장 기록",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you still write in your notebook every night?",
+          "meaning": "아직도 매일 밤 노트에 글 써?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, even a short entry helps me clear my mind.",
+          "meaning": "응, 짧게 한 줄이라도 기록하면 머리가 맑아지더라고."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "데이터 입력 업무",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What kind of part-time job are you doing this summer?",
+          "meaning": "이번 여름에 어떤 아르바이트를 하고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Mostly data entry for a small logistics company.",
+          "meaning": "주로 작은 물류 회사에서 데이터 입력 업무를 해."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "해외 입국 심사",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do I need a special visa for entry into the country?",
+          "meaning": "그 나라에 입국하려면 특별한 비자가 필요한가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, tourist stays under 90 days are visa-free.",
+          "meaning": "아니요, 90일 미만 관광 체류는 무비자입니다."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "신입 레벨의 제품",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Which camera would you recommend for a beginner?",
+          "meaning": "초보자에게 어떤 카메라를 추천해 주시겠어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "This entry-level model is easy to use and affordable.",
+          "meaning": "이 입문용(엔트리급) 모델이 다루기 쉽고 가격도 합리적입니다."
+        }
+      ]
+    }
+  ]
+}

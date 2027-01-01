@@ -1,0 +1,217 @@
+{
+  "title": "project / forecast / predict / estimate / anticipate / expect",
+  "description": [
+    "project (추산하다, 전망하다): 현재 데이터와 가정을 미래에 적용하여 매출, 비용, 성장률 같은 수치를 산출할 때 많이 쓴다. project revenue of $2 million처럼 수치 목적어를 쓰거나 be projected to grow처럼 수동형으로 쓴다. forecast와 겹치지만 특정 가정에 따른 산출치(projection)를 강조할 수 있다. 프로젝트를 진행하다라는 뜻으로 일반적으로 쓰이지 않는다.",
+    "forecast (예측하다, 전망하다): 과거 데이터, 추세, 계절성, 모델 등을 분석하여 미래의 날씨, 수요, 매출을 예측한다. forecast demand, forecast sales처럼 목적어를 직접 취한다. project와 겹치지만 forecast는 미래 상황을 예측하는 작업과 결과(forecast)를 두루 가리킨다. 예측이 반드시 정확하다는 뜻은 아니다.",
+    "predict (예측하다): 미래의 사건이나 결과를 예상한다는 가장 넓은 표현이다. 데이터에 근거한 과학적 예측에도, 개인적인 직감에도 쓸 수 있다. predict that + 절 또는 predict an outcome 구조가 자연스럽다. forecast보다 반드시 덜 과학적이라는 뜻은 아니다.",
+    "estimate (추정하다): 정확한 값을 모르거나 아직 확정되지 않았을 때 이용 가능한 정보로 수량, 비용, 시간 등을 대략 계산한다. 미래뿐 아니라 현재나 과거의 값에도 쓸 수 있다. estimate the cost, estimate how long it will take처럼 쓴다. project는 특히 미래 수치의 산출을 강조한다.",
+    "anticipate (예상하다, 미리 대비하다): 앞으로 일어날 가능성이 있는 일을 미리 예상하고 그에 맞게 준비한다는 뉘앙스가 흔하다. anticipate delays, anticipate an increase처럼 목적어를 쓰거나 anticipate that + 절을 쓴다. 항상 실제 대비 행동을 했다는 뜻은 아니며 expect보다 선제적 관점이 두드러질 수 있다.",
+    "expect (예상하다, 기대하다): 어떤 일이 일어날 것이라고 생각하거나 기대하는 가장 일상적이고 중립적인 표현이다. expect rain, expect that + 절, expect someone to + 동사 형태로 쓴다. 긍정적인 희망만 뜻하지 않아 expect problems처럼 부정적 사건에도 쓴다. predict보다 화자의 믿음이나 기대에 초점이 있다."
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "[project] 내년 매출 전망치를 논의할 때",
+      "description": "project (추산하다, 전망하다): 현재 데이터와 가정을 미래에 적용하여 매출, 비용, 성장률 같은 수치를 산출할 때 많이 쓴다. project revenue of $2 million처럼 수치 목적어를 쓰거나 be projected to grow처럼 수동형으로 쓴다. forecast와 겹치지만 특정 가정에 따른 산출치(projection)를 강조할 수 있다. 프로젝트를 진행하다라는 뜻으로 일반적으로 쓰이지 않는다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much revenue do we project for next year?",
+          "meaning": "내년 매출을 얼마로 추산하나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We project revenue of about two million dollars.",
+          "meaning": "약 200만 달러의 매출을 예상합니다."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "[project] 성장률 가정을 설명할 때",
+      "description": "project (추산하다, 전망하다): 현재 데이터와 가정을 미래에 적용하여 매출, 비용, 성장률 같은 수치를 산출할 때 많이 쓴다. project revenue of $2 million처럼 수치 목적어를 쓰거나 be projected to grow처럼 수동형으로 쓴다. forecast와 겹치지만 특정 가정에 따른 산출치(projection)를 강조할 수 있다. 프로젝트를 진행하다라는 뜻으로 일반적으로 쓰이지 않는다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the projected growth rate so high?",
+          "meaning": "예상 성장률이 왜 이렇게 높나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We assumed demand would rise after the launch.",
+          "meaning": "출시 후 수요가 늘어날 것으로 가정했기 때문입니다."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "[forecast] 다음 분기 수요를 분석할 때",
+      "description": "forecast (예측하다, 전망하다): 과거 데이터, 추세, 계절성, 모델 등을 분석하여 미래의 날씨, 수요, 매출을 예측한다. forecast demand, forecast sales처럼 목적어를 직접 취한다. project와 겹치지만 forecast는 미래 상황을 예측하는 작업과 결과(forecast)를 두루 가리킨다. 예측이 반드시 정확하다는 뜻은 아니다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What does the demand forecast show?",
+          "meaning": "수요 예측 결과가 어떻게 나오나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We forecast a slight increase next quarter.",
+          "meaning": "다음 분기에 수요가 소폭 증가할 것으로 전망합니다."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "[forecast] 날씨 예보를 확인할 때",
+      "description": "forecast (예측하다, 전망하다): 과거 데이터, 추세, 계절성, 모델 등을 분석하여 미래의 날씨, 수요, 매출을 예측한다. forecast demand, forecast sales처럼 목적어를 직접 취한다. project와 겹치지만 forecast는 미래 상황을 예측하는 작업과 결과(forecast)를 두루 가리킨다. 예측이 반드시 정확하다는 뜻은 아니다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did they forecast rain for Saturday?",
+          "meaning": "토요일에 비가 온다고 예보했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, but the forecast may change.",
+          "meaning": "응, 하지만 예보는 바뀔 수도 있어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "[predict] 경기 결과를 예상할 때",
+      "description": "predict (예측하다): 미래의 사건이나 결과를 예상한다는 가장 넓은 표현이다. 데이터에 근거한 과학적 예측에도, 개인적인 직감에도 쓸 수 있다. predict that + 절 또는 predict an outcome 구조가 자연스럽다. forecast보다 반드시 덜 과학적이라는 뜻은 아니다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who do you predict will win?",
+          "meaning": "누가 이길 것 같아?"
+        },
+        {
+          "speaker": "B",
+          "text": "I predict the home team will win.",
+          "meaning": "홈팀이 이길 것 같아."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "[predict] 실험 결과를 논의할 때",
+      "description": "predict (예측하다): 미래의 사건이나 결과를 예상한다는 가장 넓은 표현이다. 데이터에 근거한 과학적 예측에도, 개인적인 직감에도 쓸 수 있다. predict that + 절 또는 predict an outcome 구조가 자연스럽다. forecast보다 반드시 덜 과학적이라는 뜻은 아니다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can the model predict the outcome?",
+          "meaning": "이 모델이 결과를 예측할 수 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "It can predict trends, but not every detail.",
+          "meaning": "추세는 예측할 수 있지만 모든 세부 사항까지는 아니에요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "[estimate] 수리 비용을 알아볼 때",
+      "description": "estimate (추정하다): 정확한 값을 모르거나 아직 확정되지 않았을 때 이용 가능한 정보로 수량, 비용, 시간 등을 대략 계산한다. 미래뿐 아니라 현재나 과거의 값에도 쓸 수 있다. estimate the cost, estimate how long it will take처럼 쓴다. project는 특히 미래 수치의 산출을 강조한다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you estimate the repair cost?",
+          "meaning": "수리 비용을 대략 추정해 주실 수 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I estimate it will cost around three hundred dollars.",
+          "meaning": "약 300달러가 들 것으로 추정합니다."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "[estimate] 작업 시간을 가늠할 때",
+      "description": "estimate (추정하다): 정확한 값을 모르거나 아직 확정되지 않았을 때 이용 가능한 정보로 수량, 비용, 시간 등을 대략 계산한다. 미래뿐 아니라 현재나 과거의 값에도 쓸 수 있다. estimate the cost, estimate how long it will take처럼 쓴다. project는 특히 미래 수치의 산출을 강조한다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How long do you estimate the task will take?",
+          "meaning": "그 작업에 얼마나 걸릴 것으로 추정하세요?"
+        },
+        {
+          "speaker": "B",
+          "text": "About two hours, but that is only an estimate.",
+          "meaning": "약 두 시간이요. 다만 대략적인 추정이에요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "[anticipate] 배송 지연에 대비할 때",
+      "description": "anticipate (예상하다, 미리 대비하다): 앞으로 일어날 가능성이 있는 일을 미리 예상하고 그에 맞게 준비한다는 뉘앙스가 흔하다. anticipate delays, anticipate an increase처럼 목적어를 쓰거나 anticipate that + 절을 쓴다. 항상 실제 대비 행동을 했다는 뜻은 아니며 expect보다 선제적 관점이 두드러질 수 있다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we warn customers about possible delays?",
+          "meaning": "배송 지연 가능성을 고객에게 알려야 할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we anticipate delays during the holiday rush.",
+          "meaning": "네, 연휴 성수기에 지연이 발생할 것으로 예상해요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "[anticipate] 행사 인원을 미리 준비할 때",
+      "description": "anticipate (예상하다, 미리 대비하다): 앞으로 일어날 가능성이 있는 일을 미리 예상하고 그에 맞게 준비한다는 뉘앙스가 흔하다. anticipate delays, anticipate an increase처럼 목적어를 쓰거나 anticipate that + 절을 쓴다. 항상 실제 대비 행동을 했다는 뜻은 아니며 expect보다 선제적 관점이 두드러질 수 있다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did you order extra chairs?",
+          "meaning": "의자를 왜 더 주문했어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We anticipate more guests than last year.",
+          "meaning": "작년보다 손님이 더 많이 올 것으로 예상해서요."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "[expect] 친구의 도착 시간을 물을 때",
+      "description": "expect (예상하다, 기대하다): 어떤 일이 일어날 것이라고 생각하거나 기대하는 가장 일상적이고 중립적인 표현이다. expect rain, expect that + 절, expect someone to + 동사 형태로 쓴다. 긍정적인 희망만 뜻하지 않아 expect problems처럼 부정적 사건에도 쓴다. predict보다 화자의 믿음이나 기대에 초점이 있다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When do you expect Mina to arrive?",
+          "meaning": "미나가 언제 도착할 것 같아?"
+        },
+        {
+          "speaker": "B",
+          "text": "I expect her around six.",
+          "meaning": "여섯 시쯤 올 것 같아."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "[expect] 업무량 증가를 예상할 때",
+      "description": "expect (예상하다, 기대하다): 어떤 일이 일어날 것이라고 생각하거나 기대하는 가장 일상적이고 중립적인 표현이다. expect rain, expect that + 절, expect someone to + 동사 형태로 쓴다. 긍정적인 희망만 뜻하지 않아 expect problems처럼 부정적 사건에도 쓴다. predict보다 화자의 믿음이나 기대에 초점이 있다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you expect more work next month?",
+          "meaning": "다음 달에 일이 더 많아질 것 같아요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I expect a busy month.",
+          "meaning": "네, 바쁜 한 달이 될 것 같아요."
+        }
+      ]
+    }
+  ]
+}

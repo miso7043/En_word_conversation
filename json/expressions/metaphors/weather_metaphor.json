@@ -1,0 +1,205 @@
+[
+  {
+    "question": "When it rains very heavily, we say it's raining ____________.",
+    "options": ["birds and fish", "cats and dogs", "mice and rats"],
+    "type": "weather_metapor",
+    "answer": 2,
+    "explanation": "'Raining cats and dogs' means to rain extremely heavily."
+  },
+  {
+    "question": "If the sunshine is soft and warm, it can be described as sunshine like ____________.",
+    "options": ["honey", "butter", "oil"],
+    "type": "weather_metapor",
+    "answer": 2,
+    "explanation": "'Sunshine like butter' means the soft, smooth, and warm quality of sunlight, similar to melted butter."
+  },
+  {
+    "question": "A thick layer of snow covering the ground is often referred to as a snow ____________.",
+    "options": ["carpet", "sheet", "blanket"],
+    "type": "weather_metapor",
+    "answer": 3,
+    "explanation": "A 'snow blanket' means snow covering the ground like a warm covering."
+  },
+  {
+    "question": "When the wind blows softly and makes a gentle sound, it's often said that the wind ____________.",
+    "options": ["sings", "roars", "whispers"],
+    "type": "weather_metapor",
+    "answer": 3,
+    "explanation": "'Wind whispers' means the wind is speaking softly."
+  },
+  {
+    "question": "The loud, rumbling sound of thunder can be described as thunder ____________.",
+    "options": ["sings", "drums", "claps"],
+    "type": "weather_metapor",
+    "answer": 2,
+    "explanation": "'Thunder drums' means the deep, resonant sound of thunder, like a drum."
+  },
+  {
+    "question": "When a sunbeam gently touches something, it can be poetically described as sunbeam ____________.",
+    "options": ["touches", "hugs", "kisses"],
+    "type": "weather_metapor",
+    "answer": 3,
+    "explanation": "'Sunbeam kisses' means a gentle and warm touch of sunlight."
+  },
+  {
+    "question": "A sudden and very heavy rainfall, like water bursting from a cloud, is called a cloud ____________.",
+    "options": ["explosion", "burst", "pour"],
+    "type": "weather_metapor",
+    "answer": 2,
+    "explanation": "A 'cloud burst' means an extremely heavy downpour of rain over a short period."
+  },
+  {
+    "question": "A short period of sunshine within an otherwise cloudy or rainy day is known as a sunny ____________.",
+    "options": ["break", "interval", "moment"],
+    "type": "weather_metapor",
+    "answer": 2,
+    "explanation": "A 'sunny interval' means a temporary period of clear weather or sunshine."
+  },
+  {
+    "question": "Very light rain, often barely perceptible, is called ____________.",
+    "options": ["shower", "drizzle", "mist"],
+    "type": "weather_metapor",
+    "answer": 2,
+    "explanation": "'Drizzle' means light rain falling in very fine drops."
+  },
+  {
+    "question": "A day characterized by dense fog reducing visibility is called a ____________ day.",
+    "options": ["misty", "hazy", "foggy"],
+    "type": "weather_metapor",
+    "answer": 3,
+    "explanation": "A 'foggy day' means conditions with thick fog."
+  },
+  {
+    "question": "When the sky is completely covered with clouds, it is referred to as an ____________ sky.",
+    "options": ["cloudy", "dark", "overcast"],
+    "type": "weather_metapor",
+    "answer": 3,
+    "explanation": "An 'overcast sky' means the sky is entirely covered with clouds."
+  },
+  {
+    "question": "When the sun shines brightly and pleasantly, it can be said that the sun ____________ down on us.",
+    "options": ["laughed", "smiled", "shone"],
+    "type": "weather_metapor",
+    "answer": 2,
+    "explanation": "'The sun smiled down on us' means the sun was warm and pleasant."
+  },
+  {
+    "question": "When raindrops fall lightly and rhythmically, they can be described as ____________ on the rooftop.",
+    "options": ["fell", "bounced", "danced"],
+    "type": "weather_metapor",
+    "answer": 3,
+    "explanation": "'Raindrops danced on the rooftop' means the rain made soft, playful sounds."
+  },
+  {
+    "question": "When the wind blows gently through the trees, making a soft sound, it's like the wind ____________ secrets.",
+    "options": ["sang", "spoke", "whispered"],
+    "type": "weather_metapor",
+    "answer": 3,
+    "explanation": "'The wind whispered secrets' means the wind made soft, quiet sounds."
+  },
+  {
+    "question": "If the cold air feels piercing and intense, it can be compared to a sharp ____________.",
+    "options": ["blade", "needle", "knife"],
+    "type": "weather_metapor",
+    "answer": 3,
+    "explanation": "'The cold air was a sharp knife' means the cold felt very cutting and painful."
+  },
+  {
+    "question": "When clouds move steadily and in an organized manner across the sky, they can be described as marching like ____________.",
+    "options": ["ducks", "soldiers", "sheep"],
+    "type": "weather_metapor",
+    "answer": 2,
+    "explanation": "'The clouds marched like soldiers' means the clouds moved in a steady and orderly way."
+  },
+  {
+    "question": "When the sunshine feels comforting and enveloping, it can be described as a warm ____________.",
+    "options": ["hug", "cover", "embrace"],
+    "type": "weather_metapor",
+    "answer": 3,
+    "explanation": "'The sunshine was a warm embrace' means the sun felt very comforting."
+  },
+  {
+    "question": "When the wind blows fiercely and makes a long, loud sound, it is said to howl like a lone ____________.",
+    "options": ["dog", "wolf", "coyote"],
+    "type": "weather_metapor",
+    "answer": 2,
+    "explanation": "'The wind howled like a lone wolf' means the wind made a loud, sad, and wild sound."
+  },
+  {
+    "question": "The harmonious sounds of nature, such as birdsong and rustling leaves, can be called Nature’s ____________.",
+    "options": ["song", "orchestra", "symphony"],
+    "type": "weather_metapor",
+    "answer": 3,
+    "explanation": "'Nature’s symphony' means the combined peaceful sounds found in nature."
+  },
+  {
+    "question": "The sky, often seen as a backdrop for clouds or stars, can be poetically referred to as the Sky’s ____________.",
+    "options": ["painting", "background", "canvas"],
+    "type": "weather_metapor",
+    "answer": 3,
+    "explanation": "'Sky’s canvas' means the sky is like a surface where nature paints with clouds and stars."
+  },
+  {
+    "question": "The rapid and unpredictable changes in weather are often compared to the weather having ____________.",
+    "options": ["temper tantrums", "mood swings", "personality shifts"],
+    "type": "weather_metapor",
+    "answer": 2,
+    "explanation": "'Mood swings' means the weather changes quickly and unpredictably, like a person's emotions."
+  },
+  {
+    "question": "The gentle movement of air, or sometimes even the wind, can be poetically called Earth’s ____________.",
+    "options": ["sigh", "wind", "breath"],
+    "type": "weather_metapor",
+    "answer": 3,
+    "explanation": "'Earth’s breath' means the soft and natural movement of air around us."
+  },
+  {
+    "question": "Rain can sometimes be poetically referred to as the Ocean’s ____________.",
+    "options": ["cries", "tears", "drops"],
+    "type": "weather_metapor",
+    "answer": 2,
+    "explanation": "'Ocean’s tears' means rain is like the emotional release or sadness of the sea."
+  },
+  {
+    "question": "The warm and comforting feeling of sunlight can be described as a Solar ____________.",
+    "options": ["touch", "hug", "embrace"],
+    "type": "weather_metapor",
+    "answer": 3,
+    "explanation": "'Solar embrace' means the sun’s warmth feels like being gently held."
+  },
+  {
+    "question": "The harmonious and organized movement of celestial bodies can be called a Celestial ____________.",
+    "options": ["show", "movement", "dance"],
+    "type": "weather_metapor",
+    "answer": 3,
+    "explanation": "'Celestial dance' means stars and planets move beautifully and in rhythm like dancers."
+  },
+  {
+    "question": "The soft, gentle sound of the wind is often referred to as the Wind’s ____________.",
+    "options": ["song", "murmur", "whisper"],
+    "type": "weather_metapor",
+    "answer": 3,
+    "explanation": "'Wind’s whisper' means the wind is making a quiet and soft sound."
+  },
+  {
+    "question": "The distant, cold feeling associated with stars, especially on a clear night, can be called a Star’s ____________.",
+    "options": ["cold", "frost", "chill"],
+    "type": "weather_metapor",
+    "answer": 3,
+    "explanation": "'Star’s chill' means the stars give a feeling of coldness or emotional distance."
+  },
+  {
+    "question": "The vibrant red and orange colors of autumn leaves are often described as Autumn’s ____________.",
+    "options": ["blaze", "flame", "fire"],
+    "type": "weather_metapor",
+    "answer": 3,
+    "explanation": "'Autumn’s fire' means the leaves have bright, fiery colors like flames."
+  },
+  {
+    "question": "The return of life and growth in spring after winter can be described as Spring’s ____________.",
+    "options": ["rebirth", "rise", "awakening"],
+    "type": "weather_metapor",
+    "answer": 3,
+    "explanation": "'Spring’s awakening' means nature begins to grow and come alive again after winter."
+  }
+]

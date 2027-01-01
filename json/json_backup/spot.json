@@ -1,0 +1,101 @@
+{
+  "title": "spot",
+  "description": [
+    "\"장소\", \"위치\", \"발견하다\", \"알아채다\"라는 뜻의 명사·동사입니다.",
+    "명사로는 좋은 자리나 특정 장소를, 동사로는 무언가를 갑자기 발견하거나 알아챌 때 자주 쓰입니다.",
+    "일상과 비즈니스 모두에서 매우 흔하며, \"a good spot\", \"spot someone\", \"in a tight spot\"처럼 다양한 표현으로 활용됩니다. 문맥에 따라 뜻이 크게 달라지므로 주의가 필요합니다.",
+    "예: \"I spotted him in the crowd.\" (군중 속에서 그를 발견했어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "카페에서 자리 잡을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is this seat taken?", "meaning": "이 자리 있어?" },
+        { "speaker": "B", "text": "No, this is a perfect spot. Sit here.", "meaning": "아니, 여기 딱 좋은 자리야. 여기 앉아." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "길에서 아는 사람을 발견할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Look who I just spotted!", "meaning": "방금 누굴 발견했는지 봐!" },
+        { "speaker": "B", "text": "Is that really Min-jun? I haven’t seen him in years.", "meaning": "진짜 민준이야? 몇 년 만에 보네." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "회의에서 실수를 지적할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did anyone notice the error in the report?", "meaning": "보고서 오류 누가 발견했어?" },
+        { "speaker": "B", "text": "I spotted it this morning and already fixed it.", "meaning": "오늘 아침에 발견해서 이미 고쳤어." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "여행지에서 사진 찍을 장소를 고를 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Where should we take the photo?", "meaning": "사진 어디서 찍을까?" },
+        { "speaker": "B", "text": "There’s a great spot near the fountain. Let’s go there.", "meaning": "분수 근처에 좋은 장소가 있어. 거기로 가자." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "어려운 상황에 처했을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How are you going to handle this deadline?", "meaning": "이 마감 어떻게 감당할 거야?" },
+        { "speaker": "B", "text": "I’m in a real tight spot right now. I might need your help.", "meaning": "지금 진짜 곤란한 상황이야. 네 도움이 필요할 수도 있어." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "주차 공간을 찾을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is there any parking left?", "meaning": "주차할 자리 남아 있어?" },
+        { "speaker": "B", "text": "I found a spot on the second floor. Follow me.", "meaning": "2층에 자리 하나 찾았어. 따라와." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "옷에 묻은 얼룩을 발견할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is there something on my shirt?", "meaning": "내 셔츠에 뭐 묻었어?" },
+        { "speaker": "B", "text": "Yeah, there’s a small spot near the collar.", "meaning": "응, 깃 근처에 작은 얼룩이 있어." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "신입 사원을 채용할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Do we still have an open position?", "meaning": "아직 빈자리가 있어?" },
+        { "speaker": "B", "text": "Yes, we need someone for the marketing spot as soon as possible.", "meaning": "응, 마케팅 자리에 최대한 빨리 사람을 구해야 해." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "영화에서 배우를 알아챌 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Who’s that actor in the background?", "meaning": "배경에 나오는 배우 누구야?" },
+        { "speaker": "B", "text": "I spotted him too! He was in that drama last year.", "meaning": "나도 발견했어! 작년에 그 드라마에 나왔잖아." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "온라인 쇼핑 후 배송 상태를 확인할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Has the package arrived yet?", "meaning": "택배 아직 안 왔어?" },
+        { "speaker": "B", "text": "Not yet, but I can spot it on the tracking map. It’s close.", "meaning": "아직, 근데 배송 지도에서 위치가 보여. 거의 다 왔어." }
+      ]
+    }
+  ]
+}

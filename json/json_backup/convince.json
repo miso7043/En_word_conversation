@@ -1,0 +1,101 @@
+{
+  "title": "convince",
+  "description": [
+    "\"설득하다\", \"납득시키다\", \"확신시키다\"라는 뜻의 동사입니다.",
+    "근거나 설명으로 상대가 어떤 사실을 믿게 하거나 어떤 행동을 하도록 마음먹게 할 때 씁니다.",
+    "convince someone that ~(사실을 믿게 하다), convince someone to ~(하도록 설득하다) 형태로 자주 쓰며, 사람을 목적어로 두는 것이 일반적입니다.",
+    "예: \"I convinced him to see a doctor.\" (나는 그를 설득해서 병원에 가게 했어.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "부모님께 여행 허락을 받으려 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did your parents say yes to the trip?", "meaning": "부모님이 여행 허락하셨어?" },
+        { "speaker": "B", "text": "Not yet. I’m still trying to convince them.", "meaning": "아직. 계속 설득하는 중이야." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "회의에서 예산안을 통과시켜야 할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "How can we get the boss to approve the budget?", "meaning": "어떻게 해야 팀장님이 예산을 승인해 주실까?" },
+        { "speaker": "B", "text": "We need solid numbers to convince her.", "meaning": "팀장님을 설득하려면 확실한 수치가 필요해." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "친구에게 병원에 가라고 권할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Is Mark still ignoring that cough?", "meaning": "마크는 아직도 그 기침을 그냥 두고 있어?" },
+        { "speaker": "B", "text": "No, I finally convinced him to see a doctor.", "meaning": "아니, 내가 드디어 설득해서 병원에 가게 했어." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "상대의 설명이 믿기지 않을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I swear I didn’t eat your cake.", "meaning": "맹세코 네 케이크 안 먹었어." },
+        { "speaker": "B", "text": "You’ve got cream on your chin, so I’m not convinced.", "meaning": "턱에 크림이 묻었는데, 못 믿겠어." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "면접을 앞두고 있을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What’s your goal for the interview tomorrow?", "meaning": "내일 면접 목표가 뭐야?" },
+        { "speaker": "B", "text": "Convincing them that I’m the right person for the job.", "meaning": "내가 그 자리에 딱 맞는 사람이라고 확신을 주는 거야." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "식당을 고를 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I thought you hated spicy food.", "meaning": "너 매운 음식 싫어하는 줄 알았는데." },
+        { "speaker": "B", "text": "I do, but Jina convinced me to try this place.", "meaning": "싫어하지. 근데 지나가 여기 한번 가 보자고 설득했어." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "스스로를 다독일 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are you nervous about the exam?", "meaning": "시험 때문에 긴장돼?" },
+        { "speaker": "B", "text": "A little. I keep trying to convince myself that I’m ready.", "meaning": "조금. 준비됐다고 계속 스스로를 안심시키는 중이야." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "영업 결과를 이야기할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Did the client sign the contract?", "meaning": "고객이 계약서에 서명했어?" },
+        { "speaker": "B", "text": "Yes, the live demo really convinced them.", "meaning": "응, 직접 시연한 게 확실히 마음을 움직였어." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "반려동물을 키우게 된 사연을 말할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "When did you get a puppy?", "meaning": "강아지는 언제 데려온 거야?" },
+        { "speaker": "B", "text": "Last week. It took my kids a year to convince me.", "meaning": "지난주에. 애들이 나를 설득하는 데 1년 걸렸어." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "이미 마음을 굳혔을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are you sure you want to quit?", "meaning": "정말 그만둘 거야?" },
+        { "speaker": "B", "text": "Yes, and nothing you say will convince me to stay.", "meaning": "응, 네가 무슨 말을 해도 남지는 않을 거야." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "title": "across / come across / come across as / get across / across the board",
+  "description": [
+    "across는 \"~전반에 걸쳐\", \"~을 가로질러\", \"~의 건너편으로\"라는 뜻입니다.",
+    "가장 중요한 용법은 분야, 지역, 세대 등 여러 대상에 두루 걸쳐 있음을 나타내는 '~전반에 걸쳐'입니다.",
+    "come across(우연히 발견하다), come across as(~한 인상을 주다), get across(생각을 전달하다), across the board(전반적으로, 예외 없이) 같은 표현으로도 자주 씁니다.",
+    "예: \"Sales increased across the board.\" (매출이 전반적으로 증가했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "직원 평가를 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did the new manager do this year?",
+          "meaning": "새 매니저는 올해 어땠어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "She performed well across all areas.",
+          "meaning": "그녀는 모든 분야에서 좋은 성과를 냈어요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "분기 실적을 보고할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How were the quarterly results?",
+          "meaning": "분기 실적은 어땠나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Our team exceeded expectations across all key metrics.",
+          "meaning": "우리 팀은 모든 주요 평가 지표에서 기대치를 뛰어넘었습니다."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "고객 조사 결과를 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What did the latest survey show?",
+          "meaning": "최근 설문 결과는 어땠어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Customer satisfaction has increased across all regions.",
+          "meaning": "모든 지역에서 고객 만족도가 높아졌어요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "장바구니 물가를 걱정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "My grocery bill keeps going up.",
+          "meaning": "장 보는 비용이 계속 올라."
+        },
+        {
+          "speaker": "B",
+          "text": "It’s not just you. Prices are rising across the country.",
+          "meaning": "너만 그런 게 아니야. 전국적으로 물가가 오르고 있어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "가수의 인기를 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Even my grandma loves that singer.",
+          "meaning": "우리 할머니도 그 가수를 좋아하셔."
+        },
+        {
+          "speaker": "B",
+          "text": "I know. Her music is popular across different generations.",
+          "meaning": "맞아. 그녀의 음악은 다양한 세대에 걸쳐 인기가 있어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "누군가를 마지막으로 본 때를 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where did you last see her?",
+          "meaning": "그녀를 마지막으로 어디서 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "She walked across the street and went into the bakery.",
+          "meaning": "그녀는 길을 건너서 빵집으로 들어갔어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "지난 휴가를 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What did you do last summer?",
+          "meaning": "지난여름에 뭐 했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "We drove across the country.",
+          "meaning": "우리는 자동차로 전국을 횡단했어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "흥미로운 기사를 소개할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How do you know so much about sleep?",
+          "meaning": "수면에 대해 어떻게 그렇게 잘 알아?"
+        },
+        {
+          "speaker": "B",
+          "text": "I came across an interesting article yesterday.",
+          "meaning": "어제 우연히 재미있는 기사를 발견했거든."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "옛날 사진을 보여 줄 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where did you get this picture of us?",
+          "meaning": "우리 이 사진 어디서 났어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I came across an old photo while cleaning my room.",
+          "meaning": "방을 청소하다가 오래된 사진을 우연히 발견했어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "동료의 첫인상을 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What do you think of the new guy?",
+          "meaning": "새로 온 사람 어떤 것 같아?"
+        },
+        {
+          "speaker": "B",
+          "text": "He comes across as a very confident person.",
+          "meaning": "매우 자신감 있는 사람이라는 인상을 줘."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "거절 메일을 다듬을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you rewriting that email again?",
+          "meaning": "그 메일 왜 또 고쳐 써?"
+        },
+        {
+          "speaker": "B",
+          "text": "I don’t want to come across as rude.",
+          "meaning": "무례한 사람처럼 보이고 싶지 않아서."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "회의가 끝난 뒤",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did the meeting go?",
+          "meaning": "회의는 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not great. I couldn’t get my point across.",
+          "meaning": "별로였어. 내 요점을 제대로 전달하지 못했어."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "발표자를 추천할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why should Mina give the presentation?",
+          "meaning": "왜 미나가 발표해야 해?"
+        },
+        {
+          "speaker": "B",
+          "text": "She knows how to get her ideas across clearly.",
+          "meaning": "자기 생각을 명확하게 전달할 줄 알거든."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "매출 현황을 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did only the online store do well?",
+          "meaning": "온라인 매장만 잘된 거예요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No. Sales increased across the board.",
+          "meaning": "아니요. 매출이 전반적으로 증가했어요."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "급여 인상 소식을 전할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is everyone so happy today?",
+          "meaning": "오늘 다들 왜 이렇게 기분이 좋아?"
+        },
+        {
+          "speaker": "B",
+          "text": "The company announced pay raises across the board.",
+          "meaning": "회사가 전 직원 임금 인상을 발표했거든."
+        }
+      ]
+    }
+  ]
+}

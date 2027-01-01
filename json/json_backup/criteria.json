@@ -1,0 +1,181 @@
+{
+  "title": "criteria",
+  "description": [
+    "\"기준\", \"평가 척도\", \"조건\"이라는 뜻의 명사입니다.",
+    "무언가를 평가하거나 선택하거나 자격을 판단할 때 쓰는 잣대를 말합니다.",
+    "criterion의 복수형이므로 하나일 때는 a criterion, 여러 개일 때는 criteria are처럼 씁니다.",
+    "예: \"What criteria do you use to judge the entries?\" (출품작은 어떤 기준으로 심사하나요?)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "채용 기준을 물어볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What are your criteria for hiring?",
+          "meaning": "채용 기준이 뭐예요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We mainly look at experience and teamwork.",
+          "meaning": "주로 경력과 협업 능력을 봐요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "장학금 지원 자격을 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I apply for the scholarship?",
+          "meaning": "저 장학금 신청할 수 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sure, if you meet all the criteria.",
+          "meaning": "그럼요, 모든 기준을 충족하면요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "집을 고를 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why didn’t you take that apartment?",
+          "meaning": "그 아파트는 왜 계약 안 했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It didn’t meet my criteria. It’s too far from work.",
+          "meaning": "내 기준에 안 맞았어. 회사에서 너무 멀어."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "평가 방식을 물어볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How will our essays be graded?",
+          "meaning": "에세이는 어떻게 채점되나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The grading criteria are on the course website.",
+          "meaning": "채점 기준은 강의 웹사이트에 있어요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "제품을 비교할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Which laptop should we buy?",
+          "meaning": "어떤 노트북을 사야 할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let’s set some criteria first, like price and weight.",
+          "meaning": "가격이나 무게 같은 기준부터 정하자."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "대출 심사 결과를 들었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the bank approve your loan?",
+          "meaning": "은행에서 대출 승인해 줬어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, they said I didn’t satisfy one criterion.",
+          "meaning": "아니, 기준 하나를 충족하지 못했대."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "수상작을 정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What was the most important criterion for the award?",
+          "meaning": "그 상에서 가장 중요한 기준이 뭐였어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Originality. The other criteria mattered less.",
+          "meaning": "독창성이요. 다른 기준들은 비중이 작았어요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "회의에서 선정 방식을 논의할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How do we choose a supplier?",
+          "meaning": "공급업체는 어떻게 고르죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "We should agree on clear criteria before we compare them.",
+          "meaning": "비교하기 전에 명확한 기준에 합의해야 해요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "연애 상대의 조건을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "So, what are you looking for in a partner?",
+          "meaning": "그래서 어떤 사람을 만나고 싶어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Kindness is my number one criterion.",
+          "meaning": "다정함이 내 첫 번째 기준이야."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "기준 변경에 불만을 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why was our proposal rejected?",
+          "meaning": "우리 제안서는 왜 떨어졌어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "They changed the selection criteria at the last minute.",
+          "meaning": "마지막 순간에 선정 기준을 바꿨어요."
+        }
+      ]
+    }
+  ]
+}

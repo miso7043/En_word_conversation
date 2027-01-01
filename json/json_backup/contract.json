@@ -1,0 +1,198 @@
+{
+  "title": "contract",
+  "description": [
+    "contract (명사: 계약, 계약서 / 동사: 계약하다, 수축하다, (병에) 걸리다, (빚·질병을) 지다)",
+    "명사로는 법적 효력이 있는 공식적인 합의나 문서를 뜻하며, 동사로는 계약을 맺는 것뿐만 아니라 물리적 크기나 부피가 '줄어들다/수축하다', 바이러스나 질병에 '걸리다', 그리고 'contract a debt(빚을 지다)'처럼 채무나 의무를 떠안는 의미로 쓰입니다.",
+    "유사 표현 비교: 명사 강세는 앞음절(CON-tract), 동사 강세는 뒤음절(con-TRACT)로 발음이 다릅니다. 'agreement'는 구두 합의를 포함한 포괄적 동의인 반면, 'contract'는 주로 법적 구속력이 있는 서면 계약을 강조합니다.",
+    "대표 예문: Both parties signed the contract yesterday. (양측은 어제 계약서에 서명했다.) / They contracted a massive debt during the expansion. (그들은 확장 과정에서 막대한 빚을 졌다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "업무 계약서 서명",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you had a chance to look over the contract?",
+          "meaning": "계약서 한번 검토해 보셨나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, everything looks good. I'm ready to sign the contract today.",
+          "meaning": "네, 다 괜찮아 보입니다. 오늘 계약서에 서명할 준비가 됐어요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "계약 기간 및 갱신",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When does our current lease contract expire?",
+          "meaning": "현재 임대 계약이 언제 만료되나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "It ends next month, so we need to renew the contract soon.",
+          "meaning": "다음 달에 끝나서 곧 계약을 갱신해야 해요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "계약 위반 상황",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "They failed to deliver the goods on time again.",
+          "meaning": "그쪽에서 또 제시간에 물건을 납품하지 못했어요."
+        },
+        {
+          "speaker": "B",
+          "text": "That's a serious breach of contract. We should call our lawyer.",
+          "meaning": "그건 심각한 계약 위반입니다. 변호사에게 연락해야겠어요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "계약직 근무",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is he a full-time employee or on a contract?",
+          "meaning": "그는 정규직인가요, 아니면 계약직인가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "He's working on a six-month contract for this project.",
+          "meaning": "이번 프로젝트 동안 6개월 계약직으로 일하고 있어요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "외주 계약 체결 (동사)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who is going to handle the new website design?",
+          "meaning": "새 웹사이트 디자인은 누가 담당하나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We decided to contract a local agency to do it.",
+          "meaning": "지역 에이전시와 계약해서 진행하기로 했어요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "금속의 수축 (동사)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do bridges have those small gaps between sections?",
+          "meaning": "다리 구간 사이에 왜 저렇게 작은 틈이 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Because materials expand in the heat and contract in the cold.",
+          "meaning": "재료들이 더울 때는 팽창하고 추울 때는 수축하기 때문이에요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "근육 수축 운동 (동사)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Am I doing this abdominal exercise right?",
+          "meaning": "이 복근 운동 제대로 하고 있는 건가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Try to slowly contract your core muscles as you breathe out.",
+          "meaning": "숨을 내쉬면서 코어 근육을 천천히 수축해 보세요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "질병 감염 (동사)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did Mark end up in the hospital?",
+          "meaning": "마크가 어떻게 병원에 입원하게 됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "He seems to have contracted a rare virus while traveling abroad.",
+          "meaning": "해외여행 중에 희귀 바이러스에 걸린 것 같아."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "대형 수주 성공",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is everyone on the sales team celebrating?",
+          "meaning": "영업팀 사람들이 다들 왜 축하하고 있어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "They just won a huge government contract!",
+          "meaning": "방금 대형 정부 계약을 따냈거든요!"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "계약 조항 협의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you happy with the terms of the contract?",
+          "meaning": "계약 조건이 마음에 드시나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Mostly yes, except for the payment schedule clause.",
+          "meaning": "대체로 그렇지만, 대금 지급 일정 조항만 빼고요."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "채무 발생 / 빚을 지다 (contract a debt)",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did the company's credit rating drop this quarter?",
+          "meaning": "이번 분기에 회사 신용등급이 왜 떨어졌나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "They contracted a huge debt to finance the overseas expansion.",
+          "meaning": "해외 확장에 자금을 대느라 막대한 빚을 졌거든요."
+        }
+      ]
+    }
+  ]
+}

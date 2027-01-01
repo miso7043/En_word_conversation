@@ -1,0 +1,181 @@
+{
+  "title": "be on track / be right on track / be back on track / stay on track / get back on track / be off track",
+  "description": [
+    "be on track은 \"계획대로 진행 중이다\", be right on track은 \"정확히 계획대로 잘 진행 중이다\"라는 뜻입니다.",
+    "be back on track은 \"다시 정상 궤도에 올랐다\", get back on track은 \"다시 정상 궤도로 돌아오다\"라는 뜻으로, 앞은 상태, 뒤는 변화를 나타냅니다.",
+    "stay on track은 \"계획에서 벗어나지 않고 진행하다\", be off track은 \"계획이나 목표에서 벗어나 있다\"라는 뜻입니다.",
+    "예: \"We’re on track to finish by Friday.\" (우리는 금요일까지 끝낼 수 있게 계획대로 가고 있어.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "마감 진행 상황을 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Will the report be ready by Friday?",
+          "meaning": "보고서는 금요일까지 될까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we’re on track to finish by Thursday.",
+          "meaning": "네, 계획대로라면 목요일까지 끝날 거예요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "저축 목표를 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you still saving for that trip?",
+          "meaning": "아직 그 여행 자금 모으고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yep, and I’m on track to reach my goal by June.",
+          "meaning": "응, 이대로면 6월까지 목표를 달성할 거야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "공사 일정을 점검할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the construction running late?",
+          "meaning": "공사가 늦어지고 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not at all. We’re right on track.",
+          "meaning": "전혀요. 정확히 계획대로 가고 있어요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "프로젝트가 정상화되었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you fix the problem with the server?",
+          "meaning": "서버 문제는 해결했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, and the project is back on track.",
+          "meaning": "응, 프로젝트는 다시 정상 궤도에 올랐어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "부상에서 회복한 뒤",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How’s your training going after the injury?",
+          "meaning": "부상 이후 훈련은 어때?"
+        },
+        {
+          "speaker": "B",
+          "text": "It took a while, but I’m back on track now.",
+          "meaning": "시간은 좀 걸렸지만 이제 다시 제 궤도야."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "공부 계획을 지키는 방법을 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How do you stay on track with your studies?",
+          "meaning": "공부 계획은 어떻게 꾸준히 지켜?"
+        },
+        {
+          "speaker": "B",
+          "text": "I make a short to-do list every morning.",
+          "meaning": "매일 아침 짧은 할 일 목록을 만들어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "회의가 옆길로 샐 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we talk about the office party for a minute?",
+          "meaning": "회식 파티 얘기 잠깐 해도 될까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Later. Let’s stay on track and finish the budget first.",
+          "meaning": "나중에요. 옆길로 새지 말고 예산부터 끝내죠."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "휴가 후 생활 리듬을 되찾을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You’ve been sleeping so late since the holidays.",
+          "meaning": "연휴 이후로 너 너무 늦게 자."
+        },
+        {
+          "speaker": "B",
+          "text": "I know. I need to get back on track this week.",
+          "meaning": "알아. 이번 주엔 다시 생활 리듬을 되찾아야 해."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "판매가 목표에 못 미칠 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How are this month’s sales?",
+          "meaning": "이번 달 매출은 어때요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We’re a bit off track. We need ten more orders a week.",
+          "meaning": "목표에서 좀 벗어났어요. 일주일에 주문이 10건 더 필요해요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "상대의 추측이 빗나갔을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "So the delay was caused by the supplier, right?",
+          "meaning": "그러니까 지연은 납품업체 때문인 거죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, you’re way off track. It was a software bug.",
+          "meaning": "아니요, 완전히 잘못 짚으셨어요. 소프트웨어 버그였어요."
+        }
+      ]
+    }
+  ]
+}

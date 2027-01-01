@@ -1,0 +1,247 @@
+[
+  {
+    "question": "Life's journey, with all its twists, turns, and destinations, is often called the ____________ of life.",
+    "options": ["blueprint", "roadmap", "navigation"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'Roadmap of life' compares life's progression to navigating a map with various paths and destinations."
+  },
+  {
+    "question": "The drive and determination that power achievement are often called the ____________ of success.",
+    "options": ["fuel", "engine", "motor"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'Engine of success' describes the core force behind achievement, like an engine powering a vehicle."
+  },
+  {
+    "question": "When someone feels completely exhausted or out of energy, they are said to be running on ____________.",
+    "options": ["low", "nothing", "empty"],
+    "type": "transportation_metaphor",
+    "answer": 3,
+    "explanation": "'Running on empty' compares being without energy to a vehicle with no fuel."
+  },
+  {
+    "question": "To stop progress or slow down an activity, you might say you are hitting the ____________.",
+    "options": ["wall", "brakes", "pause"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'Hitting the brakes' refers to intentionally stopping or slowing progress, like in driving."
+  },
+  {
+    "question": "A car with rapid acceleration and immense excitement is often described as a ____________.",
+    "options": ["jet plane", "rocket ship", "race car"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'A car is a rocket ship' emphasizes the car's extreme speed and thrilling experience."
+  },
+  {
+    "question": "A car seen as a reliable companion on life's journey is like a ____________.",
+    "options": ["friend", "partner", "helper"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'A car is a partner' compares the car to a dependable companion on long journeys."
+  },
+  {
+    "question": "A car that moves silently and smoothly is often called a ____________.",
+    "options": ["glider", "bird", "whisperer"],
+    "type": "transportation_metaphor",
+    "answer": 3,
+    "explanation": "'Her car is a whisperer' highlights the car's quiet and smooth operation."
+  },
+  {
+    "question": "A car serving as a personal sanctuary from the outside world is described as a ____________ of solitude.",
+    "options": ["space", "bubble", "haven"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'A car is a bubble of solitude' compares the car to an isolated, personal space."
+  },
+  {
+    "question": "A reliable and steadfast car, like a loyal horse, is called a faithful ____________.",
+    "options": ["companion", "steed", "mount"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'A car is a faithful steed' compares the car's reliability to a loyal horse."
+  },
+  {
+    "question": "The steady movement of a car's wheel is compared to a ____________.",
+    "options": ["gyroscope", "watch", "clock"],
+    "type": "transportation_metaphor",
+    "answer": 3,
+    "explanation": "'The car’s wheel is a clock' highlights the wheel's consistent, continuous motion over time."
+  },
+  {
+    "question": "A car with unstoppable force and immense power is called a ____________.",
+    "options": ["tank", "juggernaut", "beast"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'A car is a juggernaut' emphasizes the car's overwhelming and unstoppable power."
+  },
+  {
+    "question": "A car providing a secure and protective environment is described as a ____________.",
+    "options": ["shelter", "fortress", "shield"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'Her car is a fortress' compares the car to a strong, secure place offering protection."
+  },
+  {
+    "question": "A car, when the driver controls its movement and direction, is like a conductor’s ____________.",
+    "options": ["stick", "wand", "baton"],
+    "type": "transportation_metaphor",
+    "answer": 3,
+    "explanation": "'A car is a conductor’s baton' compares the driver's control to a conductor guiding an orchestra."
+  },
+  {
+    "question": "Wheels symbolizing freedom, speed, and agility are compared to ____________.",
+    "options": ["fins", "wings", "propellers"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'His wheels are wings' suggests the ability to move with great freedom, speed, and agility."
+  },
+  {
+    "question": "A car that bridges distances so quickly it feels like traveling through time is called a ____________.",
+    "options": ["teleporter", "time machine", "portal"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'A car is a time machine' highlights the car's ability to cover distances rapidly, like time travel."
+  },
+  {
+    "question": "A car that fulfills wishes and provides convenience is called a ____________.",
+    "options": ["magic carpet", "genie’s lamp", "wishing well"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'A car is a genie’s lamp' compares the car's ability to grant desires to a magical object."
+  },
+  {
+    "question": "A car representing a fast and efficient transportation solution is like a ____________.",
+    "options": ["golden ticket", "silver bullet", "magic wand"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'A car is a silver bullet' refers to a quick, effective solution to a problem."
+  },
+  {
+    "question": "A car smoothly navigating motion is compared to a ____________ on water.",
+    "options": ["boat", "surfboard", "raft"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'A car is a surfboard' suggests the car's ability to glide smoothly, like a surfboard on waves."
+  },
+  {
+    "question": "This compares ____________ to a journey, suggesting life is a series of roads and challenges.",
+    "options": ["time", "life", "destiny"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'A car to a journey' links life to a journey with various roads and challenges, where the car aids movement."
+  },
+  {
+    "question": "A simpler and more basic car for transportation is called a ____________.",
+    "options": ["bicycle", "golf cart", "scooter"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'A car is a golf cart' suggests the car is a rudimentary or limited form of transportation."
+  },
+  {
+    "question": "This idiom implies you're either participating in a movement or idea, or you're not: 'You’re either on the bus or ____________ the bus.'",
+    "options": ["outside", "off", "beside"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'You’re either on the bus or off the bus' indicates being actively involved or excluded from a group or trend."
+  },
+  {
+    "question": "Temporary stops or phases in life’s journey are described as another ____________ along the way.",
+    "options": ["truck stop", "bus station", "train station"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'Another bus station along the way' compares temporary life stops to bus stations."
+  },
+  {
+    "question": "Each bus trip feeling like a new story unfolding is compared to every bus ride being like a ____________ in a book.",
+    "options": ["page", "story", "chapter"],
+    "type": "transportation_metaphor",
+    "answer": 3,
+    "explanation": "'Every bus ride is like a chapter in a book' suggests each journey holds a new narrative."
+  },
+  {
+    "question": "A crowded bus with diverse passengers is seen as a ____________ filled with characters.",
+    "options": ["play", "story", "novel"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'A crowded bus is a story filled with characters' likens passengers to characters in a narrative."
+  },
+  {
+    "question": "The bus’s route is described as a ____________ weaving through the tapestry of the city.",
+    "options": ["string", "ribbon", "thread"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'The bus’s route is a ribbon weaving through the tapestry of the city' portrays routes as threads in the urban fabric."
+  },
+  {
+    "question": "Traveling on a bus is described as a ____________ narrative, where the story unfolds as you travel.",
+    "options": ["moving", "rolling", "unfolding"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'The journey on a bus is a rolling narrative' suggests the trip is a story that develops."
+  },
+  {
+    "question": "The bus driver, steering passengers like a ship, is compared to a ____________.",
+    "options": ["pilot", "captain", "guide"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'The bus driver is like a captain' likens the driver's role to a captain steering a ship."
+  },
+  {
+    "question": "Each bus stop, marking moments in your journey, is compared to a ____________.",
+    "options": ["marker", "bookmark", "note"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'Each bus stop is like a bookmark' compares stops to bookmarks marking points in a journey."
+  },
+  {
+    "question": "The rhythmic sound of a bus engine is compared to the steady beat of a traveling ____________.",
+    "options": ["drum", "pulse", "heart"],
+    "type": "transportation_metaphor",
+    "answer": 3,
+    "explanation": "'The sound of the bus engine is like the steady beat of a traveling heart' emphasizes the bus's constant rhythm."
+  },
+  {
+    "question": "Sitting on a bus, observing life outside, is like watching a ____________ of the world passing by.",
+    "options": ["play", "film", "movie"],
+    "type": "transportation_metaphor",
+    "answer": 3,
+    "explanation": "'Sitting on a bus is like watching a movie of the world passing by' compares the experience to a cinematic view of life."
+  },
+  {
+    "question": "The taxi’s trunk, holding luggage, is seen as holding stories of ____________.",
+    "options": ["destinations", "wanderlust", "journeys"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'The taxi’s trunk holds stories of wanderlust' implies luggage represents adventures and travel desires."
+  },
+  {
+    "question": "Waiting for a taxi feels like anticipating the start of a new ____________, symbolizing new beginnings.",
+    "options": ["journey", "adventure", "story"],
+    "type": "transportation_metaphor",
+    "answer": 3,
+    "explanation": "'Waiting for a taxi is like anticipating the start of a new story' compares the anticipation to a new beginning."
+  },
+  {
+    "question": "The sound of a taxi’s arrival is likened to the opening line of a new ____________, marking a moment of change.",
+    "options": ["book", "chapter", "paragraph"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "'The sound of a taxi’s arrival is like the opening line of a new chapter' emphasizes the arrival as a transition point."
+  },
+  {
+    "question": "A taxi weaving through traffic with quick movement is like a pen scribbling a hasty ____________.",
+    "options": ["drawing", "message", "note"],
+    "type": "transportation_metaphor",
+    "answer": 3,
+    "explanation": "'A taxi weaving through traffic is like a pen scribbling a hasty note' compares the taxi's agility to quick pen strokes."
+  },
+  {
+    "question": "The rearview mirror, offering glimpses of where you’ve been, represents ____________ on the past.",
+    "options": ["looking", "reflecting", "seeing"],
+    "type": "transportation_metaphor",
+    "answer": 2,
+    "explanation": "The 'rearview mirror' represents contemplating or observing past experiences."
+  }
+]

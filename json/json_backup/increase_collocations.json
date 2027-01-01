@@ -1,0 +1,215 @@
+{
+  "title": "increase 전치사 패턴 4가지",
+  "description": [
+    "an increase in + 명사: ~의 증가. increase가 명사일 때 in 뒤에는 증가하는 대상이 온다. 증가량은 a 15% increase in revenue 또는 an increase of 15% in revenue처럼 나타낸다.",
+    "increase by + 수치: ~만큼 증가하다. increase가 동사일 때 by 뒤에는 증가한 양이나 비율이 온다. 10%에서 12%로 변했다면 2 percentage points 증가한 것이며 상대적으로는 20% 증가한 것이다. 최종값을 말할 때는 to를 쓴다.",
+    "increase to + 수치: ~까지 증가하다. to 뒤에는 증가 후 도달한 최종 수치가 온다. by는 변화량, to는 도달값이다. increase to 20%는 최종 비율이 20%라는 뜻이며 20%만큼 증가했다는 뜻이 아니다.",
+    "increase from A to B: A에서 B로 증가하다. from은 시작값, to는 최종값을 나타낸다. 변화량까지 명확히 보여 주고 싶을 때 유용하다. 예를 들어 from 100 to 120은 20만큼, 즉 시작값 대비 20% 증가했다는 뜻이다."
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "[an increase in + 명사] 매출 증가를 보고할 때",
+      "description": "~의 증가. increase가 명사일 때 in 뒤에는 증가하는 대상이 온다. 증가량은 a 15% increase in revenue 또는 an increase of 15% in revenue처럼 나타낸다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What does the quarterly report show?",
+          "meaning": "분기 보고서에 무엇이 나와 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "It shows an increase in revenue.",
+          "meaning": "매출이 증가한 것으로 나와 있어요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "[an increase in + 명사] 수요 증가를 확인할 때",
+      "description": "~의 증가. increase가 명사일 때 in 뒤에는 증가하는 대상이 온다. 증가량은 a 15% increase in revenue 또는 an increase of 15% in revenue처럼 나타낸다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you noticed any changes in demand?",
+          "meaning": "수요에 변화가 있었나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, there has been an increase in demand.",
+          "meaning": "네, 수요가 증가했어요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "[an increase in + 명사] 방문객 증가를 이야기할 때",
+      "description": "~의 증가. increase가 명사일 때 in 뒤에는 증가하는 대상이 온다. 증가량은 a 15% increase in revenue 또는 an increase of 15% in revenue처럼 나타낸다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do we need more staff?",
+          "meaning": "왜 직원이 더 필요한가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We expect an increase in visitors this weekend.",
+          "meaning": "이번 주말 방문객이 늘어날 것으로 예상해요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "[increase by + 수치] 매출 증가율을 확인할 때",
+      "description": "~만큼 증가하다. increase가 동사일 때 by 뒤에는 증가한 양이나 비율이 온다. 10%에서 12%로 변했다면 2 percentage points 증가한 것이며 상대적으로는 20% 증가한 것이다. 최종값을 말할 때는 to를 쓴다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did sales change this year?",
+          "meaning": "올해 매출은 어떻게 변했나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sales increased by 12%.",
+          "meaning": "매출이 12% 증가했어요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "[increase by + 수치] 월세 인상 폭을 이야기할 때",
+      "description": "~만큼 증가하다. increase가 동사일 때 by 뒤에는 증가한 양이나 비율이 온다. 10%에서 12%로 변했다면 2 percentage points 증가한 것이며 상대적으로는 20% 증가한 것이다. 최종값을 말할 때는 to를 쓴다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did your rent go up?",
+          "meaning": "월세가 올랐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it increased by fifty dollars.",
+          "meaning": "응, 50달러 올랐어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "[increase by + 수치] 회원 수 변화를 확인할 때",
+      "description": "~만큼 증가하다. increase가 동사일 때 by 뒤에는 증가한 양이나 비율이 온다. 10%에서 12%로 변했다면 2 percentage points 증가한 것이며 상대적으로는 20% 증가한 것이다. 최종값을 말할 때는 to를 쓴다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did our membership grow?",
+          "meaning": "회원 수가 늘었나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it increased by 200 members.",
+          "meaning": "네, 회원이 200명 늘었어요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "[increase to + 수치] 가격의 최종 금액을 확인할 때",
+      "description": "~까지 증가하다. to 뒤에는 증가 후 도달한 최종 수치가 온다. by는 변화량, to는 도달값이다. increase to 20%는 최종 비율이 20%라는 뜻이며 20%만큼 증가했다는 뜻이 아니다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What is the new ticket price?",
+          "meaning": "새 티켓 가격이 얼마인가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "It increased to thirty dollars.",
+          "meaning": "30달러까지 올랐어요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "[increase to + 수치] 직원 수의 최종 규모를 이야기할 때",
+      "description": "~까지 증가하다. to 뒤에는 증가 후 도달한 최종 수치가 온다. by는 변화량, to는 도달값이다. increase to 20%는 최종 비율이 20%라는 뜻이며 20%만큼 증가했다는 뜻이 아니다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How many employees do we have now?",
+          "meaning": "지금 직원이 몇 명인가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The number increased to 150.",
+          "meaning": "직원 수가 150명으로 늘었어요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "[increase to + 수치] 배터리 충전량을 확인할 때",
+      "description": "~까지 증가하다. to 뒤에는 증가 후 도달한 최종 수치가 온다. by는 변화량, to는 도달값이다. increase to 20%는 최종 비율이 20%라는 뜻이며 20%만큼 증가했다는 뜻이 아니다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much has the battery charged?",
+          "meaning": "배터리가 얼마나 충전됐어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It has increased to 80%.",
+          "meaning": "80%까지 올라갔어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "[increase from A to B] 구독자 수의 변화를 이야기할 때",
+      "description": "A에서 B로 증가하다. from은 시작값, to는 최종값을 나타낸다. 변화량까지 명확히 보여 주고 싶을 때 유용하다. 예를 들어 from 100 to 120은 20만큼, 즉 시작값 대비 20% 증가했다는 뜻이다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How much did our subscriber count grow?",
+          "meaning": "구독자 수가 얼마나 늘었나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "It increased from 1,000 to 1,300.",
+          "meaning": "1,000명에서 1,300명으로 늘었어요."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "[increase from A to B] 기온 변화를 이야기할 때",
+      "description": "A에서 B로 증가하다. from은 시작값, to는 최종값을 나타낸다. 변화량까지 명확히 보여 주고 싶을 때 유용하다. 예를 들어 from 100 to 120은 20만큼, 즉 시작값 대비 20% 증가했다는 뜻이다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did it get warmer this afternoon?",
+          "meaning": "오늘 오후에 더 따뜻해졌어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the temperature increased from 18 to 24 degrees.",
+          "meaning": "응, 기온이 18도에서 24도로 올랐어."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "[increase from A to B] 월간 주문량을 비교할 때",
+      "description": "A에서 B로 증가하다. from은 시작값, to는 최종값을 나타낸다. 변화량까지 명확히 보여 주고 싶을 때 유용하다. 예를 들어 from 100 to 120은 20만큼, 즉 시작값 대비 20% 증가했다는 뜻이다.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How have monthly orders changed?",
+          "meaning": "월간 주문량이 어떻게 변했나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "They increased from 400 to 500 orders.",
+          "meaning": "400건에서 500건으로 늘었어요."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "title": "breach",
+  "description": [
+    "\"위반하다\", \"(방어·보안을) 뚫다\", \"위반·침해\"라는 뜻의 동사/명사입니다.",
+    "계약, 법, 규칙, 약속을 어기거나 보안망·둑 같은 방어선이 뚫렸을 때 사용합니다.",
+    "break보다 격식 있는 말로 contract, data, trust, security 등과 자주 함께 쓰이며, 명사는 a breach of ~ 형태가 많습니다.",
+    "예: \"They breached the contract.\" (그들은 계약을 위반했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "계약을 어겼을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the supplier suing us?",
+          "meaning": "공급업체가 왜 우리를 고소하는 거죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "They say we breached the contract by paying late.",
+          "meaning": "우리가 대금을 늦게 지급해서 계약을 위반했대요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "개인정보가 유출되었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you hear about the news at the bank?",
+          "meaning": "은행 뉴스 들었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, a data breach exposed thousands of customers’ details.",
+          "meaning": "응, 데이터 유출로 고객 수천 명의 정보가 노출됐대."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "친구의 신뢰를 저버렸을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is Mina so upset with Tom?",
+          "meaning": "미나가 왜 톰한테 그렇게 화가 났어?"
+        },
+        {
+          "speaker": "B",
+          "text": "He told everyone her secret. It was a serious breach of trust.",
+          "meaning": "톰이 걔 비밀을 다 말하고 다녔어. 심각하게 신뢰를 저버린 거지."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "회사 보안 수칙을 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I lend my access card to a visitor?",
+          "meaning": "방문객에게 제 출입 카드를 빌려줘도 되나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, that would breach our security policy.",
+          "meaning": "안 돼요, 그건 우리 보안 정책 위반이에요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "해커의 침입을 발견했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is the IT team still here at midnight?",
+          "meaning": "IT팀이 왜 자정까지 남아 있어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Someone breached our server a few hours ago.",
+          "meaning": "몇 시간 전에 누군가 우리 서버에 침입했어요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "홍수로 둑이 무너졌을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are they evacuating the village?",
+          "meaning": "왜 마을 사람들을 대피시키는 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "The river has breached its banks after all that rain.",
+          "meaning": "비가 그렇게 오더니 강물이 둑을 넘어 터졌어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "의료 정보 비밀 유지를 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you tell me what’s wrong with my coworker?",
+          "meaning": "제 동료가 어디가 아픈지 알려주실 수 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’m sorry, but that would be a breach of confidentiality.",
+          "meaning": "죄송하지만 그건 비밀 유지 의무 위반이에요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "배출 기준을 초과했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why was the factory fined?",
+          "meaning": "그 공장은 왜 벌금을 물었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It had been breaching pollution limits for months.",
+          "meaning": "몇 달 동안 오염 배출 기준을 위반해 왔거든."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "여행 중 출입 제한 구역에서",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Let’s just climb over the fence for a better photo.",
+          "meaning": "사진 더 잘 나오게 그냥 울타리 넘어가자."
+        },
+        {
+          "speaker": "B",
+          "text": "No way. We’d be breaching the park rules.",
+          "meaning": "절대 안 돼. 공원 규칙을 어기는 거야."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "위반에 대한 책임을 물을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What happens if either side breaches the agreement?",
+          "meaning": "어느 한쪽이 합의를 위반하면 어떻게 되나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The other side can end it and claim damages.",
+          "meaning": "상대방은 합의를 해지하고 손해배상을 청구할 수 있어요."
+        }
+      ]
+    }
+  ]
+}

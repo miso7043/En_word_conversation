@@ -1,0 +1,267 @@
+{
+  "title": "new / up to date / latest / recent / updated / current / modern",
+  "description": [
+    "new: 새로운, 새것의 (이전에 없었거나 새로 만들어짐)",
+    "up to date: 최신 상태인 (현재까지의 정보나 변화가 반영됨)",
+    "latest: 가장 최근의 (여러 버전 중 가장 최근 것)",
+    "recent: 최근의 (얼마 전에 발생하거나 만들어진 것)",
+    "updated: 업데이트된 (기존 내용을 수정하거나 갱신한 것)",
+    "current: 현재의, 현행의 (지금 유효하거나 사용되는 것)",
+    "modern: 현대적인 (최신 기술이나 스타일을 반영한 것)"
+  ],
+  "conversations": [
+    {
+      "title": "[new] 새 가방을 봤을 때",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is that a new bag?",
+          "meaning": "그거 새 가방이야?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I bought it yesterday.",
+          "meaning": "응, 어제 샀어.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "[new] 새 팀원이 올 때",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We have a new team member starting Monday.",
+          "meaning": "월요일에 새 팀원이 와요.",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "Great, I’ll get a desk ready.",
+          "meaning": "좋아요, 자리를 준비해 둘게요.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "[up to date] 연락처 목록을 확인할 때",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is this contact list up to date?",
+          "meaning": "이 연락처 목록은 최신 상태인가요?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I checked it this morning.",
+          "meaning": "네, 오늘 아침에 확인했어요.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "[up to date] 자리를 비운 뒤 상황을 들을 때",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I’ve been away all week.",
+          "meaning": "일주일 내내 자리를 비웠어.",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "Let me bring you up to date.",
+          "meaning": "그동안의 상황을 알려 줄게.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "[latest] 최신곡을 이야기할 때",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you heard their latest song?",
+          "meaning": "그들의 최신곡 들어 봤어?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet. Is it good?",
+          "meaning": "아직. 좋아?",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "[latest] 보낼 파일을 확인할 때",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Which file should I send?",
+          "meaning": "어떤 파일을 보내야 해요?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "Send the latest version, please.",
+          "meaning": "가장 최신 버전으로 보내 주세요.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "[recent] 최근에 본 영화를 물을 때",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you seen any good movies in recent weeks?",
+          "meaning": "최근 몇 주 사이에 좋은 영화 봤어?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I saw a great one last Friday.",
+          "meaning": "응, 지난 금요일에 정말 좋은 걸 봤어.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "[recent] 최근 사진을 요청할 때",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you have a recent photo of yourself?",
+          "meaning": "최근에 찍은 사진 있어요?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "I took one last month.",
+          "meaning": "지난달에 찍은 게 있어요.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "[updated] 변경된 일정표를 확인할 때",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you get the updated schedule?",
+          "meaning": "변경된 일정표 받았어요?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the meeting moved to 3 p.m.",
+          "meaning": "네, 회의가 오후 3시로 옮겨졌더라고요.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "[updated] 앱이 바뀌었을 때",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The app looks different today.",
+          "meaning": "오늘 앱이 좀 달라 보여.",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "It was updated last night.",
+          "meaning": "어젯밤에 업데이트됐어.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "[current] 현재 주소를 물을 때",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What’s your current address?",
+          "meaning": "현재 주소가 어떻게 되세요?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "I live in Seoul now.",
+          "meaning": "지금은 서울에 살아요.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "[current] 현행 양식을 확인할 때",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I still use this form?",
+          "meaning": "이 양식을 아직 써도 되나요?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "No, please use the current one.",
+          "meaning": "아니요, 현행 양식을 써 주세요.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "[modern] 새 아파트를 이야기할 때",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How’s your new apartment?",
+          "meaning": "새 아파트는 어때?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "It has a very modern kitchen.",
+          "meaning": "주방이 아주 현대적이야.",
+          "keyPhrase": []
+        }
+      ]
+    },
+    {
+      "title": "[modern] 미술 취향을 물을 때",
+      "description": [],
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you like modern art?",
+          "meaning": "현대 미술 좋아해?",
+          "keyPhrase": []
+        },
+        {
+          "speaker": "B",
+          "text": "I do, but I don’t always understand it.",
+          "meaning": "좋아하는데, 늘 이해가 되진 않아.",
+          "keyPhrase": []
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-24T00:47:50.478Z"
+}

@@ -1,0 +1,101 @@
+{
+  "title": "glad I",
+  "description": [
+    "\"~해서 다행이야\", \"~하길 잘했어\", \"~해서 기뻐\"라는 뜻의 회화 표현입니다.",
+    "내가 한 행동이나 겪은 일이 좋은 결과로 이어져 안도하거나 만족할 때 씁니다.",
+    "I’m glad I ~에서 I’m을 생략해 Glad I ~로 자주 말하며, 지나간 일에는 뒤에 과거형을 씁니다.",
+    "예: \"Glad I brought an umbrella.\" (우산 가져오길 잘했네.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "갑자기 비가 쏟아질 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Wow, it’s really pouring out there.", "meaning": "와, 밖에 비가 정말 쏟아진다." },
+        { "speaker": "B", "text": "Glad I brought an umbrella.", "meaning": "우산 가져오길 잘했네." }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "파티에 오기를 잘했을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Are you having a good time?", "meaning": "재밌게 놀고 있어?" },
+        { "speaker": "B", "text": "Yeah, I’m so glad I came.", "meaning": "응, 오길 정말 잘했어." }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "파일을 미리 저장해 둔 것이 도움이 됐을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The computer just crashed!", "meaning": "컴퓨터가 방금 멈췄어!" },
+        { "speaker": "B", "text": "I’m glad I saved my work a minute ago.", "meaning": "1분 전에 저장해 둬서 다행이다." }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "매진 전에 표를 샀을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "The concert sold out in ten minutes.", "meaning": "콘서트가 10분 만에 매진됐대." },
+        { "speaker": "B", "text": "Glad I got my ticket early.", "meaning": "일찍 표를 사 두길 잘했다." }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "도움을 줄 수 있어서 기쁠 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "Thanks for your help. I couldn’t have done it alone.", "meaning": "도와줘서 고마워. 혼자서는 못 했을 거야." },
+        { "speaker": "B", "text": "No problem. Glad I could help.", "meaning": "천만에. 도움이 됐다니 기뻐." }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "건강 검진을 받고 나서",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "What did the doctor say?", "meaning": "의사 선생님이 뭐래?" },
+        { "speaker": "B", "text": "We caught it early. Glad I went in.", "meaning": "일찍 발견했대. 병원에 가길 잘했어." }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "교통 체증을 피했을 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "There’s a huge traffic jam on the highway.", "meaning": "고속도로가 엄청 막힌대." },
+        { "speaker": "B", "text": "Glad I took the subway today.", "meaning": "오늘 지하철 타길 잘했네." }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "영어 공부를 시작한 것을 뿌듯해할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "You ordered everything in English. Impressive!", "meaning": "전부 영어로 주문했네. 대단하다!" },
+        { "speaker": "B", "text": "Thanks. Glad I started studying last year.", "meaning": "고마워. 작년에 공부를 시작하길 잘했어." }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "상대의 상황을 겪지 않아 다행일 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "I have to work all weekend.", "meaning": "나 주말 내내 일해야 해." },
+        { "speaker": "B", "text": "That’s rough. Glad I don’t have your job.", "meaning": "힘들겠다. 난 네 일이 아니라서 다행이야." }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "오랜만에 연락한 친구와 통화할 때",
+      "description": "",
+      "lines": [
+        { "speaker": "A", "text": "It’s been so good talking to you again.", "meaning": "다시 얘기하니까 정말 좋다." },
+        { "speaker": "B", "text": "Same here. Glad I called.", "meaning": "나도. 전화하길 잘했어." }
+      ]
+    }
+  ]
+}

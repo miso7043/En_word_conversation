@@ -1,0 +1,56 @@
+주어진 이미지의 "Caller's Sheet"에 있는 비유들을 요청하신 카테고리로 분류하여 드리겠습니다.
+
+### Metaphor 분류
+
+**Animal Metaphor**
+* He is a dangerous person pretending to be harmless. [cite_start](He is a wolf in sheep's clothing) [cite: 31]
+* She stays up late at night. [cite_start](He's a night owl) [cite: 13]
+* The classroom was chaotic and noisy. [cite_start](The classroom was a zoo) [cite: 15]
+
+**Food Metaphor**
+* He is very kind and generous. [cite_start](He has a heart of gold) [cite: 3]
+* [cite_start]She has a bubbly personality. [cite: 14]
+* He is a dangerous person pretending to be harmless. [cite_start](He is a wolf in sheep's clothing) [cite: 31]
+
+**Body Part Metaphor**
+* He is very kind and generous. [cite_start](He has a heart of gold) [cite: 3]
+* Her eyes were a very intense blue colour. [cite_start](Her eyes were pools of deep blue) [cite: 12]
+* His words caused her great emotional pain. [cite_start](His words were a knife to her heart) [cite: 29]
+* She is cold, unfeeling, and cruel. [cite_start](She has a heart of stone) [cite: 34]
+* The main point or most important part. [cite_start](The heart of the matter) [cite: 38]
+
+**Color Metaphor**
+* He is very kind and generous. [cite_start](He has a heart of gold) [cite: 3]
+* Her eyes were a very intense blue colour. [cite_start](Her eyes were pools of deep blue) [cite: 12]
+
+**Nature Metaphor**
+* She gets very angry easily and quickly. [cite_start](Her temper is a volcano) [cite: 4]
+* A thick covering of snow. [cite_start](A blanket of snow) [cite: 15]
+* A large crowd of people. [cite_start](A sea of faces) [cite: 16]
+* A small sign that something good might happen. [cite_start](A ray of hope) [cite: 24]
+* Full of tall buildings and noisy, unfriendly streets. [cite_start](The city is a concrete jungle) [cite: 30]
+* Her ideas are not only good but new and different. [cite_start](Her ideas are a breath of fresh air) [cite: 37]
+
+**Sports Metaphor**
+* Life has many ups and downs. [cite_start](Life is a roller-coaster) [cite: 5]
+* Fast changing and strong feelings. [cite_start](A roller-coaster of emotions) [cite: 23]
+
+**Weather Metaphor**
+* A small sign that something good might happen. [cite_start](A ray of hope) [cite: 24]
+
+**Transportation Metaphor**
+* Life has many ups and downs. [cite_start](Life is a roller-coaster) [cite: 5]
+* Fast changing and strong feelings. [cite_start](A roller-coaster of emotions) [cite: 23]
+
+**Other Metaphor**
+* He is very talented and successful. [cite_start](He is a shining star in his field) [cite: 6]
+* People are like actors playing roles in life. [cite_start](The world is a stage) [cite: 7]
+* Humour can make you feel better. [cite_start](Laughter is the best medicine) [cite: 8]
+* Time passes quickly. [cite_start](Time is a thief) [cite: 9]
+* A complex series of untruths. [cite_start](A web of lies) [cite: 17]
+* Intense emotional pain from sadness or grief. [cite_start](A broken heart) [cite: 22]
+* Being told something that made him happy. [cite_start](The news was music to his ears) [cite: 25]
+* She can remember things in great detail. [cite_start](She has a photographic memory) [cite: 33]
+* The news was shocking and painful. [cite_start](The news was a hammer blow) [cite: 35]
+* He is very intelligent and processes information quickly. [cite_start](His mind is a computer) [cite: 36]
+* The idea could lead to something bad. [cite_start](The argument was a slippery slope) [cite: 39]

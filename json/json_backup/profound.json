@@ -1,0 +1,181 @@
+{
+  "title": "profound",
+  "description": [
+    "\"(영향·감정이) 엄청난\", \"(생각이) 심오한\", \"깊은\"이라는 뜻의 형용사입니다.",
+    "어떤 일이 큰 영향을 주었거나, 말이나 생각에 깊은 통찰이 담겨 있을 때 씁니다.",
+    "impact, effect, influence, change, sense of loss 등과 자주 함께 쓰이며, 일상적인 very big보다 진지하고 격식 있는 느낌입니다.",
+    "예: \"The book had a profound effect on me.\" (그 책은 나에게 깊은 영향을 주었어요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "인생에 영향을 준 책을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do you keep rereading that book?",
+          "meaning": "왜 그 책을 계속 다시 읽어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It had a profound effect on how I see life.",
+          "meaning": "내가 인생을 보는 방식에 엄청난 영향을 줬거든."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "재택근무가 가져온 변화를 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Has remote work really changed much at your company?",
+          "meaning": "재택근무로 회사가 정말 많이 바뀌었어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, it’s brought about a profound change in how we communicate.",
+          "meaning": "네, 소통 방식에 아주 큰 변화가 생겼어요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "친구의 말에 감탄할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Maybe we’re busy because we’re afraid of being still.",
+          "meaning": "우리가 바쁜 건 가만히 있는 게 두려워서일지도 몰라."
+        },
+        {
+          "speaker": "B",
+          "text": "Wow, that’s surprisingly profound for a Monday morning.",
+          "meaning": "와, 월요일 아침치고는 놀랍도록 심오한 말이네."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "소중한 사람을 잃은 슬픔을 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How has she been since her grandmother passed away?",
+          "meaning": "할머니가 돌아가신 뒤로 그 애는 어떻게 지내?"
+        },
+        {
+          "speaker": "B",
+          "text": "She’s still feeling a profound sense of loss.",
+          "meaning": "아직도 깊은 상실감을 느끼고 있어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "기술의 영향을 토론할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you think AI will affect education?",
+          "meaning": "AI가 교육에 영향을 줄 거라고 생각해?"
+        },
+        {
+          "speaker": "B",
+          "text": "Absolutely. I think it will affect it profoundly.",
+          "meaning": "물론이지. 엄청나게 큰 영향을 줄 것 같아."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "여행에서 받은 감동을 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What did you think of the Grand Canyon?",
+          "meaning": "그랜드캐니언은 어땠어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Standing there, I felt a profound sense of awe.",
+          "meaning": "거기 서 있으니까 깊은 경외감이 느껴지더라."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "영화를 보고 평가할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you find the movie deep?",
+          "meaning": "그 영화 깊이 있었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not really. It tries to sound profound, but it says very little.",
+          "meaning": "별로. 심오한 척하는데 알맹이는 거의 없어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "선생님의 영향을 떠올릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who made you want to become a scientist?",
+          "meaning": "누구 때문에 과학자가 되고 싶었어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "My middle school teacher. He had a profound influence on me.",
+          "meaning": "중학교 선생님요. 저에게 정말 큰 영향을 주셨어요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "진심 어린 감사를 전할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The volunteers worked all night after the flood.",
+          "meaning": "홍수 후에 자원봉사자들이 밤새 일했어요."
+        },
+        {
+          "speaker": "B",
+          "text": "We owe them our most profound gratitude.",
+          "meaning": "그분들께 가장 깊은 감사를 드려야 해요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "부모가 된 후의 변화를 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Has becoming a dad changed you?",
+          "meaning": "아빠가 되니까 달라졌어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Profoundly. I think about the future in a whole new way.",
+          "meaning": "완전히. 미래를 전혀 다른 방식으로 생각하게 됐어."
+        }
+      ]
+    }
+  ]
+}

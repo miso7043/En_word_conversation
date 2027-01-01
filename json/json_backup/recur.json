@@ -1,0 +1,181 @@
+{
+  "title": "recur",
+  "description": [
+    "[동사] (사건·생각·문제 등이) 되풀이되다, 재발하다, 순환하다",
+    "시간이 지나면서 같은 현상이나 일정, 비용 등이 주기적으로 또는 반복적으로 다시 나타나는 뉘앙스를 가집니다. 주로 추상적 개념(증상, 오류, 주제, 결제 등)을 주어로 쓰며, 의도적인 반복보다는 패턴이나 주기에 따른 재발·반복을 강조합니다.",
+    "비슷한 표현으로 'repeat'나 'reoccur'가 있습니다. 'repeat'는 행위나 말의 직접적인 반복에 넓게 쓰이고, 'reoccur'는 특히 문제가 다시 발생하는 뉘앙스가 강하며, 'recur'는 일정 주기나 맥락 속에서의 되풀이를 자연스럽게 나타냅니다. 대표 연어로는 'recurring charges'(정기 결제/반복 청구 요금)가 있습니다.",
+    "Recurring charges on your credit card can be easily canceled in the settings menu. (신용카드의 정기 결제는 설정 메뉴에서 쉽게 해지할 수 있습니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "신용카드 정기 결제 확인",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is there another $15 fee on my card statement this month?",
+          "meaning": "이번 달 카드 명세서에 왜 또 15달러 요금이 찍혀 있죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "That looks like one of your recurring charges from the cloud storage plan.",
+          "meaning": "클라우드 저장소 요금제의 정기 결제 항목 중 하나인 것 같아요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "소프트웨어 버그 재발",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the patch fix the login timeout issue?",
+          "meaning": "패치로 로그인 시간 초과 문제가 해결됐나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not completely—the error tends to recur whenever traffic spikes.",
+          "meaning": "완벽하진 않아요. 트래픽이 급증할 때마다 그 오류가 되풀이되는 경향이 있네요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "구독 서비스 관리",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I'm trying to cut down on monthly expenses before the trip.",
+          "meaning": "여행 전에 월 지출을 좀 줄이려고 해요."
+        },
+        {
+          "speaker": "B",
+          "text": "Good idea. Check your bank app for recurring charges you no longer use.",
+          "meaning": "좋은 생각이에요. 은행 앱에서 더 이상 안 쓰는 정기 결제를 확인해 보세요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "회의 안건 반복 논의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why is parking shortage on the agenda again?",
+          "meaning": "주차 공간 부족이 왜 또 안건에 올라왔죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "It's a recurring theme in almost every quarterly town hall.",
+          "meaning": "거의 매 분기 타운홀 미팅마다 되풀이되는 단골 주제예요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "건강 증상 재발 상담",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How long have you been getting these headaches?",
+          "meaning": "이런 두통이 생긴 지 얼마나 되셨어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "They started last winter and recur every few weeks when I'm stressed.",
+          "meaning": "지난겨울에 시작됐는데 스트레스를 받을 때면 몇 주마다 재발해요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "사스(SaaS) 청구 모델 설명",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Does the enterprise plan use a one-time license fee?",
+          "meaning": "엔터프라이즈 플랜은 일회성 라이선스 비용을 쓰나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it's billed as recurring charges on an annual contract.",
+          "meaning": "아니요, 연간 계약 기준으로 정기 결제 형태로 청구됩니다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "계절성 알레르기 패턴",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you taking antihistamines already?",
+          "meaning": "항히스타민제는 벌써 복용 중이세요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, my allergies recur every spring as soon as the pollen rises.",
+          "meaning": "네, 꽃가루가 날리기 시작하면 매년 봄마다 알레르기가 되풀이되거든요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "가계부 자동 이체 점검",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did our checking account balance drop so fast?",
+          "meaning": "왜 우리 입출금 통장 잔액이 이렇게 빨리 줄었지?"
+        },
+        {
+          "speaker": "B",
+          "text": "A bunch of recurring charges—gym, streaming, insurance—all hit on the first.",
+          "meaning": "헬스장, 스트리밍, 보험 같은 정기 결제가 1일에 한꺼번에 빠져나갔어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "제품 품질 이슈 분석",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we just replace the unit for this customer?",
+          "meaning": "이 고객 건은 그냥 기기를 교체해 줄까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, especially since the battery drain issue has recurred twice.",
+          "meaning": "네, 특히 배터리 광탈 문제가 두 번이나 재발했으니까요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "청구서 분쟁 해결",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I canceled my trial last month, so why am I still billed?",
+          "meaning": "지난달에 체험판을 해지했는데 왜 아직도 청구되죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'll stop the recurring charges on our end and refund the latest invoice.",
+          "meaning": "저희 쪽에서 정기 결제를 중단하고 최근 청구 금액은 환불해 드릴게요."
+        }
+      ]
+    }
+  ]
+}

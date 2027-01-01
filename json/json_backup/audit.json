@@ -1,0 +1,181 @@
+{
+  "title": "audit",
+  "description": [
+    "[명사/동사]: 감사, 회계·시스템 점검; 감사하다, 정밀 점검하다 (기준이나 규정, 실제 수치에 비추어 기록·프로세스·보안 상태 등을 공식적으로 검증하는 행위)",
+    "재무·세무 감사뿐 아니라 IT 보안, 접근 권한, 코드 품질, 데이터 정합성, 공급망·ESG 점검 등 폭넓은 실무 문맥에서 쓰입니다. 단순한 훑어보기보다 '증거를 바탕으로 누락이나 오류, 규정 위반을 가려낸다'는 검증·책임성(accountability)의 뉘앙스가 담깁니다.",
+    "유의어인 'review(검토하다)'가 정기적이거나 가벼운 피드백·조회를 포괄한다면, 'audit'은 독립적인 기준에 따른 공식 점검이나 사후 검증 성격이 훨씬 강합니다. 'inspect(검사하다)'가 주로 물리적 상태나 현장을 직접 들여다보는 느낌이라면, 'audit'은 기록·로그·절차의 일치 여부를 추적하는 데 초점이 맞춰집니다.",
+    "대표 예문: The security team ran an audit on all third-party integrations last week. (보안 팀은 지난주 모든 서드파티 연동에 대해 감사를 진행했다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "연말 재무 감사 일정 공유하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are finance and legal locking the Q4 spreadsheets already?",
+          "meaning": "왜 재무랑 법무 쪽에서 4분기 스프레드시트를 벌써 잠그고 있죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "External auditors start the annual audit on Monday, so no unverified edits are allowed.",
+          "meaning": "월요일부터 외부 감사인들이 연간 감사를 시작해서 검증 안 된 수정은 막아 둔 거예요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "계정 권한 보안 점검 요청하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Could former contractors still have production database access?",
+          "meaning": "퇴사한 외주 인력들이 아직 운영 데이터베이스 접근 권한을 갖고 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let's run an access audit today and revoke any stale IAM roles.",
+          "meaning": "오늘 권한 감사를 돌려서 안 쓰는 IAM 역할들은 다 회수합시다."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "클라우드 비용 급증 원인 파악하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our hosting bill jumped thirty percent compared to last month.",
+          "meaning": "호스팅 비용이 지난달보다 30퍼센트나 뛰었어요."
+        },
+        {
+          "speaker": "B",
+          "text": "I did a quick billing audit and found forgotten staging clusters running 24/7.",
+          "meaning": "청구 내역을 잠깐 점검해 봤는데, 24시간 돌아가는 스테이징 클러스터가 방치돼 있더라고요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "접근 로그 추적 가능 여부 확인하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we prove who exported the customer list last Tuesday?",
+          "meaning": "지난 화요일에 고객 목록을 누가 내보냈는지 증명할 수 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, every download is recorded in the audit log with a timestamp and user ID.",
+          "meaning": "네, 모든 다운로드가 타임스탬프와 사용자 ID와 함께 감사 로그에 남습니다."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "콘텐츠 SEO 상태 진단하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Organic traffic has been flat since we redesigned the blog.",
+          "meaning": "블로그 개편 이후로 자연 유입 트래픽이 제자리걸음이에요."
+        },
+        {
+          "speaker": "B",
+          "text": "We should commission a technical SEO audit to catch broken canonicals and crawl blocks.",
+          "meaning": "깨진 캐노니컬 태그나 크롤링 차단을 잡으려면 기술 SEO 진단을 한 번 받아 봐야 해요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "공급업체 윤리 기준 검증하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are we ready to sign the new packaging vendor contract?",
+          "meaning": "새 패키징 업체 계약서에 서명할 준비가 됐나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not until compliance finishes auditing their labor and safety records.",
+          "meaning": "컴플라이언스 팀이 노동·안전 기록 감사를 끝내기 전까지는 보류예요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "오픈소스 라이선스 점검 결과 공유하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the legal review flag any GPL dependencies in our build?",
+          "meaning": "법무 검토에서 우리 빌드에 GPL 의존성이 걸린 게 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The license audit came back clean, though two packages need attribution notes.",
+          "meaning": "라이선스 감사는 문제없다고 나왔지만, 패키지 두 개는 고지 문구를 넣어야 해요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "재고 실사 차이 설명하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why does the ERP show forty more units than the warehouse count?",
+          "meaning": "왜 ERP 재고가 창고 실사 수량보다 40개나 많게 나오죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "We need to audit the returns intake process because damaged items weren't written off.",
+          "meaning": "반품 입고 절차를 점검해야겠어요. 파손품이 제때 폐기 처리되지 않았네요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "AI 모델 편향성 점검 논의하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Regulators are asking how we test our hiring screening tool for bias.",
+          "meaning": "규제 당국에서 채용 심사 도구의 편향성을 어떻게 검증하는지 묻고 있어요."
+        },
+        {
+          "speaker": "B",
+          "text": "We published an independent fairness audit last quarter and plan to repeat it annually.",
+          "meaning": "지난 분기에 독립적인 공정성 감사 결과를 공개했고 매년 반복할 계획입니다."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "디자인 시스템 일관성 확인하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why do the checkout buttons look slightly different across pages?",
+          "meaning": "왜 결제 버튼이 페이지마다 조금씩 다르게 보이죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'm auditing the component library this week to replace one-off CSS overrides.",
+          "meaning": "일회성 CSS 덮어쓰기를 걷어내려고 이번 주에 컴포넌트 라이브러리를 전수 점검 중이에요."
+        }
+      ]
+    }
+  ]
+}

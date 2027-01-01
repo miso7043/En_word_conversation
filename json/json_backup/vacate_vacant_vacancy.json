@@ -1,0 +1,181 @@
+{
+  "title": "vacate / vacant / vacancy",
+  "description": [
+    "vacate (동사): (방·집·자리·직위 등을) 비우다, 떠나다; (법원 판결·명령 등을) 취소·무효화하다 / vacant (형용사): 빈, 비어 있는; (표정·눈빛 등이) 멍한, 공허한 / vacancy (명사): 빈자리, 공석, 공실; (표정·생각의) 공허함",
+    "재난이나 긴급 대피(evacuate)가 아니라 계약 만료, 퇴실, 이직, 체크아웃 등 일상·제도적 상황에서 공간이나 자리가 '비어 있는 상태'와 그로 인한 '빈자리'를 나타내는 핵심 어휘군입니다.",
+    "어법 및 비교: 'empty'가 내용물이 전혀 없는 물리적 상태 전반을 뜻한다면, 'vacant'는 원래 사람이 쓰거나 차지해야 할 자리·방·직책이 비어 있다는 뉘앙스가 강합니다. 'vacancy'는 호텔 객실·임대 매물·채용 공석 등 '이용/충원 가능한 빈자리'를 세는 명사로 자주 쓰입니다.",
+    "대표 예문: Tenants must vacate the apartment by noon on moving day. (세입자들은 이사 당일 정오까지 아파트를 비워야 한다.) / There are no vacancies at the hotel this weekend. (이번 주말 그 호텔에는 빈방이 없다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "임대 아파트 퇴실 일정",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When do we need to vacate the office space?",
+          "meaning": "사무실 공간을 언제까지 비워야 하나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The lease ends on Friday, so we have to hand over the keys by 5 p.m.",
+          "meaning": "임대 계약이 금요일에 끝나서 오후 5시까지는 열쇠를 넘겨줘야 해요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "호텔 빈방 문의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you have any vacancies for tonight?",
+          "meaning": "오늘 밤에 빈방이 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We only have one standard room left, so the neon sign still says 'Vacancy'.",
+          "meaning": "스탠더드 룸이 딱 하나 남아서 네온사인에 아직 '빈방 있음'이라고 떠 있어요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "회의실 선택",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is Conference Room B vacant right now?",
+          "meaning": "지금 B 회의실 비어 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the morning workshop wrapped up ten minutes ago.",
+          "meaning": "네, 오전 워크숍이 10분 전에 끝났어요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "채용 공석 충원",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How long has the senior engineer vacancy been open?",
+          "meaning": "시니어 엔지니어 공석이 얼마나 오래 비어 있었나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Since October, right after the former lead relocated.",
+          "meaning": "전임 리드가 이직한 직후인 10월부터요."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "멍한 표정 묘사",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did he have such a vacant stare during the briefing?",
+          "meaning": "브리핑 내내 왜 그렇게 멍한 표정이었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "He barely slept after flying in on the red-eye flight.",
+          "meaning": "심야 비행기로 도착하고 나서 거의 못 잤대."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "좌석 양보",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, is this seat vacant?",
+          "meaning": "실례지만 이 자리 비었나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Go ahead; my friend just vacated it to grab coffee.",
+          "meaning": "앉으세요. 친구가 커피 사러 가면서 방금 일어났어요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "상가 임대 공실률",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The ground-floor shops along this street look quiet.",
+          "meaning": "이 거리 1층 상가들이 한산해 보이네요."
+        },
+        {
+          "speaker": "B",
+          "text": "Commercial vacancy rates climbed after the rent hikes.",
+          "meaning": "임대료 인상 이후 상업용 공실률이 올랐어요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "주차 공간 확인",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you find a vacant parking spot near the entrance?",
+          "meaning": "입구 근처에 빈 주차 공간 찾았어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not on level one, so I'm heading down to B2.",
+          "meaning": "1층에는 없어서 지하 2층으로 내려가는 중이야."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "법원 판결 취소 맥락",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What did the appeals court decide in that case?",
+          "meaning": "그 사건에서 항소심이 어떤 결정을 내렸나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "They vacated the lower court's ruling and ordered a retrial.",
+          "meaning": "하급심 판결을 파기(취소)하고 재심을 명령했습니다."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "이사회 공석 대비",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Who will fill the vacancy on the committee next month?",
+          "meaning": "다음 달에 위원회 공석은 누가 채우게 되나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The chair plans to nominate an external advisor.",
+          "meaning": "위원장이 외부 자문위원을 지명할 계획입니다."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "title": "systematic",
+  "description": [
+    "형용사: 체계적인, 조직적인, 계획적인 (또한 과학·철학 등에서 '계통적인, 전체 시스템에 걸친'이라는 뜻도 있음)",
+    "무계획적이거나 즉흥적인 것이 아니라 정해진 기준, 순서, 방법론에 따라 일관되게 처리되는 성질을 강조하는 핵심 뉘앙스 (업무, 연구, 학습, 점검 등 다양한 맥락에서 긍정적·객관적으로 쓰임)",
+    "methodical(절차·방법에 충실한), organized(정리정돈된)과 유사하지만, systematic은 전체 구조나 원리·시스템 차원의 일관성을 더 강하게 나타내며, 'systemic(체제 전반에 뿌리내린, 전신적인)'과는 구분됨",
+    "대표 예문: We need a systematic approach to testing the new software. (새 소프트웨어를 테스트하려면 체계적인 접근 방식이 필요하다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "신규 프로젝트 일정 관리 논의",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How are we going to track deliverables for the launch?",
+          "meaning": "출시용 결과물들은 어떻게 추적 관리할 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let's use a systematic schedule with weekly milestones instead of ad-hoc check-ins.",
+          "meaning": "임기응변식 확인 대신 주간 마일스톤이 있는 체계적인 일정을 쓰자."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "버그 원인 분석 및 QA",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you find why the checkout page keeps freezing?",
+          "meaning": "결제 페이지가 계속 멈추는 이유를 찾았어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet, so I'm running a systematic review of the API logs.",
+          "meaning": "아직 못 찾았어. 그래서 API 로그를 체계적으로 검토하는 중이야."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "외국어 단어 암기법 공유",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I always forget new vocabulary after a few days.",
+          "meaning": "나는 며칠만 지나면 새 단어를 항상 까먹어."
+        },
+        {
+          "speaker": "B",
+          "text": "Spaced repetition makes reviewing much more systematic.",
+          "meaning": "간격 반복법을 쓰면 복습이 훨씬 체계적이 돼."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "학술 문헌 조사 계획",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where should I start my literature search for the thesis?",
+          "meaning": "논문 문헌 조사는 어디서부터 시작할까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Begin with a systematic search using clear inclusion criteria.",
+          "meaning": "명확한 포함 기준을 세워서 체계적인 검색부터 시작해 봐."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "고객 불만 응대 프로세스 개선",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Support tickets are piling up without clear ownership.",
+          "meaning": "명확한 담당자 없이 문의 티켓이 쌓이고 있어."
+        },
+        {
+          "speaker": "B",
+          "text": "We need a more systematic triage process to route urgent issues.",
+          "meaning": "긴급 이슈를 분류해 전달할 더 체계적인 트리아지 절차가 필요해."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "재무 지출 점검",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did our monthly software costs jump this quarter?",
+          "meaning": "이번 분기에 월간 소프트웨어 비용이 왜 급증했지?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let's do a systematic audit of every active subscription.",
+          "meaning": "활성화된 모든 구독 서비스를 체계적으로 감사해 보자."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "신입 개발자 온보딩",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How long does it usually take new hires to ship code?",
+          "meaning": "신입들이 코드를 배포하기까지 보통 얼마나 걸려?"
+        },
+        {
+          "speaker": "B",
+          "text": "With our systematic onboarding guide, most finish their first task in week two.",
+          "meaning": "우리의 체계적인 온보딩 가이드 덕분에 대부분 2주 차에 첫 과제를 끝내."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "실험 데이터 수집",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we trust the survey results from last month?",
+          "meaning": "지난달 설문 결과를 믿을 수 있을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the responses were collected using systematic sampling.",
+          "meaning": "응답이 계통적 표본 추출 방식으로 수집됐으니까 믿을 수 있어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "운동 루틴 설계",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I keep injuring my shoulder whenever I lift heavier.",
+          "meaning": "무게를 늘릴 때마다 어깨를 자꾸 다쳐."
+        },
+        {
+          "speaker": "B",
+          "text": "Try a systematic progression plan instead of jumping weights.",
+          "meaning": "중량을 확 올리지 말고 점진적 과부하를 주는 체계적인 계획을 써 봐."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "보안 취약점 대응",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Was that phishing incident just an isolated mistake?",
+          "meaning": "그 피싱 사고가 단순히 일회성 실수였을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "We're checking if there's a systematic gap in our access controls.",
+          "meaning": "접근 제어에 체계적인 허점이 있는지 확인하고 있어."
+        }
+      ]
+    }
+  ]
+}

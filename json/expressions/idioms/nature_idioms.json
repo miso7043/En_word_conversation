@@ -1,0 +1,838 @@
+[
+  {
+    "question": "If you are past the most difficult part of a bad situation, you are 'out of the ____________.'",
+    "options": [
+      "Forest",
+      "Trees",
+      "Woods"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'Out of the woods' means: If you are “out of the woods” then you have gotten past the worst part of a bad situation."
+  },
+  {
+    "question": "If something is a very small amount compared to what is needed, it's 'a drop in the ____________.'",
+    "options": [
+      "Bucket",
+      "Ocean",
+      "River"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'A drop in the ocean' means: A tiny amount compared with what is needed or expected."
+  },
+  {
+    "question": "If you avoid saying something directly, you 'beat around the ____________.'",
+    "options": [
+      "Tree",
+      "Bush",
+      "Garden"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Beat around the bush' means: To not say something directly, usually because you don't want to upset someone or waste time."
+  },
+  {
+    "question": "A practical and sensible person is described as 'down to ____________.'",
+    "options": [
+      "Ground",
+      "Earth",
+      "Land"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Down to Earth' means: A person who is humble, nice and an all-round good person; practical and sensible."
+  },
+  {
+    "question": "If something happens very rarely, it happens 'once in a blue ____________.'",
+    "options": [
+      "Star",
+      "Sky",
+      "Moon"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'Once in a blue moon' means: Something that happens very rarely."
+  },
+  {
+    "question": "If you exaggerate a minor issue into a major problem, you 'make a mountain out of a ____________.'",
+    "options": [
+      "Hill",
+      "Stone",
+      "Molehilla"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'Make a mountain out of a molehill' means: To make a small problem or issue into a much bigger one by worrying about it and panicking."
+  },
+  {
+    "question": "If you are pursuing the wrong course of action or blaming the wrong person, you are 'barking up the wrong ____________.'",
+    "options": [
+      "Branch",
+      "Tree",
+      "Bush"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Barking up the wrong tree' means: To make a mistake by pursuing the wrong course of action or blaming the wrong person."
+  },
+  {
+    "question": "To get through a difficult or challenging period, you 'weather the ____________.'",
+    "options": [
+      "Rain",
+      "Storm",
+      "Wind"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Weather the storm' means: To endure a difficult situation."
+  },
+  {
+    "question": "Something new and refreshing that brings positive change is 'a breath of fresh ____________.'",
+    "options": [
+      "Wind",
+      "Air",
+      "Breeze"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'A breath of fresh air' means: Something that is new and refreshing; something or someone that brings positive change."
+  },
+  {
+    "question": "Someone or something that brings happiness to others is 'a ray of ____________.'",
+    "options": [
+      "Light",
+      "Sunshine",
+      "Hope"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'A Ray of Sunshine' means: Something or someone that brings happiness to someone."
+  },
+  {
+    "question": "If you need to go to the toilet, you 'answer the call of ____________.'",
+    "options": [
+      "Duty",
+      "Nature",
+      "Necessity"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Answer the call of nature' means: To go to the toilet."
+  },
+  {
+    "question": "If you are confused and not sure what to do, you are 'at ____________.'",
+    "options": [
+      "Sea",
+      "Land",
+      "Shore"
+    ],
+    "type": "nature_idiom",
+    "answer": 1,
+    "explanation": "'At sea' means: To be confused about something and not sure what to do."
+  },
+  {
+    "question": "If something is confusing or unclear, it's 'as clear as ____________.'",
+    "options": [
+      "Water",
+      "Glass",
+      "Mud"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'Clear as mud' means: To be confusing or unclear."
+  },
+  {
+    "question": "If something happened a very long time ago, it happened 'many ____________ ago.'",
+    "options": [
+      "Years",
+      "Moons",
+      "Days"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Many moons ago' means: A long time ago."
+  },
+  {
+    "question": "To offer reconciliation or end a conflict, you 'extend an ____________ branch.'",
+    "options": [
+      "Oak",
+      "Olive",
+      "Willow"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Olive Branch' means: A symbol of peace; extending it means reconciling or ending a fight."
+  },
+  {
+    "question": "If you are extremely happy, you are 'on cloud ____________.'",
+    "options": [
+      "Seven",
+      "Eight",
+      "Nine"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'On cloud nine' means: Feeling extremely happy or joyful."
+  },
+  {
+    "question": "A very shy person who avoids attention is called a 'shrinking ____________.'",
+    "options": [
+      "Rose",
+      "Lily",
+      "Violet"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'Shrinking violet' means: Someone who is very shy and does not like a lot of attention."
+  },
+  {
+    "question": "If you are feeling unwell or sick, you are 'under the ____________.'",
+    "options": [
+      "Sky",
+      "Weather",
+      "Clouds"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Under the weather' means: Feeling unwell or sick."
+  },
+  {
+    "question": "The proverb 'A rolling stone gathers no ____________' means someone who keeps moving avoids responsibilities.",
+    "options": [
+      "Dust",
+      "Moss",
+      "Dirt"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'A rolling stone gathers no moss' means: A person who does not settle in one place will not accumulate commitments or responsibilities, or will avoid stagnation."
+  },
+  {
+    "question": "If problems or trouble are about to start, you might say 'a storm is ____________.'",
+    "options": [
+      "Coming",
+      "Brewing",
+      "Forming"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'A storm is brewing' means: Problems or trouble are imminent."
+  },
+  {
+    "question": "Someone expressing an unpopular opinion that is largely ignored is 'a voice in the ____________.'",
+    "options": [
+      "Desert",
+      "Wilderness",
+      "Crowd"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'A Voice in the wilderness' means: Someone who expresses an unpopular opinion or insight that is ignored."
+  },
+  {
+    "question": "Referring to the UK or USA from the other side of the Atlantic, you might say 'across the ____________.'",
+    "options": [
+      "Lake",
+      "Pond",
+      "Sea"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Across the Pond' means: On the other side of the Atlantic Ocean (referring to the UK or USA)."
+  },
+  {
+    "question": "To accept situations as they come and adapt without resistance is to 'go with the ____________.'",
+    "options": [
+      "Tide",
+      "Flow",
+      "Current"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Go with the flow' means: To relax and go along with whatever is happening."
+  },
+  {
+    "question": "If you are in a difficult or troublesome situation, you are 'in deep ____________.'",
+    "options": [
+      "Sea",
+      "Water",
+      "Trouble"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'In deep water' means: To be in some sort of trouble or a difficult situation."
+  },
+  {
+    "question": "A small, visible part of a much larger problem is 'the tip of the ____________.'",
+    "options": [
+      "Mountain",
+      "Glacier",
+      "Iceberg"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'The tip of the iceberg' means: You can say something is the tip of the iceberg when it's just a small part of something much bigger."
+  },
+  {
+    "question": "If someone is suspected of having done something wrong, they are 'under a ____________.'",
+    "options": [
+      "Shadow",
+      "Cloud",
+      "Veil"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Under a cloud' means: To be suspected of having done something wrong."
+  },
+  {
+    "question": "A subject or area that has never been explored or done before is 'virgin ____________.'",
+    "options": [
+      "Land",
+      "Territory",
+      "Ground"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Virgin territory' means: Something that has never been explored before or never been done before."
+  },
+  {
+    "question": "If you are feeling refreshed and energetic, you are 'as fresh as a ____________.'",
+    "options": [
+      "Rose",
+      "Lily",
+      "Daisy"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'As fresh as a daisy' means: Healthy, energetic, youthful; feeling refreshed and energetic."
+  },
+  {
+    "question": "The belief that other people's situations are always better is expressed as 'the grass is always greener on the other ____________.'",
+    "options": [
+      "Field",
+      "Side",
+      "Hill"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'The grass is always greener on the other side' means: Other people's situations always seem superior to one's own."
+  },
+  {
+    "question": "To stop a problem when it's still small before it gets worse, you 'nip it in the ____________.'",
+    "options": [
+      "Leaf",
+      "Bud",
+      "Root"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Nip something in the bud' means: To put an end to something before it has the chance to grow out of hand and into a problem."
+  },
+  {
+    "question": "To do something regardless of the circumstances, you do it 'come rain or ____________.'",
+    "options": [
+      "Wind",
+      "Storm",
+      "Shine"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'Come rain or shine' means: No matter what happens or what the weather is like; regardless of the circumstances."
+  },
+  {
+    "question": "The saying 'Every cloud has a ____________ lining' means there's always a positive side to a bad situation.",
+    "options": [
+      "Golden",
+      "Silver",
+      "Bright"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Every cloud has a silver lining' means: There is something positive in every negative situation."
+  },
+  {
+    "question": "To take advantage of an opportunity while it exists, you 'make hay while the sun ____________.'",
+    "options": [
+      "Sets",
+      "Shines",
+      "Rises"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Make hay while the sun shines' means: To take advantage of a good opportunity while it lasts."
+  },
+  {
+    "question": "A period of unusual quiet before a period of trouble or excitement is 'the calm before the ____________.'",
+    "options": [
+      "Wind",
+      "Rain",
+      "Storm"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'Calm before the storm' means: A brief moment of peace or quiet before a busy or difficult period arrives."
+  },
+  {
+    "question": "If you are past the most difficult part of a bad situation, you are 'out of the ____________.'",
+    "options": [
+      "Forest",
+      "Trees",
+      "Woods"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'Out of the woods' means: If you are “out of the woods” then you have gotten past the worst part of a bad situation."
+  },
+  {
+    "question": "If something is a very small amount compared to what is needed, it's 'a drop in the ____________.'",
+    "options": [
+      "Bucket",
+      "Ocean",
+      "River"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'A drop in the ocean' means: A tiny amount compared with what is needed or expected."
+  },
+  {
+    "question": "If you avoid saying something directly, you 'beat around the ____________.'",
+    "options": [
+      "Tree",
+      "Bush",
+      "Garden"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Beat around the bush' means: To not say something directly, usually because you don't want to upset someone or waste time."
+  },
+  {
+    "question": "A practical and sensible person is described as 'down to ____________.'",
+    "options": [
+      "Ground",
+      "Earth",
+      "Land"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Down to Earth' means: A person who is humble, nice and an all-round good person; practical and sensible."
+  },
+  {
+    "question": "If something happens very rarely, it happens 'once in a blue ____________.'",
+    "options": [
+      "Star",
+      "Sky",
+      "Moon"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'Once in a blue moon' means: Something that happens very rarely."
+  },
+  {
+    "question": "If you exaggerate a minor issue into a major problem, you 'make a mountain out of a ____________.'",
+    "options": [
+      "Hill",
+      "Stone",
+      "Molehill"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'Make a mountain out of a molehill' means: To make a small problem or issue into a much bigger one by worrying about it and panicking."
+  },
+  {
+    "question": "If you are pursuing the wrong course of action or blaming the wrong person, you are 'barking up the wrong ____________.'",
+    "options": [
+      "Branch",
+      "Tree",
+      "Bush"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Barking up the wrong tree' means: To make a mistake by pursuing the wrong course of action or blaming the wrong person."
+  },
+  {
+    "question": "To get through a difficult or challenging period, you 'weather the ____________.'",
+    "options": [
+      "Rain",
+      "Storm",
+      "Wind"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Weather the storm' means: To endure a difficult situation."
+  },
+  {
+    "question": "Something new and refreshing that brings positive change is 'a breath of fresh ____________.'",
+    "options": [
+      "Wind",
+      "Air",
+      "Breeze"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'A breath of fresh air' means: Something that is new and refreshing; something or someone that brings positive change."
+  },
+  {
+    "question": "Someone or something that brings happiness to others is 'a ray of ____________.'",
+    "options": [
+      "Light",
+      "Sunshine",
+      "Hope"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'A Ray of Sunshine' means: Something or someone that brings happiness to someone."
+  },
+  {
+    "question": "If you need to go to the toilet, you 'answer the call of ____________.'",
+    "options": [
+      "Duty",
+      "Nature",
+      "Necessity"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Answer the call of nature' means: To go to the toilet."
+  },
+  {
+    "question": "If you are confused and not sure what to do, you are 'at ____________.'",
+    "options": [
+      "Sea",
+      "Land",
+      "Shore"
+    ],
+    "type": "nature_idiom",
+    "answer": 1,
+    "explanation": "'At sea' means: To be confused about something and not sure what to do."
+  },
+  {
+    "question": "If something is confusing or unclear, it's 'as clear as ____________.'",
+    "options": [
+      "Water",
+      "Glass",
+      "Mud"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'Clear as mud' means: To be confusing or unclear."
+  },
+  {
+    "question": "If something happened a very long time ago, it happened 'many ____________ ago.'",
+    "options": [
+      "Years",
+      "Moons",
+      "Days"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Many moons ago' means: A long time ago."
+  },
+  {
+    "question": "To offer reconciliation or end a conflict, you 'extend an ____________ branch.'",
+    "options": [
+      "Oak",
+      "Olive",
+      "Willow"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Olive Branch' means: A symbol of peace; extending it means reconciling or ending a fight."
+  },
+  {
+    "question": "If you are extremely happy, you are 'on cloud ____________.'",
+    "options": [
+      "Seven",
+      "Eight",
+      "Nine"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'On cloud nine' means: Feeling extremely happy or joyful."
+  },
+  {
+    "question": "A very shy person who avoids attention is called a 'shrinking ____________.'",
+    "options": [
+      "Rose",
+      "Lily",
+      "Violet"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'Shrinking violet' means: Someone who is very shy and does not like a lot of attention."
+  },
+  {
+    "question": "If you are feeling unwell or sick, you are 'under the ____________.'",
+    "options": [
+      "Sky",
+      "Weather",
+      "Clouds"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Under the weather' means: Feeling unwell or sick."
+  },
+  {
+    "question": "The proverb 'A rolling stone gathers no ____________' means someone who keeps moving avoids responsibilities.",
+    "options": [
+      "Dust",
+      "Moss",
+      "Dirt"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'A rolling stone gathers no moss' means: A person who does not settle in one place will not accumulate commitments or responsibilities, or will avoid stagnation."
+  },
+  {
+    "question": "If problems or trouble are about to start, you might say 'a storm is ____________.'",
+    "options": [
+      "Coming",
+      "Brewing",
+      "Forming"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'A storm is brewing' means: Problems or trouble are imminent."
+  },
+  {
+    "question": "Someone expressing an unpopular opinion that is largely ignored is 'a voice in the ____________.'",
+    "options": [
+      "Desert",
+      "Wilderness",
+      "Crowd"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'A Voice in the wilderness' means: Someone who expresses an unpopular opinion or insight that is ignored."
+  },
+  {
+    "question": "Referring to the UK or USA from the other side of the Atlantic, you might say 'across the ____________.'",
+    "options": [
+      "Lake",
+      "Pond",
+      "Sea"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Across the Pond' means: On the other side of the Atlantic Ocean (referring to the UK or USA)."
+  },
+  {
+    "question": "To accept situations as they come and adapt without resistance is to 'go with the ____________.'",
+    "options": [
+      "Tide",
+      "Flow",
+      "Current"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Go with the flow' means: To relax and go along with whatever is happening."
+  },
+  {
+    "question": "If you are in a difficult or troublesome situation, you are 'in deep ____________.'",
+    "options": [
+      "Sea",
+      "Water",
+      "Trouble"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'In deep water' means: To be in some sort of trouble or a difficult situation."
+  },
+  {
+    "question": "A small, visible part of a much larger problem is 'the tip of the ____________.'",
+    "options": [
+      "Mountain",
+      "Glacier",
+      "Iceberg"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'The tip of the iceberg' means: You can say something is the tip of the iceberg when it's just a small part of something much bigger."
+  },
+  {
+    "question": "If someone is suspected of having done something wrong, they are 'under a ____________.'",
+    "options": [
+      "Shadow",
+      "Cloud",
+      "Veil"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Under a cloud' means: To be suspected of having done something wrong."
+  },
+  {
+    "question": "A subject or area that has never been explored or done before is 'virgin ____________.'",
+    "options": [
+      "Land",
+      "Territory",
+      "Ground"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Virgin territory' means: Something that has never been explored before or never been done before."
+  },
+  {
+    "question": "If you are feeling refreshed and energetic, you are 'as fresh as a ____________.'",
+    "options": [
+      "Rose",
+      "Lily",
+      "Daisy"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'As fresh as a daisy' means: Healthy, energetic, youthful; feeling refreshed and energetic."
+  },
+  {
+    "question": "The belief that other people's situations are always better is expressed as 'the grass is always greener on the other ____________.'",
+    "options": [
+      "Field",
+      "Side",
+      "Hill"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'The grass is always greener on the other side' means: Other people's situations always seem superior to one's own."
+  },
+  {
+    "question": "To stop a problem when it's still small before it gets worse, you 'nip it in the ____________.'",
+    "options": [
+      "Leaf",
+      "Bud",
+      "Root"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Nip something in the bud' means: To put an end to something before it has the chance to grow out of hand and into a problem."
+  },
+  {
+    "question": "To do something regardless of the circumstances, you do it 'come rain or ____________.'",
+    "options": [
+      "Wind",
+      "Storm",
+      "Shine"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'Come rain or shine' means: No matter what happens or what the weather is like; regardless of the circumstances."
+  },
+  {
+    "question": "The saying 'Every cloud has a ____________ lining' means there's always a positive side to a bad situation.",
+    "options": [
+      "Golden",
+      "Silver",
+      "Bright"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Every cloud has a silver lining' means: There is something positive in every negative situation."
+  },
+  {
+    "question": "Someone good at gardening is said to have a 'green ____________.'",
+    "options": [
+      "Finger",
+      "Hand",
+      "Thumb"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'Green thumb' means: To have a natural talent for gardening or growing plants."
+  },
+  {
+    "question": "To take advantage of an opportunity while it exists, you 'make hay while the sun ____________.'",
+    "options": [
+      "Sets",
+      "Shines",
+      "Rises"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'Make hay while the sun shines' means: To take advantage of a good opportunity while it lasts."
+  },
+  {
+    "question": "A period of unusual quiet before a period of trouble or excitement is 'the calm before the ____________.'",
+    "options": [
+      "Wind",
+      "Rain",
+      "Storm"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'Calm before the storm' means: A brief moment of peace or quiet before a busy or difficult period arrives."
+  },
+  {
+    "question": "If you have too much work to handle, you are 'to be snowed ____________.'",
+    "options": [
+      "over",
+      "under",
+      "with"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'To be snowed under' means to have so much work or so many things to deal with that you are unable to cope."
+  },
+  {
+    "question": "When you are going to go to bed, you are going 'to hit the ____________.'",
+    "options": [
+      "sheets",
+      "pillows",
+      "hay/sack"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'To hit the hay/sack' means to go to bed or go to sleep. 'Hay' is a natural element (dried grass)."
+  },
+  {
+    "question": "If you are in the same difficult situation as someone else, you are 'to be in the same ____________.'",
+    "options": [
+      "car",
+      "boat",
+      "house"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'To be in the same boat' means to be in the same difficult situation as someone else. A 'boat' is an element connected to the natural environment (water)."
+  },
+  {
+    "question": "If you take a risk, you 'go out on a ____________.'",
+    "options": [
+      "branch",
+      "limb",
+      "tree"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'To go out on a limb' means to put oneself in a risky or vulnerable position. It implies climbing out on a tree branch."
+  },
+  {
+    "question": "If you imitate or follow someone's example, you 'take a ____________ out of someone’s book.'",
+    "options": [
+      "page",
+      "chapter",
+      "leaf"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'To take a leaf out of someone’s book' means to imitate someone's behavior or copy their methods. A 'leaf' is a natural element."
+  },
+  {
+    "question": "If you are trapped at home because of heavy snow, you are 'to be snowed ____________.'",
+    "options": [
+      "up",
+      "down",
+      "in"
+    ],
+    "type": "nature_idiom",
+    "answer": 3,
+    "explanation": "'To be snowed in' means to be confined indoors by heavy snow."
+  },
+  {
+    "question": "If you are in a difficult or embarrassing situation, you are 'to be in ____________ water.'",
+    "options": [
+      "cold",
+      "hot",
+      "deep"
+    ],
+    "type": "nature_idiom",
+    "answer": 2,
+    "explanation": "'To be in hot water' means to be in trouble or in a difficult situation. While 'hot water' itself isn't a natural landscape feature, it relates to the state of water, a natural element."
+  }
+]

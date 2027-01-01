@@ -1,0 +1,181 @@
+{
+  "title": "touchy",
+  "description": [
+    "형용사 (adjective): 예민한, 과민한, 쉽게 기분이 상하거나 화를 내는; (주제·상황 등이) 다루기 조심스러운, 민감한",
+    "건드리기만 해도 톡 하고 터질 것 같은(easily touched off) 뉘앙스로, 어떤 사람에 대해 쓰면 사소한 말에도 발끈하거나 삐치는 성격을 뜻하고, 주제나 문제에 쓰면 잘못 건드렸다간 갈등이 생기기 쉬운 민감한 사안을 뜻합니다.",
+    "비슷한 표현인 sensitive는 감수성이 풍부하거나 배려심 있는 긍정적 뉘앙스도 포함하지만, touchy는 주로 짜증·방어적 태도와 연결되는 부정적/구어적 표현입니다. 'be touchy about + 명사/동명사' 형태로 무엇에 대해 예민한지 자주 표현합니다.",
+    "대표 예문: He gets really touchy whenever someone mentions his old job. (그는 누군가 예전 직장 이야기를 꺼낼 때마다 정말 예민해진다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "예전 직장 이야기에 예민하게 반응하는 동료",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I only asked why he left his previous company, and he snapped at me.",
+          "meaning": "왜 전 직장을 그만뒀는지 그냥 물어본 건데, 나한테 버럭 화를 내더라고."
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, he's really touchy about that topic. Better not bring it up again.",
+          "meaning": "응, 그 사람 그 주제에 대해 정말 예민해. 다시는 꺼내지 않는 게 좋아."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "아침에 유독 까칠한 친구",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What's wrong with you today? You seem a bit touchy.",
+          "meaning": "오늘 왜 그래? 좀 예민해 보이는데."
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, I barely slept last night and haven't had my coffee yet.",
+          "meaning": "미안, 어젯밤에 거의 못 잤고 커피도 아직 못 마셨어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "연봉 협상이라는 민감한 주제",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you going to ask your manager about a raise during the review?",
+          "meaning": "면담 때 매니저한테 연봉 인상 얘기를 꺼낼 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I want to, but money is always a touchy subject around here.",
+          "meaning": "그러고 싶은데, 여기서는 돈 문제가 항상 다루기 민감한 주제야."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "외모나 나이에 대해 농담하지 말라는 조언",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I was going to joke about his receding hairline at the party.",
+          "meaning": "파티에서 그 사람 머리숱 줄어드는 걸로 농담하려던 참이었어."
+        },
+        {
+          "speaker": "B",
+          "text": "Please don't. He's super touchy about his appearance.",
+          "meaning": "제발 그러지 마. 그 사람 자기 외모에 엄청 예민하단 말이야."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "면접에서 떨어진 일을 언급했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did she walk out of the room when you mentioned the design firm?",
+          "meaning": "네가 디자인 회사 얘기를 꺼냈을 때 걔가 왜 방에서 나갔어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I guess she's still touchy about not getting that job.",
+          "meaning": "그 일자리에 떨어진 걸로 아직도 마음이 예민한가 봐."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "코드 리뷰 피드백에 방어적인 개발자",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I just suggested refactoring one function, and he took it personally.",
+          "meaning": "함수 하나만 리팩토링하자고 제안했는데, 개인적인 공격으로 받아들이더라고."
+        },
+        {
+          "speaker": "B",
+          "text": "Some developers get pretty touchy about their code.",
+          "meaning": "자기 코드에 대해 꽤 예민하게 구는 개발자들이 좀 있지."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "가족 모임에서 정치 이야기를 피하려는 상황",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we ask Uncle Mark what he thinks about the upcoming election?",
+          "meaning": "마크 삼촌한테 다가오는 선거에 대해 어떻게 생각하시는지 여쭤볼까?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let's steer clear of politics. It's way too touchy at family dinners.",
+          "meaning": "정치 이야기는 피하자. 가족 저녁 식사 자리에서 꺼내기엔 너무 민감한 주제야."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "운전 실력을 지적받은 뒤 삐친 상황",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I was only telling you to slow down before the speed bump.",
+          "meaning": "과속방지턱 앞에서 속도 좀 줄이라고 말한 것뿐이야."
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry for getting touchy. I just hate backseat driving.",
+          "meaning": "예민하게 굴어서 미안해. 옆에서 운전 훈수 두는 게 정말 싫어서 그래."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "민감한 브레이크 페달이나 기계 장치 묘사",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Whoa, the brakes on this rental car are really sharp!",
+          "meaning": "우와, 이 렌터카 브레이크 엄청 예민하게 잡히네!"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, the pedal is super touchy. Just tap it lightly.",
+          "meaning": "응, 페달이 엄청 민감해. 살살 밟기만 해."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "부탁하기 전 눈치를 살피는 상황",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is now a good time to ask the boss for a day off next Friday?",
+          "meaning": "지금 사장님께 다음 주 금요일 하루 쉬어도 되는지 여쭤보기 괜찮을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "I'd wait until after lunch. He's a little touchy this morning.",
+          "meaning": "점심 먹고 물어보는 게 낫겠어. 오늘 아침에 좀 예민하시거든."
+        }
+      ]
+    }
+  ]
+}

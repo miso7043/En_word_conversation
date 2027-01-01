@@ -1,0 +1,181 @@
+{
+  "title": "deliverable",
+  "description": [
+    "\"결과물\", \"납품물\", \"산출물\"이라는 뜻의 명사입니다.",
+    "프로젝트나 계약에서 정해진 기한까지 만들어 넘겨야 하는 것을 말할 때 씁니다.",
+    "주로 업무 영어에서 쓰며, 보통 셀 수 있는 명사라서 여러 개면 deliverables라고 합니다.",
+    "예: \"The final deliverable is a market research report.\" (최종 결과물은 시장 조사 보고서입니다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "프로젝트 결과물을 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What’s the main deliverable for this phase?",
+          "meaning": "이번 단계의 핵심 결과물이 뭐예요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The main deliverable is a working prototype.",
+          "meaning": "핵심 결과물은 작동하는 시제품이에요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "마감일을 정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When is the deliverable due?",
+          "meaning": "결과물 마감이 언제예요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We have to hand it over by next Friday.",
+          "meaning": "다음 주 금요일까지 넘겨야 해요."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "업무 범위를 협의할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you add a mobile app too?",
+          "meaning": "모바일 앱도 추가해 줄 수 있어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "That wasn’t listed as a deliverable in the contract.",
+          "meaning": "그건 계약서에 납품 항목으로 적혀 있지 않았어요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "회의를 마무리할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Before we wrap up, what are our next steps?",
+          "meaning": "끝내기 전에, 다음에 뭘 해야 하죠?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let’s assign an owner to each deliverable.",
+          "meaning": "결과물마다 담당자를 정합시다."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "팀 과제를 준비할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the presentation the only thing we submit?",
+          "meaning": "발표만 제출하면 돼?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, there are two deliverables: the slides and a report.",
+          "meaning": "아니, 제출물은 두 개야. 슬라이드랑 보고서."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "일정이 밀렸을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you working so late?",
+          "meaning": "왜 이렇게 늦게까지 일해요?"
+        },
+        {
+          "speaker": "B",
+          "text": "We’re behind on several deliverables.",
+          "meaning": "결과물 몇 개가 일정보다 늦어졌거든요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "고객 승인을 기다릴 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we send the invoice now?",
+          "meaning": "이제 청구서를 보내도 될까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not until the client approves the final deliverable.",
+          "meaning": "고객이 최종 납품물을 승인해야 해요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "성과를 평가할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How was the new designer’s first month?",
+          "meaning": "새 디자이너의 첫 달은 어땠어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Great. She delivered every deliverable on time.",
+          "meaning": "훌륭했어요. 모든 결과물을 제때 냈어요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "모호한 목표를 지적할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Our goal is to improve customer experience.",
+          "meaning": "우리 목표는 고객 경험을 개선하는 거예요."
+        },
+        {
+          "speaker": "B",
+          "text": "Sounds good, but what’s the actual deliverable?",
+          "meaning": "좋긴 한데, 실제로 내놓을 결과물이 뭐죠?"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "프리랜서 계약을 상담할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What will I get for this price?",
+          "meaning": "이 가격이면 뭘 받게 되나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The deliverables include a logo and a style guide.",
+          "meaning": "납품물에는 로고와 스타일 가이드가 포함됩니다."
+        }
+      ]
+    }
+  ]
+}

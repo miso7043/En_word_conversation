@@ -1,0 +1,181 @@
+{
+  "title": "makes up for",
+  "description": [
+    "\"보상하다\", \"만회하다\", \"벌충하다\"라는 뜻의 구동사입니다.",
+    "단점, 손해, 잘못, 잃어버린 시간 등을 다른 좋은 점이나 행동으로 메울 때 씁니다.",
+    "more than makes up for it은 '그걸 상쇄하고도 남는다'는 뜻으로 자주 쓰며, '화해하다'라는 뜻의 make up과는 구별해야 합니다.",
+    "예: \"The view makes up for the small room.\" (전망이 좋아서 방이 작은 건 괜찮아.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "교외 생활의 장단점을 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you ever get bored living in the suburbs?",
+          "meaning": "교외에 살면 지루할 때 없어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sometimes, yeah, but having a backyard and easy parking more than makes up for it.",
+          "meaning": "가끔은 그래. 그래도 뒷마당이 있고 주차가 편한 게 그걸 상쇄하고도 남아."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "식당을 평가할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The service at that place is really slow.",
+          "meaning": "그 집은 서비스가 진짜 느려."
+        },
+        {
+          "speaker": "B",
+          "text": "True, but the food makes up for it.",
+          "meaning": "맞아, 그래도 음식이 그걸 만회해 줘."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "약속에 늦었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You’re thirty minutes late!",
+          "meaning": "너 30분이나 늦었어!"
+        },
+        {
+          "speaker": "B",
+          "text": "I’m so sorry. I’ll buy dinner to make up for it.",
+          "meaning": "정말 미안해. 대신 내가 저녁 살게."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "생일을 깜빡했을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is she still upset that you forgot her birthday?",
+          "meaning": "네가 생일 잊어버린 거 때문에 아직 화나 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "A little. I’m planning a weekend trip to make up for it.",
+          "meaning": "조금. 만회하려고 주말여행을 계획 중이야."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "잠이 부족할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did you sleep until noon?",
+          "meaning": "왜 낮 12시까지 잤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I was making up for all the sleep I lost this week.",
+          "meaning": "이번 주에 못 잔 잠을 보충하고 있었어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "신입 직원을 평가할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The new hire doesn’t have much experience.",
+          "meaning": "신입은 경험이 별로 없던데요."
+        },
+        {
+          "speaker": "B",
+          "text": "No, but her enthusiasm makes up for it.",
+          "meaning": "그렇죠, 하지만 열정이 그 부족함을 메워 줘요."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "작업이 지연되었을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We’re two days behind schedule.",
+          "meaning": "일정이 이틀 밀렸어요."
+        },
+        {
+          "speaker": "B",
+          "text": "If we add a shift, we can make up for lost time.",
+          "meaning": "근무조를 하나 늘리면 지체된 시간을 만회할 수 있어요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "좁은 방을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Your hotel room looks tiny.",
+          "meaning": "호텔 방이 아주 작아 보인다."
+        },
+        {
+          "speaker": "B",
+          "text": "It is, but the ocean view more than makes up for it.",
+          "meaning": "작긴 해. 그래도 바다 전망이 그걸 상쇄하고도 남아."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "시험 점수를 만회하려 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How bad was your midterm?",
+          "meaning": "중간고사 얼마나 망쳤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Pretty bad. I need an A on the final to make up for it.",
+          "meaning": "꽤 심해. 만회하려면 기말에서 A를 받아야 해."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "힘든 출퇴근을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Doesn’t that long commute bother you?",
+          "meaning": "통근이 그렇게 긴데 괜찮아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not really. The higher salary makes up for it.",
+          "meaning": "별로. 더 높은 급여가 그걸 보상해 주거든."
+        }
+      ]
+    }
+  ]
+}

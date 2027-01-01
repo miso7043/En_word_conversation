@@ -1,0 +1,213 @@
+[
+  {
+    "question": "If someone is deeply cherished and loved, they are 'the ____________ of my eye.'",
+    "options": ["pear", "apple", "grape"],
+    "type": "food_metaphor",
+    "answer": 2,
+    "explanation": "'The apple of my eye' is an idiom meaning a person or thing that is greatly cherished or loved above all others."
+  },
+  {
+    "question": "Someone who is strong, resilient, and not easily discouraged is often called a 'tough ____________.'",
+    "options": ["cracker", "cookie", "biscuit"],
+    "type": "food_metaphor",
+    "answer": 2,
+    "explanation": "A 'tough cookie' refers to a person who is strong, determined, and not easily defeated or intimidated."
+  },
+  {
+    "question": "Something that makes a good situation even better is 'the ____________ on the cake.'",
+    "options": ["filling", "icing", "cherry"],
+    "type": "food_metaphor",
+    "answer": 2,
+    "explanation": "'The icing on the cake' refers to something that makes a good situation even better by adding a pleasant or unexpected extra benefit."
+  },
+  {
+    "question": "If someone is very lively and energetic, they are 'full of ____________.'",
+    "options": ["rice", "beans", "peas"],
+    "type": "food_metaphor",
+    "answer": 2,
+    "explanation": "'Full of beans' means someone is very energetic, lively, and in high spirits."
+  },
+  {
+    "question": "When someone reveals a secret, they 'spilled the ____________.'",
+    "options": ["tea", "soup", "beans"],
+    "type": "food_metaphor",
+    "answer": 3,
+    "explanation": "'Spill the beans' means to reveal a secret or tell something that was supposed to be kept confidential."
+  },
+  {
+    "question": "If someone is in a difficult or awkward situation, they are 'in a ____________.'",
+    "options": ["jar", "pickle", "can"],
+    "type": "food_metaphor",
+    "answer": 2,
+    "explanation": "'In a pickle' means to be in a difficult or unpleasant situation."
+  },
+  {
+    "question": "Something that is very easy to do is described as 'a ____________ of cake.'",
+    "options": ["slice", "piece", "crumb"],
+    "type": "food_metaphor",
+    "answer": 2,
+    "explanation": "'A piece of cake' means something is very easy to accomplish."
+  },
+  {
+    "question": "A person who is very good, honest, and reliable is 'the ____________ of the earth.'",
+    "options": ["sugar", "pepper", "salt"],
+    "type": "food_metaphor",
+    "answer": 3,
+    "explanation": "'The salt of the earth' refers to a very good, honest, or worthy person."
+  },
+  {
+    "question": "Something that gives you something to think seriously about is '____________ for thought.'",
+    "options": ["food", "drink", "fuel"],
+    "type": "food_metaphor",
+    "answer": 1,
+    "explanation": "'Food for thought' refers to something that makes one think seriously or ponder."
+  },
+  {
+    "question": "Someone who is unreliable or behaves badly is called a 'bad ____________.'",
+    "options": ["apple", "egg", "nut"],
+    "type": "food_metaphor",
+    "answer": 2,
+    "explanation": "'A bad egg' refers to a person who is unreliable, dishonest, or disappointing, often used to describe someone who behaves badly within a group."
+  },
+  {
+    "question": "When someone is charming, attractive, or delightful, they are often described as 'a ____________.'",
+    "options": ["cherry", "grape", "peach"],
+    "type": "food_metaphor",
+    "answer": 3,
+    "explanation": "Calling someone 'a peach' means they are a very pleasant, sweet, or attractive person."
+  },
+  {
+    "question": "If someone has many responsibilities or tasks to deal with, they 'have a lot on their ____________.'",
+    "options": ["plate", "fork", "table"],
+    "type": "food_metaphor",
+    "answer": 1,
+    "explanation": "'Have a lot on one's plate' means to have many responsibilities or tasks to manage."
+  },
+  {
+    "question": "The main source of income or a fundamental aspect of a business is its '____________ and butter.'",
+    "options": ["meat", "bread", "cheese"],
+    "type": "food_metaphor",
+    "answer": 2,
+    "explanation": "'The bread and butter' refers to the primary source of income or the most essential part of something."
+  },
+  {
+    "question": "Someone who is very calm and composed, especially under pressure, is 'as cool as a ____________.'",
+    "options": ["melon", "cucumber", "lettuce"],
+    "type": "food_metaphor",
+    "answer": 2,
+    "explanation": "'As cool as a cucumber' means to be very calm and unruffled, especially in a difficult situation."
+  },
+  {
+    "question": "The most important or influential person in a group or organization is 'the big ____________.'",
+    "options": ["milk", "cheese", "yogurt"],
+    "type": "food_metaphor",
+    "answer": 2,
+    "explanation": "'The big cheese' is an informal term for an important or influential person."
+  },
+  {
+    "question": "A person who is intelligent and astute is often referred to as a 'smart ____________.'",
+    "options": ["biscuit", "cracker", "cookie"],
+    "type": "food_metaphor",
+    "answer": 3,
+    "explanation": "A 'smart cookie' refers to an intelligent and clever person."
+  },
+  {
+    "question": "If something is not to your liking or preference, it's 'not my ____________ of tea.'",
+    "options": ["cup", "mug", "pot"],
+    "type": "food_metaphor",
+    "answer": 1,
+    "explanation": "'Not my cup of tea' means something is not what one likes or is interested in."
+  },
+  {
+    "question": "The very best among a group of people or things is 'the ____________ of the crop.'",
+    "options": ["milk", "butter", "cream"],
+    "type": "food_metaphor",
+    "answer": 3,
+    "explanation": "'The cream of the crop' refers to the very best of a group."
+  },
+  {
+    "question": "If someone is in serious trouble or difficulty, they are 'in hot ____________.'",
+    "options": ["soup", "water", "tea"],
+    "type": "food_metaphor",
+    "answer": 2,
+    "explanation": "'In hot water' means to be in trouble or a difficult situation."
+  },
+  {
+    "question": "Something or someone that is difficult to understand or deal with is 'a tough ____________ to crack.'",
+    "options": ["shell", "nut", "seed"],
+    "type": "food_metaphor",
+    "answer": 2,
+    "explanation": "'A tough nut to crack' means a problem or person that is difficult to solve or understand."
+  },
+  {
+    "question": "When someone is being extremely cautious and careful not to upset someone, they are 'walking on ____________.'",
+    "options": ["shells", "ice", "eggshells"],
+    "type": "food_metaphor",
+    "answer": 3,
+    "explanation": "'Walking on eggshells' means to be extremely careful in one's actions or words, so as not to upset someone."
+  },
+  {
+    "question": "Someone who is pessimistic, grumpy, or unpleasant is sometimes called a 'sour ____________.'",
+    "options": ["lemon", "apple", "grape"],
+    "type": "food_metaphor",
+    "answer": 3,
+    "explanation": "'Sour grapes' refers to the attitude of pretending to dislike or belittle something one cannot have. It originates from Aesop's fable."
+  },
+  {
+    "question": "A controversial or sensitive issue that everyone is talking about but no one wants to deal with is a 'hot ____________.'",
+    "options": ["pepper", "chili", "potato"],
+    "type": "food_metaphor",
+    "answer": 3,
+    "explanation": "A 'hot potato' refers to a difficult, awkward, or controversial issue that no one wants to handle."
+  },
+  {
+    "question": "Someone who spends a lot of time sitting on the couch, watching TV, and doing little exercise is a 'couch ____________.'",
+    "options": ["potato", "tomato", "melon"],
+    "type": "food_metaphor",
+    "answer": 1,
+    "explanation": "A 'couch potato' is a lazy person who spends too much time watching television."
+  },
+  {
+    "question": "A situation or plan that is likely to go wrong and lead to negative outcomes is 'a ____________ for disaster.'",
+    "options": ["menu", "recipe", "ingredient"],
+    "type": "food_metaphor",
+    "answer": 2,
+    "explanation": "'A recipe for disaster' means a set of circumstances or actions that are likely to result in failure or catastrophe."
+  },
+  {
+    "question": "If someone is involved in many different activities or businesses, they 'have a ____________ in every pie.'",
+    "options": ["hand", "finger", "toe"],
+    "type": "food_metaphor",
+    "answer": 2,
+    "explanation": "'A finger in every pie' means to be involved in many activities or have an interest in many different things."
+  },
+  {
+    "question": "To engage in casual conversation or gossip is to be 'chewing the ____________.'",
+    "options": ["gum", "meat", "fat"],
+    "type": "food_metaphor",
+    "answer": 3,
+    "explanation": "'Chewing the fat' means to chat idly, especially at length, or to engage in casual conversation."
+  },
+  {
+    "question": "Someone who is clumsy and often drops things is a '____________.'",
+    "options": ["butterfingers", "stickyfingers", "greasefingers"],
+    "type": "food_metaphor",
+    "answer": 1,
+    "explanation": "A 'butterfingers' is a clumsy person who often drops things."
+  },
+  {
+    "question": "A person who overacts or is excessively theatrical, especially in a performance, is a '____________.'",
+    "options": ["bacon", "pork", "ham"],
+    "type": "food_metaphor",
+    "answer": 3,
+    "explanation": "To 'ham' or be a 'ham' means to overact or behave theatrically, often for attention."
+  },
+  {
+    "question": "The final touch that makes something perfect or complete is 'the ____________ on top.'",
+    "options": ["strawberry", "cherry", "sprinkle"],
+    "type": "food_metaphor",
+    "answer": 2,
+    "explanation": "'The cherry on top' refers to an additional benefit or a final touch that makes something perfect or complete."
+  }
+]
+```

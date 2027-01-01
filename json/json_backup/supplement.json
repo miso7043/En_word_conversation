@@ -1,0 +1,181 @@
+{
+  "title": "supplement",
+  "description": [
+    "\"보충하다\", \"보충제\", \"추가분\"이라는 뜻의 동사 및 명사입니다.",
+    "부족한 것을 채우거나 기존의 것에 무언가를 더해 보완할 때 사용합니다.",
+    "대신하는 replace와 달리 더해서 보완한다는 뜻이며, 'supplement A with B(A를 B로 보충하다)' 형태로 자주 씁니다.",
+    "예: \"I supplement my diet with protein.\" (나는 식단에 단백질을 보충해.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "수입을 늘릴 방법을 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you driving for a delivery app on weekends?",
+          "meaning": "왜 주말에 배달 앱 일을 해?"
+        },
+        {
+          "speaker": "B",
+          "text": "I need to supplement my income. Rent went up again.",
+          "meaning": "수입을 좀 보태야 해. 월세가 또 올랐거든."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "건강 보조제를 물어볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you take any supplements?",
+          "meaning": "먹는 보충제 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Just a vitamin D supplement during the winter.",
+          "meaning": "겨울에만 비타민 D 보충제를 먹어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "식단 상담을 할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can I just take pills instead of eating vegetables?",
+          "meaning": "채소 대신 그냥 알약을 먹어도 될까?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, they should supplement your meals, not replace them.",
+          "meaning": "아니, 보충제는 식사를 보완하는 거지 대신하는 게 아니야."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "수업 자료를 준비할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the textbook enough for this class?",
+          "meaning": "이 수업은 교과서만으로 충분해?"
+        },
+        {
+          "speaker": "B",
+          "text": "The teacher supplements it with videos and articles.",
+          "meaning": "선생님이 영상이랑 기사로 보충해 주셔."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "발표 자료를 다듬을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The slides feel a bit thin, don’t they?",
+          "meaning": "슬라이드가 좀 빈약하지 않아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Let’s supplement them with some customer data.",
+          "meaning": "고객 데이터를 좀 넣어서 보강하자."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "신문의 별도 섹션을 볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Where did you find that travel article?",
+          "meaning": "그 여행 기사 어디서 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "It was in the weekend supplement of the newspaper.",
+          "meaning": "신문 주말 증보판에 있었어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "인력이 부족할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How will we handle the holiday rush?",
+          "meaning": "연휴 대목은 어떻게 감당하지?"
+        },
+        {
+          "speaker": "B",
+          "text": "We’re supplementing our staff with temporary workers.",
+          "meaning": "임시직으로 인력을 보충할 거야."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "추가 요금을 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is the price the same for a single room?",
+          "meaning": "1인실도 가격이 같나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, there’s a single supplement of twenty dollars a night.",
+          "meaning": "아니요, 1인실은 하룻밤에 20달러가 추가돼요."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "독학 방법을 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Your English has really improved. Are you still taking classes?",
+          "meaning": "영어 정말 많이 늘었다. 아직 수업 들어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, and I’ve supplemented them with daily podcasts.",
+          "meaning": "응, 그리고 매일 팟캐스트로 보충하고 있어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "계약서에 내용을 추가할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The contract doesn’t mention remote work.",
+          "meaning": "계약서에 재택근무 얘기가 없네요."
+        },
+        {
+          "speaker": "B",
+          "text": "We’ll add a supplement to cover that.",
+          "meaning": "그 부분을 다룰 부속 문서를 추가할게요."
+        }
+      ]
+    }
+  ]
+}

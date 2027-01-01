@@ -1,0 +1,267 @@
+{
+  "title": "small / tiny / minimal / insignificant / negligible",
+  "description": [
+    "small: 작은 (단순히 크기가 작음)",
+    "tiny: 아주 작은 (크기가 매우 작음)",
+    "minimal: 극히 적은, 최소한의 (양이나 정도가 매우 적음)",
+    "insignificant: 중요하지 않은, 미미한 (중요성이나 영향이 적음)",
+    "negligible: 무시해도 될 정도로 작은 (영향이 너무 작아서 고려하지 않아도 됨)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "[small] 옷 사이즈를 바꿀 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "This shirt is too small for me.",
+          "meaning": "이 셔츠는 나한테 너무 작아."
+        },
+        {
+          "speaker": "B",
+          "text": "Do you want to try a medium?",
+          "meaning": "미디엄으로 입어 볼래?"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "[small] 집을 구할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What kind of place are you looking for?",
+          "meaning": "어떤 집을 찾고 있어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Just a small apartment near work.",
+          "meaning": "회사 근처의 작은 아파트면 돼."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "[small] 주문량을 정할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Would you like a large coffee?",
+          "meaning": "커피 큰 걸로 드릴까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, a small one is fine.",
+          "meaning": "아니요, 작은 걸로 괜찮아요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "[tiny] 새끼 고양이를 봤을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Look at that kitten!",
+          "meaning": "저 새끼 고양이 좀 봐!"
+        },
+        {
+          "speaker": "B",
+          "text": "Aw, it’s so tiny!",
+          "meaning": "와, 정말 조그맣다!"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "[tiny] 작은 글씨를 읽을 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you read the label for me?",
+          "meaning": "라벨 좀 읽어 줄래?"
+        },
+        {
+          "speaker": "B",
+          "text": "Sorry, the print is too tiny.",
+          "meaning": "미안, 글씨가 너무 깨알 같아."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "[tiny] 음식 맛을 볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Do you want some cake?",
+          "meaning": "케이크 좀 먹을래?"
+        },
+        {
+          "speaker": "B",
+          "text": "Just a tiny piece, please.",
+          "meaning": "아주 조금만 줘."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "[minimal] 피해 상황을 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Was your car badly damaged?",
+          "meaning": "차가 많이 망가졌어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, the damage was minimal.",
+          "meaning": "아니, 피해는 아주 적었어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "[minimal] 준비 시간을 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is this recipe difficult?",
+          "meaning": "이 요리법은 어려워?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not at all. It takes minimal effort.",
+          "meaning": "전혀. 손이 거의 안 가."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "[minimal] 위험을 줄이는 방법을 논의할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How can we lower the risk?",
+          "meaning": "위험을 어떻게 낮출 수 있을까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Testing early will keep it minimal.",
+          "meaning": "일찍 테스트하면 최소한으로 유지할 수 있어요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "[insignificant] 작은 실수를 신경 쓸 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I made a typo in my slides.",
+          "meaning": "발표 자료에 오타를 냈어."
+        },
+        {
+          "speaker": "B",
+          "text": "Don’t worry. It’s insignificant.",
+          "meaning": "걱정 마. 별일 아니야."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "[insignificant] 금액 차이를 볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "The totals don’t match exactly.",
+          "meaning": "합계가 정확히 안 맞아요."
+        },
+        {
+          "speaker": "B",
+          "text": "The difference looks insignificant, but let’s check it.",
+          "meaning": "차이는 미미해 보이지만 확인해 봅시다."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "[insignificant] 스스로 작게 느껴질 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did you feel looking at the stars?",
+          "meaning": "별을 보니 어떤 기분이었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "I felt small and insignificant.",
+          "meaning": "내가 작고 하찮게 느껴졌어."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "[negligible] 수수료를 확인할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Is there a fee for this transfer?",
+          "meaning": "이 송금에 수수료가 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, but it’s negligible.",
+          "meaning": "네, 하지만 무시해도 될 수준이에요."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "[negligible] 성능 영향을 검토할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Will logging slow down the system?",
+          "meaning": "로그를 남기면 시스템이 느려질까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The impact should be negligible.",
+          "meaning": "영향은 거의 없을 거예요."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "[negligible] 측정 오차를 설명할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Should we worry about this error?",
+          "meaning": "이 오차를 걱정해야 할까요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, it’s negligible for this test.",
+          "meaning": "아니요, 이번 테스트에서는 무시해도 돼요."
+        }
+      ]
+    }
+  ]
+}

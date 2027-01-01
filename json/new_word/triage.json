@@ -1,0 +1,181 @@
+{
+  "title": "triage",
+  "description": [
+    "[명사/동사]: (응급·업무의) 우선순위 분류, 중증도 선별; 우선순위를 정해 분류하다 (한정된 자원이나 시간 속에서 긴급도와 중요도에 따라 대상을 나누는 과정 또는 행위)",
+    "원래 의료·응급실 현장에서 환자의 위급도를 나누는 용어로 출발했지만, 지금은 IT/개발(버그·이슈 분류), 고객지원, 프로젝트 관리, 위기 대응 등에서 쏟아지는 요청을 긴급도 순으로 정리할 때 폭넓게 쓰입니다. 동사로는 'triaged / triaging'처럼 자연스럽게 활용됩니다.",
+    "유의어인 'prioritize(우선순위를 매기다)'가 전반적인 중요도 순서 정하기를 뜻한다면, 'triage'는 보통 시간이나 인력이 부족한 압박 상황에서 '누가 먼저 죽고 살지, 무엇을 당장 막아야 할지' 걸러내는 긴급 선별의 뉘앙스가 강합니다. 'filter(걸러내다)'는 기준에 따른 제거·분리에 가깝고, 'triage'는 대응 순서와 처치 수준까지 결정한다는 점이 다릅니다.",
+    "대표 예문: We need to triage the incoming support tickets before the release. (출시 전에 쏟아지는 고객 지원 티켓들을 긴급도 순으로 분류해야 한다.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "응급실 환자 분류 체계 설명하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why did the person who arrived after me get called in first?",
+          "meaning": "저보다 늦게 온 분이 왜 먼저 불려 들어갔나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "During triage, the nurse assigns care based on how life-threatening the condition is, not arrival order.",
+          "meaning": "분류 단계에서는 도착 순서가 아니라 생명이 얼마나 위독한지를 기준으로 진료를 배정하거든요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "버그 백로그 우선순위 정리하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "There are over two hundred open issues in the repository right now.",
+          "meaning": "지금 저장소에 열려 있는 이슈가 200개가 넘어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's spend thirty minutes triaging them and separate blockers from minor UI polish.",
+          "meaning": "30분만 들여서 긴급 분류를 하고, 출시를 막는 이슈와 자잘한 UI 다듬기를 나눠 봅시다."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "보안 사고 초기 대응 공유하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did the security team already start investigating the alert?",
+          "meaning": "보안 팀에서 그 알림 조사를 이미 시작했나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, they're triaging the affected endpoints to see if any credentials were exposed.",
+          "meaning": "네, 자격 증명이 유출됐는지 확인하려고 영향받은 엔드포인트들을 우선 선별 중이에요."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "주말 당직 업무 분담 정하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "What should I do if three alerts fire at the same time on Sunday?",
+          "meaning": "일요일에 알림 세 개가 동시에 울리면 어떻게 해야 하나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Do a quick triage first—page the on-call lead only for customer-facing downtime.",
+          "meaning": "먼저 빠르게 선별부터 하세요. 고객 서비스 중단으로 이어지는 건만 당직 리드에게 에스컬레이션하면 됩니다."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "신제품 피드백 분류 작업 알리기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you going to reply to every single beta user email today?",
+          "meaning": "오늘 베타 유저 이메일에 전부 답장하실 건가요?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I finished the initial triage and flagged the top five requests for product.",
+          "meaning": "아니요, 1차 분류는 마쳤고 핵심 요청 다섯 가지만 추려서 기획 쪽에 넘겼어요."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "재난 현장 구호 인력 배치 논의하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How are rescue crews coping with so many damaged buildings?",
+          "meaning": "파손된 건물이 너무 많은데 구조대는 어떻게 대응하고 있나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Field commanders set up a triage zone near the shelter to coordinate ambulances.",
+          "meaning": "현장 지휘부가 구급차를 조율하려고 대피소 근처에 응급 분류 구역을 마련했습니다."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "과도한 수신함 정리법 조언하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I came back from vacation to four thousand unread messages.",
+          "meaning": "휴가에서 돌아왔더니 안 읽은 메시지가 4천 통이나 쌓여 있어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Don't read them in order—triage by sender and archive anything older than two weeks.",
+          "meaning": "순서대로 읽지 말고 발신자 기준으로 걸러낸 뒤, 2주 넘은 건 과감히 아카이브하세요."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "마감 전 작업 범위 축소하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "We won't finish all ten slides before the client call starts.",
+          "meaning": "클라이언트 통화 시작 전에 슬라이드 10장을 다 못 끝내겠어요."
+        },
+        {
+          "speaker": "B",
+          "text": "Let's triage the deck and keep only the pricing comparison and timeline.",
+          "meaning": "발표 자료를 긴급 추려서 가격 비교랑 일정표만 남깁시다."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "콜센터 문의 폭주 상황 설명하기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are wait times so long on the main phone line today?",
+          "meaning": "오늘 대표 전화 대기 시간이 왜 이렇게 길어요?"
+        },
+        {
+          "speaker": "B",
+          "text": "The IVR is triaging callers so billing disputes route straight to specialists.",
+          "meaning": "결제 분쟁 건이 바로 전문 상담원으로 연결되도록 ARS에서 문의를 선별하고 있어요."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "업무 효율화 도구 도입 후기 나누기",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did that new automation rule actually save your team any time?",
+          "meaning": "새로 도입한 자동화 규칙이 팀 시간 절약에 실제로 도움이 됐나요?"
+        },
+        {
+          "speaker": "B",
+          "text": "Huge difference—automated triage cut our daily incident review time in half.",
+          "meaning": "차이가 엄청나요. 자동 분류 덕분에 매일 하는 장애 검토 시간이 절반으로 줄었어요."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "title": "get + 목적어 + 과거분사(p.p.)",
+  "description": [
+    "get + 목적어 + 과거분사(p.p.): 목적어가 어떤 행위의 대상이 되어 특정 상태가 되도록 하거나, 그 일을 처리하여 결과를 얻는 표현입니다. 보통 “~을 ...되게 하다”, “~을 ...받다”, “~을 ...해 놓다”로 해석합니다.",
+    "수리·청소·미용처럼 다른 사람에게 서비스를 맡기는 상황에서 특히 자주 쓰지만, 반드시 남이 했다는 뜻은 아닙니다. 누가 직접 했는지보다 완료된 결과에 초점을 둡니다.",
+    "직접 행동을 나타내는 “I fixed my car.”와 달리 “I got my car fixed.”는 차가 수리된 상태가 되었다는 결과를 강조합니다. get은 시제에 따라 get/got/will get/have gotten 등으로 변합니다.",
+    "예: Did you get your car fixed yet? (차 수리했어? / 차 수리는 끝났어?)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "자동차 수리가 끝났는지 확인할 때",
+      "description": "수리가 완료된 결과를 묻는 표현",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you get your car fixed yet?",
+          "meaning": "차 수리했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I got it fixed yesterday. It runs perfectly now.",
+          "meaning": "응, 어제 수리했어. 이제 아주 잘 달려."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "미용실에 다녀왔을 때",
+      "description": "머리를 자르는 서비스를 받은 상황",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you get your hair cut? It looks great!",
+          "meaning": "머리 잘랐어? 정말 잘 어울린다!"
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks! I got it cut a little shorter this time.",
+          "meaning": "고마워! 이번에는 조금 더 짧게 잘랐어."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "휴대폰 화면을 수리할 때",
+      "description": "휴대폰 화면 수리 계획",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you going to get your phone screen replaced?",
+          "meaning": "휴대폰 화면 교체할 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yeah, I’m getting it replaced this weekend.",
+          "meaning": "응, 이번 주말에 교체할 거야."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "세차를 맡길 때",
+      "description": "깨끗한 상태로 만드는 결과에 초점",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Your car is so shiny. Did you wash it yourself?",
+          "meaning": "차가 정말 반짝인다. 직접 세차했어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, I got it washed near my office.",
+          "meaning": "아니, 회사 근처에서 세차했어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "치과에서 스케일링을 받을 때",
+      "description": "치과 관리 서비스를 받은 경험",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "When was the last time you got your teeth cleaned?",
+          "meaning": "마지막으로 치아 스케일링 받은 게 언제야?"
+        },
+        {
+          "speaker": "B",
+          "text": "I got them cleaned last month.",
+          "meaning": "지난달에 스케일링 받았어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "집 내부를 새로 칠할 때",
+      "description": "집 페인트 작업을 맡길 계획",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Are you getting your living room painted before the holidays?",
+          "meaning": "연휴 전에 거실 페인트칠할 거야?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, we’re getting it painted next week.",
+          "meaning": "응, 다음 주에 칠할 예정이야."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "중요한 서류를 인쇄할 때",
+      "description": "서류 준비를 끝내는 상황",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Have you gotten the tickets printed yet?",
+          "meaning": "티켓 인쇄는 해 뒀어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not yet, but I’ll get them printed this afternoon.",
+          "meaning": "아직, 하지만 오늘 오후에 인쇄해 둘게."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "정장 사이즈를 수선할 때",
+      "description": "옷 수선을 맡기는 상황",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Those pants look a little long.",
+          "meaning": "그 바지는 길이가 조금 긴 것 같아."
+        },
+        {
+          "speaker": "B",
+          "text": "I know. I need to get them shortened.",
+          "meaning": "그러게. 길이를 좀 줄여야겠어."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "노트북 데이터를 복구할 때",
+      "description": "복구가 가능한지 알아보는 상황",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Were you able to get your files recovered?",
+          "meaning": "파일을 복구할 수 있었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Luckily, I got most of them recovered.",
+          "meaning": "다행히 대부분 복구했어."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "고장 난 에어컨을 수리할 때",
+      "description": "완료 기한까지 수리하게 하는 상황",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we get the air conditioner repaired before Friday?",
+          "meaning": "금요일 전에 에어컨을 수리할 수 있을까?"
+        },
+        {
+          "speaker": "B",
+          "text": "I’ve booked a technician, so we should get it repaired by Thursday.",
+          "meaning": "기사님을 예약해 뒀으니 목요일까지는 수리할 수 있을 거야."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+[
+  {
+    "question": "If someone is a person who is different from the rest of their family or group, often in a negative way, they are called the 'black ____________.'",
+    "options": [
+      "sheep",
+      "cat",
+      "dog"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Black sheep' refers to a person who is considered a disgrace or embarrassment to a particular group or family."
+  },
+  {
+    "question": "If you find someone in the middle of doing something wrong, you 'catch them red-____________.'",
+    "options": [
+      "handed",
+      "faced",
+      "eyed"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Catch red-handed' means to find someone in the act of doing something wrong."
+  },
+  {
+    "question": "If something happens suddenly and unexpectedly, it happens 'out of the ____________.'",
+    "options": [
+      "blue",
+      "green",
+      "red"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Out of the blue' describes something that happens without warning or unexpectedly."
+  },
+  {
+    "question": "If you are feeling sad or depressed, you are 'feeling ____________.'",
+    "options": [
+      "blue",
+      "green",
+      "yellow"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Feeling blue' means to feel sad or depressed."
+  },
+  {
+    "question": "If you give permission to start something, you 'give the green ____________.'",
+    "options": [
+      "light",
+      "card",
+      "flag"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Give the green light' means to give permission to proceed with a project or plan."
+  },
+  {
+    "question": "If you give someone special treatment or a grand welcome, you 'roll out the red ____________.'",
+    "options": [
+      "carpet",
+      "flag",
+      "tape"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Roll out the red carpet' means to give someone special treatment or a grand welcome."
+  },
+  {
+    "question": "A small lie that doesn't hurt another person is called a 'white ____________.'",
+    "options": [
+      "lie",
+      "flag",
+      "wash"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'White lie' refers to a harmless or trivial lie, often told to avoid hurting someone's feelings."
+  },
+  {
+    "question": "If something happens extremely rarely, it happens 'once in a blue ____________.'",
+    "options": [
+      "moon",
+      "sky",
+      "day"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Once in a blue moon' means something that happens very rarely."
+  },
+  {
+    "question": "If you have a talent for gardening and working with plants, you have a 'green ____________.'",
+    "options": [
+      "thumb",
+      "finger",
+      "hand"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Green thumb' means: To have a natural talent for gardening or growing plants."
+  },
+  {
+    "question": "The saying 'the grass is always ____________ on the other side' means that the things we don't have seem better than the things we have.",
+    "options": [
+      "greener",
+      "yellow",
+      "red"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'The grass is always greener on the other side' means that people often think other situations or places are better than their own."
+  },
+  {
+    "question": "If someone has bruises all over their body, they are 'black and ____________.'",
+    "options": [
+      "blue",
+      "white",
+      "red"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Black and blue' describes someone who has bruises all over their body, usually from being hit or injured."
+  },
+  {
+    "question": "To go out and have a good time partying, you 'paint the town ____________.'",
+    "options": [
+      "red",
+      "blue",
+      "pink"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Paint the town red' means to go out and have a wild or lively time, often celebrating."
+  },
+  {
+    "question": "If you are extremely jealous, you are 'green with ____________.'",
+    "options": [
+      "envy",
+      "hatred",
+      "anger"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Green with envy' means to be very jealous or envious."
+  },
+  {
+    "question": "Complicated, inefficient bureaucracy that stops things from getting done is called 'red ____________.'",
+    "options": [
+      "tape",
+      "line",
+      "flag"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Red tape' refers to excessive bureaucracy and official rules that cause delays."
+  },
+  {
+    "question": "If you are very happy or pleased, you are 'tickled ____________.'",
+    "options": [
+      "pink",
+      "blue",
+      "gold"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Tickled pink' means to be very happy or pleased."
+  },
+  {
+    "question": "If a business is in debt or losing money, it is 'in the ____________.'",
+    "options": [
+      "red",
+      "black",
+      "blue"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'In the red' means to be in debt or operating at a loss."
+  },
+  {
+    "question": "To become extremely angry, you 'see ____________.'",
+    "options": [
+      "red",
+      "black",
+      "white"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'See red' means to become extremely angry."
+  },
+  {
+    "question": "If something is clearly defined or straightforward, it is 'black and ____________.'",
+    "options": [
+      "white",
+      "blue",
+      "red"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Black and white' describes something that is clearly defined or straightforward, with no ambiguity."
+  },
+  {
+    "question": "A topic or situation that is not clearly one thing or the other, or ambiguous, is a 'grey ____________.'",
+    "options": [
+      "area",
+      "zone",
+      "spot"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Grey area' refers to a situation that is not clearly defined or understood, ambiguous."
+  },
+  {
+    "question": "If a business is doing very well financially or has a good money situation, it is 'in the ____________.'",
+    "options": [
+      "black",
+      "red",
+      "green"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'In the black' means doing very well financially or having a positive balance."
+  },
+  {
+    "question": "If someone's face turns dark red, usually from embarrassment or anger, they are 'beet ____________.'",
+    "options": [
+      "red",
+      "purple",
+      "pink"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Beet red' describes a face that has turned a very dark red, often due to embarrassment or anger."
+  },
+  {
+    "question": "If you try really hard to convince someone, but usually unsuccessfully, you argue until you are 'blue in the ____________.'",
+    "options": [
+      "face",
+      "head",
+      "mouth"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Blue in the face' means to expend a lot of effort arguing or trying to convince someone, typically without success."
+  },
+  {
+    "question": "An excellent or advantageous opportunity is called a 'golden ____________.'",
+    "options": [
+      "opportunity",
+      "chance",
+      "moment"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Golden opportunity' refers to a very favorable chance or opportunity."
+  },
+  {
+    "question": "A positive aspect in a negative situation is called a 'silver ____________.'",
+    "options": [
+      "lining",
+      "coin",
+      "medal"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Silver lining' refers to a positive aspect in a negative situation, suggesting that even difficult situations have a positive side."
+  },
+  {
+    "question": "Writing that is overly elaborate or ornate is called 'purple ____________.'",
+    "options": [
+      "prose",
+      "text",
+      "words"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Purple prose' refers to writing that is overly elaborate or ornate, often considered flowery or pretentious."
+  },
+  {
+    "question": "If you receive something without having to work for it, you get it 'on a silver ____________.'",
+    "options": [
+      "platter",
+      "plate",
+      "spoon"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'On a silver platter' means to receive something without having to work for it, implying it was given easily."
+  },
+  {
+    "question": "Someone who is cowardly or fearful is called 'yellow-____________.'",
+    "options": [
+      "bellied",
+      "faced",
+      "hearted"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Yellow-bellied' means cowardly or fearful."
+  },
+  {
+    "question": "A notice of dismissal from employment is called a 'pink ____________.'",
+    "options": [
+      "slip",
+      "card",
+      "note"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Pink slip' is a notice of dismissal from employment, meaning someone has been fired."
+  },
+  {
+    "question": "Informal recognition for a good deed or effort is called 'brownie ____________.'",
+    "options": [
+      "points",
+      "stars",
+      "cookies"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Brownie points' are informal recognition or credit for doing something good or helpful."
+  },
+  {
+    "question": "If someone is innocent and pure, they are 'white as ____________.'",
+    "options": [
+      "snow",
+      "paper",
+      "milk"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'White as snow' means to be innocent and pure."
+  },
+  {
+    "question": "If a person's face is very pale because they're shocked or scared, they are 'white as a ____________.'",
+    "options": [
+      "ghost",
+      "sheet",
+      "wall"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'White as a ghost' describes a person's face being very pale due to shock or fear."
+  },
+  {
+    "question": "To show that you've lost and you give up, you 'wave a white ____________.'",
+    "options": [
+      "flag",
+      "banner",
+      "hand"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Wave a white flag' means to surrender or give up, especially in a conflict."
+  },
+  {
+    "question": "Something that is very black is 'as black as ____________.'",
+    "options": [
+      "coal",
+      "night",
+      "ink"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'As black as coal' means to be very black."
+  },
+  {
+    "question": "When the area around your eye looks very black because it has been hit, it's called a 'black ____________.'",
+    "options": [
+      "eye",
+      "mark",
+      "spot"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Black eye' refers to a bruise around the eye, typically from an injury."
+  },
+  {
+    "question": "The illegal buying and selling of goods is called the 'black ____________.'",
+    "options": [
+      "market",
+      "exchange",
+      "trade"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Black market' refers to the illegal buying and selling of goods or currencies."
+  },
+  {
+    "question": "A formal event at which men are required to wear a dinner jacket or tuxedo and a black bow tie is a 'black ____________ event.'",
+    "options": [
+      "tie",
+      "suit",
+      "dress"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Black tie event' describes a formal occasion requiring specific attire."
+  },
+  {
+    "question": "If someone comes from a wealthy or royal family, they have 'blue ____________.'",
+    "options": [
+      "blood",
+      "money",
+      "heritage"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Blue blood' refers to being of noble or aristocratic descent."
+  },
+  {
+    "question": "A sign that something is not right or a warning sign is a 'red ____________.'",
+    "options": [
+      "flag",
+      "light",
+      "signal"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Red flag' means a warning sign or an indication that something is wrong."
+  },
+  {
+    "question": "If something is in high demand and everybody wants it, it is 'red ____________.'",
+    "options": [
+      "hot",
+      "popular",
+      "selling"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Red hot' describes something that is in high demand, usually because it is new and exciting."
+  },
+  {
+    "question": "A day of great importance is a 'red ____________ day.'",
+    "options": [
+      "letter",
+      "calendar",
+      "mark"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Red letter day' refers to a memorable, joyful, or important day."
+  },
+  {
+    "question": "If something is likely to make someone angry, it is 'like a red ____________ to a bull.'",
+    "options": [
+      "rag",
+      "cloth",
+      "flag"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Like a red rag to a bull' means something that is certain to provoke anger or a strong negative reaction."
+  },
+  {
+    "question": "If someone is a good gardener, they have 'green ____________.'",
+    "options": [
+      "fingers",
+      "hands",
+      "paws"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Green fingers' (or green thumb) means to be a good gardener."
+  },
+  {
+    "question": "An area of protected land surrounding a town or city is called a 'green-belt ____________.'",
+    "options": [
+      "area",
+      "zone",
+      "land"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Green-belt area' refers to an area of protected land surrounding a town or city, where building is restricted."
+  },
+  {
+    "question": "The political ideology focused on environmental protection is called 'green ____________.'",
+    "options": [
+      "politics",
+      "party",
+      "movement"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Green politics' refers to political ideologies and movements focused on environmental issues."
+  },
+  {
+    "question": "If someone is irritable, angry, or even depressed, they are in a 'black ____________.'",
+    "options": [
+      "mood",
+      "temper",
+      "state"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Black mood' means to be irritable, angry, or depressed."
+  },
+  {
+    "question": "To lose consciousness, you 'black ____________.'",
+    "options": [
+      "out",
+      "down",
+      "off"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Black out' means to lose consciousness, often temporarily."
+  },
+  {
+    "question": "If a person looks unwell or sick, they look 'blue around the ____________.'",
+    "options": [
+      "gills",
+      "ears",
+      "eyes"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Blue around the gills' means to look unwell or sick, often with a pale or bluish complexion."
+  },
+  {
+    "question": "A company with a solid reputation for the quality of its products and the stability of its growth and earnings is a 'blue ____________ company.'",
+    "options": [
+      "chip",
+      "ribbon",
+      "collar"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Blue chip company' refers to a company with a solid reputation for quality and financial stability."
+  },
+  {
+    "question": "Someone's favorite person who receives better treatment, especially from someone in authority, is called a 'blue-eyed ____________.'",
+    "options": [
+      "boy",
+      "child",
+      "friend"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Blue-eyed boy' refers to someone's favorite person, who is often treated preferentially."
+  },
+  {
+    "question": "If someone shouts or complains very loudly as if something very serious has happened, they 'scream blue ____________.'",
+    "options": [
+      "murder",
+      "bloody",
+      "hell"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Scream blue murder' means to shout or complain very loudly, as if something terrible has happened."
+  },
+  {
+    "question": "If you are feeling embarrassed or ashamed, you are 'red-____________.'",
+    "options": [
+      "faced",
+      "cheeked",
+      "mouthed"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Red-faced' means feeling embarrassed or ashamed, often visibly so."
+  },
+  {
+    "question": "If someone is not feeling well or looking pale and unwell, they are 'off ____________.'",
+    "options": [
+      "colour",
+      "tone",
+      "hue"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Off colour' means to be not feeling well or looking pale and unwell."
+  },
+  {
+    "question": "To achieve something with great success or to do something exceptionally well, you do it 'with flying ____________.'",
+    "options": [
+      "colors",
+      "banners",
+      "flags"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'With flying colors' means to achieve something with great success or to do something exceptionally well."
+  },
+  {
+    "question": "When someone reveals their real character or personality, they show their 'true ____________.'",
+    "options": [
+      "colors",
+      "self",
+      "nature"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'True colors' refers to someone revealing their real character or personality, often after hiding it."
+  },
+  {
+    "question": "Something that is expensive or costs a lot of money to run, but doesn't serve any useful purpose, is a 'white ____________.'",
+    "options": [
+      "elephant",
+      "house",
+      "castle"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'White elephant' refers to something that is expensive or costly to maintain but has no practical use."
+  },
+  {
+    "question": "Something that draws attention away from an important topic is a 'red ____________.'",
+    "options": [
+      "herring",
+      "fish",
+      "lobster"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Red herring' refers to something that draws attention away from the main issue or topic."
+  },
+  {
+    "question": "A term for the cinema or movie industry is 'the silver ____________.'",
+    "options": [
+      "screen",
+      "plate",
+      "lining"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'The silver screen' is a term used to refer to the cinema or movie industry."
+  },
+  {
+    "question": "If someone is born into a rich family, they are 'born with a silver spoon in one's ____________.'",
+    "options": [
+      "mouth",
+      "hand",
+      "pocket"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Born with a silver spoon in one's mouth' means to be born into a rich or privileged family."
+  },
+  {
+    "question": "If someone is tanned from the sun, they are 'brown as a ____________.'",
+    "options": [
+      "berry",
+      "nut",
+      "loaf"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Brown as a berry' means to be deeply tanned from exposure to the sun."
+  },
+  {
+    "question": "Relating to manual or industrial work, typically requiring protective clothing, describes 'blue-____________' workers.",
+    "options": [
+      "collar",
+      "shirt",
+      "hand"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'Blue-collar' refers to manual laborers or industrial workers."
+  },
+  {
+    "question": "Relating to office work or professional jobs, often implying a suit and tie, describes 'white-____________' workers.",
+    "options": [
+      "collar",
+      "shirt",
+      "tie"
+    ],
+    "type": "color_idiom",
+    "answer": 1,
+    "explanation": "'White-collar' refers to professional, managerial, or administrative workers, typically working in an office."
+  }
+]

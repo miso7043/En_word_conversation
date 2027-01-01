@@ -1,0 +1,181 @@
+{
+  "title": "intrude",
+  "description": [
+    "\"침입하다\", \"침해하다\", \"방해하다\"라는 뜻의 동사입니다.",
+    "초대받지 않았거나 원치 않는 곳, 대화, 사생활에 끼어드는 상황에서 씁니다.",
+    "intrude on/into 형태로 자주 쓰며, I don't mean to intrude는 조심스럽게 말을 꺼낼 때 쓰는 공손한 표현입니다.",
+    "예: \"I don't want to intrude on your privacy.\" (사생활을 침해하고 싶지는 않아요.)"
+  ],
+  "conversations": [
+    {
+      "id": 1,
+      "title": "회의 중인 방에 들어갈 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Excuse me, I don’t mean to intrude.",
+          "meaning": "실례합니다, 방해하려는 건 아니에요."
+        },
+        {
+          "speaker": "B",
+          "text": "It’s fine. Come on in.",
+          "meaning": "괜찮아요. 들어오세요."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "저녁 초대를 사양할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why don’t you join us for dinner?",
+          "meaning": "우리랑 저녁 같이 먹지 그래?"
+        },
+        {
+          "speaker": "B",
+          "text": "Thanks, but I don’t want to intrude on your family time.",
+          "meaning": "고맙지만 가족끼리 보내는 시간에 끼고 싶지 않아."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "사생활 보도에 대해 말할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Did you see those photos of the singer’s wedding?",
+          "meaning": "그 가수 결혼식 사진 봤어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, the photographer really intruded on their privacy.",
+          "meaning": "응, 사진기자가 사생활을 제대로 침해했더라."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "업무 연락이 휴식을 방해할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "You look tired. Didn’t you rest last weekend?",
+          "meaning": "피곤해 보이네. 지난 주말에 못 쉬었어?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, work kept intruding on my weekend.",
+          "meaning": "응, 일이 자꾸 주말을 방해했어."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "친구의 고민을 물어볼 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "I hope I’m not intruding, but are you okay?",
+          "meaning": "참견하는 게 아니면 좋겠는데, 괜찮아?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not at all. I could use someone to talk to.",
+          "meaning": "전혀. 마침 얘기할 사람이 필요했어."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "소음 때문에 집중이 안 될 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can you focus with that construction going on?",
+          "meaning": "저렇게 공사하는데 집중이 돼?"
+        },
+        {
+          "speaker": "B",
+          "text": "Not really. The noise keeps intruding into my thoughts.",
+          "meaning": "별로. 소음이 자꾸 생각 속으로 파고들어."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "해커의 침입을 설명할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "How did they get our data?",
+          "meaning": "그들이 어떻게 우리 데이터를 가져갔어?"
+        },
+        {
+          "speaker": "B",
+          "text": "Someone intruded into the server through an old account.",
+          "meaning": "누군가 오래된 계정을 통해 서버에 침입했어."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "부모의 간섭에 대해 이야기할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Why are you upset with your mom?",
+          "meaning": "왜 엄마한테 화가 났어?"
+        },
+        {
+          "speaker": "B",
+          "text": "She intrudes into every decision I make.",
+          "meaning": "내가 결정하는 일마다 끼어드셔."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "출입 금지 구역을 안내할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Can we take a shortcut across that field?",
+          "meaning": "저 밭을 가로질러 지름길로 갈까?"
+        },
+        {
+          "speaker": "B",
+          "text": "No, we’d be intruding on private property.",
+          "meaning": "안 돼, 사유지에 무단으로 들어가는 거야."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "갑작스러운 방문을 사과할 때",
+      "description": "",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Sorry to intrude so late at night.",
+          "meaning": "이렇게 늦은 밤에 불쑥 찾아와서 미안해."
+        },
+        {
+          "speaker": "B",
+          "text": "Don’t worry. I was still up.",
+          "meaning": "걱정 마. 아직 안 자고 있었어."
+        }
+      ]
+    }
+  ]
+}
