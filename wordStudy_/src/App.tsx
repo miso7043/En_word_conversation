@@ -1,6 +1,5 @@
 import { isLessonPage } from '../shared/lesson-category';
 import { StudyDashboard } from './components/StudyDashboard';
-import { useAddressParameter } from './hooks/useAddressParameter';
 import { ExpressionReader } from './components/ExpressionReader';
 import { VerbPatternReader } from './components/VerbPatternReader';
 import { AdminConfigNotice } from './components/AdminConfigNotice';
@@ -21,10 +20,6 @@ import { ImportSummary } from './components/ImportSummary';
 
 export function App({ initial = {} }: { initial?: InitialStudyData }) {
   const app = useStudyApp(initial);
-  const [view, setView] = useAddressParameter('view', ['', 'dashboard']);
-  const dashboard = view === 'dashboard';
-  const setDashboard = (visible: boolean) => setView(visible ? 'dashboard' : '');
-  const kind=({dialogues:'dialogue',collocations:'collocation',idioms:'idiom',proverbs:'proverb',news:'news','verb-patterns':'verb-pattern',expressions:'expression'} as const)[app.page as 'dialogues'|'collocations'|'idioms'|'proverbs'|'news'|'verb-patterns'|'expressions'];
   const picker = useRef<HTMLDialogElement>(null);
   const { page, selected, settings, changeSettings } = app;
   const vocabularyPage = isLessonPage(page);
@@ -50,14 +45,13 @@ export function App({ initial = {} }: { initial?: InitialStudyData }) {
         onOpenPicker={() => picker.current?.showModal()} onChangePage={value => {
           app.setAutoPlay(false); app.setPage(value); window.scrollTo(0, 0);
         }} />
-      {kind && app.user && <nav aria-label="표시 방식" className="flex gap-2 p-4"><button className="control border border-edge" aria-pressed={!dashboard} onClick={()=>setDashboard(false)}>학습</button><button className="control border border-edge" aria-pressed={dashboard} onClick={()=>{app.setAutoPlay(false);setDashboard(true);}}>대시보드</button></nav>}
       {page==='dashboard'&&app.user&&<section className="m-4 rounded-xl border border-edge p-4 sm:mx-8"><a className="control border border-edge px-3 text-accent" href={`${appBaseUrl}administration`} target="_blank" rel="noopener noreferrer">자료 관리</a><p className="mt-2 text-sm">word·collocation·idiom·proverb 자료를 JSON 파일이나 텍스트로 등록하고, 내 자료를 수정·삭제합니다.</p>{app.user.admin&&<p className="mt-1 text-sm text-slate-400">관리자는 이곳에서 영어뉴스도 관리할 수 있습니다.</p>}</section>}
-      {(page==='dashboard'||dashboard)&&!app.user&&<p role="status" className="p-6">{app.authReady?'Google 로그인 후 대시보드를 이용할 수 있습니다.':'로그인 상태를 확인하고 있습니다.'}</p>}
-      {(page==='dashboard'||dashboard)&&app.user&&<StudyDashboard key={`${app.user?.sub}:${page}`} userId={app.user?.sub} user={app.user} kind={page==='dashboard'?undefined:kind} learning={app.learning} lessons={app.lessons} lessonsReady={app.lessonsReady} lessonError={app.status.includes('불러올 수 없습니다')?app.status:''} retryLessons={()=>void app.reload().catch(()=>app.setStatus('자료 목록을 불러올 수 없습니다. 다시 시도해 주세요.'))}/>}
+      {page==='dashboard'&&!app.user&&<p role="status" className="p-6">{app.authReady?'Google 로그인 후 대시보드를 이용할 수 있습니다.':'로그인 상태를 확인하고 있습니다.'}</p>}
+      {page==='dashboard'&&app.user&&<StudyDashboard key={`${app.user?.sub}:${page}`} userId={app.user?.sub} user={app.user} learning={app.learning} lessons={app.lessons} lessonsReady={app.lessonsReady} lessonError={app.status.includes('불러올 수 없습니다')?app.status:''} retryLessons={()=>void app.reload().catch(()=>app.setStatus('자료 목록을 불러올 수 없습니다. 다시 시도해 주세요.'))}/>}
       {vocabularyPage && app.user && <div className="px-4 pt-3"><a className="control border border-edge px-3" href={`${appBaseUrl}administration`}>내 자료 등록</a></div>}
       {vocabularyPage && !selected && app.lessonsReady && <p role="status" className="p-6">자료를 찾을 수 없습니다. 내 자료 또는 기본 제공 자료를 선택해 주세요.</p>}
       {vocabularyPage && (app.status || app.progressError) && <p role="status" className="mobile-message px-4 text-sm text-slate-300">{app.progressError || app.status}</p>}
-      {!dashboard && page!=='dashboard' && <div className={`study-layout ${vocabularyPage ? `has-lessons ${app.sidebarCollapsed ? 'sidebar-collapsed' : ''}` : 'reader-layout'}`}>
+      {page!=='dashboard' && <div className={`study-layout ${vocabularyPage ? `has-lessons ${app.sidebarCollapsed ? 'sidebar-collapsed' : ''}` : 'reader-layout'}`}>
         {vocabularyPage && <LessonSidebar sidebarCollapsed={app.sidebarCollapsed}
           onToggle={() => app.setSidebarCollapsed(value => !value)}><LessonList {...listProps} /></LessonSidebar>}
         <LessonPicker dialogRef={picker}>{vocabularyPage && <LessonList {...listProps} />}</LessonPicker>
