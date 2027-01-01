@@ -14,8 +14,8 @@ function scrollPlaybackTargetIntoView(target: HTMLElement | null) {
   const bounds = target.getBoundingClientRect();
   const margin = window.innerHeight * 0.05;
   if (bounds.top >= margin && bounds.bottom <= window.innerHeight - margin) return;
-  target.scrollIntoView({
-    block: 'center',
+  window.scrollTo({
+    top: Math.max(0, window.scrollY + bounds.top - window.innerHeight * 0.3),
     behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
   });
 }

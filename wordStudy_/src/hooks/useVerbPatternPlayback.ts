@@ -36,9 +36,8 @@ export function useVerbPatternPlayback(examples: VerbExample[], settings: Settin
       const top = 16, bottom = window.innerHeight - playerHeight - 16;
       const bounds = current.getBoundingClientRect();
       if (bounds.top >= top && bounds.bottom <= bottom) return;
-      const availableHeight = Math.max(0, bottom - top);
-      const offset = top + Math.max(0, (availableHeight - bounds.height) / 2);
-      window.scrollTo({ top: window.scrollY + bounds.top - offset,
+      const offset = Math.max(top, Math.min(window.innerHeight * 0.3, bottom - bounds.height));
+      window.scrollTo({ top: Math.max(0, window.scrollY + bounds.top - offset),
         behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
     });
     return () => cancelAnimationFrame(frame);
