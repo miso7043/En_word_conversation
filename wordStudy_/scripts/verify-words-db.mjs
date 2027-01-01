@@ -155,6 +155,8 @@ try{
       await store.saveProgress(added.id,0,'compatibility');await memory.changeMemory('compatibility',added.id,'on');
       await learning.recordLearning('compatibility',{eventId:randomUUID(),kind:'dialogue',id:added.id,version:updated.revision,sentenceCount:1,method:'continuous',completedAt:new Date().toISOString()});
       assert.equal((await store.pool.query("SELECT material_category FROM learning_events WHERE user_id='compatibility'")).rows[0].material_category,'idiom');
+      const versions=(await store.pool.query('SELECT previous_study_versions AS versions FROM materials WHERE id=$1',[added.id])).rows[0].versions;
+      assert.equal(versions[original.revision].sentenceCount,1);
       await personal.deletePersonalLesson('compatibility',added.id,updated.revision);
       console.log('PASS: 이전 운영 코드의 새 DB 등록·종류 유지 수정·진도·암기·완료·삭제 호환');
     } finally {await store.pool.end();}

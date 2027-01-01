@@ -1,5 +1,5 @@
 import { appBaseUrl } from './basePath';
-export class ApiError extends Error { constructor(message: string, public status: number) { super(message); } }
+export class ApiError extends Error { constructor(message: string, public status: number, public code?: string) { super(message); } }
 let csrfToken = '';
 export function setCsrfToken(token: string) { csrfToken = token; }
 
@@ -10,6 +10,6 @@ export async function api<T>(path: string, method = 'GET', body?: object, expect
     body: body ? JSON.stringify(body) : undefined,
   });
   const data = await response.json();
-  if (!response.ok) throw new ApiError(data.message || `HTTP ${response.status}`, response.status);
+  if (!response.ok) throw new ApiError(data.message || `HTTP ${response.status}`, response.status, typeof data.code === 'string' ? data.code : undefined);
   return data as T;
 }

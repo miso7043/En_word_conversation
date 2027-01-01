@@ -22,7 +22,9 @@ const materialColumns = () => ({
   memorized: boolean().notNull().default(false),
   studyCount: integer('study_count').notNull().default(0),
 });
-export const materials = pgTable('materials', { ...materialColumns(), category: text().$type<import('../shared/lesson-category.ts').LessonCategory>().notNull().default('word') });
+export const materials = pgTable('materials', { ...materialColumns(), category: text().$type<import('../shared/lesson-category.ts').LessonCategory>().notNull().default('word'),
+  previousStudyVersions: jsonb('previous_study_versions').$type<Record<string, {sentenceCount: number; title: string}>>().notNull().default(sql`'{}'::jsonb`),
+});
 // 기존 API를 유지하는 쓰기 가능한 통합 뷰. Drizzle의 INSERT/UPDATE 인터페이스를 사용한다.
 // 실제 원본은 materials에만 있으며 아래 분류별 이름도 호환 뷰다.
 export const lessons = pgTable('lessons', { ...materialColumns(), category: text().$type<import('../shared/lesson-category.ts').LessonCategory>().notNull().default('word') });

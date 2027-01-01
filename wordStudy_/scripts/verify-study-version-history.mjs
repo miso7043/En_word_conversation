@@ -1,0 +1,54 @@
+// 운영 DB 대신 명시한 검증 서버에 일회용 DB를 만든다.
+import assert from 'node:assert/strict';
+import {randomUUID,createHash} from 'node:crypto';
+import {readFile,writeFile,mkdir,copyFile,mkdtemp,rm} from 'node:fs/promises';
+import {tmpdir} from 'node:os';import {join} from 'node:path';import pg from 'pg';
+if(!process.env.WORDS_TEST_DATABASE_URL)throw Error('WORDS_TEST_DATABASE_URL이 필요합니다.');
+const admin=new pg.Pool({connectionString:process.env.WORDS_TEST_DATABASE_URL});
+const name=`study_versions_${Date.now()}`,temp=await mkdtemp(join(tmpdir(),'study-versions-'));let pool;
+await admin.query(`CREATE DATABASE ${name}`);
+try{
+ const url=new URL(process.env.WORDS_TEST_DATABASE_URL);url.pathname='/'+name;process.env.DATABASE_URL=url.href;
+ await writeFile(join(temp,'access.json'),JSON.stringify({adminGoogleIds:['admin']}));
+ Object.assign(process.env,{ACCESS_CONFIG:join(temp,'access.json'),GOOGLE_CLIENT_ID:'fixture',GOOGLE_CLIENT_SECRET:'fixture',SESSION_SECRET:'study-version-fixture-secret-32-characters',PUBLIC_ORIGIN:'http://localhost:43889',ENABLE_IMPORT:'1'});
+ const store=await import('../server/store.ts');pool=store.pool;
+ const {migrate}=await import('drizzle-orm/node-postgres/migrator');
+ const journal=JSON.parse(await readFile('drizzle/meta/_journal.json','utf8'));const old=join(temp,'old');await mkdir(join(old,'meta'),{recursive:true});
+ const oldJournal={...journal,entries:journal.entries.filter(e=>e.idx<22)};await writeFile(join(old,'meta/_journal.json'),JSON.stringify(oldJournal));
+ for(const e of oldJournal.entries)await copyFile(`drizzle/${e.tag}.sql`,join(old,`${e.tag}.sql`));await migrate(store.db,{migrationsFolder:old});
+ const personal=await import('../server/personal-lessons.ts');const {parseLesson}=await import('../shared/lesson.ts');
+ const source=parseLesson('history.json',{title:'Version history fixture',description:['Original'],conversations:[{lines:[{speaker:'A',text:'First.'},{speaker:'B',text:'Second.'}]}]},0);
+ const {id}=await personal.importPersonalLesson('learner',source);let item=(await store.listLessons('learner')).find(x=>x.id===id);
+ const before=(await pool.query('SELECT to_jsonb(l) AS value FROM lessons l WHERE id=$1',[id])).rows;
+ await migrate(store.db,{migrationsFolder:'drizzle'});await migrate(store.db,{migrationsFolder:'drizzle'});
+ assert.deepEqual((await pool.query('SELECT to_jsonb(l) AS value FROM lessons l WHERE id=$1',[id])).rows,before);
+ const versions=async()=>(await pool.query('SELECT previous_study_versions AS versions FROM materials WHERE id=$1',[id])).rows[0].versions;
+ assert.deepEqual(await versions(),{});
+ await personal.changeLessonCategory('learner',id,'collocation',item.revision,'word');await personal.changeLessonCategory('learner',id,'word',item.revision,'collocation');assert.deepEqual(await versions(),{});
+ const learning=await import('../server/learning-history.ts');
+ const event=(version,count)=>({kind:'dialogue',id,version,sentenceCount:count,eventId:randomUUID(),completedAt:new Date().toISOString(),method:'mixed'});
+ const pending=event(item.revision,2),v1=item.revision;
+ const edited={...source,id,title:'Revised fixture',description:['Changed'],date:'2027-01-01T00:00:00Z',sourceDate:'2027-01-01T00:00:00Z'};
+ await personal.importPersonalLesson('learner',edited,'update',{id,revision:v1},true);
+ item=(await store.listLessons('learner')).find(x=>x.id===id);const v2=item.revision;assert.notEqual(v1,v2);
+ assert.deepEqual((await versions())[v1],{sentenceCount:2,title:source.title});
+ assert.equal((await learning.recordLearning('learner',pending)).studyCount,1);assert.equal((await learning.recordLearning('learner',pending)).studyCount,1);
+ assert.equal((await pool.query('SELECT material_title FROM learning_events WHERE event_id=$1',[pending.eventId])).rows[0].material_title,source.title);
+ const next={...edited,conversations:[{title:'Three',description:[],lines:[{speaker:'A',text:'One.'},{speaker:'B',text:'Two.'},{speaker:'C',text:'Three.'}]}]};
+ await personal.importPersonalLesson('learner',next,'update',{id,revision:v2},true);item=(await store.listLessons('learner')).find(x=>x.id===id);const v3=item.revision;
+ assert.equal((await learning.recordLearning('learner',event(v2,2))).studyCount,2);
+ assert.equal((await learning.recordLearning('learner',event(v3,3))).studyCount,3);
+ await assert.rejects(learning.recordLearning('learner',event(v1,3)),learning.StudyMaterialChangedError);
+ await assert.rejects(learning.recordLearning('learner',event('unknown-old-version',3)),learning.StudyMaterialChangedError);
+ assert.equal(await learning.recordLearning('other',event(v1,2)),undefined);
+ const history=await versions();await personal.changeLessonCategory('learner',id,'idiom',v3,'word');await personal.changeLessonCategory('learner',id,'word',v3,'idiom');assert.deepEqual(await versions(),history);
+ await assert.rejects(personal.importPersonalLesson('learner',{...next,description:null},'update',{id,revision:v3},true));assert.deepEqual(await versions(),history);
+ const token='study-fixture',digest=createHash('sha256').update(process.env.SESSION_SECRET).update(token).digest('hex');await pool.query("INSERT INTO auth_sessions(id,user_id,csrf,expires_at) VALUES($1,'learner','fixture',now()+interval '1 hour')",[digest]);
+ const {apiRouter}=await import('../server/api.ts');
+ async function request(body){const response=await apiRouter.handle(new Request(process.env.PUBLIC_ORIGIN+'/api/study-completions',{method:'POST',headers:{'content-type':'application/json',origin:process.env.PUBLIC_ORIGIN,cookie:`ws_session=${token}`,'x-csrf-token':'fixture'},body:JSON.stringify(body)}));return {status:response.status,data:await response.json()};}
+ assert.equal((await request(event(v1,2))).status,200);
+ const unknown=await request(event('unregistered',3));assert.equal(unknown.status,409);assert.equal(unknown.data.code,'STUDY_MATERIAL_CHANGED');
+ assert.equal((await request({...pending,id:'another.json'})).status,409);
+ await personal.deletePersonalLesson('learner',id,v3);assert.equal(await learning.recordLearning('learner',event(v1,2)),undefined);
+ console.log('PASS: 기존 행/호환 뷰 보존·재실행·분류 왕복 버전 유지·동일/다른 문장 수의 수정 전 기록 저장·중복 완료 방지·원래 제목/버전 보존·위조/다른 사용자/삭제 차단·실패 롤백·API 오류 코드');
+}finally{if(pool)await pool.end();await admin.query(`DROP DATABASE ${name} WITH (FORCE)`);await admin.end();await rm(temp,{recursive:true,force:true});}

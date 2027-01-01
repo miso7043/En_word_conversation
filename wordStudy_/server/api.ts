@@ -64,7 +64,8 @@ app.post<{ Body: StudyEvent }>(route('/api/study-completions'), {
     const saved = await recordLearning(user.sub,request.body);
     return saved ?? reply.code(404).send({message:'학습 자료를 찾을 수 없습니다.'});
   } catch(error) {
-    if (error instanceof StudyConflictError || error instanceof StudyMaterialChangedError) return reply.code(409).send({message:error.message});
+    if (error instanceof StudyMaterialChangedError) return reply.code(409).send({message:error.message,code:'STUDY_MATERIAL_CHANGED'});
+    if (error instanceof StudyConflictError) return reply.code(409).send({message:error.message});
     throw error;
   }
 });

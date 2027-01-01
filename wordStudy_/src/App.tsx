@@ -39,7 +39,7 @@ export function App({ initial = {} }: { initial?: InitialStudyData }) {
   return (
     <div className="application-shell"><div className={`application-content ${page === 'news' ? 'news-layout' : ''}`}>
       {configNotice}
-      {app.learning.error && <div role="alert" className="p-4">{app.learning.error}<button className="control border border-edge ml-2" onClick={app.learning.retry}>학습 기록 재시도</button></div>}
+      {app.learning.error && <div role="alert" className="p-4">{app.learning.error}<button className="control border border-edge ml-2" onClick={app.learning.retry}>학습 기록 재시도</button>{app.learning.conflictCount>0&&<button className="control border border-edge ml-2" onClick={app.learning.discardConflicts}>저장 불가 기록 삭제</button>}</div>}
       {app.learning.memoryError && <div role="alert" className="p-4">{app.learning.memoryError}<button className="control border border-edge ml-2" onClick={()=>void app.learning.refreshMemory()}>기억 상태 재시도</button></div>}
       <StudyHeader page={page} user={app.user} authReady={app.authReady} authEnabled={app.authEnabled} onLogout={() => void app.logout()}
         onOpenPicker={() => picker.current?.showModal()} onChangePage={value => {
