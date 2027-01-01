@@ -100,7 +100,7 @@ export function StudyDashboard({ kind, userId, learning, lessons, lessonsReady, 
     </section>;
   })}</div>
  </section>
- {user&&(['dialogue','collocation','idiom','proverb','metaphor','simile'].includes(selected))&&<DashboardMemory label={labels[selected]} kind="dialogue" materials={lessons.filter(lesson => lessonCategoryOf(lesson) === (selected==='dialogue'?'word':selected))} ready={lessonsReady} error={lessonError} retry={retryLessons} learning={learning}/>}
+ {user&&selected&&(['dialogue','collocation','idiom','proverb','metaphor','simile'].includes(selected))&&<DashboardMemory label={labels[selected]} kind="dialogue" materials={lessons.filter(lesson => lessonCategoryOf(lesson) === (selected==='dialogue'?'word':selected))} ready={lessonsReady} error={lessonError} retry={retryLessons} learning={learning}/>}
  {user&&selected==='expression'&&<DashboardMemory kind="expression" materials={topics.flatMap(t=>t.items)} ready={topicsReady} error={topicsError} retry={()=>setTopicAttempt(n=>n+1)} learning={learning}/>}
  </div>
  </main>;
