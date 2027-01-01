@@ -340,11 +340,21 @@ html { scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
 @media (min-width:768px) {
   .application-shell { --navigation-width:224px; }
   .application-shell:has(.study-header[data-navigation-collapsed="true"]) { --navigation-width:0px; }
-  .application-shell .study-layout { --layout-margin:max(0px,calc((100vw - var(--navigation-width) - 72rem)/2)); }
-  .application-shell .study-layout.has-lessons { --sidebar-width:clamp(180px,22vw,260px); }
+  .application-shell .study-layout { --layout-margin:0px; }
+  .application-shell .study-layout.has-lessons { --sidebar-width:20rem; }
   .application-shell .study-layout.has-lessons.sidebar-collapsed { --sidebar-width:64px; }
   .application-shell .playback-panel { left:calc(var(--navigation-width) + var(--layout-margin) + var(--sidebar-width)); }
   .application-shell .news-controls { left:var(--navigation-width); }
 }
 
 html:has(.navigation-drawer[open]) { overflow:hidden; }
+
+/* 전체 메뉴를 제외한 공간을 자료 목록과 본문이 모두 사용한다. */
+.application-content { width:100%; max-width:none; }
+.application-content .news-reader { max-width:none; }
+@media (min-width:768px) and (max-width:1023px) {
+  .application-shell .study-layout.has-lessons,
+  .application-shell .study-layout.has-lessons.sidebar-collapsed { --sidebar-width:0px; grid-template-columns:minmax(0,1fr); }
+  .application-shell .desktop-lessons { display:none; }
+  .application-shell .mobile-picker-trigger { display:inline-flex; }
+}

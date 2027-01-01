@@ -37,7 +37,7 @@ export function App({ initial = {} }: { initial?: InitialStudyData }) {
     importResult={app.importResult} onCloseImport={() => app.setImportResult(null)} onImportFiles={app.importFiles} onDeleteLesson={app.deleteLesson} onReloadLessons={app.reload} /><ImportUpdateDialog prompt={app.updatePrompt} resolve={app.resolveUpdate} /></>;
 
   return (
-    <div className="application-shell"><div className={`mx-auto max-w-6xl ${page === 'news' ? 'news-layout' : ''}`}>
+    <div className="application-shell"><div className={`application-content ${page === 'news' ? 'news-layout' : ''}`}>
       {configNotice}
       {app.learning.error && <div role="alert" className="p-4">{app.learning.error}<button className="control border border-edge ml-2" onClick={app.learning.retry}>학습 기록 재시도</button></div>}
       {app.learning.memoryError && <div role="alert" className="p-4">{app.learning.memoryError}<button className="control border border-edge ml-2" onClick={()=>void app.learning.refreshMemory()}>기억 상태 재시도</button></div>}

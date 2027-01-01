@@ -49,6 +49,11 @@ async function run(){
  check(document.querySelectorAll('aside button[aria-label="Proverb"]').length===1,'proverb 메뉴');
  await until(()=>document.body.textContent?.includes('give or take')===true);
  check(document.documentElement.scrollWidth<=innerWidth,'학습 화면 가로 넘침 없음');
+ const content=document.querySelector<HTMLElement>('.application-content')!.getBoundingClientRect();
+ check(Math.abs(content.right-document.documentElement.clientWidth)<=1,'학습 영역 화면 오른쪽 끝까지 사용');
+ check(Math.abs(content.width-(document.documentElement.clientWidth-(innerWidth>=768?224:0)))<=1,'전체 메뉴 제외 가용 폭 100%');
+ if(innerWidth>=1024)check(document.querySelector('.desktop-lessons')!.getBoundingClientRect().width===320,'자료 목록 기존 320px 폭 복원');
+ if(innerWidth>=768&&innerWidth<1024)check(document.querySelector('.desktop-lessons')!.getBoundingClientRect().width===0&&getComputedStyle(document.querySelector('.mobile-picker-trigger')!).display!=='none','좁은 태블릿 자료 선택 버튼');
  menu('Collocation');await until(()=>document.getElementById('lesson-title')?.textContent==='in exchange for');
  await until(()=>document.body.textContent?.includes('학습 7회')===true);
  for(const category of ['idiom','proverb','metaphor','simile'] as const){
