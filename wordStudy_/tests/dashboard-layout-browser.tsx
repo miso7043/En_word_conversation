@@ -35,10 +35,10 @@ async function run(){
  history.back();await until(()=>w.fixture.view==='dashboard');
  history.forward();await until(()=>w.fixture.view==='');
  check(document.querySelectorAll('.dashboard-bar').length===0,'막대 없음');
- check(document.querySelectorAll('polyline').length===8,'4종 선 2개 그래프');
- check(document.querySelectorAll('circle').length===160,'28일과 12주 각 4종 점');
- check(new Set([...document.querySelectorAll('polyline')].map(p=>p.getAttribute('stroke'))).size===4,'종류별 4색');
- check(document.querySelectorAll('[data-weekly-kind]').length===4,'종류별 주간 자료');
+ check(document.querySelectorAll('polyline').length===10,'5종 선 2개 그래프');
+ check(document.querySelectorAll('circle').length===200,'28일과 12주 각 5종 점');
+ check(new Set([...document.querySelectorAll('polyline')].map(p=>p.getAttribute('stroke'))).size===5,'종류별 5색');
+ check(document.querySelectorAll('[data-weekly-kind]').length===5,'종류별 주간 자료');
  check(!document.querySelector('[data-memory-kind]'),'전체에 복습 목록 없음');
  check(![...document.querySelectorAll('h3')].some(e=>e.textContent?.includes('미학습')),'전체에 미학습 없음');
  for(const kind of ['dialogue','news','verb-pattern'] as StudyKind[]){
@@ -48,12 +48,12 @@ async function run(){
  }
  check(!document.querySelector('[data-weekly-kind="expression"] a'),'삭제 자료 열기 제외');
  const daily=document.querySelector('.dashboard-graph')!;daily.querySelector('summary')!.click();check(daily.querySelectorAll('tbody tr').length===28,'날짜별 표 유지');
- tab('대화연습');await until(()=>!!document.querySelector('[data-memory-kind="dialogue"]'));weeklyFirst();
+ tab('단어');await until(()=>!!document.querySelector('[data-memory-kind="dialogue"]'));weeklyFirst();
  check(document.querySelectorAll('[data-weekly-kind]').length===1,'종류별 주간 자료 1그룹');
  check([...document.querySelectorAll('h2')].some(e=>e.textContent==='학습과 복습'),'복습 제목 통일');
  check(new URL(location.href).searchParams.get('dashboardKind')==='dialogue','대화 탭 주소 저장');
  tab('영어뉴스');await until(()=>document.querySelector('[role=tab][aria-selected=true]')?.textContent==='영어뉴스');
- history.back();await until(()=>document.querySelector('[role=tab][aria-selected=true]')?.textContent==='대화연습');
+ history.back();await until(()=>document.querySelector('[role=tab][aria-selected=true]')?.textContent==='단어');
  history.forward();await until(()=>document.querySelector('[role=tab][aria-selected=true]')?.textContent==='영어뉴스');
  tab('영어표현');await until(()=>!!document.querySelector('[data-memory-kind="expression"]'));weeklyFirst();
  check(!document.querySelector('[data-memory-kind="dialogue"]'),'다른 종류 복습 제외');
@@ -69,6 +69,6 @@ async function run(){
  await tick();check(document.documentElement.scrollWidth<=innerWidth,'문서 가로 넘침 없음');
  check([...document.querySelectorAll<HTMLElement>('.dashboard-chart')].every(el=>el.scrollWidth<=el.clientWidth||el.scrollLeft>0),'모바일 최신 구간 표시');
  window.scrollTo(0,0);
- document.getElementById('result')!.textContent='PASS: new-tab-links/back-forward-view-and-filter/four-color-lines/points/grouped-weekly/global-no-review/kind-weekly-first/no-kind-graphs/titles/empty/error/mobile';
+ document.getElementById('result')!.textContent='PASS: new-tab-links/back-forward-view-and-filter/five-color-lines/points/grouped-weekly/global-no-review/kind-weekly-first/no-kind-graphs/titles/empty/error/mobile';
 }
 run().catch(e=>{document.getElementById('result')!.textContent='FAIL: '+e.stack;root.unmount();});

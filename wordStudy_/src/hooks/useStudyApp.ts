@@ -1,3 +1,4 @@
+import { classifyLesson } from '../../shared/lesson-category';
 import { restoreLessonSelection, saveLessonSelection } from '../lesson-navigation';
 import { orderMemoryGroups } from '../../shared/dashboard';
 import { useLearningRecords } from './useLearningRecords';
@@ -16,7 +17,7 @@ import { useLessonImport } from './useLessonImport';
 
 function pageFromAddress(): StudyPage {
   const tab = new URL(location.href).searchParams.get('tab');
-  return tab === 'dashboard' || tab === 'news' || tab === 'sentences' || tab === 'verb-patterns' || tab === 'expressions' ? tab : 'dialogues';
+  return tab === 'collocations' || tab === 'dashboard' || tab === 'news' || tab === 'sentences' || tab === 'verb-patterns' || tab === 'expressions' ? tab : 'dialogues';
 }
 
 export function useStudyApp(initial: InitialStudyData = {}) {
@@ -37,12 +38,14 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   useEffect(() => { if (preferencesReady) writeStored('sidebar-collapsed-v1', sidebarCollapsed); }, [sidebarCollapsed, preferencesReady]);
   const [order, setOrder] = useState<PlaybackOrder>('reverse');
   const scope = user?.sub ?? 'anonymous';
+  const lessonNavigation = useRef(initial.lessonId ?? '');
   const [page, setPage] = useState<StudyPage>(initial.page ?? 'dialogues');
   useEffect(() => {
     if (administration) return;
-    setSelectedId(restoreLessonSelection(initial.lessonId));
+    const explicitLesson = new URL(location.href).searchParams.has('lesson') || !!initial.lessonId;
+    const restored = restoreLessonSelection(initial.lessonId); lessonNavigation.current = page === 'collocations' && !explicitLesson ? '' : restored; setSelectedId(restored);
     setNavigationReady(true);
-    const changed = () => { setAutoPlay(false); playlistSnapshot.current = null; setPage(pageFromAddress()); setSelectedId(restoreLessonSelection('', true)); };
+    const changed = () => { setAutoPlay(false); playlistSnapshot.current = null; setPage(pageFromAddress()); const restored = restoreLessonSelection('', true); lessonNavigation.current = restored; setSelectedId(restored); };
     window.addEventListener('popstate', changed);
     return () => window.removeEventListener('popstate', changed);
   }, []);
@@ -61,10 +64,12 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     playlistSnapshot.current=null;
     setAutoPlay(false);
     setPage(value);
+    lessonNavigation.current = ''; setSelectedId(''); setLessonSearch(''); setSession(value => value + 1);
   }
   const [lessonsReady,setLessonsReady]=useState(false);
   const [lessons, setLessons] = useState<Lesson[]>(initial.lessons ?? []);
-  const orderedLessons = orderMemoryGroups(lessons.map(lesson=>({...lesson,memorized:learning.memories.find(m=>m.kind==='dialogue'&&m.id===lesson.id)?.memorized??false})),id=>learning.count('dialogue',id),id=>learning.items.find(s=>s.kind==='dialogue'&&s.id===id)?.lastStudiedAt??null,id=>learning.memories.some(m=>m.kind==='dialogue'&&m.id===id&&m.memorized));
+  const categoryLessons = lessons.filter(lesson => administration || (page !== 'dialogues' && page !== 'collocations') || (lesson.category ?? classifyLesson(lesson.title, lesson.description)) === (page === 'collocations' ? 'collocation' : 'word'));
+  const orderedLessons = orderMemoryGroups(categoryLessons.map(lesson=>({...lesson,memorized:learning.memories.find(m=>m.kind==='dialogue'&&m.id===lesson.id)?.memorized??false})),id=>learning.count('dialogue',id),id=>learning.items.find(s=>s.kind==='dialogue'&&s.id===id)?.lastStudiedAt??null,id=>learning.memories.some(m=>m.kind==='dialogue'&&m.id===id&&m.memorized));
   const [lessonSearch, setLessonSearch] = useState('');
   const searchTerm = lessonSearch.trim().toLocaleLowerCase();
   const visibleLessons = orderedLessons.filter(lesson => lesson.title.toLocaleLowerCase().includes(searchTerm));
@@ -76,23 +81,32 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   const [repeat, setRepeat] = useState(false);
   const [checkedIds, setCheckedIds] = useState<Set<string>>(() => new Set());
   const selectionAnchor = useRef<string | null>(null);
-  const [status, setStatus] = useState(initial.administration ? '' : initial.lessons ? (initial.lessons.length ? '' : '등록된 대화가 없습니다.') : '대화 목록을 불러오는 중입니다.');
+  const [status, setStatus] = useState(initial.administration ? '' : initial.lessons ? (initial.lessons.length ? '' : '등록된 자료가 없습니다.') : '자료 목록을 불러오는 중입니다.');
   const [progressError, setProgressError] = useState('');
   const config = useAdminConfig(user, authReady);
   const pending = useRef<Promise<unknown>>(Promise.resolve());
   const positions = useRef(new Map<string, number>());
   const currentScope = useRef(scope); currentScope.current = scope;
-  const selected = selectedId ? lessons.find(lesson => lesson.id === selectedId || lesson.legacyIds?.includes(selectedId)) : lessons[0];
+  const selected = (selectedId ? categoryLessons.find(lesson => lesson.id === selectedId || lesson.legacyIds?.includes(selectedId)) : undefined) ?? categoryLessons[0];
+  useEffect(() => {
+    if (!navigationReady || !lessonsReady || administration) return;
+    const requested = lessonNavigation.current;
+    const item = lessons.find(item => item.id === requested || item.legacyIds?.includes(requested ?? ''));
+    if (!item || (page !== 'dialogues' && page !== 'collocations')) return;
+    lessonNavigation.current = ''; setSelectedId(item.id);
+    const target = (item.category ?? classifyLesson(item.title, item.description)) === 'collocation' ? 'collocations' : 'dialogues';
+    if (page !== target) { const url = new URL(location.href); if (target === 'dialogues') url.searchParams.delete('tab'); else url.searchParams.set('tab', target); history.replaceState(null, '', url); setPage(target); }
+  }, [navigationReady, lessonsReady, lessons, page, administration, selectedId]);
   useEffect(() => {
     if (!navigationReady || administration) return;
     saveLessonSelection(selectedId);
   }, [selectedId, navigationReady, administration]);
   useEffect(() => {
-    if (administration || page !== 'dialogues') return;
+    if (administration || (page !== 'dialogues' && page !== 'collocations')) return;
     document.title = navigationReady && selected ? `${selected.title} · 영어 학습` : '영어 학습';
   }, [selected?.title, selected?.id, navigationReady, administration, page]);
   useEffect(() => {
-    if (navigationReady && selected && selectedId && selected.id !== selectedId) setSelectedId(selected.id);
+    if (navigationReady && selected && selectedId && selected.legacyIds?.includes(selectedId)) setSelectedId(selected.id);
   }, [navigationReady, selected?.id, selectedId]);
   const playlist = selectedPlaylist(orderedLessons, checkedIds, order);
   const playlistSnapshot=useRef<Lesson[]|null>(null);
@@ -249,8 +263,8 @@ export function useStudyApp(initial: InitialStudyData = {}) {
     if (!authReady || (administration && !user)) return;
     setLessonsReady(false);
     const loadingScope = scope;
-    void reload().then(count => { if (currentScope.current === loadingScope) setStatus(count ? '' : '등록된 대화가 없습니다.'); })
-      .catch(() => { if (currentScope.current === loadingScope) setStatus('대화 목록을 불러올 수 없습니다. 서버 상태를 확인하세요.'); });
+    void reload().then(count => { if (currentScope.current === loadingScope) setStatus(count ? '' : '등록된 자료가 없습니다.'); })
+      .catch(() => { if (currentScope.current === loadingScope) setStatus('자료 목록을 불러올 수 없습니다. 서버 상태를 확인하세요.'); });
   }, [authReady, scope]);
 
   function save(id: string, position: number) {
@@ -282,7 +296,7 @@ export function useStudyApp(initial: InitialStudyData = {}) {
   return {
     administration, user, authReady, authEnabled, settings, changeSettings, logout,
     sidebarCollapsed, setSidebarCollapsed, order, setOrder, page, setPage: changePage,
-    lessonsReady, lessons, orderedLessons, visibleLessons, lessonSearch, setLessonSearch, memorizedPending, selected, session, autoPlay, setAutoPlay,
+    lessonsReady, lessons, categoryLessons, orderedLessons, visibleLessons, lessonSearch, setLessonSearch, memorizedPending, selected, session, autoPlay, setAutoPlay,
     repeat, setRepeat, checkedIds, playlist, allChecked, status, setStatus, progressError, ...config,
     positions, checkLesson, checkAll, selectLesson, startSelected, playPreviousLesson,
     learning, toggleMemorized, deleteLesson, reload, save, ...imports,

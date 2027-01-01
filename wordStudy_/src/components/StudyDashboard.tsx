@@ -1,3 +1,4 @@
+import { classifyLesson } from '../../shared/lesson-category';
 import { materialUrl } from '../materialUrl';
 import { useAddressParameter } from '../hooks/useAddressParameter';
 import { DashboardGraph } from './DashboardGraph';
@@ -5,18 +6,18 @@ import { dashboardKinds, weeklyMaterials } from '../dashboard-data';
 import { useEffect, useState } from 'react';
 import type { DashboardEvent } from '../../shared/dashboard';
 import { dayKey, weekKey } from '../../shared/dashboard';
-import type { StudyKind } from '../../shared/learning-record';
+import type { DashboardKind } from '../../shared/dashboard';
 import type { Lesson } from '../../shared/lesson';
 import type { LearningRecords } from '../hooks/useLearningRecords';
 import { api } from '../api';
 import { DashboardMemory } from './DashboardMemory';
 import type { ExpressionTopic } from '../../shared/expression';
 import type { User } from '../types';
-const labels: Record<StudyKind, string> = { dialogue: '대화연습', news: '영어뉴스', 'verb-pattern': '동사패턴', expression: '영어표현' };
+const labels: Record<DashboardKind, string> = { dialogue: '단어', collocation: 'collocation', news: '영어뉴스', 'verb-pattern': '동사패턴', expression: '영어표현' };
 const date = (s: string) => new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', dateStyle: 'medium', timeStyle: 'short' }).format(new Date(s));
 export function StudyDashboard({ kind, userId, learning, lessons, lessonsReady, lessonError, retryLessons, user }: {
     user:User|null;
-    kind?: StudyKind;
+    kind?: DashboardKind;
     userId?: string;
     learning: LearningRecords;
     lessons: Lesson[];
@@ -24,7 +25,7 @@ export function StudyDashboard({ kind, userId, learning, lessons, lessonsReady, 
     lessonError: string;
     retryLessons: () => void;
 }) {
-    const [filter, setFilter] = useAddressParameter('dashboardKind', ['', 'dialogue', 'news', 'verb-pattern', 'expression'] as const);
+    const [filter, setFilter] = useAddressParameter('dashboardKind', ['', 'dialogue', 'collocation', 'news', 'verb-pattern', 'expression'] as const);
     const [state, setState] = useState<{
         owner: string;
         events: DashboardEvent[];
@@ -79,8 +80,8 @@ export function StudyDashboard({ kind, userId, learning, lessons, lessonsReady, 
     const newly = [...grouped.keys()].filter(key => !uncertain.has(key) && weekKey(first.get(key)!) === week).length;
     const reviewed = [...grouped.keys()].filter(key => uncertain.has(key) || weekKey(first.get(key)!) < week || grouped.get(key)!.count > 1).length;
     const tabs=[['','전체'],...Object.entries(labels)];
-    function changeTab(index:number){const next=(index+tabs.length)%tabs.length;setFilter(tabs[next][0] as StudyKind|'');document.getElementById(`dashboard-tab-${tabs[next][0]||'all'}`)?.focus();}
-    return <main className="p-4 sm:p-8"><h1 className="text-2xl font-bold mb-4">{kind ? labels[kind] + ' ' : ''}학습 대시보드</h1>{!kind && <div role="tablist" aria-label="학습 항목" className="dashboard-binder-tabs">{tabs.map(([key,label],index)=><button key={key} id={`dashboard-tab-${key||'all'}`} role="tab" type="button" aria-controls="dashboard-filter-panel" aria-selected={filter===key} tabIndex={filter===key?0:-1} onClick={()=>setFilter(key as StudyKind|'')} onKeyDown={event=>{if(['ArrowLeft','ArrowRight','Home','End'].includes(event.key)){event.preventDefault();changeTab(event.key==='Home'?0:event.key==='End'?tabs.length-1:index+(event.key==='ArrowRight'?1:-1));}}}>{label}</button>)}</div>}
+    function changeTab(index:number){const next=(index+tabs.length)%tabs.length;setFilter(tabs[next][0] as DashboardKind|'');document.getElementById(`dashboard-tab-${tabs[next][0]||'all'}`)?.focus();}
+    return <main className="p-4 sm:p-8"><h1 className="text-2xl font-bold mb-4">{kind ? labels[kind] + ' ' : ''}학습 대시보드</h1>{!kind && <div role="tablist" aria-label="학습 항목" className="dashboard-binder-tabs">{tabs.map(([key,label],index)=><button key={key} id={`dashboard-tab-${key||'all'}`} role="tab" type="button" aria-controls="dashboard-filter-panel" aria-selected={filter===key} tabIndex={filter===key?0:-1} onClick={()=>setFilter(key as DashboardKind|'')} onKeyDown={event=>{if(['ArrowLeft','ArrowRight','Home','End'].includes(event.key)){event.preventDefault();changeTab(event.key==='Home'?0:event.key==='End'?tabs.length-1:index+(event.key==='ArrowRight'?1:-1));}}}>{label}</button>)}</div>}
  <div id="dashboard-filter-panel" role={!kind?'tabpanel':undefined} aria-labelledby={!kind?`dashboard-tab-${filter||'all'}`:undefined}>
  {!selected && <><div className="dashboard-summary"><p>누적 완료 <strong>{events.length}회</strong></p><p>이번 주 완료 <strong>{current.length}회</strong></p><p>이번 주 처음 학습 <strong>{newly}개</strong></p><p>이번 주 복습 <strong>{reviewed}개</strong></p><p>이번 주 학습일 <strong>{new Set(current.map(e => dayKey(e.completedAt!))).size}일</strong></p></div>
  <p className="text-sm text-slate-400">한국 시간 · 월요일부터 한 주 · 완료한 학습 기준 · 처음 학습과 복습은 같은 주에 함께 집계될 수 있습니다.</p>
@@ -99,7 +100,7 @@ export function StudyDashboard({ kind, userId, learning, lessons, lessonsReady, 
     </section>;
   })}</div>
  </section>
- {user&&selected==='dialogue'&&<DashboardMemory kind="dialogue" materials={lessons} ready={lessonsReady} error={lessonError} retry={retryLessons} learning={learning}/>}
+ {user&&(selected==='dialogue'||selected==='collocation')&&<DashboardMemory label={selected==='collocation'?'collocation':'단어'} kind="dialogue" materials={lessons.filter(lesson => (lesson.category ?? classifyLesson(lesson.title, lesson.description)) === (selected==='collocation'?'collocation':'word'))} ready={lessonsReady} error={lessonError} retry={retryLessons} learning={learning}/>}
  {user&&selected==='expression'&&<DashboardMemory kind="expression" materials={topics.flatMap(t=>t.items)} ready={topicsReady} error={topicsError} retry={()=>setTopicAttempt(n=>n+1)} learning={learning}/>}
  </div>
  </main>;

@@ -41,7 +41,7 @@ export function LessonJsonEditor({ lesson, canEdit, onSaved, onBack, onDirtyChan
     onBack();
   }
   return <form className="space-y-4" aria-labelledby="lesson-json-title" onSubmit={event => { event.preventDefault(); if (!saving && canEdit) void save(); }}>
-    <h2 id="lesson-json-title" className="text-xl font-semibold">대화 자료 JSON 수정</h2>
+    <h2 id="lesson-json-title" className="text-xl font-semibold">단어·collocation JSON 수정</h2>
     <p className="break-all">{lesson.title} · {lesson.id}</p>
     {lesson.isDefault && <p>기본 정보입니다. 저장한 수정 내용은 모든 사용자에게 적용됩니다.</p>}
     <p>JSON 전체를 붙여넣고 저장하세요. title은 필수이며 description과 conversations를 추가하거나 수정할 수 있습니다.</p>

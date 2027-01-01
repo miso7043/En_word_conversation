@@ -1,8 +1,9 @@
 import { dayKey, weekKey, type DashboardEvent } from '../shared/dashboard.ts';
-import type { StudyKind } from '../shared/learning-record.ts';
+import type { DashboardKind } from '../shared/dashboard.ts';
 
-export const dashboardKinds: { kind: StudyKind; label: string; color: string }[] = [
-  { kind: 'dialogue', label: '대화연습', color: '#2563eb' },
+export const dashboardKinds: { kind: DashboardKind; label: string; color: string }[] = [
+  { kind: 'dialogue', label: '단어', color: '#2563eb' },
+  { kind: 'collocation', label: 'collocation', color: '#0891b2' },
   { kind: 'news', label: '영어뉴스', color: '#15803d' },
   { kind: 'verb-pattern', label: '동사패턴', color: '#b45309' },
   { kind: 'expression', label: '영어표현', color: '#9333ea' },

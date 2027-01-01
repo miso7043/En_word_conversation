@@ -33,7 +33,9 @@
     "verify:dashboard:browser": "node --experimental-transform-types scripts/verify-dashboard-browser.mjs",
     "verify:personal": "node --experimental-transform-types scripts/verify-personal-lessons.mjs",
     "verify:personal:browser": "PERSONAL_BROWSER_VERIFY=1 node --experimental-transform-types scripts/verify-personal-lessons.mjs",
-    "verify:quota": "PERSONAL_QUOTA_VERIFY=1 node --experimental-transform-types scripts/verify-personal-lessons.mjs"
+    "verify:quota": "PERSONAL_QUOTA_VERIFY=1 node --experimental-transform-types scripts/verify-personal-lessons.mjs",
+    "verify:words": "node --experimental-transform-types scripts/verify-lesson-category.mjs",
+    "verify:words:browser": "node scripts/verify-words-browser.cjs"
   },
   "dependencies": {
     "drizzle-orm": "0.45.4",

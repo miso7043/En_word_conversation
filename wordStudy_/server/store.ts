@@ -1,3 +1,4 @@
+import { classifyLesson } from '../shared/lesson-category.ts';
 import { isLessonAdmin, canonicalLessonId } from './lesson-policy.ts';
 import { nounForms } from '../shared/word-forms.ts';
 import type { ImportConfirmation, ImportResponse } from '../shared/import.ts';
@@ -12,7 +13,7 @@ import { conversations, lessons, lines, progress } from './schema.ts';
 export const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL });
 export const db = drizzle(pool);
 export function contentHash(lesson: Lesson) {
-  const { id, position, revision, date, sourceDate, studyCount, memorized, isDefault, canEdit, sourceName, legacyIds, ...content } = lesson;
+  const { id, position, revision, date, sourceDate, studyCount, memorized, isDefault, canEdit, sourceName, legacyIds, category, ...content } = lesson;
   return createHash('sha256').update(JSON.stringify({ ...content, sourceDate: sourceDate ?? null })).digest('hex');
 }
 export class ImportConflictError extends Error {}
@@ -22,7 +23,7 @@ export async function importLesson(lesson: Lesson, policy: 'skip' | 'update', co
   return db.transaction(async tx => {
     // 파일명이 다른 동일 자료의 동시 등록도 직렬화한다.
     await tx.execute(sql`SELECT pg_advisory_xact_lock(hashtext('wordstudy-import'))`);
-    const [sameFile] = await tx.select().from(lessons).where(eq(lessons.id, lesson.id)).for('update');
+    const [sameFile] = await tx.select().from(lessons).where(eq(lessons.id, lesson.id));
     if (editing && (!sameFile || confirmation?.revision !== sameFile.revision)) throw new ImportConflictError('자료가 변경되었거나 삭제되었습니다. 목록을 새로고침한 뒤 다시 수정해 주세요.');
     const duplicate = await tx.execute<{ id: string }>(sql`
       SELECT l.id FROM lessons l WHERE l.title = ${title}
@@ -39,7 +40,7 @@ export async function importLesson(lesson: Lesson, policy: 'skip' | 'update', co
       ORDER BY (wordstudy_word_key(l.title)=wordstudy_word_key(${title})) DESC,
         EXISTS(SELECT 1 FROM lines WHERE lesson_id=l.id) DESC,l.id LIMIT 1`);
     const targetId = sameFile?.id ?? duplicate.rows[0]?.id ?? newsMatch.rows[0]?.id;
-    const [existing] = targetId ? await tx.select().from(lessons).where(eq(lessons.id, targetId)).for('update') : [];
+    const [existing] = targetId ? await tx.select().from(lessons).where(eq(lessons.id, targetId)) : [];
     const id = existing?.id ?? lesson.id;
     if (existing && policy === 'skip') return { id, status: 'skipped' };
     if (existing?.revision === revision) return { id, status: 'unchanged', ...(editing ? { revision } : {}) };
@@ -54,7 +55,9 @@ export async function importLesson(lesson: Lesson, policy: 'skip' | 'update', co
     const oldProgress = existing ? await tx.select().from(progress).where(eq(progress.lessonId, id)) : [];
     await tx.execute(sql`DELETE FROM deleted_lessons WHERE id = ${id}`);
     const values = { id, title, description, date: lesson.date ? new Date(lesson.date) : editing ? existing?.date ?? null : null, revision };
-    await tx.insert(lessons).values(values).onConflictDoUpdate({ target: lessons.id, set: values });
+    // 가져오기 잠금으로 등록·수정·삭제를 직렬화한다. 호환 뷰에서도 쓸 수 있게 UPSERT를 분리한다.
+    if (existing) await tx.update(lessons).set(values).where(eq(lessons.id, id));
+    else await tx.insert(lessons).values(values);
     if (existing) await tx.delete(conversations).where(eq(conversations.lessonId, id));
     for (const [ordinal, dialogue] of lesson.conversations.entries()) {
       await tx.insert(conversations).values({ lessonId: id, ordinal, title: dialogue.title, description: dialogue.description });
@@ -91,6 +94,7 @@ export async function listLessons(userId = ''): Promise<Lesson[]> {
     const byId = new Map<string, Lesson>();
     for (const row of rows) {
       byId.set(row.lessons.id, {
+        category: classifyLesson(row.lessons.title, row.lessons.description),
         id: row.lessons.id, title: row.lessons.title, description: row.lessons.description, revision: row.lessons.revision,
         isDefault: row.lessons.isDefault, canEdit: !!userId && (row.lessons.isDefault ? admin : row.lessons.ownerUserId === userId), legacyIds: aliases.filter(a => a.lesson_id === row.lessons.id).map(a => a.old_id), sourceName: row.lessons.sourceName, ...(userId ? { studyCount: personalCounts.get(row.lessons.id) ?? 0 } : {}), date: row.lessons.date?.toISOString() ?? null, position: row.progress?.position ?? 0, conversations: [],
       });
@@ -112,7 +116,8 @@ export async function listLessons(userId = ''): Promise<Lesson[]> {
 export async function saveProgress(id: string, position: number, userId: string) {
   id = await canonicalLessonId(pool, id);
   return db.transaction(async tx => {
-    const [lesson] = await tx.select({ id: lessons.id }).from(lessons).where(and(eq(lessons.id, id), or(eq(lessons.isDefault, true), and(eq(lessons.ownerUserId, userId), sql`NOT EXISTS (SELECT 1 FROM lessons shared WHERE shared.is_default AND wordstudy_lesson_title_key(shared.title)=wordstudy_lesson_title_key(${lessons.title}))`)))).for('update');
+    await tx.execute(sql`SELECT pg_advisory_xact_lock(hashtext('wordstudy-import'))`);
+    const [lesson] = await tx.select({ id: lessons.id }).from(lessons).where(and(eq(lessons.id, id), or(eq(lessons.isDefault, true), and(eq(lessons.ownerUserId, userId), sql`NOT EXISTS (SELECT 1 FROM lessons shared WHERE shared.is_default AND wordstudy_lesson_title_key(shared.title)=wordstudy_lesson_title_key(${lessons.title}))`))));
     if (!lesson) return false;
     const count = await tx.$count(lines, eq(lines.lessonId, id));
     if (position >= count && position !== 0) return false;
@@ -148,7 +153,7 @@ export async function deleteLesson(id: string, expectedRevision: string): Promis
     await client.query('BEGIN');
     await client.query("SET LOCAL lock_timeout = '5s'");
     await client.query("SELECT pg_advisory_xact_lock(hashtext('wordstudy-import'))");
-    const { rows } = await client.query('SELECT revision FROM lessons WHERE id=$1 FOR UPDATE', [id]);
+    const { rows } = await client.query('SELECT revision FROM lessons WHERE id=$1', [id]);
     if (!rows.length) { await client.query('ROLLBACK'); return false; }
     if (rows[0].revision !== expectedRevision) throw new LessonDeleteConflictError('자료가 변경되었습니다. 목록을 새로고침한 뒤 다시 삭제해 주세요.');
     await client.query('INSERT INTO deleted_lessons(id) VALUES($1) ON CONFLICT DO NOTHING', [id]);

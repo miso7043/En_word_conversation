@@ -44,7 +44,7 @@ export async function initializePersonalization({ migrateExisting = false } = {}
     const managed = (await client.query('SELECT 1 FROM personalization_migrations WHERE id=$1', [managedDefaultsMigration])).rowCount;
     if (!managed) for (const file of (await readdir('default-lessons')).filter(file => file.endsWith('.json')).sort()) {
       const lesson = parseLesson(`default-${file}`, JSON.parse(await readFile(`default-lessons/${file}`, 'utf8')), NaN);
-      const added = await client.query('INSERT INTO lessons(id,title,description,date,revision,is_default,source_name) VALUES($1,$2,$3,$4,$5,true,$6) ON CONFLICT DO NOTHING RETURNING id', [lesson.id, lesson.title, lesson.description, lesson.date, contentHash(lesson), file]);
+      const added = await client.query('INSERT INTO lessons(id,title,description,date,revision,is_default,source_name) SELECT $1,$2,$3,$4,$5,true,$6 WHERE NOT EXISTS (SELECT 1 FROM lessons WHERE id=$1 OR (is_default AND wordstudy_lesson_title_key(title)=wordstudy_lesson_title_key($2))) RETURNING id', [lesson.id, lesson.title, lesson.description, lesson.date, contentHash(lesson), file]);
       if (!added.rowCount) continue;
       for (const [ordinal, dialogue] of lesson.conversations.entries()) {
         await client.query('INSERT INTO conversations(lesson_id,ordinal,title,description) VALUES($1,$2,$3,$4)', [lesson.id, ordinal, dialogue.title, dialogue.description]);

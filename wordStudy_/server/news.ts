@@ -22,7 +22,7 @@ async function saveVocabulary(client: PoolClient, article: NewsArticle, owner?: 
     while (!id) {
       const hash = randomUUID();
       const inserted = await client.query(`INSERT INTO lessons(id,title,date,description,owner_user_id,source_name) VALUES($1,$2,now(),$3,$4,$1)
-        ON CONFLICT DO NOTHING RETURNING id`, [`news-vocabulary-${hash}.json`, item.word, item.description ? [item.description] : [], owner ?? null]);
+        RETURNING id`, [`news-vocabulary-${hash}.json`, item.word, item.description ? [item.description] : [], owner ?? null]);
       id = inserted.rows[0]?.id;
       if (id) await client.query('DELETE FROM deleted_lessons WHERE id=$1', [id]);
     }

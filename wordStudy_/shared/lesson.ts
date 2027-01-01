@@ -1,6 +1,7 @@
 export type Line = { speaker: string; text: string; meaning?: string; keyPhrase?: string[] };
 export type Dialogue = { title?: string; description: string[]; lines: Line[] };
 export type Lesson = {
+  category?: import('./lesson-category.ts').LessonCategory;
   id: string;
   isDefault?: boolean;
   legacyIds?: string[];

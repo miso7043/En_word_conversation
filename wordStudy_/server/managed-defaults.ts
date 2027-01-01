@@ -6,10 +6,10 @@ export const managedDefaultsMigration = 'managed-default-lessons-v1';
 export async function consolidateManagedDefaults(client: PoolClient, owner: string, admins: string[]) {
   if (!owner || !admins.includes(owner)) return;
   if ((await client.query('SELECT 1 FROM personalization_migrations WHERE id=$1', [managedDefaultsMigration])).rowCount) return;
-  const defaults = (await client.query('SELECT * FROM lessons WHERE is_default ORDER BY id FOR UPDATE')).rows;
+  const defaults = (await client.query('SELECT * FROM lessons WHERE is_default ORDER BY id')).rows;
   for (const old of defaults) {
     const matches = (await client.query(`SELECT * FROM lessons WHERE owner_user_id=$1 AND NOT is_default
-      AND wordstudy_lesson_title_key(title)=wordstudy_lesson_title_key($2) ORDER BY id FOR UPDATE`, [owner, old.title])).rows;
+      AND wordstudy_lesson_title_key(title)=wordstudy_lesson_title_key($2) ORDER BY id`, [owner, old.title])).rows;
     if (matches.length > 1) throw new Error(`기본 자료 통합 대상이 여러 개입니다: ${old.title}`);
     const target = matches[0];
     if (!target) {

@@ -5,8 +5,8 @@ import { materialUrl } from '../materialUrl';
 import { MemoryIcon } from './MemoryIcon';
 type Material={id:string;title:string};
 const date=(s:string)=>new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',dateStyle:'medium',timeStyle:'short'}).format(new Date(s));
-export function DashboardMemory({kind,materials,ready,error,retry,learning}:{
- kind:MemoryKind;materials:Material[];ready:boolean;error:string;retry:()=>void;learning:LearningRecords;
+export function DashboardMemory({kind,materials,ready,error,retry,learning,label}:{
+ label?:string;kind:MemoryKind;materials:Material[];ready:boolean;error:string;retry:()=>void;learning:LearningRecords;
 }){
  const [pending,setPending]=useState('');const [failure,setFailure]=useState('');
  const [today,setToday]=useState(()=>dayKey(new Date()));
@@ -37,7 +37,7 @@ export function DashboardMemory({kind,materials,ready,error,retry,learning}:{
    {reviewable?<><small>재확인 {memory(m.id)?.nextReviewAt?date(memory(m.id)!.nextReviewAt!):''}</small><button className="control border border-edge" disabled={pending===m.id} onClick={()=>void change(m.id,'remember')}>기억나요</button><button className="control border border-edge" disabled={pending===m.id} onClick={()=>void change(m.id,'off')}>잊었어요</button></>:<small>{last(m.id)?date(last(m.id)!):'학습 기록 없음'}</small>}
   </li>
  </Fragment>)}</ul></section>;}
- return <section aria-label={`${kind==='dialogue'?'대화연습':'영어표현'} 학습과 복습`}>
+ return <section aria-label={`${label??(kind==='dialogue'?'단어':'영어표현')} 학습과 복습`}>
   <h2 className="text-xl font-bold mt-6">학습과 복습</h2>
   {failure&&<p role="alert">{failure}</p>}
   <div className="dashboard-summary"><p>미학습 {unlearned.length}개</p><p>기억 중 {allRemembered.length}개</p><p>재확인 예정 {allRemembered.length-overdue.length}개</p><p>기한 경과 {overdue.length}개</p></div>

@@ -1,3 +1,4 @@
+import { classifyLesson } from '../../shared/lesson-category';
 import { LessonJsonEditor } from './LessonJsonEditor';
 import { useEffect, useState } from 'react';
 import { NewsAdministration } from './NewsAdministration';
@@ -63,7 +64,7 @@ export function AdministrationPage({ user, authReady, authEnabled, lessons, canI
     <div className="flex flex-wrap items-center justify-between gap-3"><h1 className="text-2xl font-bold">자료 관리</h1>
       <a className="control border border-edge px-3" href={`${appBaseUrl}?tab=dashboard`} onClick={event => { if (!canLeave()) event.preventDefault(); }}>대시보드로 돌아가기</a></div>
     {!authReady ? <p role="status">인증 상태를 확인하고 있습니다.</p> : !user ? <section className="space-y-3">
-      <p>Google 로그인 후 내 대화 자료를 등록하고 관리할 수 있습니다.</p>
+      <p>Google 로그인 후 내 단어·collocation 자료를 등록하고 관리할 수 있습니다.</p>
       <button className="control border border-edge px-3" disabled={!authEnabled} onClick={() => { location.href = `${appBaseUrl}api/auth/login?returnTo=${encodeURIComponent(appBaseUrl + 'administration')}`; }}>Google 로그인</button>
       {!authEnabled && <p>운영자의 Google 로그인 설정이 필요합니다.</p>}
     </section> : <>
@@ -72,15 +73,15 @@ export function AdministrationPage({ user, authReady, authEnabled, lessons, canI
         void api('auth/logout', 'POST', {}).then(() => { window.speechSynthesis?.cancel(); try { localStorage.setItem('auth-refresh-v1', String(Date.now())); } catch { /* 저장소 사용 불가 시에도 로그아웃한다. */ } location.assign(appBaseUrl); }).catch(error => setStatus(error.message));
       }}>로그아웃</button>
       {user.admin && <nav aria-label="자료 관리 메뉴" className="flex gap-2">
-        {([['dialogues', '대화 자료'], ['news', '영어뉴스']] as const).map(([value, label]) => <button key={value} className={`control border px-3 ${tab === value ? 'border-accent text-accent' : 'border-edge'}`} aria-current={tab === value ? 'page' : undefined} onClick={() => {
+        {([['dialogues', '단어·collocation'], ['news', '영어뉴스']] as const).map(([value, label]) => <button key={value} className={`control border px-3 ${tab === value ? 'border-accent text-accent' : 'border-edge'}`} aria-current={tab === value ? 'page' : undefined} onClick={() => {
           if (value === tab || !canLeave()) return; setNewsDirty(false); setEditing(null); setTab(value);
         }}>{label}</button>)}
       </nav>}
       {user.admin && tab === 'news' ? <NewsAdministration onImported={onReloadLessons} canImport={canManageNews} onDirtyChange={setNewsDirty} />
         : editing ? <LessonJsonEditor userId={user.sub} key={editing.id} lesson={editing} canEdit={canImport && !!editing.canEdit} onSaved={onReloadLessons} onDirtyChange={setNewsDirty} onBack={() => { setEditing(null); setNewsDirty(false); }} /> : <>
-        <section className="space-y-3" aria-label="내 대화 자료 등록">
-          <h2 className="text-lg font-semibold">내 대화 자료 등록</h2>
-          <p className="text-sm">JSON 파일이나 폴더를 선택하세요. 등록한 자료는 본인에게 보이며, 관리자가 기본 정보로 지정한 자료는 모두에게 공개됩니다.</p>
+        <section className="space-y-3" aria-label="내 단어·collocation 자료 등록">
+          <h2 className="text-lg font-semibold">내 단어·collocation 자료 등록</h2>
+          <p className="text-sm">JSON 파일이나 폴더를 선택하세요. 제목과 설명에 따라 단어와 collocation으로 자동 분류합니다. /로 나열한 제목은 단어에 유지합니다. 등록한 자료는 본인에게 보이며, 관리자가 기본 정보로 지정한 자료는 모두에게 공개됩니다.</p>
           <p className="text-sm" role="status">신규 등록은 관리자도 계정당 하루 15개입니다. 한국 시간 자정에 초기화하며 수정은 제외합니다.{quota && ` 오늘 ${quota.used}/${quota.limit}개 등록 · ${quota.remaining}개 남음`}</p>
           <div className="flex flex-wrap gap-3">
             <label className="control cursor-pointer border border-edge px-3">파일 등록<input aria-label="파일 등록" className="sr-only" type="file" accept=".json" multiple disabled={busy || !canImport} onChange={event => { void onImportFiles(event.target.files); event.target.value = ''; }} /></label>
@@ -100,7 +101,7 @@ export function AdministrationPage({ user, authReady, authEnabled, lessons, canI
             const disabled = busy || !canImport || !lesson.canEdit;
             const disabledClass = ' disabled:cursor-not-allowed disabled:border-slate-300 disabled:bg-slate-200 disabled:text-slate-500 disabled:opacity-60';
             return <li className="rounded border border-edge p-3" key={lesson.id}>
-              <span className="break-words">{lesson.title}</span><span className="ml-2 text-xs text-slate-400">{lesson.isDefault ? '기본 제공' : '내 자료'}</span>
+              <span className="break-words">{lesson.title}</span><span className="ml-2 text-xs">{(lesson.category ?? classifyLesson(lesson.title, lesson.description)) === 'collocation' ? 'collocation' : '단어'}</span><span className="ml-2 text-xs text-slate-400">{lesson.isDefault ? '기본 제공' : '내 자료'}</span>
               {user.admin && lesson.canEdit && <label className="ml-3 inline-flex items-center gap-2"><input type="checkbox" aria-label={`${lesson.title} 기본 정보`} checked={!!lesson.isDefault} disabled={busy || !canImport} onChange={event => void changeDefault(lesson, event.target.checked)} />기본 정보</label>}
               <div className="mt-2 flex flex-wrap gap-2" title={lesson.isDefault ? '삭제하려면 먼저 기본 정보 체크를 해제하세요.' : undefined}>
                 <button type="button" className={'control border border-edge px-3' + disabledClass} disabled={disabled} aria-label={`${lesson.title} JSON 수정`} onClick={() => { if (canLeave()) setEditing(lesson); }}>JSON 수정</button>

@@ -1,8 +1,8 @@
-import type { StudyKind } from '../shared/learning-record';
+import type { DashboardKind } from '../shared/dashboard';
 import { appBaseUrl } from './basePath';
-export function materialUrl(kind:StudyKind,id:string) {
+export function materialUrl(kind:DashboardKind,id:string) {
  const query=new URLSearchParams();
- if(kind==='dialogue')query.set('lesson',id);
+ if(kind==='dialogue'||kind==='collocation'){query.set('lesson',id);if(kind==='collocation')query.set('tab','collocations');}
  else{query.set('tab',kind==='expression'?'expressions':kind==='verb-pattern'?'verb-patterns':'news');query.set(kind==='news'?'article':'material',id);}
  return `${appBaseUrl}?${query}`;
 }

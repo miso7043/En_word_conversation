@@ -9,8 +9,9 @@ export type MemoryRecord = {
     nextReviewAt: string | null;
     stage: number;
 };
+export type DashboardKind = StudyKind | 'collocation';
 export type DashboardEvent = {
-    kind: StudyKind;
+    kind: DashboardKind;
     id: string;
     title: string;
     completedAt: string | null;
