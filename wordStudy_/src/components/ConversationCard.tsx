@@ -34,7 +34,7 @@ export function ConversationCard({ dialogue, group, start, player, playLabel, se
         {dialogue.lines.map((line, index) => {
           const position = start + index;
           const complete = !!isSentenceHeard?.(position);
-          const active = player.mode !== 'idle' && player.position === position;
+          const active = player.mode !== 'idle' && !player.introPhase && player.position === position;
           return (
             <div key={index} id={`line-${position}`} data-study-complete={complete || undefined} data-repeating={player.loopLine === position || undefined} className={`dialogue-line flex flex-col scroll-mt-28 items-start gap-2 md:flex-row md:gap-3 rounded-xl border p-2 sm:p-3 ${active ? 'border-accent bg-sky-950' : 'border-transparent bg-canvas'}`}>
               <div className="flex shrink-0 flex-row items-center gap-1 md:flex-col">

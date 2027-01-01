@@ -378,7 +378,7 @@ export function usePlayback(lesson: Lesson, save: (position: number) => void,
 
   return {
     loopConversation, toggleConversationRepeat, moveRepeatedConversation,
-    cast, mode, position, toggle, stop, nextLine, moveLine, turnProgress, checkVoices, loopLine, toggleLineRepeat, moveRepeatedLine,
+    cast, mode, position, introPhase, toggle, stop, nextLine, moveLine, turnProgress, checkVoices, loopLine, toggleLineRepeat, moveRepeatedLine,
     canPlay: !!voices.length && !!flat.length,
     playLine: (index: number) => {
       manualSentence.current = true;

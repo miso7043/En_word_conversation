@@ -229,7 +229,7 @@ spoken.at(-1).onend({elapsedTime:1});render();advance(3000);flush();
 assert.equal(spoken.at(-1).text,'Second sentence.');spoken.at(-1).onend();render();assert.equal(descriptionStudied,1);
 // 설명 도중 다음 문장은 첫 영어 문장으로 이동하고, 영어 완주 집계는 유지한다.
 descriptionCase({onSentenceHeard:countStudy(()=>descriptionStudied++)});player.toggle();render();flush();const skippedIntro=spoken.at(-1);
-player.nextLine();render();flush();assert.equal(spoken.at(-1).text,'First sentence.');
+player.nextLine();render();flush();assert.equal(spoken.at(-1).text,'First sentence.');assert.equal(player.introPhase,null);
 skippedIntro.onend();render();assert.equal(spoken.length,2);
 spoken.at(-1).onend();render();flush();spoken.at(-1).onend();render();assert.equal(descriptionStudied,2);
 // 정지는 설명의 늦은 이벤트를 취소하고, 화자 버튼은 지정한 영어 대사로 바로 이동한다.
@@ -270,20 +270,21 @@ lesson.title='imply';lesson.description=['동사: 암시하다, 은연중에 내
 synth.getVoices=()=>[voice,korean];let introStudied=0;
 descriptionCase({settings:{rate:.8,repeat:1,role:'A'},onSentenceHeard:countStudy(()=>introStudied++)});
 player.toggle();render();flush();const titleSpeech=spoken.at(-1);
+assert.equal(player.introPhase,'title');
 assert.equal(titleSpeech.text,'imply');assert.equal(titleSpeech.lang,'en-US');assert.equal(titleSpeech.voice,voice);
 assert.equal(titleSpeech.volume,1);assert.equal(titleSpeech.rate,.8);assert.equal(player.status,'영어 단어를 읽는 중');
 player.toggle();render();titleSpeech.onend();render();flush();assert.equal(spoken.length,1);
 player.toggle();render();flush();assert.equal(spoken.at(-1).text,'imply');
-spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).lang,'ko-KR');assert.equal(spoken.at(-1).text,lesson.description[0]);
+spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).lang,'ko-KR');assert.equal(spoken.at(-1).text,lesson.description[0]);assert.equal(player.introPhase,'description');
 const koreanSpeech=spoken.at(-1);player.toggle();render();player.toggle();render();flush();
 assert.equal(spoken.at(-1).lang,'ko-KR');assert.equal(spoken.at(-1).text,koreanSpeech.text);
 koreanSpeech.onend();render();assert.equal(spoken.length,4);
 spoken.at(-1).onend();render();flush();assert.equal(spoken.at(-1).text,'First sentence.');assert.equal(spoken.at(-1).volume,0);
 spoken.at(-1).onend({elapsedTime:1});render();advance(3000);flush();spoken.at(-1).onend();render();assert.equal(introStudied,1);
-descriptionCase();player.toggle();render();flush();const stoppedTitle=spoken.at(-1);player.stop();render();
+descriptionCase();player.toggle();render();flush();const stoppedTitle=spoken.at(-1);player.stop();render();assert.equal(player.introPhase,null);
 stoppedTitle.onend();stoppedTitle.onerror({error:'interrupted'});render();flush();assert.equal(spoken.length,1);assert.equal(player.mode,'idle');
-descriptionCase();player.toggle();render();flush();player.nextLine();render();flush();assert.equal(spoken.at(-1).text,'First sentence.');
-descriptionCase();player.toggle();render();flush();spoken.at(-1).onend();render();flush();player.nextLine();render();flush();assert.equal(spoken.at(-1).text,'First sentence.');
+descriptionCase();player.toggle();render();flush();player.nextLine();render();flush();assert.equal(spoken.at(-1).text,'First sentence.');assert.equal(player.introPhase,null);
+descriptionCase();player.toggle();render();flush();spoken.at(-1).onend();render();flush();player.nextLine();render();flush();assert.equal(spoken.at(-1).text,'First sentence.');assert.equal(player.introPhase,null);
 lesson.description=[];descriptionCase();player.toggle();render();flush();assert.equal(spoken[0].text,'imply');spoken[0].onend();render();flush();assert.equal(spoken.at(-1).text,'First sentence.');
 lesson.description=['동사: 암시하다'];descriptionCase({settings:{readDescription:false}});player.toggle();render();flush();assert.equal(spoken[0].text,'First sentence.');
 descriptionCase({autoPlay:true});render();advance(500);assert.equal(spoken[0].text,'imply');assert.equal(spoken[0].lang,'en-US');
