@@ -1,8 +1,9 @@
+import { resolveSlashCategory } from '../shared/lesson-category.ts';
 
 import { isLessonAdmin, canonicalLessonId } from './lesson-policy.ts';
 import { nounForms } from '../shared/word-forms.ts';
 import type { ImportConfirmation, ImportResponse } from '../shared/import.ts';
-import { and, asc, eq, sql, or, inArray } from 'drizzle-orm';
+import { and, asc, eq, sql, inArray } from 'drizzle-orm';
 import { drizzle } from 'drizzle-orm/node-postgres';
 import pg from 'pg';
 import { createHash } from 'node:crypto';
@@ -15,6 +16,11 @@ export const db = drizzle(pool);
 export function contentHash(lesson: Lesson) {
   const { id, position, revision, date, sourceDate, studyCount, memorized, isDefault, canEdit, sourceName, legacyIds, category, ...content } = lesson;
   return createHash('sha256').update(JSON.stringify({ ...content, sourceDate: sourceDate ?? null })).digest('hex');
+}
+function visibleLessonCondition(userId: string) {
+  return sql`((${lessons.ownerUserId}=${userId} AND NOT ${lessons.isDefault}) OR
+    (${lessons.isDefault} AND NOT EXISTS (SELECT 1 FROM lessons owned WHERE owned.owner_user_id=${userId} AND NOT owned.is_default
+      AND wordstudy_lesson_title_key(owned.title)=wordstudy_lesson_title_key(${lessons.title}))))`;
 }
 export class ImportConflictError extends Error {}
 export async function importLesson(lesson: Lesson, policy: 'skip' | 'update', confirmation?: ImportConfirmation, editing = false): Promise<ImportResponse & { revision?: string }> {
@@ -43,7 +49,7 @@ export async function importLesson(lesson: Lesson, policy: 'skip' | 'update', co
     const [existing] = targetId ? await tx.select().from(lessons).where(eq(lessons.id, targetId)) : [];
     const id = existing?.id ?? lesson.id;
     if (existing && policy === 'skip') return { id, status: 'skipped' };
-    const category = lesson.category ?? existing?.category ?? 'word';
+    const category = resolveSlashCategory(title, lesson.category ?? existing?.category ?? 'word');
     if (existing?.revision === revision && existing.category === category) return { id, status: 'unchanged', ...(editing ? { revision } : {}) };
     if (confirmation && (!existing || confirmation.id !== id || confirmation.revision !== existing.revision || (confirmation.category !== undefined && confirmation.category !== existing.category))) {
       throw new ImportConflictError('확인하는 동안 기존 자료가 변경되었습니다. 파일을 다시 등록해 최신 내용을 확인하세요.');
@@ -82,7 +88,7 @@ export async function listLessons(userId = ''): Promise<Lesson[]> {
   return db.transaction(async tx => {
     const rows = await tx.select().from(lessons).leftJoin(progress, and(
       eq(progress.lessonId, lessons.id), eq(progress.userId, userId),
-    )).where(userId ? or(eq(lessons.isDefault, true), and(eq(lessons.ownerUserId, userId), sql`NOT EXISTS (SELECT 1 FROM lessons shared WHERE shared.is_default AND wordstudy_lesson_title_key(shared.title)=wordstudy_lesson_title_key(${lessons.title}))`)) : eq(lessons.isDefault, true)).orderBy(sql`${lessons.date} DESC NULLS LAST`, asc(lessons.id));
+    )).where(userId ? visibleLessonCondition(userId) : eq(lessons.isDefault, true)).orderBy(sql`${lessons.date} DESC NULLS LAST`, asc(lessons.id));
     const ids = rows.map(row => row.lessons.id);
     if (!ids.length) return [];
     const dialogueRows = await tx.select().from(conversations).where(inArray(conversations.lessonId, ids)).orderBy(asc(conversations.ordinal));
@@ -90,7 +96,8 @@ export async function listLessons(userId = ''): Promise<Lesson[]> {
     const counts = userId ? await tx.execute<{ material_id: string; count: number }>(sql`SELECT material_id,count(*)::integer AS count FROM learning_events WHERE user_id=${userId} AND kind='dialogue' GROUP BY material_id`) : { rows: [] };
     const personalCounts = new Map(counts.rows.map(row => [row.material_id,row.count]));
     const aliases = (await tx.execute<{ old_id: string; lesson_id: string }>(sql`SELECT old_id,lesson_id FROM lesson_redirects UNION ALL
-      SELECT personal.id,shared.id FROM lessons personal JOIN lessons shared ON shared.is_default AND wordstudy_lesson_title_key(shared.title)=wordstudy_lesson_title_key(personal.title)
+      SELECT shared.id AS old_id,personal.id AS lesson_id FROM lessons personal JOIN lessons shared
+        ON shared.is_default AND wordstudy_lesson_title_key(shared.title)=wordstudy_lesson_title_key(personal.title)
       WHERE personal.owner_user_id=${userId} AND NOT personal.is_default`)).rows;
     const byId = new Map<string, Lesson>();
     for (const row of rows) {
@@ -118,7 +125,7 @@ export async function saveProgress(id: string, position: number, userId: string)
   id = await canonicalLessonId(pool, id);
   return db.transaction(async tx => {
     await tx.execute(sql`SELECT pg_advisory_xact_lock(hashtext('wordstudy-import'))`);
-    const [lesson] = await tx.select({ id: lessons.id }).from(lessons).where(and(eq(lessons.id, id), or(eq(lessons.isDefault, true), and(eq(lessons.ownerUserId, userId), sql`NOT EXISTS (SELECT 1 FROM lessons shared WHERE shared.is_default AND wordstudy_lesson_title_key(shared.title)=wordstudy_lesson_title_key(${lessons.title}))`))));
+    const [lesson] = await tx.select({ id: lessons.id }).from(lessons).where(and(eq(lessons.id, id), visibleLessonCondition(userId)));
     if (!lesson) return false;
     const count = await tx.$count(lines, eq(lines.lessonId, id));
     if (position >= count && position !== 0) return false;

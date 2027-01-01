@@ -6,11 +6,12 @@ Object.defineProperty(window,'speechSynthesis',{value:{getVoices:()=>[],cancel:n
 const lesson=(id:string,title:string,category:LessonCategory='word')=>({id,title,category,date:null,position:0,description:['숙어: 제목으로 자동 분류하지 않음'],revision:'a'.repeat(64),isDefault:false,canEdit:true,conversations:[{description:[],lines:[{speaker:'A',text:'Fixture sentence.'}]}]});
 let lessons=[lesson('word.json','holistic'),lesson('phrase.json','in exchange for','collocation'),lesson('word-phrase.json','give or take'),lesson('slash.json','vacate / vacant / vacancy')];
 const imports:any[]=[],edits:any[]=[];
+let fixtureAdmin=false;
 (window as any).fetch=async(url:any,options:any={})=>{
  const path=String(url).split('/api/')[1],body=options.body?JSON.parse(options.body):undefined;
  let data:any=[];
- if(path==='auth/session')data={enabled:true,user:{sub:'fixture',admin:false,csrf:'fixture'}};
- else if(path==='config')data={canImport:true,canManageNews:false};
+ if(path==='auth/session')data={enabled:true,user:{sub:'fixture',admin:fixtureAdmin,csrf:'fixture'}};
+ else if(path==='config')data={canImport:true,canManageNews:fixtureAdmin};
  else if(path==='lessons')data=lessons;
  else if(path==='study-records')data=[{kind:'dialogue',id:'phrase.json',studyCount:7,lastStudiedAt:null}];
  else if(path==='memory')data=[];
@@ -18,7 +19,7 @@ const imports:any[]=[],edits:any[]=[];
  else if(path==='my-lessons'&&options.method==='POST'){
   imports.push(body);const item=lesson(`upload-${imports.length}.json`,body.data.title,body.category);lessons=[...lessons,item];data={id:item.id,status:'added'};
  }else if(path?.startsWith('my-lessons/')&&options.method==='PUT'){
-  edits.push(body);const id=decodeURIComponent(path.slice('my-lessons/'.length).replace(/\/category$/,''));lessons=lessons.map(item=>item.id===id?{...item,category:body.category}:item);data={revision:'a'.repeat(64)};
+  edits.push(body);const id=decodeURIComponent(path.slice('my-lessons/'.length).replace(/\/category$/,''));lessons=lessons.map(item=>item.id===id?{...item,category:body.category}:item);data={revision:'a'.repeat(64),category:body.category};
  }
  return new Response(JSON.stringify(data));
 };
@@ -58,19 +59,40 @@ async function run(){
  await until(()=>!!document.querySelector('input[aria-label="파일 등록"]'));
  const select=()=>document.querySelector<HTMLSelectElement>('select[aria-label="자료 분류"]')!;
  check(select().value==='word','등록 기본 word');
+ const tabs=()=>[...document.querySelectorAll<HTMLButtonElement>('nav[aria-label="자료 관리 메뉴"] button')];
+ check(tabs().map(x=>x.textContent).join(',')==='word,collocation,idiom,proverb,영어뉴스','자료관리 다섯 탭');
+ check(tabs().find(x=>x.textContent==='영어뉴스')!.disabled,'일반 사용자 뉴스 관리 차단');
+ check(!document.querySelector('section[aria-label="word 자료 목록"]')?.textContent?.includes('in exchange for'),'분류별 목록 필터');
  check([...select().options].map(o=>o.value).join(',')==='word,collocation,idiom,proverb','네 종류 선택');
  upload(['default import']);await until(()=>imports.length===1);await until(()=>!select().disabled);
  check(imports[0].category==='word','JSON 자체 분류보다 등록 선택 word 우선');
  choose('idiom');await tick();upload(['idiom import']);await until(()=>imports.length===2);await until(()=>!select().disabled);check(imports[1].category==='idiom','idiom 선택 전달');
  choose('proverb');await tick();upload(['folder one','folder two'],true);await until(()=>imports.length===4);await until(()=>!select().disabled);check(imports.slice(2).every(x=>x.category==='proverb'),'폴더 모든 파일 분류 고정');
  choose('collocation');await tick();upload(['collocation import']);await until(()=>imports.length===5);await until(()=>!select().disabled);check(imports[4].category==='collocation','collocation 선택 전달');
+ // 목록에서 네 분류를 순환 이동할 수 있고 이동 직후 기존 탭에서는 사라진다.
+ for(const [from,to] of [['word','idiom'],['idiom','proverb'],['proverb','collocation'],['collocation','word']] as [LessonCategory,LessonCategory][]){
+  choose(from);await until(()=>document.querySelector(`section[aria-label="${from} 자료 목록"]`)?.textContent?.includes('holistic')===true);
+  const index=edits.length,move=document.querySelector<HTMLSelectElement>('select[aria-label="holistic 분류 변경"]')!;
+  move.value=to;move.dispatchEvent(new Event('change',{bubbles:true}));await until(()=>edits.length===index+1);
+  await until(()=>!select().disabled);
+  check(edits[index].expectedCategory===from&&edits[index].category===to,'목록 이동의 원본/대상 분류');
+  check(!document.querySelector(`section[aria-label="${from} 자료 목록"]`)?.textContent?.includes('holistic'),'이전 탭에서 제거');
+  choose(to);await until(()=>document.querySelector(`section[aria-label="${to} 자료 목록"]`)?.textContent?.includes('holistic')===true);
+ }
+ choose('collocation');await tick();
+ const editingIndex=edits.length;
  document.querySelector<HTMLButtonElement>('button[aria-label="in exchange for JSON 수정"]')!.click();
  await until(()=>document.querySelector('textarea[aria-label="학습 자료 JSON"]')!==null);
  check(select().value==='collocation','수정 기존 종류 복원');choose('proverb');await tick();
- document.querySelector<HTMLButtonElement>('button[type="submit"]')!.click();await until(()=>edits.length===1);
- check(edits[0].category==='proverb','분류만 바꿔도 저장');check(edits[0].expectedRevision==='a'.repeat(64),'기존 버전 확인 유지');
+ document.querySelector<HTMLButtonElement>('button[type="submit"]')!.click();await until(()=>edits.length===editingIndex+1);
+ check(edits[editingIndex].category==='proverb','분류만 바꿔도 저장');check(edits[editingIndex].expectedRevision==='a'.repeat(64),'기존 버전 확인 유지');
  await until(()=>document.body.textContent?.includes('저장했습니다.')===true);
  check(document.documentElement.scrollWidth<=window.innerWidth,'모바일 메뉴/선택 화면 가로 넘침 없음');
- document.getElementById('result')!.textContent='PASS: 네 메뉴·빈 idiom/proverb·자동 분류 없음·기존 횟수/링크 유지·기본 word·파일/폴더 네 분류 전달·분류만 수정 저장';
+ fixtureAdmin=true;root.render(<App key="admin-news" initial={{administration:true,lessons}}/>);
+ await until(()=>tabs().find(x=>x.textContent==='영어뉴스')?.disabled===false);
+ tabs().find(x=>x.textContent==='영어뉴스')!.click();await until(()=>!!document.getElementById('news-management-title'));
+ check(!document.querySelector('input[aria-label="파일 등록"]'),'뉴스 관리 화면 분리');
+ check(document.documentElement.scrollWidth<=window.innerWidth,'뉴스 탭 모바일 너비');
+ document.getElementById('result')!.textContent='PASS: 네 메뉴·빈 idiom/proverb·일반 제목 자동 분류 없음·기존 횟수/링크 유지·기본 word·파일/폴더 네 분류 전달·자료관리 다섯 탭·목록 분류 순환 이동·뉴스 권한·분류만 수정 저장';
 }
 run().catch(e=>{document.getElementById('result')!.textContent='FAIL: '+e.stack;});

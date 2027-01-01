@@ -1,7 +1,7 @@
 import { sql } from 'drizzle-orm';
 import { bigint, date, check, uniqueIndex, index, uuid, jsonb, boolean, foreignKey, integer, pgTable, primaryKey, text, timestamp } from 'drizzle-orm/pg-core';
 
-// 자료 유형과 무관한 ID·전역 고유성. 학습 정보의 외래키는 이 테이블을 참조한다.
+// 이전 코드의 ID 조회를 위한 호환 뷰. 실제 원본과 외래키 대상은 materials다.
 export const lessonIds = pgTable('lesson_ids', {
   id: text().primaryKey(), title: text().notNull(), ownerUserId: text('owner_user_id'),
   sourceName: text('source_name'), isDefault: boolean('is_default').notNull().default(false),
@@ -22,30 +22,31 @@ const materialColumns = () => ({
   memorized: boolean().notNull().default(false),
   studyCount: integer('study_count').notNull().default(0),
 });
+export const materials = pgTable('materials', { ...materialColumns(), category: text().$type<import('../shared/lesson-category.ts').LessonCategory>().notNull().default('word') });
 // 기존 API를 유지하는 쓰기 가능한 통합 뷰. Drizzle의 INSERT/UPDATE 인터페이스를 사용한다.
-// 뷰에는 ON CONFLICT·FOR UPDATE를 사용하지 않는다. 실물 데이터는 아래 두 테이블에만 있다.
+// 실제 원본은 materials에만 있으며 아래 분류별 이름도 호환 뷰다.
 export const lessons = pgTable('lessons', { ...materialColumns(), category: text().$type<import('../shared/lesson-category.ts').LessonCategory>().notNull().default('word') });
 export const words = pgTable('words', {
-  ...materialColumns(), id: text().primaryKey().references(() => lessonIds.id, { onDelete: 'cascade' }),
+  ...materialColumns(), id: text().primaryKey(),
 });
 export const collocation = pgTable('collocation', {
-  ...materialColumns(), id: text().primaryKey().references(() => lessonIds.id, { onDelete: 'cascade' }),
+  ...materialColumns(), id: text().primaryKey(),
 });
 
 export const idiom = pgTable('idiom', {
-  ...materialColumns(), id: text().primaryKey().references(() => lessonIds.id, { onDelete: 'cascade' }),
+  ...materialColumns(), id: text().primaryKey(),
 });
 export const proverb = pgTable('proverb', {
-  ...materialColumns(), id: text().primaryKey().references(() => lessonIds.id, { onDelete: 'cascade' }),
+  ...materialColumns(), id: text().primaryKey(),
 });
 
 export const lessonRedirects = pgTable('lesson_redirects', {
   oldId: text('old_id').primaryKey(),
-  lessonId: text('lesson_id').notNull().references(() => lessonIds.id, { onDelete: 'cascade' }),
+  lessonId: text('lesson_id').notNull().references(() => materials.id, { onDelete: 'cascade' }),
 });
 
 export const conversations = pgTable('conversations', {
-  lessonId: text('lesson_id').notNull().references(() => lessonIds.id, { onDelete: 'cascade' }),
+  lessonId: text('lesson_id').notNull().references(() => materials.id, { onDelete: 'cascade' }),
   ordinal: integer().notNull(),
   title: text(),
   description: text().array().notNull(),
@@ -69,7 +70,7 @@ export const lines = pgTable('lines', {
 
 export const progress = pgTable('progress', {
   userId: text('user_id').notNull(),
-  lessonId: text('lesson_id').notNull().references(() => lessonIds.id, { onDelete: 'cascade' }),
+  lessonId: text('lesson_id').notNull().references(() => materials.id, { onDelete: 'cascade' }),
   position: integer().notNull(),
 }, table => [primaryKey({ columns: [table.userId, table.lessonId] })]);
 
@@ -102,7 +103,7 @@ export const learningHistoryImports = pgTable('learning_history_imports', {
 // 기존 공통 memorized 원본은 보존하고 로그인 사용자별 복습 상태를 관리한다.
 export const personalMemory = pgTable('personal_memory', {
   userId: text('user_id').notNull(),
-  lessonId: text('lesson_id').notNull().references(() => lessonIds.id, { onDelete: 'cascade' }),
+  lessonId: text('lesson_id').notNull().references(() => materials.id, { onDelete: 'cascade' }),
   memorized: boolean().notNull().default(false),
   reviewedAt: timestamp('reviewed_at', { withTimezone: true }),
   checkedAt: timestamp('checked_at', { withTimezone: true }),

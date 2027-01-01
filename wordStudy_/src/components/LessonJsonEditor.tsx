@@ -34,9 +34,9 @@ export function LessonJsonEditor({ lesson, canEdit, onSaved, onBack, onDirtyChan
     setSaving(true);
     try {
       const categoryOnly = text === original;
-      const result = await api<{ revision: string }>(`my-lessons/${encodeURIComponent(lesson.id)}${categoryOnly ? '/category' : ''}`, 'PUT',
+      const result = await api<{ revision: string; category?: LessonCategory }>(`my-lessons/${encodeURIComponent(lesson.id)}${categoryOnly ? '/category' : ''}`, 'PUT',
         categoryOnly ? { category, expectedCategory: originalCategory, expectedRevision: revision } : { text, category, expectedCategory: originalCategory, expectedRevision: revision }, userId);
-      setRevision(result.revision); setOriginal(text); setOriginalCategory(category); setMessage('저장했습니다.');
+      setRevision(result.revision); setOriginal(text); setCategory(result.category ?? category); setOriginalCategory(result.category ?? category); setMessage('저장했습니다.');
       try { await onSaved(); }
       catch { setMessage('저장은 완료했지만 목록을 갱신하지 못했습니다. 새로고침해 주세요.'); }
     } catch (failure) { setError(failure instanceof Error ? failure.message : '저장하지 못했습니다.'); }
