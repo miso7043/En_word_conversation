@@ -32,7 +32,7 @@ export function LessonView({ lesson, save, startSelected, autoPlay, onComplete, 
       <div className="mb-6 break-words">
         <div className="mb-4 flex items-start justify-between gap-3">
           <h2 id="lesson-title" aria-current={player.mode !== 'idle' && player.introPhase ? 'true' : undefined}
-            className={`min-w-0 text-3xl font-bold tracking-tight sm:text-4xl ${player.mode !== 'idle' && player.introPhase ? 'text-accent' : ''}`}>{lesson.title}</h2>
+            className="lesson-title min-w-0 text-3xl font-bold tracking-tight sm:text-4xl">{lesson.title}</h2>
           {showStudyCount && <p className="ml-auto shrink-0 text-right text-sm text-slate-300" aria-live="polite">학습 {lesson.studyCount ?? 0}회</p>}
         </div>
         <Paragraphs values={lesson.description} />

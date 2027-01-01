@@ -302,3 +302,7 @@ html { scroll-padding-bottom:calc(100px + env(safe-area-inset-bottom)); }
 .study-check { display:inline; margin-inline:.35em; color:#2563eb; font-weight:700; white-space:nowrap; }
 .dialogue-line[data-study-complete], .verb-example[data-study-complete] { border-color:#2563eb; }
 .expression-speech[data-study-complete] { box-shadow:inset 0 0 0 1px #2563eb; }
+
+/* 기본 글자색과 구분되는 제목·설명 재생 표시 */
+.lesson-title { border-radius:.4rem; padding:.1em .2em; margin:-.1em -.2em; }
+.lesson-title[aria-current="true"] { color:#8a5a24; background:#f2e9d8; box-shadow:0 0 0 2px #a07032; }
