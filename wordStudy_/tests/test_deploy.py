@@ -353,5 +353,27 @@ class VerificationPolicyTest(unittest.TestCase):
                 self.assertNotEqual(first['database_mounts'], m.preservation_snapshot(app)['database_mounts'])
 
 
+class PlannedEmptyTablesTest(unittest.TestCase):
+    def snapshot(self, counts):
+        return {'files': {'seed': 'same'}, 'database_id': 'same', 'database_mounts': ['same'], 'table_counts': counts}
+
+    def test_only_known_new_empty_tables_are_accepted(self):
+        before = self.snapshot('public.words|211\npublic.collocation|78\n')
+        allowed = ('public.idiom', 'public.proverb')
+        after = self.snapshot('public.collocation|78\npublic.idiom|0\npublic.proverb|0\npublic.words|211\n')
+        self.assertTrue(m.preservation_matches(before, after, allowed))
+        for counts in ('public.words|210\npublic.collocation|78\n',
+                       'public.words|211\n',
+                       'public.words|211\npublic.collocation|78\npublic.idiom|1\n',
+                       'public.words|211\npublic.collocation|78\npublic.unexpected|0\n',
+                       'public.words|211\npublic.collocation|78\npublic.idiom|invalid\n'):
+            self.assertFalse(m.preservation_matches(before, self.snapshot(counts), allowed))
+        for key in ('files', 'database_id', 'database_mounts'):
+            changed = {**after, key: 'changed'}
+            self.assertFalse(m.preservation_matches(before, changed, allowed))
+        populated = self.snapshot('public.words|211\npublic.collocation|78\npublic.idiom|5\n')
+        self.assertFalse(m.preservation_matches(populated, after, allowed), '기존 idiom 자료 감소 차단')
+
+
 if __name__ == '__main__':
     unittest.main()
